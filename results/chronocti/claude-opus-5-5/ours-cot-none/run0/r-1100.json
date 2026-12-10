@@ -1,0 +1,180 @@
+{
+ "nodes": [
+  {
+   "id": "T1203",
+   "mentions": [
+    "exploit used to gain code execution in the browser"
+   ]
+  },
+  {
+   "id": "T1620",
+   "mentions": [
+    "the JavaScript loads a Mach-O executable file in memory"
+   ]
+  },
+  {
+   "id": "T1068",
+   "mentions": [
+    "This Mach-O exploits a local privilege escalation vulnerability",
+    "launch the next stage with root privileges"
+   ]
+  },
+  {
+   "id": "T1105",
+   "mentions": [
+    "Downloads a file from the URL supplied as an argument"
+   ]
+  },
+  {
+   "id": "T1140",
+   "mentions": [
+    "Decrypts this file using AES-128-EBC and TEA"
+   ]
+  },
+  {
+   "id": "T1553",
+   "mentions": [
+    "remove the com.apple.quarantineattribute from the file"
+   ]
+  },
+  {
+   "id": "T1543",
+   "mentions": [
+    "adds a Property List file"
+   ]
+  },
+  {
+   "id": "T1036",
+   "mentions": [
+    "named softwareupdate"
+   ]
+  },
+  {
+   "id": "T1573",
+   "mentions": [
+    "performs a TLS handshake"
+   ]
+  },
+  {
+   "id": "T1095",
+   "mentions": [
+    "uses a custom protocol to exchange JSON objects"
+   ]
+  },
+  {
+   "id": "T1571",
+   "mentions": [
+    "connects to a hardcoded C&C server"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "T1203",
+   "target": "T1620",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1620",
+   "target": "T1068",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1140",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1140",
+   "target": "T1553",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1553",
+   "target": "T1068",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1068",
+   "target": "T1553",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1571",
+   "target": "T1573",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1573",
+   "target": "T1095",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1068",
+   "target": "T1543",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1543",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  }
+ ],
+ "merge_stats": {
+  "invalid_technique": 0,
+  "invalid_relation": 0,
+  "self_pair": 0,
+  "dangling": 0
+ },
+ "doc": "r-1100",
+ "n_chunks": 1,
+ "parse_failures": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "The exploit used to gain code execution in the browser is quite complex and had more than 1,000 lines of code once formatted nicely. It’s interesting to note that some code, which suggests the vulnerability could also have been exploited on iOS and even on PAC-enabled (Pointer Authentication Code) devices such as the iPhone XS and newer, has been commented out, as seen in Figure 5. We have confirmed that the patch identified by Google TAG does fix the vulnerability. While it is possible this vulnerability was assigned CVE-2021-1789, we couldn’t confirm due to the lack of publicly available technical details. Below we outline our understanding of how the vulnerability affects Safari versions prior to 14.1. The exploit implements two primitives to gain memory read and write access: one to leak the address of an object (addrof) and one to create a fake JavaScript object from a given memory address (fakeobj). Using these two functions, the exploit creates two arrays of different types that overlap in memory, and thus is able to set a value in one of them that is treated as a pointer when accessed using the other. The technique is well described by Samuel Groß in his multiple publications on the subject. Below we explain the vulnerability that made the leakage of object addresses possible. The exploit relies on a side effect caused by modifying an object property to be accessible via a “getter” function while enumerating the object’s properties in JIT-compiled code. The JavaScript engine erroneously speculates that the value of the property is cached in an array and is not the result of calling the getter function. We have extracted the relevant part of the code that enables the addrof primitive, which you can see in Figure 6. Comments starting with (e)r are from ESET Research. The first corruption happening here is the result of bar(vic). The function will return a pointer to a JSCell object (to be more precise, a GetterSetter), which should never be accessible from the JavaScript code. Here is the result of describe(bar(vic)) in a JavaScriptCore console: This JSCell is then converted to a JSObject by calling the JavaScript Object function. Internally, this results in calling the JSCell’s toObject method. There is no implementation for converting a GetterSetter to a JSObject and the code will eventually fall back and assume its type is a Symbol. The GetterSetter will erroneously be cast to a Symbol. You may have noticed the assertion that the cell type is a Symbol before performing the cast in the code; however, the ASSERT macro in WebKit is compiled out of release builds. In memory, the location of getter[0] is the same as this corrupted symbol’s value. Thus, reassigning a value to getter[0] will change the value of the symbol. Its value is fetched from JavaScript using its toString method. The updated JavaScriptCore code now checks whether the object contains properties with GetterSetter after the property enumeration, before considering whether the object’s attribute can be accessed “quickly”. Detailing the fake object creation would require an article of its own. In short, it abuses the same bug, although this time the object is manipulated in a way that the JIT-compiled code accesses an item that is out-of-bounds and returns an address that was carefully sprayed on the heap before the fetch. The rest of the code allows bypassing mitigations, such as the Gigacage, and loads the next stage. As explained by Google TAG, the JavaScript loads a Mach-O executable file in memory. The rudimentary loader does not implement importing symbols from external libraries; instead, the addresses of dlopen and dlsym are patched into the loaded Mach-O. These can then be used from the executable to dynamically load and get the addresses of functions from external libraries. Now that code execution has been gained, the next stage is a Mach-O that is loaded into memory and executed. This Mach-O exploits a local privilege escalation vulnerability to run the next stage as root. Our examination confirms Google’s analysis that the exploited vulnerability was described by Xinru Chi and Tielei Wang in a presentation at zer0con 2021, but it was also presented in more details at MOSEC 2021 by Tielei Wang. The vulnerability has been assigned CVE-2021-30869. Figure 7 shows a call to a function Tielei Wang called adjust_port_type in his last presentation. This function, responsible for changing the internal type of a Mach port, is implemented the same way in the Mach-O as was presented at MOSEC. Changing the type of a Mach port shouldn’t be possible unless a vulnerability exists. To summarize, the Mach-O does the following: - Downloads a file from the URL supplied as an argument - Decrypts this file using AES-128-EBC and TEA with a custom delta - Writes the resulting file to $TMPDIR/airportpaird and makes it executable - Uses the privilege escalation exploit to remove the com.apple.quarantineattribute from the file to avoid asking the user to confirm the launch of the unsigned executable - Uses the same privilege escalation to launch the next stage with root privileges The decrypted payload is where our analysis differs the most from what was described by Google TAG: the payload delivered to vulnerable visitors to the D100 site was new macOS malware we’ve named DazzleSpy. DazzleSpy is a full-featured backdoor that provides attackers a large set of functionalities to control, and exfiltrate files from, a compromised computer. Our sample is a Mach-O binary file compiled for x86_64 CPU architecture. In order to persist on the compromised device, the malware adds a Property List file (plist; see Figure 8) named com.apple.softwareupdate.plist to the LaunchAgents folder. The malware executable file is named softwareupdate and saved in the $HOME/.local/ folder. DazzleSpy connects to a hardcoded C&C server; the IP address and port found in the sample we decrypted was 88.218.192[.]128:5633. At first, the malware performs a TLS handshake, then uses a custom protocol to exchange JSON objects to deliver commands from the C&C server to compromised Macs. DazzleSpy’s binary contains an X.509 certificate used as a certificate authority (CA). It verifies that the server’s certificate is issued by that authority. In practice, the same self-signed certificate is used for both the CA and the C&C server. The technique protects the malware’s communications from potential eavesdropping by refusing to send data if end-to-end encryption is not possible.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - A1 \"exploit used to gain code execution in the browser\": browser exploitation -> T1203.\n   - A2 \"the JavaScript loads a Mach-O executable file in memory\": in-memory loading of an executable -> T1620.\n   - A3 \"This Mach-O exploits a local privilege escalation vulnerability\" -> T1068.\n   - A4 \"Downloads a file from the URL supplied as an argument\" -> T1105.\n   - A5 \"Decrypts this file using AES-128-EBC and TEA\" -> T1140.\n   - A6 \"remove the com.apple.quarantineattribute from the file\": bypasses the quarantine check -> T1553.\n   - A7 \"launch the next stage with root privileges\": uses the same privilege escalation -> T1068.\n   - A8 \"adds a Property List file ... to the LaunchAgents folder\": launch agent for persistence -> T1543.\n   - A9 \"named softwareupdate\": the executable masquerades as a system file -> T1036.\n   - A10 \"performs a TLS handshake\" -> T1573.\n   - A11 \"uses a custom protocol to exchange JSON objects\" -> T1095.\n   - A12 \"connects to a hardcoded C&C server ... :5633\" -> T1571.\n\n2. Temporal relations:\n   - Code execution in the browser comes before the Mach-O is loaded: A1 NEXT A2.\n   - The loaded Mach-O then runs the privilege escalation: A2 NEXT A3.\n   - The Mach-O's steps are given in order (download, decrypt, remove quarantine, launch): A4 NEXT A5, A5 NEXT A6, A6 NEXT A7.\n   - Removing the quarantine attribute \"uses the privilege escalation exploit\": A3 OVERLAP A6.\n   - The C&C connection is made first, then the TLS handshake (\"At first ... then\"): A12 NEXT A10.\n   - The custom protocol is used after the handshake: A10 NEXT A11.\n   - The root launch delivers the backdoor, which then persists: A7 NEXT A8.\n   - The plist persistence and the masqueraded file name belong to the same persistence setup: A8 OVERLAP A9.\n\n3. Check: every technique is in the list, and NEXT goes from the earlier action to the later one.\n</thinking>\n<json>\n{\"entities\":[\n{\"id\":\"C0_A1\",\"type\":\"T1203\",\"mention\":\"exploit used to gain code execution in the browser\"},\n{\"id\":\"C0_A2\",\"type\":\"T1620\",\"mention\":\"the JavaScript loads a Mach-O executable file in memory\"},\n{\"id\":\"C0_A3\",\"type\":\"T1068\",\"mention\":\"This Mach-O exploits a local privilege escalation vulnerability\"},\n{\"id\":\"C0_A4\",\"type\":\"T1105\",\"mention\":\"Downloads a file from the URL supplied as an argument\"},\n{\"id\":\"C0_A5\",\"type\":\"T1140\",\"mention\":\"Decrypts this file using AES-128-EBC and TEA\"},\n{\"id\":\"C0_A6\",\"type\":\"T1553\",\"mention\":\"remove the com.apple.quarantineattribute from the file\"},\n{\"id\":\"C0_A7\",\"type\":\"T1068\",\"mention\":\"launch the next stage with root privileges\"},\n{\"id\":\"C0_A8\",\"type\":\"T1543\",\"mention\":\"adds a Property List file\"},\n{\"id\":\"C0_A9\",\"type\":\"T1036\",\"mention\":\"named softwareupdate\"},\n{\"id\":\"C0_A10\",\"type\":\"T1573\",\"mention\":\"performs a TLS handshake\"},\n{\"id\":\"C0_A11\",\"type\":\"T1095\",\"mention\":\"uses a custom protocol to exchange JSON objects\"},\n{\"id\":\"C0_A12\",\"type\":\"T1571\",\"mention\":\"connects to a hardcoded C&C server\"}\n],\"relations\":[\n{\"source\":\"C0_A1\",\"target\":\"C0_A2\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C0_A2\",\"target\":\"C0_A3\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C0_A4\",\"target\":\"C0_A5\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C0_A5\",\"target\":\"C0_A6\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C0_A6\",\"target\":\"C0_A7\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C0_A3\",\"target\":\"C0_A6\",\"relation_type\":\"OVERLAP\"},\n{\"source\":\"C0_A12\",\"target\":\"C0_A10\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C0_A10\",\"target\":\"C0_A11\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C0_A7\",\"target\":\"C0_A8\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C0_A8\",\"target\":\"C0_A9\",\"relation_type\":\"OVERLAP\"}\n]}\n</json>",
+   "parse_error": null
+  }
+ ]
+}

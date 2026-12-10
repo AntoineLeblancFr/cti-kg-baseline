@@ -1,0 +1,35 @@
+[project]
+name = "ctikg"
+version = "1.0.0"
+description = "Training-free LLM pipeline for CTI knowledge graphs, and the harness comparing it with CTINexus, ChronoCTI and TACTIC-KG (AINA 2027)."
+authors = [
+    {name = "Antoine Leblanc", email = "antoine.leblanc@esiea.fr"},
+    {name = "Clément Sauvonnet"},
+]
+readme = "README.md"
+requires-python = ">=3.10,<4"
+dependencies = [
+    "numpy (>=1.26)",
+    "scipy (>=1.11)",
+    "openpyxl (>=3.1)",
+    "python-dotenv (>=1.0)",
+    "nltk (>=3.9)",
+    "sentence-transformers (>=3.0)",
+    "google-genai (>=1.0)",
+    "anthropic (>=0.40)",
+]
+
+[tool.poetry]
+packages = [{ include = "ctikg" }]
+
+[tool.poetry.group.reference]
+optional = true
+
+[tool.poetry.group.reference.dependencies]
+# only for selftest step 6 (equivalence with the original chunker in ctikg/reference)
+scikit-learn = ">=1.4"
+pymupdf = ">=1.24"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

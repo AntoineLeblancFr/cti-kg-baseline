@@ -1,0 +1,519 @@
+{
+ "nodes": [
+  {
+   "id": "G1",
+   "type": "Time",
+   "mentions": [
+    "January 2023"
+   ]
+  },
+  {
+   "id": "G2",
+   "type": "Attacker",
+   "mentions": [
+    "threat actors"
+   ]
+  },
+  {
+   "id": "G3",
+   "type": "Malware",
+   "mentions": [
+    "TargetCompany"
+   ]
+  },
+  {
+   "id": "G4",
+   "type": "Malware Characteristic:Feature",
+   "mentions": [
+    "encryption algorithm"
+   ]
+  },
+  {
+   "id": "G5",
+   "type": "Malware Characteristic:Variants",
+   "mentions": [
+    "earlier variants",
+    "later variants"
+   ]
+  },
+  {
+   "id": "G6",
+   "type": "Infrastructure",
+   "mentions": [
+    "“.onion” contact site"
+   ]
+  },
+  {
+   "id": "G7",
+   "type": "Indicator:File",
+   "mentions": [
+    "How to decrypt files.txt"
+   ]
+  },
+  {
+   "id": "G8",
+   "type": "Time",
+   "mentions": [
+    "mid- to late 2022"
+   ]
+  },
+  {
+   "id": "G9",
+   "type": "Malware",
+   "mentions": [
+    "Fargo"
+   ]
+  },
+  {
+   "id": "G10",
+   "type": "Indicator:File",
+   "mentions": [
+    "“.mallox,”"
+   ]
+  },
+  {
+   "id": "G11",
+   "type": "Indicator:File",
+   "mentions": [
+    "“.xollam.”"
+   ]
+  },
+  {
+   "id": "G12",
+   "type": "Malware Characteristic:Feature",
+   "mentions": [
+    "Chacha20"
+   ]
+  },
+  {
+   "id": "G13",
+   "type": "Malware Characteristic:Feature",
+   "mentions": [
+    "Curve 25519"
+   ]
+  },
+  {
+   "id": "G14",
+   "type": "Malware Characteristic:Feature",
+   "mentions": [
+    "AES-128"
+   ]
+  },
+  {
+   "id": "G15",
+   "type": "Infrastructure",
+   "mentions": [
+    "data leak site"
+   ]
+  },
+  {
+   "id": "G16",
+   "type": "Malware",
+   "mentions": [
+    "Mallox"
+   ]
+  },
+  {
+   "id": "G17",
+   "type": "Indicator:File",
+   "mentions": [
+    "HOW TO RECOVER!!.txt"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "G2",
+   "target": "G3",
+   "relation": "behind",
+   "chunk": 0,
+   "source_surface": "threat actors",
+   "target_surface": "TargetCompany"
+  },
+  {
+   "source": "G2",
+   "target": "G1",
+   "relation": "clarified in",
+   "chunk": 0,
+   "source_surface": "threat actors",
+   "target_surface": "January 2023"
+  },
+  {
+   "source": "G3",
+   "target": "G4",
+   "relation": "update entails change in",
+   "chunk": 0,
+   "source_surface": "TargetCompany",
+   "target_surface": "encryption algorithm"
+  },
+  {
+   "source": "G3",
+   "target": "G5",
+   "relation": "has",
+   "chunk": 0,
+   "source_surface": "TargetCompany",
+   "target_surface": "earlier variants"
+  },
+  {
+   "source": "G5",
+   "target": "G6",
+   "relation": "provided",
+   "chunk": 0,
+   "source_surface": "earlier variants",
+   "target_surface": "“.onion” contact site"
+  },
+  {
+   "source": "G5",
+   "target": "G7",
+   "relation": "dropped",
+   "chunk": 0,
+   "source_surface": "earlier variants",
+   "target_surface": "How to decrypt files.txt"
+  },
+  {
+   "source": "G3",
+   "target": "G9",
+   "relation": "was given the name",
+   "chunk": 0,
+   "source_surface": "TargetCompany",
+   "target_surface": "Fargo"
+  },
+  {
+   "source": "G9",
+   "target": "G8",
+   "relation": "named in",
+   "chunk": 0,
+   "source_surface": "Fargo",
+   "target_surface": "mid- to late 2022"
+  },
+  {
+   "source": "G3",
+   "target": "G10",
+   "relation": "uses extension",
+   "chunk": 0,
+   "source_surface": "TargetCompany",
+   "target_surface": "“.mallox,”"
+  },
+  {
+   "source": "G3",
+   "target": "G11",
+   "relation": "uses extension",
+   "chunk": 0,
+   "source_surface": "TargetCompany",
+   "target_surface": "“.xollam.”"
+  },
+  {
+   "source": "G5",
+   "target": "G12",
+   "relation": "use",
+   "chunk": 0,
+   "source_surface": "later variants",
+   "target_surface": "Chacha20"
+  },
+  {
+   "source": "G5",
+   "target": "G13",
+   "relation": "use",
+   "chunk": 0,
+   "source_surface": "later variants",
+   "target_surface": "Curve 25519"
+  },
+  {
+   "source": "G5",
+   "target": "G14",
+   "relation": "use",
+   "chunk": 0,
+   "source_surface": "later variants",
+   "target_surface": "AES-128"
+  },
+  {
+   "source": "G3",
+   "target": "G15",
+   "relation": "established",
+   "chunk": 0,
+   "source_surface": "TargetCompany",
+   "target_surface": "data leak site"
+  },
+  {
+   "source": "G15",
+   "target": "G16",
+   "relation": "under the name",
+   "chunk": 0,
+   "source_surface": "data leak site",
+   "target_surface": "Mallox"
+  },
+  {
+   "source": "G5",
+   "target": "G17",
+   "relation": "dropped",
+   "chunk": 0,
+   "source_surface": "later variants",
+   "target_surface": "HOW TO RECOVER!!.txt"
+  }
+ ],
+ "triples": [
+  {
+   "subject": "threat actors",
+   "relation": "behind",
+   "object": "TargetCompany",
+   "subject_surface": "threat actors",
+   "object_surface": "TargetCompany",
+   "subject_mentions": [
+    "threat actors"
+   ],
+   "object_mentions": [
+    "TargetCompany"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Malware"
+  },
+  {
+   "subject": "threat actors",
+   "relation": "clarified in",
+   "object": "January 2023",
+   "subject_surface": "threat actors",
+   "object_surface": "January 2023",
+   "subject_mentions": [
+    "threat actors"
+   ],
+   "object_mentions": [
+    "January 2023"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Time"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "update entails change in",
+   "object": "encryption algorithm",
+   "subject_surface": "TargetCompany",
+   "object_surface": "encryption algorithm",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    "encryption algorithm"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic:Feature"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "has",
+   "object": "earlier variants",
+   "subject_surface": "TargetCompany",
+   "object_surface": "earlier variants",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    "earlier variants",
+    "later variants"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic:Variants"
+  },
+  {
+   "subject": "earlier variants",
+   "relation": "provided",
+   "object": "“.onion” contact site",
+   "subject_surface": "earlier variants",
+   "object_surface": "“.onion” contact site",
+   "subject_mentions": [
+    "earlier variants",
+    "later variants"
+   ],
+   "object_mentions": [
+    "“.onion” contact site"
+   ],
+   "subject_type": "Malware Characteristic:Variants",
+   "object_type": "Infrastructure"
+  },
+  {
+   "subject": "earlier variants",
+   "relation": "dropped",
+   "object": "How to decrypt files.txt",
+   "subject_surface": "earlier variants",
+   "object_surface": "How to decrypt files.txt",
+   "subject_mentions": [
+    "earlier variants",
+    "later variants"
+   ],
+   "object_mentions": [
+    "How to decrypt files.txt"
+   ],
+   "subject_type": "Malware Characteristic:Variants",
+   "object_type": "Indicator:File"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "was given the name",
+   "object": "Fargo",
+   "subject_surface": "TargetCompany",
+   "object_surface": "Fargo",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    "Fargo"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Malware"
+  },
+  {
+   "subject": "Fargo",
+   "relation": "named in",
+   "object": "mid- to late 2022",
+   "subject_surface": "Fargo",
+   "object_surface": "mid- to late 2022",
+   "subject_mentions": [
+    "Fargo"
+   ],
+   "object_mentions": [
+    "mid- to late 2022"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Time"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "uses extension",
+   "object": "“.mallox,”",
+   "subject_surface": "TargetCompany",
+   "object_surface": "“.mallox,”",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    "“.mallox,”"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Indicator:File"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "uses extension",
+   "object": "“.xollam.”",
+   "subject_surface": "TargetCompany",
+   "object_surface": "“.xollam.”",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    "“.xollam.”"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Indicator:File"
+  },
+  {
+   "subject": "earlier variants",
+   "relation": "use",
+   "object": "Chacha20",
+   "subject_surface": "later variants",
+   "object_surface": "Chacha20",
+   "subject_mentions": [
+    "earlier variants",
+    "later variants"
+   ],
+   "object_mentions": [
+    "Chacha20"
+   ],
+   "subject_type": "Malware Characteristic:Variants",
+   "object_type": "Malware Characteristic:Feature"
+  },
+  {
+   "subject": "earlier variants",
+   "relation": "use",
+   "object": "Curve 25519",
+   "subject_surface": "later variants",
+   "object_surface": "Curve 25519",
+   "subject_mentions": [
+    "earlier variants",
+    "later variants"
+   ],
+   "object_mentions": [
+    "Curve 25519"
+   ],
+   "subject_type": "Malware Characteristic:Variants",
+   "object_type": "Malware Characteristic:Feature"
+  },
+  {
+   "subject": "earlier variants",
+   "relation": "use",
+   "object": "AES-128",
+   "subject_surface": "later variants",
+   "object_surface": "AES-128",
+   "subject_mentions": [
+    "earlier variants",
+    "later variants"
+   ],
+   "object_mentions": [
+    "AES-128"
+   ],
+   "subject_type": "Malware Characteristic:Variants",
+   "object_type": "Malware Characteristic:Feature"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "established",
+   "object": "data leak site",
+   "subject_surface": "TargetCompany",
+   "object_surface": "data leak site",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    "data leak site"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Infrastructure"
+  },
+  {
+   "subject": "data leak site",
+   "relation": "under the name",
+   "object": "Mallox",
+   "subject_surface": "data leak site",
+   "object_surface": "Mallox",
+   "subject_mentions": [
+    "data leak site"
+   ],
+   "object_mentions": [
+    "Mallox"
+   ],
+   "subject_type": "Infrastructure",
+   "object_type": "Malware"
+  },
+  {
+   "subject": "earlier variants",
+   "relation": "dropped",
+   "object": "HOW TO RECOVER!!.txt",
+   "subject_surface": "later variants",
+   "object_surface": "HOW TO RECOVER!!.txt",
+   "subject_mentions": [
+    "earlier variants",
+    "later variants"
+   ],
+   "object_mentions": [
+    "HOW TO RECOVER!!.txt"
+   ],
+   "subject_type": "Malware Characteristic:Variants",
+   "object_type": "Indicator:File"
+  }
+ ],
+ "merge_stats": {
+  "removed_by_cleaner": 0,
+  "similarity_backend": "basel/ATTACK-BERT"
+ },
+ "doc": "ransomware-spotlight-targetcompany",
+ "n_chunks": 1,
+ "parse_failures": 0,
+ "refusals": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "In an interview in January 2023, threat actors behind TargetCompany clarified that each major update of the ransomware entailed a change in the encryption algorithm and different decryptor characteristics. These are accompanied by a change in file name extensions, hence the evolution of names by which the ransomware group is known. We will discuss this evolution further in our blog entry. TargetCompany's earlier variants provided a “.onion” contact site for negotiations and dropped ransom notes named How to decrypt files.txt. Meanwhile, later variants of the TargetCompany ransomware no longer use the name of the targeted enterprise as file name extensions. In mid- to late 2022, the group was given the name Fargo due to the extension that it added to its encrypted files in that period. Other extensions used by the ransomware group include “.mallox,” and “.xollam.” These later variants were observed using a combination of Chacha20, Curve 25519, and AES-128 algorithms to encrypt the victim's files. The ransomware group eventually established a data leak site under the name Mallox, and later variants dropped ransom notes as HOW TO RECOVER!!.txt.",
+   "raw": "<thinking>\n1. Entities and types:\n   - \"January 2023\" (Time): when the interview took place.\n   - \"threat actors\" (Attacker): the people behind TargetCompany.\n   - \"TargetCompany\" (Malware): the ransomware. The text also uses \"the ransomware group\", so I treat it as one entity and reuse the same id.\n   - \"encryption algorithm\" (Malware Characteristic:Feature).\n   - \"earlier variants\" (Malware Characteristic:Variants).\n   - \"later variants\" (Malware Characteristic:Variants).\n   - \"“.onion” contact site\" (Infrastructure).\n   - \"How to decrypt files.txt\" (Indicator:File).\n   - \"HOW TO RECOVER!!.txt\" (Indicator:File).\n   - \"mid- to late 2022\" (Time).\n   - \"Fargo\" (Malware): another name for the group.\n   - \"“.mallox,”\" and \"“.xollam.”\" (Indicator:File): file extensions.\n   - \"Chacha20\", \"Curve 25519\", \"AES-128\" (Malware Characteristic:Feature): algorithms used.\n   - \"data leak site\" (Infrastructure).\n   - \"Mallox\" (Malware): the name the leak site was established under.\n\n2. Facts stated by the text:\n   - The threat actors are behind TargetCompany, and they clarified this in January 2023.\n   - A major update of TargetCompany entails a change in the encryption algorithm.\n   - TargetCompany has earlier variants, which provided the .onion contact site and dropped the How to decrypt files.txt ransom note.\n   - TargetCompany has later variants, which use Chacha20, Curve 25519 and AES-128 and drop HOW TO RECOVER!!.txt.\n   - TargetCompany was given the name Fargo, in mid- to late 2022.\n   - TargetCompany uses the extensions .mallox and .xollam.\n   - TargetCompany established a data leak site, which goes under the name Mallox.\n\n3. Check: each relation runs from subject to object with a short predicate from the text; mentions are exact substrings; entity ids are consistent; no fact is invented beyond what is written.\n</thinking>\n<json>\n{\"entities\":[\n{\"id\":\"C0_E1\",\"type\":\"Time\",\"mention\":\"January 2023\"},\n{\"id\":\"C0_E2\",\"type\":\"Attacker\",\"mention\":\"threat actors\"},\n{\"id\":\"C0_E3\",\"type\":\"Malware\",\"mention\":\"TargetCompany\"},\n{\"id\":\"C0_E4\",\"type\":\"Malware Characteristic:Feature\",\"mention\":\"encryption algorithm\"},\n{\"id\":\"C0_E5\",\"type\":\"Malware Characteristic:Variants\",\"mention\":\"earlier variants\"},\n{\"id\":\"C0_E6\",\"type\":\"Infrastructure\",\"mention\":\"“.onion” contact site\"},\n{\"id\":\"C0_E7\",\"type\":\"Indicator:File\",\"mention\":\"How to decrypt files.txt\"},\n{\"id\":\"C0_E8\",\"type\":\"Malware Characteristic:Variants\",\"mention\":\"later variants\"},\n{\"id\":\"C0_E9\",\"type\":\"Time\",\"mention\":\"mid- to late 2022\"},\n{\"id\":\"C0_E10\",\"type\":\"Malware\",\"mention\":\"Fargo\"},\n{\"id\":\"C0_E11\",\"type\":\"Indicator:File\",\"mention\":\"“.mallox,”\"},\n{\"id\":\"C0_E12\",\"type\":\"Indicator:File\",\"mention\":\"“.xollam.”\"},\n{\"id\":\"C0_E13\",\"type\":\"Malware Characteristic:Feature\",\"mention\":\"Chacha20\"},\n{\"id\":\"C0_E14\",\"type\":\"Malware Characteristic:Feature\",\"mention\":\"Curve 25519\"},\n{\"id\":\"C0_E15\",\"type\":\"Malware Characteristic:Feature\",\"mention\":\"AES-128\"},\n{\"id\":\"C0_E16\",\"type\":\"Infrastructure\",\"mention\":\"data leak site\"},\n{\"id\":\"C0_E17\",\"type\":\"Malware\",\"mention\":\"Mallox\"},\n{\"id\":\"C0_E18\",\"type\":\"Indicator:File\",\"mention\":\"HOW TO RECOVER!!.txt\"}\n],\"relations\":[\n{\"source\":\"C0_E2\",\"target\":\"C0_E3\",\"relation_type\":\"behind\"},\n{\"source\":\"C0_E2\",\"target\":\"C0_E1\",\"relation_type\":\"clarified in\"},\n{\"source\":\"C0_E3\",\"target\":\"C0_E4\",\"relation_type\":\"update entails change in\"},\n{\"source\":\"C0_E3\",\"target\":\"C0_E5\",\"relation_type\":\"has\"},\n{\"source\":\"C0_E5\",\"target\":\"C0_E6\",\"relation_type\":\"provided\"},\n{\"source\":\"C0_E5\",\"target\":\"C0_E7\",\"relation_type\":\"dropped\"},\n{\"source\":\"C0_E3\",\"target\":\"C0_E8\",\"relation_type\":\"has\"},\n{\"source\":\"C0_E3\",\"target\":\"C0_E10\",\"relation_type\":\"was given the name\"},\n{\"source\":\"C0_E10\",\"target\":\"C0_E9\",\"relation_type\":\"named in\"},\n{\"source\":\"C0_E3\",\"target\":\"C0_E11\",\"relation_type\":\"uses extension\"},\n{\"source\":\"C0_E3\",\"target\":\"C0_E12\",\"relation_type\":\"uses extension\"},\n{\"source\":\"C0_E8\",\"target\":\"C0_E13\",\"relation_type\":\"use\"},\n{\"source\":\"C0_E8\",\"target\":\"C0_E14\",\"relation_type\":\"use\"},\n{\"source\":\"C0_E8\",\"target\":\"C0_E15\",\"relation_type\":\"use\"},\n{\"source\":\"C0_E3\",\"target\":\"C0_E16\",\"relation_type\":\"established\"},\n{\"source\":\"C0_E16\",\"target\":\"C0_E17\",\"relation_type\":\"under the name\"},\n{\"source\":\"C0_E8\",\"target\":\"C0_E18\",\"relation_type\":\"dropped\"}\n]}\n</json>",
+   "parse_error": null
+  }
+ ]
+}

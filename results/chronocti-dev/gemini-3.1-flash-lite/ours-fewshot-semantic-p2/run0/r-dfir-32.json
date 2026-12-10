@@ -1,0 +1,241 @@
+{
+ "nodes": [
+  {
+   "id": "T1566",
+   "mentions": [
+    "delivered via a malicious Office document",
+    "malicious Office document"
+   ]
+  },
+  {
+   "id": "T1071",
+   "mentions": [
+    "leveraging Trickbot and Cobalt Strike for C2 communication"
+   ]
+  },
+  {
+   "id": "T1016",
+   "mentions": [
+    "running net and nltest commands",
+    "ipconfig was used to show all IP info"
+   ]
+  },
+  {
+   "id": "T1482",
+   "mentions": [
+    "PowerView domain discovery modules"
+   ]
+  },
+  {
+   "id": "T1555",
+   "mentions": [
+    "Lazagne (“retrieve lots of passwords”) was executed",
+    "Lazagne was used with the “all” switch"
+   ]
+  },
+  {
+   "id": "T1112",
+   "mentions": [
+    "registry value was set to enable storing logon credentials in plaintext in memory",
+    "setting UseLogonCredential to 1"
+   ]
+  },
+  {
+   "id": "T1003",
+   "mentions": [
+    "accessed the LSASS process and retrieved credentials from memory",
+    "Lazagne was used",
+    "registry hives being saved to disk",
+    "LSASS was accessed by rundll32"
+   ]
+  },
+  {
+   "id": "T1059",
+   "mentions": [
+    "Trickbot (click.php.dll) was manually executed",
+    "spawned a command process",
+    "run a PowerShell Cobalt Strike Beacon",
+    "executed a second Cobalt Strike Beacon",
+    "net commands",
+    "nltest commands",
+    "PowerView modules"
+   ]
+  },
+  {
+   "id": "T1055",
+   "mentions": [
+    "injected wermgr process",
+    "injected wermgr.exe",
+    "Trickbot injected into wermgr.exe processes",
+    "injected Trickbot process"
+   ]
+  },
+  {
+   "id": "T1053",
+   "mentions": [
+    "scheduled task was created"
+   ]
+  },
+  {
+   "id": "T1046",
+   "mentions": [
+    "local network was scanned for port 445/SMB"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "T1566",
+   "target": "T1071",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1071",
+   "target": "T1016",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1016",
+   "target": "T1482",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1482",
+   "target": "T1555",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1555",
+   "target": "T1112",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1112",
+   "target": "T1003",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1566",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1055",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1059",
+   "label": "OVERLAP",
+   "votes": 2,
+   "chunks": [
+    2,
+    3
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1053",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1053",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1046",
+   "target": "T1016",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  }
+ ],
+ "merge_stats": {
+  "invalid_technique": 0,
+  "invalid_relation": 0,
+  "self_pair": 2,
+  "dangling": 0
+ },
+ "doc": "r-dfir-32",
+ "n_chunks": 4,
+ "parse_failures": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "We assess, with moderate confidence, the Trickbot DLL that we executed was originally delivered via a malicious Office document. The threat actors were observed leveraging Trickbot and Cobalt Strike for C2 communication. They began their discovery by running net and nltest commands as well as PowerView domain discovery modules. Minutes later, Lazagne (“retrieve lots of passwords”) was executed using the “all” switch. A registry value was set to enable storing logon credentials in plaintext in memory (WDigest), likely to facilitate future activity as the host was not restarted for this change to take effect. Before the threat actors departed the network, they successfully accessed the LSASS process and retrieved credentials from memory.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C0_A1\",\n      \"type\": \"T1566\",\n      \"mention\": \"delivered via a malicious Office document\"\n    },\n    {\n      \"id\": \"C0_A2\",\n      \"type\": \"T1071\",\n      \"mention\": \"leveraging Trickbot and Cobalt Strike for C2 communication\"\n    },\n    {\n      \"id\": \"C0_A3\",\n      \"type\": \"T1016\",\n      \"mention\": \"running net and nltest commands\"\n    },\n    {\n      \"id\": \"C0_A4\",\n      \"type\": \"T1482\",\n      \"mention\": \"PowerView domain discovery modules\"\n    },\n    {\n      \"id\": \"C0_A5\",\n      \"type\": \"T1555\",\n      \"mention\": \"Lazagne (“retrieve lots of passwords”) was executed\"\n    },\n    {\n      \"id\": \"C0_A6\",\n      \"type\": \"T1112\",\n      \"mention\": \"registry value was set to enable storing logon credentials in plaintext in memory\"\n    },\n    {\n      \"id\": \"C0_A7\",\n      \"type\": \"T1003\",\n      \"mention\": \"accessed the LSASS process and retrieved credentials from memory\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C0_A1\",\n      \"target\": \"C0_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A2\",\n      \"target\": \"C0_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A3\",\n      \"target\": \"C0_A4\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C0_A4\",\n      \"target\": \"C0_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A5\",\n      \"target\": \"C0_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A6\",\n      \"target\": \"C0_A7\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 1,
+   "text": "Before the threat actors departed the network, they successfully accessed the LSASS process and retrieved credentials from memory. No lateral movement or execution on mission was observed. We assess with moderate confidence that this DLL was dropped by a malicious Office document. Trickbot (click.php.dll) was manually executed on a single endpoint. Source: https://tria.ge/210412-wmdnkzp5la Trickbot, from its injected wermgr process, spawned a command process to then run a PowerShell Cobalt Strike Beacon. Reviewing the above PowerShell code, we can extract the shellcode to discover the IP and User-agent string, the beacon will communicate with.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C1_A1\",\n      \"type\": \"T1566\",\n      \"mention\": \"malicious Office document\"\n    },\n    {\n      \"id\": \"C1_A2\",\n      \"type\": \"T1059\",\n      \"mention\": \"Trickbot (click.php.dll) was manually executed\"\n    },\n    {\n      \"id\": \"C1_A3\",\n      \"type\": \"T1055\",\n      \"mention\": \"injected wermgr process\"\n    },\n    {\n      \"id\": \"C1_A4\",\n      \"type\": \"T1059\",\n      \"mention\": \"spawned a command process\"\n    },\n    {\n      \"id\": \"C1_A5\",\n      \"type\": \"T1059\",\n      \"mention\": \"run a PowerShell Cobalt Strike Beacon\"\n    },\n    {\n      \"id\": \"C1_A6\",\n      \"type\": \"T1003\",\n      \"mention\": \"accessed the LSASS process and retrieved credentials from memory\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C1_A1\",\n      \"target\": \"C1_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A2\",\n      \"target\": \"C1_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A3\",\n      \"target\": \"C1_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A4\",\n      \"target\": \"C1_A5\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 2,
+   "text": "Reviewing the above PowerShell code, we can extract the shellcode to discover the IP and User-agent string, the beacon will communicate with. Getting the IP and port using scdbg. The threat actor also executed a second Cobalt Strike Beacon (wsuC3C.tmp) using the injected wermgr.exe process. A scheduled task was created to keep the Trickbot malware persistent on the system. Trickbot injected into wermgr.exe processes and used this for communication to command and control infrastructure. Lazagne was used with the “all” switch, which runs all modules.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C2_A1\",\n      \"type\": \"T1055\",\n      \"mention\": \"injected wermgr.exe\"\n    },\n    {\n      \"id\": \"C2_A2\",\n      \"type\": \"T1059\",\n      \"mention\": \"executed a second Cobalt Strike Beacon\"\n    },\n    {\n      \"id\": \"C2_A3\",\n      \"type\": \"T1053\",\n      \"mention\": \"scheduled task was created\"\n    },\n    {\n      \"id\": \"C2_A4\",\n      \"type\": \"T1055\",\n      \"mention\": \"Trickbot injected into wermgr.exe processes\"\n    },\n    {\n      \"id\": \"C2_A5\",\n      \"type\": \"T1003\",\n      \"mention\": \"Lazagne was used\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C2_A1\",\n      \"target\": \"C2_A2\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C2_A2\",\n      \"target\": \"C2_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A4\",\n      \"target\": \"C2_A3\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 3,
+   "text": "Lazagne was used with the “all” switch, which runs all modules. Below we can see registry hives being saved to disk. LSASS was accessed by rundll32, but we did not see anything written to disk. Trickbot was used to enable the storage of clear text credentials (WDigest) by setting UseLogonCredential to 1. The following net commands were used by the threat actor from the injected Trickbot process. The following nltest commands were used by the threat actor from the injected Trickbot process. PowerView modules were also used by the threat actor executed from the Cobalt Strike beacons. The local network was scanned for port 445/SMB. ipconfig was used to show all IP info.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C3_A1\",\n      \"type\": \"T1555\",\n      \"mention\": \"Lazagne was used with the “all” switch\"\n    },\n    {\n      \"id\": \"C3_A2\",\n      \"type\": \"T1003\",\n      \"mention\": \"registry hives being saved to disk\"\n    },\n    {\n      \"id\": \"C3_A3\",\n      \"type\": \"T1003\",\n      \"mention\": \"LSASS was accessed by rundll32\"\n    },\n    {\n      \"id\": \"C3_A4\",\n      \"type\": \"T1112\",\n      \"mention\": \"setting UseLogonCredential to 1\"\n    },\n    {\n      \"id\": \"C3_A5\",\n      \"type\": \"T1055\",\n      \"mention\": \"injected Trickbot process\"\n    },\n    {\n      \"id\": \"C3_A6\",\n      \"type\": \"T1059\",\n      \"mention\": \"net commands\"\n    },\n    {\n      \"id\": \"C3_A7\",\n      \"type\": \"T1059\",\n      \"mention\": \"nltest commands\"\n    },\n    {\n      \"id\": \"C3_A8\",\n      \"type\": \"T1059\",\n      \"mention\": \"PowerView modules\"\n    },\n    {\n      \"id\": \"C3_A9\",\n      \"type\": \"T1046\",\n      \"mention\": \"local network was scanned for port 445/SMB\"\n    },\n    {\n      \"id\": \"C3_A10\",\n      \"type\": \"T1016\",\n      \"mention\": \"ipconfig was used to show all IP info\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C3_A5\",\n      \"target\": \"C3_A6\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C3_A5\",\n      \"target\": \"C3_A7\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C3_A6\",\n      \"target\": \"C3_A7\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C3_A9\",\n      \"target\": \"C3_A10\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  }
+ ]
+}

@@ -1,0 +1,769 @@
+{
+ "nodes": [
+  {
+   "id": "G1",
+   "type": "Infrastructure",
+   "mentions": [
+    "Apache ActiveMQ Servers",
+    "Apache ActiveMQ"
+   ]
+  },
+  {
+   "id": "G2",
+   "type": "Vulnerability",
+   "mentions": [
+    "CVE-2023-46604"
+   ]
+  },
+  {
+   "id": "G3",
+   "type": "Attacker",
+   "mentions": [
+    "attacker"
+   ]
+  },
+  {
+   "id": "G4",
+   "type": "Malware",
+   "mentions": [
+    "ransomware"
+   ]
+  },
+  {
+   "id": "G5",
+   "type": "Organization",
+   "mentions": [
+    "Apache Software Foundation (ASF)"
+   ]
+  },
+  {
+   "id": "G6",
+   "type": "Time",
+   "mentions": [
+    "Oct. 27"
+   ]
+  },
+  {
+   "id": "G7",
+   "type": "Malware Characteristic:Capability",
+   "mentions": [
+    "remote code execution"
+   ]
+  },
+  {
+   "id": "G9",
+   "type": "Organization",
+   "mentions": [
+    "Rapid7"
+   ]
+  },
+  {
+   "id": "G10",
+   "type": "Event",
+   "mentions": [
+    "exploit activity"
+   ]
+  },
+  {
+   "id": "G11",
+   "type": "Infrastructure",
+   "mentions": [
+    "customer locations"
+   ]
+  },
+  {
+   "id": "G12",
+   "type": "Vulnerability",
+   "mentions": [
+    "flaw"
+   ]
+  },
+  {
+   "id": "G13",
+   "type": "Location",
+   "mentions": [
+    "customer locations"
+   ]
+  },
+  {
+   "id": "G14",
+   "type": "Organization",
+   "mentions": [
+    "ASF"
+   ]
+  },
+  {
+   "id": "G15",
+   "type": "Attacker",
+   "mentions": [
+    "adversary"
+   ]
+  },
+  {
+   "id": "G16",
+   "type": "Malware",
+   "mentions": [
+    "ransomware binaries"
+   ]
+  },
+  {
+   "id": "G17",
+   "type": "Infrastructure",
+   "mentions": [
+    "target systems"
+   ]
+  },
+  {
+   "id": "G18",
+   "type": "Organization",
+   "mentions": [
+    "victim organizations"
+   ]
+  },
+  {
+   "id": "G19",
+   "type": "Malware",
+   "mentions": [
+    "HelloKitty"
+   ]
+  },
+  {
+   "id": "G20",
+   "type": "Time",
+   "mentions": [
+    "2020"
+   ]
+  },
+  {
+   "id": "G21",
+   "type": "Malware Characteristic:Behavior",
+   "mentions": [
+    "double-extortion"
+   ]
+  },
+  {
+   "id": "G22",
+   "type": "Malware Characteristic:Behavior",
+   "mentions": [
+    "encrypt the data"
+   ]
+  },
+  {
+   "id": "G23",
+   "type": "Malware Characteristic:Behavior",
+   "mentions": [
+    "stolen it"
+   ]
+  },
+  {
+   "id": "G24",
+   "type": "Indicator:File",
+   "mentions": [
+    "ransom note"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "G1",
+   "target": "G2",
+   "relation": "exposed to",
+   "chunk": 0,
+   "source_surface": "Apache ActiveMQ Servers",
+   "target_surface": "CVE-2023-46604"
+  },
+  {
+   "source": "G3",
+   "target": "G2",
+   "relation": "targeting",
+   "chunk": 0,
+   "source_surface": "attacker",
+   "target_surface": "CVE-2023-46604"
+  },
+  {
+   "source": "G3",
+   "target": "G4",
+   "relation": "drop",
+   "chunk": 0,
+   "source_surface": "attacker",
+   "target_surface": "ransomware"
+  },
+  {
+   "source": "G5",
+   "target": "G2",
+   "relation": "disclosed",
+   "chunk": 0,
+   "source_surface": "Apache Software Foundation (ASF)",
+   "target_surface": "CVE-2023-46604"
+  },
+  {
+   "source": "G5",
+   "target": "G6",
+   "relation": "disclosed on",
+   "chunk": 0,
+   "source_surface": "Apache Software Foundation (ASF)",
+   "target_surface": "Oct. 27"
+  },
+  {
+   "source": "G2",
+   "target": "G7",
+   "relation": "allows",
+   "chunk": 0,
+   "source_surface": "CVE-2023-46604",
+   "target_surface": "remote code execution"
+  },
+  {
+   "source": "G9",
+   "target": "G10",
+   "relation": "observed",
+   "chunk": 0,
+   "source_surface": "Rapid7",
+   "target_surface": "exploit activity"
+  },
+  {
+   "source": "G10",
+   "target": "G2",
+   "relation": "targeting",
+   "chunk": 0,
+   "source_surface": "exploit activity",
+   "target_surface": "CVE-2023-46604"
+  },
+  {
+   "source": "G10",
+   "target": "G11",
+   "relation": "at",
+   "chunk": 0,
+   "source_surface": "exploit activity",
+   "target_surface": "customer locations"
+  },
+  {
+   "source": "G10",
+   "target": "G6",
+   "relation": "starting",
+   "chunk": 0,
+   "source_surface": "exploit activity",
+   "target_surface": "Oct. 27"
+  },
+  {
+   "source": "G9",
+   "target": "G12",
+   "relation": "observed exploit activity targeting",
+   "chunk": 1,
+   "source_surface": "Rapid7",
+   "target_surface": "flaw"
+  },
+  {
+   "source": "G12",
+   "target": "G1",
+   "relation": "is in",
+   "chunk": 1,
+   "source_surface": "flaw",
+   "target_surface": "Apache ActiveMQ"
+  },
+  {
+   "source": "G12",
+   "target": "G13",
+   "relation": "targeted",
+   "chunk": 1,
+   "source_surface": "flaw",
+   "target_surface": "customer locations"
+  },
+  {
+   "source": "G14",
+   "target": "G12",
+   "relation": "disclosed",
+   "chunk": 1,
+   "source_surface": "ASF",
+   "target_surface": "flaw"
+  },
+  {
+   "source": "G15",
+   "target": "G16",
+   "relation": "attempted to deploy",
+   "chunk": 1,
+   "source_surface": "adversary",
+   "target_surface": "ransomware binaries"
+  },
+  {
+   "source": "G16",
+   "target": "G17",
+   "relation": "deployed on",
+   "chunk": 1,
+   "source_surface": "ransomware binaries",
+   "target_surface": "target systems"
+  },
+  {
+   "source": "G15",
+   "target": "G18",
+   "relation": "targeted",
+   "chunk": 1,
+   "source_surface": "adversary",
+   "target_surface": "victim organizations"
+  },
+  {
+   "source": "G18",
+   "target": "G1",
+   "relation": "running outdated versions of",
+   "chunk": 1,
+   "source_surface": "victim organizations",
+   "target_surface": "Apache ActiveMQ"
+  },
+  {
+   "source": "G15",
+   "target": "G19",
+   "relation": "attributed to",
+   "chunk": 1,
+   "source_surface": "adversary",
+   "target_surface": "HelloKitty"
+  },
+  {
+   "source": "G19",
+   "target": "G20",
+   "relation": "percolating in the wild since",
+   "chunk": 1,
+   "source_surface": "HelloKitty",
+   "target_surface": "2020"
+  },
+  {
+   "source": "G19",
+   "target": "G21",
+   "relation": "favor",
+   "chunk": 1,
+   "source_surface": "HelloKitty",
+   "target_surface": "double-extortion"
+  },
+  {
+   "source": "G21",
+   "target": "G22",
+   "relation": "includes",
+   "chunk": 1,
+   "source_surface": "double-extortion",
+   "target_surface": "encrypt the data"
+  },
+  {
+   "source": "G21",
+   "target": "G23",
+   "relation": "includes",
+   "chunk": 1,
+   "source_surface": "double-extortion",
+   "target_surface": "stolen it"
+  },
+  {
+   "source": "G19",
+   "target": "G12",
+   "relation": "leveraging",
+   "chunk": 1,
+   "source_surface": "HelloKitty",
+   "target_surface": "flaw"
+  },
+  {
+   "source": "G19",
+   "target": "G24",
+   "relation": "based on",
+   "chunk": 1,
+   "source_surface": "HelloKitty",
+   "target_surface": "ransom note"
+  }
+ ],
+ "triples": [
+  {
+   "subject": "Apache ActiveMQ Servers",
+   "relation": "exposed to",
+   "object": "CVE-2023-46604",
+   "subject_surface": "Apache ActiveMQ Servers",
+   "object_surface": "CVE-2023-46604",
+   "subject_mentions": [
+    "Apache ActiveMQ Servers",
+    "Apache ActiveMQ"
+   ],
+   "object_mentions": [
+    "CVE-2023-46604"
+   ],
+   "subject_type": "Infrastructure",
+   "object_type": "Vulnerability"
+  },
+  {
+   "subject": "attacker",
+   "relation": "targeting",
+   "object": "CVE-2023-46604",
+   "subject_surface": "attacker",
+   "object_surface": "CVE-2023-46604",
+   "subject_mentions": [
+    "attacker"
+   ],
+   "object_mentions": [
+    "CVE-2023-46604"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Vulnerability"
+  },
+  {
+   "subject": "attacker",
+   "relation": "drop",
+   "object": "ransomware",
+   "subject_surface": "attacker",
+   "object_surface": "ransomware",
+   "subject_mentions": [
+    "attacker"
+   ],
+   "object_mentions": [
+    "ransomware"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Malware"
+  },
+  {
+   "subject": "Apache Software Foundation (ASF)",
+   "relation": "disclosed",
+   "object": "CVE-2023-46604",
+   "subject_surface": "Apache Software Foundation (ASF)",
+   "object_surface": "CVE-2023-46604",
+   "subject_mentions": [
+    "Apache Software Foundation (ASF)"
+   ],
+   "object_mentions": [
+    "CVE-2023-46604"
+   ],
+   "subject_type": "Organization",
+   "object_type": "Vulnerability"
+  },
+  {
+   "subject": "Apache Software Foundation (ASF)",
+   "relation": "disclosed on",
+   "object": "Oct. 27",
+   "subject_surface": "Apache Software Foundation (ASF)",
+   "object_surface": "Oct. 27",
+   "subject_mentions": [
+    "Apache Software Foundation (ASF)"
+   ],
+   "object_mentions": [
+    "Oct. 27"
+   ],
+   "subject_type": "Organization",
+   "object_type": "Time"
+  },
+  {
+   "subject": "CVE-2023-46604",
+   "relation": "allows",
+   "object": "remote code execution",
+   "subject_surface": "CVE-2023-46604",
+   "object_surface": "remote code execution",
+   "subject_mentions": [
+    "CVE-2023-46604"
+   ],
+   "object_mentions": [
+    "remote code execution"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Malware Characteristic:Capability"
+  },
+  {
+   "subject": "Rapid7",
+   "relation": "observed",
+   "object": "exploit activity",
+   "subject_surface": "Rapid7",
+   "object_surface": "exploit activity",
+   "subject_mentions": [
+    "Rapid7"
+   ],
+   "object_mentions": [
+    "exploit activity"
+   ],
+   "subject_type": "Organization",
+   "object_type": "Event"
+  },
+  {
+   "subject": "exploit activity",
+   "relation": "targeting",
+   "object": "CVE-2023-46604",
+   "subject_surface": "exploit activity",
+   "object_surface": "CVE-2023-46604",
+   "subject_mentions": [
+    "exploit activity"
+   ],
+   "object_mentions": [
+    "CVE-2023-46604"
+   ],
+   "subject_type": "Event",
+   "object_type": "Vulnerability"
+  },
+  {
+   "subject": "exploit activity",
+   "relation": "at",
+   "object": "customer locations",
+   "subject_surface": "exploit activity",
+   "object_surface": "customer locations",
+   "subject_mentions": [
+    "exploit activity"
+   ],
+   "object_mentions": [
+    "customer locations"
+   ],
+   "subject_type": "Event",
+   "object_type": "Infrastructure"
+  },
+  {
+   "subject": "exploit activity",
+   "relation": "starting",
+   "object": "Oct. 27",
+   "subject_surface": "exploit activity",
+   "object_surface": "Oct. 27",
+   "subject_mentions": [
+    "exploit activity"
+   ],
+   "object_mentions": [
+    "Oct. 27"
+   ],
+   "subject_type": "Event",
+   "object_type": "Time"
+  },
+  {
+   "subject": "Rapid7",
+   "relation": "observed exploit activity targeting",
+   "object": "flaw",
+   "subject_surface": "Rapid7",
+   "object_surface": "flaw",
+   "subject_mentions": [
+    "Rapid7"
+   ],
+   "object_mentions": [
+    "flaw"
+   ],
+   "subject_type": "Organization",
+   "object_type": "Vulnerability"
+  },
+  {
+   "subject": "flaw",
+   "relation": "is in",
+   "object": "Apache ActiveMQ Servers",
+   "subject_surface": "flaw",
+   "object_surface": "Apache ActiveMQ",
+   "subject_mentions": [
+    "flaw"
+   ],
+   "object_mentions": [
+    "Apache ActiveMQ Servers",
+    "Apache ActiveMQ"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Infrastructure"
+  },
+  {
+   "subject": "flaw",
+   "relation": "targeted",
+   "object": "customer locations",
+   "subject_surface": "flaw",
+   "object_surface": "customer locations",
+   "subject_mentions": [
+    "flaw"
+   ],
+   "object_mentions": [
+    "customer locations"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Location"
+  },
+  {
+   "subject": "ASF",
+   "relation": "disclosed",
+   "object": "flaw",
+   "subject_surface": "ASF",
+   "object_surface": "flaw",
+   "subject_mentions": [
+    "ASF"
+   ],
+   "object_mentions": [
+    "flaw"
+   ],
+   "subject_type": "Organization",
+   "object_type": "Vulnerability"
+  },
+  {
+   "subject": "adversary",
+   "relation": "attempted to deploy",
+   "object": "ransomware binaries",
+   "subject_surface": "adversary",
+   "object_surface": "ransomware binaries",
+   "subject_mentions": [
+    "adversary"
+   ],
+   "object_mentions": [
+    "ransomware binaries"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Malware"
+  },
+  {
+   "subject": "ransomware binaries",
+   "relation": "deployed on",
+   "object": "target systems",
+   "subject_surface": "ransomware binaries",
+   "object_surface": "target systems",
+   "subject_mentions": [
+    "ransomware binaries"
+   ],
+   "object_mentions": [
+    "target systems"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Infrastructure"
+  },
+  {
+   "subject": "adversary",
+   "relation": "targeted",
+   "object": "victim organizations",
+   "subject_surface": "adversary",
+   "object_surface": "victim organizations",
+   "subject_mentions": [
+    "adversary"
+   ],
+   "object_mentions": [
+    "victim organizations"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Organization"
+  },
+  {
+   "subject": "victim organizations",
+   "relation": "running outdated versions of",
+   "object": "Apache ActiveMQ Servers",
+   "subject_surface": "victim organizations",
+   "object_surface": "Apache ActiveMQ",
+   "subject_mentions": [
+    "victim organizations"
+   ],
+   "object_mentions": [
+    "Apache ActiveMQ Servers",
+    "Apache ActiveMQ"
+   ],
+   "subject_type": "Organization",
+   "object_type": "Infrastructure"
+  },
+  {
+   "subject": "adversary",
+   "relation": "attributed to",
+   "object": "HelloKitty",
+   "subject_surface": "adversary",
+   "object_surface": "HelloKitty",
+   "subject_mentions": [
+    "adversary"
+   ],
+   "object_mentions": [
+    "HelloKitty"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Malware"
+  },
+  {
+   "subject": "HelloKitty",
+   "relation": "percolating in the wild since",
+   "object": "2020",
+   "subject_surface": "HelloKitty",
+   "object_surface": "2020",
+   "subject_mentions": [
+    "HelloKitty"
+   ],
+   "object_mentions": [
+    "2020"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Time"
+  },
+  {
+   "subject": "HelloKitty",
+   "relation": "favor",
+   "object": "double-extortion",
+   "subject_surface": "HelloKitty",
+   "object_surface": "double-extortion",
+   "subject_mentions": [
+    "HelloKitty"
+   ],
+   "object_mentions": [
+    "double-extortion"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic:Behavior"
+  },
+  {
+   "subject": "double-extortion",
+   "relation": "includes",
+   "object": "encrypt the data",
+   "subject_surface": "double-extortion",
+   "object_surface": "encrypt the data",
+   "subject_mentions": [
+    "double-extortion"
+   ],
+   "object_mentions": [
+    "encrypt the data"
+   ],
+   "subject_type": "Malware Characteristic:Behavior",
+   "object_type": "Malware Characteristic:Behavior"
+  },
+  {
+   "subject": "double-extortion",
+   "relation": "includes",
+   "object": "stolen it",
+   "subject_surface": "double-extortion",
+   "object_surface": "stolen it",
+   "subject_mentions": [
+    "double-extortion"
+   ],
+   "object_mentions": [
+    "stolen it"
+   ],
+   "subject_type": "Malware Characteristic:Behavior",
+   "object_type": "Malware Characteristic:Behavior"
+  },
+  {
+   "subject": "HelloKitty",
+   "relation": "leveraging",
+   "object": "flaw",
+   "subject_surface": "HelloKitty",
+   "object_surface": "flaw",
+   "subject_mentions": [
+    "HelloKitty"
+   ],
+   "object_mentions": [
+    "flaw"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Vulnerability"
+  },
+  {
+   "subject": "HelloKitty",
+   "relation": "based on",
+   "object": "ransom note",
+   "subject_surface": "HelloKitty",
+   "object_surface": "ransom note",
+   "subject_mentions": [
+    "HelloKitty"
+   ],
+   "object_mentions": [
+    "ransom note"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Indicator:File"
+  }
+ ],
+ "merge_stats": {
+  "removed_by_cleaner": 1,
+  "similarity_backend": "basel/ATTACK-BERT"
+ },
+ "doc": "attackers-target-max-severity-apache-activemq-bug-to-drop-ransomware",
+ "n_chunks": 2,
+ "parse_failures": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "More than 3,000 Internet-accessible Apache ActiveMQ Servers are exposed to a critical remote code execution vulnerability that an attacker has begun actively targeting to drop ransomware. The Apache Software Foundation (ASF) disclosed the vulnerability, tracked as CVE-2023-46604, on Oct. 27. The bug allows a remote attacker with access to an ActiveMQ message broker to execute arbitrary commands on affected systems. Proof-of-concept exploit code and full details of the vulnerability are publicly available, meaning that threat actors have both the means and the information to launch attacks against the vulnerability. Researchers at Rapid7 reported observing exploit activity targeting the flaw at two customer locations, starting the same day that ASF disclosed the threat.",
+   "raw": "<thinking>\n1.  **Entities:**\n    *   \"Apache ActiveMQ Servers\" (Infrastructure)\n    *   \"CVE-2023-46604\" (Vulnerability)\n    *   \"attacker\" / \"threat actors\" (Attacker)\n    *   \"ransomware\" (Malware)\n    *   \"Apache Software Foundation (ASF)\" (Organization)\n    *   \"Oct. 27\" (Time)\n    *   \"remote code execution\" (Malware Characteristic:Capability - associated with the vulnerability)\n    *   \"arbitrary commands\" (Information - what is executed)\n    *   \"Proof-of-concept exploit code\" (Tool)\n    *   \"Rapid7\" (Organization)\n    *   \"exploit activity\" (Event)\n    *   \"customer locations\" (Infrastructure)\n\n2.  **Facts:**\n    *   Apache ActiveMQ Servers are exposed to CVE-2023-46604.\n    *   Attacker targets CVE-2023-46604 to drop ransomware.\n    *   ASF disclosed CVE-2023-46604 on Oct. 27.\n    *   CVE-2023-46604 allows remote code execution.\n    *   CVE-2023-46604 allows execution of arbitrary commands.\n    *   Proof-of-concept exploit code is publicly available.\n    *   Threat actors have means/information to launch attacks against CVE-2023-46604.\n    *   Rapid7 observed exploit activity targeting CVE-2023-46604.\n    *   Exploit activity targeted customer locations.\n    *   Exploit activity started on Oct. 27.\n\n3.  **Refinement:**\n    *   Ensure all IDs start with C0_.\n    *   Map relations clearly.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C0_E1\",\n      \"type\": \"Infrastructure\",\n      \"mention\": \"Apache ActiveMQ Servers\"\n    },\n    {\n      \"id\": \"C0_E2\",\n      \"type\": \"Vulnerability\",\n      \"mention\": \"CVE-2023-46604\"\n    },\n    {\n      \"id\": \"C0_E3\",\n      \"type\": \"Attacker\",\n      \"mention\": \"attacker\"\n    },\n    {\n      \"id\": \"C0_E4\",\n      \"type\": \"Malware\",\n      \"mention\": \"ransomware\"\n    },\n    {\n      \"id\": \"C0_E5\",\n      \"type\": \"Organization\",\n      \"mention\": \"Apache Software Foundation (ASF)\"\n    },\n    {\n      \"id\": \"C0_E6\",\n      \"type\": \"Time\",\n      \"mention\": \"Oct. 27\"\n    },\n    {\n      \"id\": \"C0_E7\",\n      \"type\": \"Malware Characteristic:Capability\",\n      \"mention\": \"remote code execution\"\n    },\n    {\n      \"id\": \"C0_E8\",\n      \"type\": \"Tool\",\n      \"mention\": \"Proof-of-concept exploit code\"\n    },\n    {\n      \"id\": \"C0_E9\",\n      \"type\": \"Organization\",\n      \"mention\": \"Rapid7\"\n    },\n    {\n      \"id\": \"C0_E10\",\n      \"type\": \"Event\",\n      \"mention\": \"exploit activity\"\n    },\n    {\n      \"id\": \"C0_E11\",\n      \"type\": \"Infrastructure\",\n      \"mention\": \"customer locations\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C0_E1\",\n      \"target\": \"C0_E2\",\n      \"relation_type\": \"exposed to\"\n    },\n    {\n      \"source\": \"C0_E3\",\n      \"target\": \"C0_E2\",\n      \"relation_type\": \"targeting\"\n    },\n    {\n      \"source\": \"C0_E3\",\n      \"target\": \"C0_E4\",\n      \"relation_type\": \"drop\"\n    },\n    {\n      \"source\": \"C0_E5\",\n      \"target\": \"C0_E2\",\n      \"relation_type\": \"disclosed\"\n    },\n    {\n      \"source\": \"C0_E5\",\n      \"target\": \"C0_E6\",\n      \"relation_type\": \"disclosed on\"\n    },\n    {\n      \"source\": \"C0_E2\",\n      \"target\": \"C0_E7\",\n      \"relation_type\": \"allows\"\n    },\n    {\n      \"source\": \"C0_E9\",\n      \"target\": \"C0_E10\",\n      \"relation_type\": \"observed\"\n    },\n    {\n      \"source\": \"C0_E10\",\n      \"target\": \"C0_E2\",\n      \"relation_type\": \"targeting\"\n    },\n    {\n      \"source\": \"C0_E10\",\n      \"target\": \"C0_E11\",\n      \"relation_type\": \"at\"\n    },\n    {\n      \"source\": \"C0_E10\",\n      \"target\": \"C0_E6\",\n      \"relation_type\": \"starting\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 1,
+   "text": "Researchers at Rapid7 reported observing exploit activity targeting the flaw at two customer locations, starting the same day that ASF disclosed the threat. In both instances, the adversary attempted to deploy ransomware binaries on target systems in an effort to ransom the victim organizations. They described both targeted organizations as running outdated versions of Apache ActiveMQ. The researchers attributed the malicious activity to the HelloKitty ransomware family, based on the ransom note and other attack attributes. HelloKitty ransomware has been percolating in the wild since at least 2020. Its operators have tended to favor double-extortion attacks in which they have not just encrypted the data but also stolen it as additional leverage for extracting a ransom from victims. The HelloKitty ransomware attacks leveraging the ActiveMQ flaw appeared somewhat rudimentary. In one of the attacks, the threat actor made more than a half dozen attempts to encrypt the data, prompting the researchers to label to threat actor as 'clumsy' in their report.",
+   "raw": "<thinking>\n1.  **Entities:**\n    *   Rapid7 (Organization)\n    *   Apache ActiveMQ (Infrastructure)\n    *   flaw (Vulnerability)\n    *   customer locations (Location)\n    *   ASF (Organization)\n    *   adversary / threat actor (Attacker)\n    *   ransomware binaries (Malware)\n    *   target systems (Infrastructure)\n    *   victim organizations (Organization)\n    *   HelloKitty (Malware)\n    *   2020 (Time)\n    *   double-extortion (Malware Characteristic:Behavior)\n    *   encrypt the data (Malware Characteristic:Behavior)\n    *   stolen it (Malware Characteristic:Behavior)\n    *   ransom note (Indicator:File)\n\n2.  **Facts:**\n    *   Rapid7 observed exploit activity targeting the flaw.\n    *   The flaw is in Apache ActiveMQ.\n    *   The activity targeted two customer locations.\n    *   ASF disclosed the threat.\n    *   The adversary attempted to deploy ransomware binaries on target systems.\n    *   The adversary targeted victim organizations.\n    *   Victim organizations run outdated versions of Apache ActiveMQ.\n    *   The activity is attributed to HelloKitty.\n    *   HelloKitty has been in the wild since 2020.\n    *   HelloKitty operators favor double-extortion.\n    *   Double-extortion involves encrypting and stealing data.\n    *   HelloKitty attacks leveraged the ActiveMQ flaw.\n    *   The threat actor was labeled 'clumsy'.\n\n3.  **Refinement:** Ensure all IDs start with C1_ and relations are concise.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    { \"id\": \"C1_E1\", \"type\": \"Organization\", \"mention\": \"Rapid7\" },\n    { \"id\": \"C1_E2\", \"type\": \"Vulnerability\", \"mention\": \"flaw\" },\n    { \"id\": \"C1_E3\", \"type\": \"Infrastructure\", \"mention\": \"Apache ActiveMQ\" },\n    { \"id\": \"C1_E4\", \"type\": \"Location\", \"mention\": \"customer locations\" },\n    { \"id\": \"C1_E5\", \"type\": \"Organization\", \"mention\": \"ASF\" },\n    { \"id\": \"C1_E6\", \"type\": \"Attacker\", \"mention\": \"adversary\" },\n    { \"id\": \"C1_E7\", \"type\": \"Malware\", \"mention\": \"ransomware binaries\" },\n    { \"id\": \"C1_E8\", \"type\": \"Infrastructure\", \"mention\": \"target systems\" },\n    { \"id\": \"C1_E9\", \"type\": \"Organization\", \"mention\": \"victim organizations\" },\n    { \"id\": \"C1_E10\", \"type\": \"Malware\", \"mention\": \"HelloKitty\" },\n    { \"id\": \"C1_E11\", \"type\": \"Time\", \"mention\": \"2020\" },\n    { \"id\": \"C1_E12\", \"type\": \"Malware Characteristic:Behavior\", \"mention\": \"double-extortion\" },\n    { \"id\": \"C1_E13\", \"type\": \"Malware Characteristic:Behavior\", \"mention\": \"encrypt the data\" },\n    { \"id\": \"C1_E14\", \"type\": \"Malware Characteristic:Behavior\", \"mention\": \"stolen it\" },\n    { \"id\": \"C1_E15\", \"type\": \"Indicator:File\", \"mention\": \"ransom note\" }\n  ],\n  \"relations\": [\n    { \"source\": \"C1_E1\", \"target\": \"C1_E2\", \"relation_type\": \"observed exploit activity targeting\" },\n    { \"source\": \"C1_E2\", \"target\": \"C1_E3\", \"relation_type\": \"is in\" },\n    { \"source\": \"C1_E2\", \"target\": \"C1_E4\", \"relation_type\": \"targeted\" },\n    { \"source\": \"C1_E5\", \"target\": \"C1_E2\", \"relation_type\": \"disclosed\" },\n    { \"source\": \"C1_E6\", \"target\": \"C1_E7\", \"relation_type\": \"attempted to deploy\" },\n    { \"source\": \"C1_E7\", \"target\": \"C1_E8\", \"relation_type\": \"deployed on\" },\n    { \"source\": \"C1_E6\", \"target\": \"C1_E9\", \"relation_type\": \"targeted\" },\n    { \"source\": \"C1_E9\", \"target\": \"C1_E3\", \"relation_type\": \"running outdated versions of\" },\n    { \"source\": \"C1_E6\", \"target\": \"C1_E10\", \"relation_type\": \"attributed to\" },\n    { \"source\": \"C1_E10\", \"target\": \"C1_E11\", \"relation_type\": \"percolating in the wild since\" },\n    { \"source\": \"C1_E10\", \"target\": \"C1_E12\", \"relation_type\": \"favor\" },\n    { \"source\": \"C1_E12\", \"target\": \"C1_E13\", \"relation_type\": \"includes\" },\n    { \"source\": \"C1_E12\", \"target\": \"C1_E14\", \"relation_type\": \"includes\" },\n    { \"source\": \"C1_E10\", \"target\": \"C1_E2\", \"relation_type\": \"leveraging\" },\n    { \"source\": \"C1_E10\", \"target\": \"C1_E15\", \"relation_type\": \"based on\" }\n  ]\n}\n</json>",
+   "parse_error": null
+  }
+ ]
+}

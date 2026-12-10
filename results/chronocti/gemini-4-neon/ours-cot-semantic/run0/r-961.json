@@ -1,0 +1,178 @@
+{
+ "nodes": [
+  {
+   "id": "T1140",
+   "mentions": [
+    "decrypts the three resources",
+    "decrypts several strings in memory"
+   ]
+  },
+  {
+   "id": "T1543",
+   "mentions": [
+    "creates the service MaintenaceSrv",
+    "creates the new malicious service MaintenaceSrv",
+    "creates the service"
+   ]
+  },
+  {
+   "id": "T1485",
+   "mentions": [
+    "runs the wiper",
+    "any file it can destroy",
+    "destroy the data"
+   ]
+  },
+  {
+   "id": "T1561",
+   "mentions": [
+    "overwrites all data in all folders and disk sectors"
+   ]
+  },
+  {
+   "id": "T1529",
+   "mentions": [
+    "finally reboots",
+    "forces the reboot"
+   ]
+  },
+  {
+   "id": "T1082",
+   "mentions": [
+    "gather information on the system"
+   ]
+  },
+  {
+   "id": "T1112",
+   "mentions": [
+    "enabling the registry key LocalAccountTokenFilterPolicy"
+   ]
+  },
+  {
+   "id": "T1070",
+   "mentions": [
+    "sets the time to August 2012 as an antiforensic trick"
+   ]
+  },
+  {
+   "id": "T1134",
+   "mentions": [
+    "elevates its privilege by impersonating the token"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "T1543",
+   "target": "T1485",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    0,
+    5
+   ]
+  },
+  {
+   "source": "T1543",
+   "target": "T1561",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1561",
+   "target": "T1529",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1140",
+   "target": "T1082",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1070",
+   "target": "T1485",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1134",
+   "target": "T1543",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1485",
+   "target": "T1529",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  }
+ ],
+ "merge_stats": {
+  "invalid_technique": 0,
+  "invalid_relation": 0,
+  "self_pair": 0,
+  "dangling": 0
+ },
+ "doc": "r-961",
+ "n_chunks": 6,
+ "parse_failures": 0,
+ "refusals": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "Shamoon is a dropper that carries three resources. The dropper is responsible for collecting data as well as embedding evasion techniques such as obfuscation, antidebugging, or antiforensic tricks. The dropper requires an argument to run. It decrypts the three resources and installs them on the system in the %System% folder. It also creates the service MaintenaceSrv, which runs the wiper.",
+   "raw": "<thinking>\n1. Actions:\n   - \"decrypts the three resources\" -> T1140 (Deobfuscate/Decode Files or Information).\n   - \"creates the service MaintenaceSrv\" -> T1543 (Create or Modify System Process).\n   - \"runs the wiper\" -> T1485 (Data Destruction).\n2. Relations:\n   - \"creates the service MaintenaceSrv, which runs the wiper\": C0_A2 NEXT C0_A3.\n3. Check: Parent technique IDs valid; temporal ordering verified.\n</thinking>\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C0_A1\",\n      \"type\": \"T1140\",\n      \"mention\": \"decrypts the three resources\"\n    },\n    {\n      \"id\": \"C0_A2\",\n      \"type\": \"T1543\",\n      \"mention\": \"creates the service MaintenaceSrv\"\n    },\n    {\n      \"id\": \"C0_A3\",\n      \"type\": \"T1485\",\n      \"mention\": \"runs the wiper\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C0_A2\",\n      \"target\": \"C0_A3\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 1,
+   "text": "It also creates the service MaintenaceSrv, which runs the wiper. The typo in the service name eases detection. The Advanced Threat Research team has watched this service evolve over the years. The following tables highlight the differences: The wiper uses ElRawDisk.sys to access the user’s raw disk and overwrites all data in all folders and disk sectors, causing a critical state of the infected machine before it finally reboots. The result is either a blue screen or driver error that renders the machine unusable. The dropper contains other malicious components masked as encrypted files embedded in PE section. These resources are decrypted by the dropper and contain: - MNU: The communication module - LNG: The wiper component - PIC: The 64-bit version of the dropper Shamoon 2018 needs an argument to run and infect machines. It decrypts several strings in memory that gather information on the system and determine whether to drop the 32-bit or 64-bit version.",
+   "raw": "<thinking>\n1. Core actions and techniques:\n   - \"creates the service MaintenaceSrv\" -> T1543 (Create or Modify System Process).\n   - \"overwrites all data in all folders and disk sectors\" -> T1561 (Disk Wipe).\n   - \"finally reboots\" -> T1529 (System Shutdown/Reboot).\n2. Temporal relations:\n   - The created service executes the wiper: C1_A1 NEXT C1_A2.\n   - Disk overwriting occurs before the system reboots: C1_A2 NEXT C1_A3.\n3. Check: All techniques are valid parent IDs from the vocabulary, and relations reflect explicit temporal order.\n</thinking>\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C1_A1\",\n      \"type\": \"T1543\",\n      \"mention\": \"creates the service MaintenaceSrv\"\n    },\n    {\n      \"id\": \"C1_A2\",\n      \"type\": \"T1561\",\n      \"mention\": \"overwrites all data in all folders and disk sectors\"\n    },\n    {\n      \"id\": \"C1_A3\",\n      \"type\": \"T1529\",\n      \"mention\": \"finally reboots\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C1_A1\",\n      \"target\": \"C1_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A2\",\n      \"target\": \"C1_A3\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 2,
+   "text": "It decrypts several strings in memory that gather information on the system and determine whether to drop the 32-bit or 64-bit version. It also drops the file key8854321.pub (MD5: 41f8cd9ac3fb6b1771177e5770537518) in the folder c:\\Windows\\Temp\\key8854321.pub. The malware decrypts two files used later: Shamoon enables the service RemoteRegistry, which allows a program to remotely modify the registry. It also disables remote user account control by enabling the registry key LocalAccountTokenFilterPolicy. The malware checks whether the following shares exist to copy itself and spread: Shamoon queries the service to retrieve specific information related to the LocalService account. It then retrieves the resources within the PE file to drop the components.",
+   "raw": "<thinking>\n1. Core actions and techniques:\n   - \"decrypts several strings in memory\": deobfuscation/decryption -> T1140.\n   - \"gather information on the system\": system discovery -> T1082.\n   - \"enabling the registry key LocalAccountTokenFilterPolicy\": registry modification -> T1112.\n2. Temporal relations:\n   - The decrypted strings are used to gather system information: C2_A1 NEXT C2_A2.\n3. Check: All techniques are valid parent IDs from the vocabulary, and relations reflect explicit temporal flow.\n</thinking>\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C2_A1\",\n      \"type\": \"T1140\",\n      \"mention\": \"decrypts several strings in memory\"\n    },\n    {\n      \"id\": \"C2_A2\",\n      \"type\": \"T1082\",\n      \"mention\": \"gather information on the system\"\n    },\n    {\n      \"id\": \"C2_A3\",\n      \"type\": \"T1112\",\n      \"mention\": \"enabling the registry key LocalAccountTokenFilterPolicy\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C2_A1\",\n      \"target\": \"C2_A2\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 3,
+   "text": "It then retrieves the resources within the PE file to drop the components. Finding the location of the resource: Shamoon creates the file and sets the time to August 2012 as an antiforensic trick. It puts this date on any file it can destroy. The modification time can be used as an antiforensic trick to bypass detection based on the timeline, for example. We also observed that in some cases the date is briefly modified on the system, faking the date of each file. The files dropped on the system are stored in C:\\\\Windows\\System32\\.",
+   "raw": "<thinking>\n1. Actions and techniques (high-level parent categories):\n   - \"sets the time to August 2012 as an antiforensic trick\": timestomping to evade forensic timelines -> T1070.\n   - \"any file it can destroy\": destructive impact on victim files -> T1485.\n2. Relations:\n   - The timestamp modification is applied directly to the files targeted for destruction: C3_A1 OVERLAP C3_A2.\n3. Check: Valid vocabulary IDs and schema.\n</thinking>\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C3_A1\",\n      \"type\": \"T1070\",\n      \"mention\": \"sets the time to August 2012 as an antiforensic trick\"\n    },\n    {\n      \"id\": \"C3_A2\",\n      \"type\": \"T1485\",\n      \"mention\": \"any file it can destroy\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C3_A1\",\n      \"target\": \"C3_A2\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 4,
+   "text": "The files dropped on the system are stored in C:\\\\Windows\\System32\\. Before creating the malicious service, Shamoon elevates its privilege by impersonating the token. It first uses LogonUser and ImpersonateLoggedOnUser, then ImpersonateNamedPipeClient. Metasploit uses a similar technique to elevate privileges. Elevating privileges is critical for malware to perform additional system modifications, which are usually restricted. Shamoon creates the new malicious service MaintenaceSrv. It creates the service with the option Autostart (StartType: 2) and runs the service with its own process (ServiceType: 0x10): If the service is already created, it changes the configuration parameter of the service with the previous configuration.",
+   "raw": "<thinking>\n1. Actions and techniques:\n   - \"elevates its privilege by impersonating the token\" -> T1134 (Access Token Manipulation).\n   - \"creates the new malicious service MaintenaceSrv\" -> T1543 (Create or Modify System Process).\n2. Temporal relations:\n   - \"Before creating the malicious service, Shamoon elevates its privilege\": C4_A1 NEXT C4_A2.\n3. Check: Techniques are valid parent IDs from the vocabulary and the temporal order is accurate.\n</thinking>\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C4_A1\",\n      \"type\": \"T1134\",\n      \"mention\": \"elevates its privilege by impersonating the token\"\n    },\n    {\n      \"id\": \"C4_A2\",\n      \"type\": \"T1543\",\n      \"mention\": \"creates the new malicious service MaintenaceSrv\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C4_A1\",\n      \"target\": \"C4_A2\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 5,
+   "text": "It creates the service with the option Autostart (StartType: 2) and runs the service with its own process (ServiceType: 0x10): If the service is already created, it changes the configuration parameter of the service with the previous configuration. It finally finishes creating MaintenaceSrv: The wiper dropped on the system can have any one of the following names: Next the wiper runs to destroy the data. The wiper component is dropped into the System32 folder. It takes one parameter to run. The wiper driver is embedded in its resources. We can see the encrypted resources, 101, in this screenshot: The resource decrypted is the driver ElRawDisk.sys, which wipes the disk. Extracting the resource: This preceding file is not malicious but is considered risky because it is the original driver. The wiper creates a service to run the driver with the following command: sc create hdv_725x type= kernel start= demand binpath= WINDOWS\\hdv_725x.sys 2>&1 >nul The following screenshot shows the execution of this command: The malware overwrites every file in c:\\Windows\\System32, placing the machine in a critical state. All the files on the system are overwritten. The overwriting process: Finally, it forces the reboot with the following command: Once the system is rebooted it shows a blue screen: The worm component is extracted from the resources from the dropper. Destructive malware usually uses spreading techniques to infect machines as quickly as possible. The worm component can take the following names: We noticed the capability to scan for the local network and connect to a potential control server: Although the worm component can spread the dropper and connect to a remote server, the component was not used in this version.",
+   "raw": "<thinking>\n1. Core actions and techniques:\n   - \"creates the service\" -> T1543 (Create or Modify System Process).\n   - \"destroy the data\" -> T1485 (Data Destruction).\n   - \"forces the reboot\" -> T1529 (System Shutdown/Reboot).\n2. Temporal relations:\n   - Service creation precedes data destruction (\"Next the wiper runs\"): C5_A1 NEXT C5_A2.\n   - Data destruction precedes the forced reboot (\"Finally, it forces the reboot\"): C5_A2 NEXT C5_A3.\n3. Check: All techniques are valid parent IDs from the vocabulary, and relations follow the temporal sequence.\n</thinking>\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C5_A1\",\n      \"type\": \"T1543\",\n      \"mention\": \"creates the service\"\n    },\n    {\n      \"id\": \"C5_A2\",\n      \"type\": \"T1485\",\n      \"mention\": \"destroy the data\"\n    },\n    {\n      \"id\": \"C5_A3\",\n      \"type\": \"T1529\",\n      \"mention\": \"forces the reboot\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C5_A1\",\n      \"target\": \"C5_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A2\",\n      \"target\": \"C5_A3\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  }
+ ]
+}

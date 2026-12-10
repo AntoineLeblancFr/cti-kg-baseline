@@ -1,0 +1,288 @@
+{
+ "nodes": [
+  {
+   "id": "T1566",
+   "mentions": [
+    "emails sent"
+   ]
+  },
+  {
+   "id": "T1204",
+   "mentions": [
+    "Extracting the archive"
+   ]
+  },
+  {
+   "id": "T1083",
+   "mentions": [
+    "the first document on the victim’s desktop is opened",
+    "creates a working folder"
+   ]
+  },
+  {
+   "id": "T1105",
+   "mentions": [
+    "drop the backdoor",
+    "drop the backdoor to C:\\users\\public\\spools.exe and execute it",
+    "download, upload, and execute files",
+    "downloads all its contents",
+    "Download and execution of ntbscan"
+   ]
+  },
+  {
+   "id": "T1059",
+   "mentions": [
+    "execute it",
+    "executes it using the ComSpec environment variable"
+   ]
+  },
+  {
+   "id": "T1027",
+   "mentions": [
+    "obfuscation technique known as “stackstrings”"
+   ]
+  },
+  {
+   "id": "T1102",
+   "mentions": [
+    "utilizes Dropbox as a C&C server",
+    "uses the Dropbox API"
+   ]
+  },
+  {
+   "id": "T1567",
+   "mentions": [
+    "sending and receiving commands",
+    "uploading two files to the server",
+    "uploads the results back to the Dropbox drive"
+   ]
+  },
+  {
+   "id": "T1082",
+   "mentions": [
+    "obtained using GetAdaptersInfo API",
+    "executing fingerprinting and reconnaissance commands"
+   ]
+  },
+  {
+   "id": "T1547",
+   "mentions": [
+    "setting the HKEY_CURRENT_USER\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Windows\\load registry key"
+   ]
+  },
+  {
+   "id": "T1016",
+   "mentions": [
+    "Execution of Windows built-in networking utility tools"
+   ]
+  },
+  {
+   "id": "T1005",
+   "mentions": [
+    "Access to the victim’s files"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "T1566",
+   "target": "T1204",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1204",
+   "target": "T1083",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1204",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    0,
+    3
+   ]
+  },
+  {
+   "source": "T1027",
+   "target": "T1105",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1102",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1102",
+   "target": "T1567",
+   "label": "OVERLAP",
+   "votes": 2,
+   "chunks": [
+    1,
+    2
+   ]
+  },
+  {
+   "source": "T1567",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    1,
+    2
+   ]
+  },
+  {
+   "source": "T1082",
+   "target": "T1083",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1083",
+   "target": "T1567",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1102",
+   "target": "T1105",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1567",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1082",
+   "target": "T1105",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1016",
+   "target": "T1082",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1005",
+   "target": "T1082",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1016",
+   "target": "T1105",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1005",
+   "target": "T1105",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1005",
+   "target": "T1016",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  }
+ ],
+ "merge_stats": {
+  "invalid_technique": 0,
+  "invalid_relation": 0,
+  "self_pair": 0,
+  "dangling": 0
+ },
+ "doc": "r-1107",
+ "n_chunks": 4,
+ "parse_failures": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "Our investigation started with the emails sent from an employee of the Administrative Office of the President in Afghanistan to the employees of the Afghanistan National Security Council (NSC). The email asked the recipient to review the modifications in the document related to the upcoming press conference of the NSC. The email contains a password-protected RAR archive named NSC Press conference.rar . Extracting the archive with the password provided in the email requires user interaction and therefore provides a challenge for some sandbox security solutions. The extracted file, NSC Press conference.exe , acts as a dropper. The content of the lure email suggests that the attached file is the document, hence, to reduce the suspicion of the victim running the executable, the attackers use the simple trick – the first document on the victim’s desktop is opened for the user upon the dropper execution. Whether the dropper found a document to open or not, it will proceed to the next stage – drop the backdoor to C:\\users\\public\\spools.exe and execute it.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"emails sent from an employee... to the employees\": Phishing delivery -> T1566.\n   - \"Extracting the archive... requires user interaction\": User executes the file -> T1204.\n   - \"the first document on the victim’s desktop is opened\": File discovery -> T1083.\n   - \"drop the backdoor to C:\\users\\public\\spools.exe\": Ingress tool transfer -> T1105.\n   - \"execute it [the backdoor]\": Command and Scripting Interpreter (or execution of dropped file) -> T1059.\n\n2. Temporal relations:\n   - The email is sent (T1566) before the user interacts with the archive (T1204): C0_A1 NEXT C0_A2.\n   - The user executes the dropper (T1204) which then triggers the file discovery (T1083): C0_A2 NEXT C0_A3.\n   - The dropper then drops the backdoor (T1105): C0_A2 NEXT C0_A4.\n   - The backdoor is executed (T1059) after it is dropped (T1105): C0_A4 NEXT C0_A5.\n\n3. Check:\n   - T1566 (Phishing) - Included.\n   - T1204 (User Execution) - Included.\n   - T1083 (File and Directory Discovery) - Included.\n   - T1105 (Ingress Tool Transfer) - Included.\n   - T1059 (Command and Scripting Interpreter) - Included.\n   - All relations follow the temporal flow described in the text.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C0_A1\",\n      \"type\": \"T1566\",\n      \"mention\": \"emails sent\"\n    },\n    {\n      \"id\": \"C0_A2\",\n      \"type\": \"T1204\",\n      \"mention\": \"Extracting the archive\"\n    },\n    {\n      \"id\": \"C0_A3\",\n      \"type\": \"T1083\",\n      \"mention\": \"the first document on the victim’s desktop is opened\"\n    },\n    {\n      \"id\": \"C0_A4\",\n      \"type\": \"T1105\",\n      \"mention\": \"drop the backdoor\"\n    },\n    {\n      \"id\": \"C0_A5\",\n      \"type\": \"T1059\",\n      \"mention\": \"execute it\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C0_A1\",\n      \"target\": \"C0_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A2\",\n      \"target\": \"C0_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A2\",\n      \"target\": \"C0_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A4\",\n      \"target\": \"C0_A5\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 1,
+   "text": "Whether the dropper found a document to open or not, it will proceed to the next stage – drop the backdoor to C:\\users\\public\\spools.exe and execute it. The backdoor contain narrow capabilities: download and upload files, run commands and send the attackers the results. However short the list, they allow the attackers to upload and execute additional tools for further reconnaissance and lateral movement. To hide malicious functionality – persistence and C&C communication – from static detections, the malware uses a common obfuscation technique known as “stackstrings” to build wide char strings. The backdoor utilizes Dropbox as a C&C server, by sending and receiving commands written to a specific folder in a specially created Dropbox account, prepared by the attacker before the operation. By using the legitimate Dropbox service for C&C communications, instead of regular dedicated server infrastructure, aids in masking the malicious traffic in the target’s network, as no communication to abnormal websites is taking place. The backdoor uses the Dropbox API with a hardcoded bearer access token and has the ability to download, upload, and execute files.",
+   "raw": "<thinking>\n1.  **Analyze Actions and Techniques:**\n    *   \"drop the backdoor to C:\\users\\public\\spools.exe and execute it\": This is an ingress tool transfer -> T1105.\n    *   \"the malware uses a common obfuscation technique known as “stackstrings”\": This is obfuscated files or information -> T1027.\n    *   \"The backdoor utilizes Dropbox as a C&C server\": This is using a web service for C2 -> T1102.\n    *   \"sending and receiving commands\": This is exfiltration/C2 over web service -> T1567.\n    *   \"download, upload, and execute files\": This is ingress tool transfer -> T1105 (second occurrence).\n\n2.  **Temporal Relations:**\n    *   The dropper drops and executes the backdoor: C1_A1.\n    *   The malware uses stackstrings to hide functionality: C1_A2. This happens as part of the backdoor's operation (OVERLAP).\n    *   The backdoor uses Dropbox as a C&C server: C1_A3.\n    *   The backdoor sends/receives commands: C1_A4. This is the mechanism of the C2 (OVERLAP).\n    *   The backdoor downloads/uploads files: C1_A5. This is a capability enabled by the C2 (NEXT).\n\n3.  **Refining based on Vocabulary/Guidelines:**\n    *   C1_A1: T1105 (Drop/Execute backdoor)\n    *   C1_A2: T1027 (Stackstrings obfuscation)\n    *   C1_A3: T1102 (Dropbox as C2)\n    *   C1_A4: T1567 (Exfiltration/C2 over web service)\n    *   C1_A5: T1105 (Download/Upload files)\n\n    *   Relations:\n        *   C1_A1 NEXT C1_A3 (Backdoor runs, then establishes C2)\n        *   C1_A1 OVERLAP C1_A2 (Backdoor uses obfuscation while running)\n        *   C1_A3 OVERLAP C1_A4 (C2 service used for sending/receiving commands)\n        *   C1_A4 NEXT C1_A5 (Commands received, then files downloaded/uploaded)\n\n4.  **Check:**\n    *   All techniques are in the allowed list.\n    *   All IDs start with C1_.\n    *   Relations are logical based on the text.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C1_A1\",\n      \"type\": \"T1105\",\n      \"mention\": \"drop the backdoor to C:\\\\users\\\\public\\\\spools.exe and execute it\"\n    },\n    {\n      \"id\": \"C1_A2\",\n      \"type\": \"T1027\",\n      \"mention\": \"obfuscation technique known as “stackstrings”\"\n    },\n    {\n      \"id\": \"C1_A3\",\n      \"type\": \"T1102\",\n      \"mention\": \"utilizes Dropbox as a C&C server\"\n    },\n    {\n      \"id\": \"C1_A4\",\n      \"type\": \"T1567\",\n      \"mention\": \"sending and receiving commands\"\n    },\n    {\n      \"id\": \"C1_A5\",\n      \"type\": \"T1105\",\n      \"mention\": \"download, upload, and execute files\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C1_A1\",\n      \"target\": \"C1_A2\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C1_A1\",\n      \"target\": \"C1_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A3\",\n      \"target\": \"C1_A4\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C1_A4\",\n      \"target\": \"C1_A5\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 2,
+   "text": "The backdoor uses the Dropbox API with a hardcoded bearer access token and has the ability to download, upload, and execute files. In the initialization stage, the backdoor creates a unique folder for the victim in an attacker-controlled Dropbox account. The folder is named by the victim’s MAC address which is obtained using GetAdaptersInfo API. Locally, the backdoor creates a working folder at C:\\users\\public\\<d> (where <d> is a random integer). It then proceeds by uploading two files to the server: - m-<date>.txt – containing the backdoor execution path - d-<date>.txt – containing the local working folder path. When the attackers need to send a file or command to the victim machine, they place them to the folder named d in the victim’s Dropbox folder. The malware retrieves this folder and downloads all its contents to the working folder.",
+   "raw": "<thinking>\n1.  **Actions and their techniques:**\n    *   \"obtained using GetAdaptersInfo API\" (to get MAC address): System Information Discovery -> T1082.\n    *   \"creates a working folder at C:\\users\\public\\<d>\": File and Directory Discovery (creating/accessing) -> T1083.\n    *   \"uploading two files to the server\": Exfiltration Over Web Service (Dropbox API) -> T1567.\n    *   \"downloads all its contents to the working folder\": Ingress Tool Transfer -> T1105.\n    *   \"backdoor uses the Dropbox API\": Application Layer Protocol (C2) -> T1102.\n\n2.  **Temporal cues and relations:**\n    *   The MAC address is obtained first to name the folder: C2_A1 (T1082) NEXT C2_A2 (T1083).\n    *   The backdoor uses the Dropbox API (T1102) to perform the uploads and downloads: C2_A3 (T1567) OVERLAP C2_A5 (T1102), C2_A4 (T1105) OVERLAP C2_A5 (T1102).\n    *   The files are uploaded after the working folder is created: C2_A2 (T1083) NEXT C2_A3 (T1567).\n    *   The download occurs when the attacker places files, which is a subsequent phase: C2_A3 (T1567) NEXT C2_A4 (T1105).\n\n3.  **Refining techniques based on the provided list:**\n    *   T1082: System Information Discovery (MAC address).\n    *   T1083: File and Directory Discovery (creating working folder).\n    *   T1567: Exfiltration Over Web Service (uploading files to Dropbox).\n    *   T1105: Ingress Tool Transfer (downloading files from Dropbox).\n    *   T1102: Web Service (Dropbox API usage).\n\n4.  **Check:**\n    *   C2_A1 (T1082) -> NEXT -> C2_A2 (T1083)\n    *   C2_A2 (T1083) -> NEXT -> C2_A3 (T1567)\n    *   C2_A3 (T1567) -> NEXT -> C2_A4 (T1105)\n    *   C2_A3 (T1567) -> OVERLAP -> C2_A5 (T1102)\n    *   C2_A4 (T1105) -> OVERLAP -> C2_A5 (T1102)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C2_A1\",\n      \"type\": \"T1082\",\n      \"mention\": \"obtained using GetAdaptersInfo API\"\n    },\n    {\n      \"id\": \"C2_A2\",\n      \"type\": \"T1083\",\n      \"mention\": \"creates a working folder\"\n    },\n    {\n      \"id\": \"C2_A3\",\n      \"type\": \"T1567\",\n      \"mention\": \"uploading two files to the server\"\n    },\n    {\n      \"id\": \"C2_A4\",\n      \"type\": \"T1105\",\n      \"mention\": \"downloads all its contents\"\n    },\n    {\n      \"id\": \"C2_A5\",\n      \"type\": \"T1102\",\n      \"mention\": \"uses the Dropbox API\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C2_A1\",\n      \"target\": \"C2_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A2\",\n      \"target\": \"C2_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A3\",\n      \"target\": \"C2_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A3\",\n      \"target\": \"C2_A5\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C2_A4\",\n      \"target\": \"C2_A5\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 3,
+   "text": "The malware retrieves this folder and downloads all its contents to the working folder. Finally, if the file named c.txt – that contains the attacker command, exists in this working folder, the backdoor executes it using the ComSpec environment variable, which normally points to the command line interpreter (like cmd.exe ), and uploads the results back to the Dropbox drive while deleting the command from the server. The backdoor establishes persistence by setting the HKEY_CURRENT_USER\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Windows\\load registry key to point to its executable. This method is less common than Run or RunOnce keys but achieves its ultimate goal: the program listed in the Load registry value runs when any user logs on. Once the C&C communication is established, the threat actor starts by executing fingerprinting and reconnaissance commands on the machine. In this attack, some of the actions we spotted included: - Download and execution of ntbscan (SHA-1: 90da10004c8f6fafdaa2cf18922670a745564f45 ) – NetBIOS scanner tool widely used by multiple APT actor including the prolific Chinese group APT10 - Execution of Windows built-in networking utility tools - Access to the victim’s files, especially documents located on the Desktop",
+   "raw": "<thinking>\n1.  **Actions and Techniques:**\n    *   \"downloads all its contents\": Ingress Tool Transfer -> T1105.\n    *   \"executes it using the ComSpec environment variable\": Command and Scripting Interpreter -> T1059.\n    *   \"uploads the results back to the Dropbox drive\": Exfiltration Over Web Service -> T1567.\n    *   \"setting the HKEY_CURRENT_USER...load registry key\": Boot or Logon Autostart Execution -> T1547.\n    *   \"executing fingerprinting and reconnaissance commands\": System Information Discovery -> T1082.\n    *   \"Download and execution of ntbscan\": Ingress Tool Transfer -> T1105.\n    *   \"Execution of Windows built-in networking utility tools\": System Network Configuration Discovery -> T1016.\n    *   \"Access to the victim’s files\": Data from Local System -> T1005.\n\n2.  **Temporal Relations:**\n    *   \"downloads... Finally... executes it\": C3_A1 NEXT C3_A2.\n    *   \"executes it... and uploads the results\": C3_A2 NEXT C3_A3.\n    *   \"The backdoor establishes persistence\": C3_A4 (occurs after initial execution/setup).\n    *   \"Once the C&C communication is established, the threat actor starts by executing...\": C3_A5, C3_A6, C3_A7, C3_A8 are concurrent discovery/collection actions.\n    *   \"Download and execution of ntbscan\" (C3_A6) is a specific tool execution.\n\n3.  **Refining Relations:**\n    *   C3_A1 (Download) NEXT C3_A2 (Execute).\n    *   C3_A2 (Execute) NEXT C3_A3 (Exfiltrate).\n    *   C3_A5, C3_A6, C3_A7, C3_A8 are concurrent discovery/collection tasks performed after C&C is established.\n\n4.  **Check:**\n    *   T1105, T1059, T1567, T1547, T1082, T1016, T1005 are all in the allowed list.\n    *   Relations follow the logic of the text.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C3_A1\",\n      \"type\": \"T1105\",\n      \"mention\": \"downloads all its contents\"\n    },\n    {\n      \"id\": \"C3_A2\",\n      \"type\": \"T1059\",\n      \"mention\": \"executes it using the ComSpec environment variable\"\n    },\n    {\n      \"id\": \"C3_A3\",\n      \"type\": \"T1567\",\n      \"mention\": \"uploads the results back to the Dropbox drive\"\n    },\n    {\n      \"id\": \"C3_A4\",\n      \"type\": \"T1547\",\n      \"mention\": \"setting the HKEY_CURRENT_USER\\\\Software\\\\Microsoft\\\\Windows NT\\\\CurrentVersion\\\\Windows\\\\load registry key\"\n    },\n    {\n      \"id\": \"C3_A5\",\n      \"type\": \"T1082\",\n      \"mention\": \"executing fingerprinting and reconnaissance commands\"\n    },\n    {\n      \"id\": \"C3_A6\",\n      \"type\": \"T1105\",\n      \"mention\": \"Download and execution of ntbscan\"\n    },\n    {\n      \"id\": \"C3_A7\",\n      \"type\": \"T1016\",\n      \"mention\": \"Execution of Windows built-in networking utility tools\"\n    },\n    {\n      \"id\": \"C3_A8\",\n      \"type\": \"T1005\",\n      \"mention\": \"Access to the victim’s files\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C3_A1\",\n      \"target\": \"C3_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A2\",\n      \"target\": \"C3_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A5\",\n      \"target\": \"C3_A6\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C3_A5\",\n      \"target\": \"C3_A7\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C3_A5\",\n      \"target\": \"C3_A8\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C3_A6\",\n      \"target\": \"C3_A7\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C3_A6\",\n      \"target\": \"C3_A8\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C3_A7\",\n      \"target\": \"C3_A8\",\n      \"relation_type\": \"CONCURRENT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  }
+ ]
+}

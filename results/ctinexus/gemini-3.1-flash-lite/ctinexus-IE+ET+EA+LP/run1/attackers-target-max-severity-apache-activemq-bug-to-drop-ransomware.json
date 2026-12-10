@@ -1,0 +1,169 @@
+{
+ "doc": "attackers-target-max-severity-apache-activemq-bug-to-drop-ransomware",
+ "triples": [
+  {
+   "subject": "CVE-2023-46604",
+   "relation": "affects",
+   "object": "Apache ActiveMQ",
+   "subject_mentions": [
+    "CVE-2023-46604"
+   ],
+   "object_mentions": [
+    "Apache ActiveMQ"
+   ],
+   "subject_surface": "CVE-2023-46604",
+   "object_surface": "Apache ActiveMQ",
+   "subject_type": "Vulnerability",
+   "object_type": "Infrastructure",
+   "stage": "EA"
+  },
+  {
+   "subject": "Apache Software Foundation",
+   "relation": "disclosed",
+   "object": "CVE-2023-46604",
+   "subject_mentions": [
+    "Apache Software Foundation"
+   ],
+   "object_mentions": [
+    "CVE-2023-46604"
+   ],
+   "subject_surface": "Apache Software Foundation",
+   "object_surface": "CVE-2023-46604",
+   "subject_type": "Organization",
+   "object_type": "Vulnerability",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2023-46604",
+   "relation": "disclosed on",
+   "object": "Oct. 27",
+   "subject_mentions": [
+    "CVE-2023-46604"
+   ],
+   "object_mentions": [
+    "Oct. 27",
+    "2020"
+   ],
+   "subject_surface": "CVE-2023-46604",
+   "object_surface": "Oct. 27",
+   "subject_type": "Vulnerability",
+   "object_type": "Time",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2023-46604",
+   "relation": "allows",
+   "object": "execute arbitrary commands",
+   "subject_mentions": [
+    "CVE-2023-46604"
+   ],
+   "object_mentions": [
+    "execute arbitrary commands",
+    "remote code execution"
+   ],
+   "subject_surface": "CVE-2023-46604",
+   "object_surface": "remote code execution",
+   "subject_type": "Vulnerability",
+   "object_type": "Malware Characteristic:Capability",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rapid7",
+   "relation": "observed exploit activity targeting",
+   "object": "CVE-2023-46604",
+   "subject_mentions": [
+    "Rapid7"
+   ],
+   "object_mentions": [
+    "CVE-2023-46604"
+   ],
+   "subject_surface": "Rapid7",
+   "object_surface": "CVE-2023-46604",
+   "subject_type": "Organization",
+   "object_type": "Vulnerability",
+   "stage": "EA"
+  },
+  {
+   "subject": "HelloKitty",
+   "relation": "targets",
+   "object": "Apache ActiveMQ",
+   "subject_mentions": [
+    "HelloKitty"
+   ],
+   "object_mentions": [
+    "Apache ActiveMQ"
+   ],
+   "subject_surface": "HelloKitty",
+   "object_surface": "Apache ActiveMQ",
+   "subject_type": "Attacker",
+   "object_type": "Infrastructure",
+   "stage": "EA"
+  },
+  {
+   "subject": "HelloKitty",
+   "relation": "active since",
+   "object": "Oct. 27",
+   "subject_mentions": [
+    "HelloKitty"
+   ],
+   "object_mentions": [
+    "Oct. 27",
+    "2020"
+   ],
+   "subject_surface": "HelloKitty",
+   "object_surface": "2020",
+   "subject_type": "Attacker",
+   "object_type": "Time",
+   "stage": "EA"
+  },
+  {
+   "subject": "HelloKitty",
+   "relation": "uses",
+   "object": "double-extortion attacks",
+   "subject_mentions": [
+    "HelloKitty"
+   ],
+   "object_mentions": [
+    "double-extortion attacks"
+   ],
+   "subject_surface": "HelloKitty",
+   "object_surface": "double-extortion attacks",
+   "subject_type": "Attacker",
+   "object_type": "Malware Characteristic:Behavior",
+   "stage": "EA"
+  },
+  {
+   "subject": "HelloKitty",
+   "relation": "deploys",
+   "object": "ransomware binaries",
+   "subject_mentions": [
+    "HelloKitty"
+   ],
+   "object_mentions": [
+    "ransomware binaries"
+   ],
+   "subject_surface": "HelloKitty",
+   "object_surface": "ransomware binaries",
+   "subject_type": "Attacker",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2023-46604",
+   "relation": "allows attacker to",
+   "object": "execute arbitrary commands",
+   "subject_mentions": [
+    "CVE-2023-46604"
+   ],
+   "object_mentions": [
+    "execute arbitrary commands",
+    "remote code execution"
+   ],
+   "subject_surface": "CVE-2023-46604",
+   "object_surface": "execute arbitrary commands",
+   "subject_type": "Vulnerability",
+   "object_type": "Malware Characteristic:Capability",
+   "stage": "EA"
+  }
+ ]
+}

@@ -1,0 +1,294 @@
+{
+ "doc": "ransomware-spotlight-ransomexx",
+ "triples": [
+  {
+   "subject": "RansomExx",
+   "relation": "is a variant of",
+   "object": "RansomExx",
+   "subject_mentions": [
+    "RansomExx",
+    "ransomware"
+   ],
+   "object_mentions": [
+    "RansomExx",
+    "ransomware"
+   ],
+   "subject_surface": "RansomExx",
+   "object_surface": "ransomware",
+   "subject_type": "Malware",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "RansomExx",
+   "relation": "debuted as",
+   "object": "Defray777",
+   "subject_mentions": [
+    "RansomExx",
+    "ransomware"
+   ],
+   "object_mentions": [
+    "Defray777"
+   ],
+   "subject_surface": "RansomExx",
+   "object_surface": "Defray777",
+   "subject_type": "Malware",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "Defray777",
+   "relation": "debuted in",
+   "object": "2018",
+   "subject_mentions": [
+    "Defray777"
+   ],
+   "object_mentions": [
+    "2018",
+    "2020"
+   ],
+   "subject_surface": "Defray777",
+   "object_surface": "2018",
+   "subject_type": "Malware",
+   "object_type": "Time",
+   "stage": "EA"
+  },
+  {
+   "subject": "RansomExx",
+   "relation": "gained notoriety in",
+   "object": "2018",
+   "subject_mentions": [
+    "RansomExx",
+    "ransomware"
+   ],
+   "object_mentions": [
+    "2018",
+    "2020"
+   ],
+   "subject_surface": "RansomExx",
+   "object_surface": "2020",
+   "subject_type": "Malware",
+   "object_type": "Time",
+   "stage": "EA"
+  },
+  {
+   "subject": "RansomExx",
+   "relation": "was used in attacks on",
+   "object": "government agencies",
+   "subject_mentions": [
+    "RansomExx",
+    "ransomware"
+   ],
+   "object_mentions": [
+    "government agencies"
+   ],
+   "subject_surface": "RansomExx",
+   "object_surface": "government agencies",
+   "subject_type": "Malware",
+   "object_type": "Organization",
+   "stage": "EA"
+  },
+  {
+   "subject": "RansomExx",
+   "relation": "was used in attacks on",
+   "object": "manufacturers",
+   "subject_mentions": [
+    "RansomExx",
+    "ransomware"
+   ],
+   "object_mentions": [
+    "manufacturers"
+   ],
+   "subject_surface": "RansomExx",
+   "object_surface": "manufacturers",
+   "subject_type": "Malware",
+   "object_type": "Organization",
+   "stage": "EA"
+  },
+  {
+   "subject": "RansomExx",
+   "relation": "was named after string",
+   "object": "ransom.exx",
+   "subject_mentions": [
+    "RansomExx",
+    "ransomware"
+   ],
+   "object_mentions": [
+    "ransom.exx",
+    "binary"
+   ],
+   "subject_surface": "RansomExx",
+   "object_surface": "ransom.exx",
+   "subject_type": "Malware",
+   "object_type": "Indicator:File",
+   "stage": "EA"
+  },
+  {
+   "subject": "ransom.exx",
+   "relation": "was found in",
+   "object": "ransom.exx",
+   "subject_mentions": [
+    "ransom.exx",
+    "binary"
+   ],
+   "object_mentions": [
+    "ransom.exx",
+    "binary"
+   ],
+   "subject_surface": "ransom.exx",
+   "object_surface": "binary",
+   "subject_type": "Indicator:File",
+   "object_type": "Indicator:File",
+   "stage": "EA"
+  },
+  {
+   "subject": "RansomExx operators",
+   "relation": "started",
+   "object": "leak site",
+   "subject_mentions": [
+    "RansomExx operators",
+    "LockBit"
+   ],
+   "object_mentions": [
+    "leak site"
+   ],
+   "subject_surface": "RansomExx operators",
+   "object_surface": "leak site",
+   "subject_type": "Attacker",
+   "object_type": "Infrastructure",
+   "stage": "EA"
+  },
+  {
+   "subject": "leak site",
+   "relation": "is used for publishing",
+   "object": "stolen data",
+   "subject_mentions": [
+    "leak site"
+   ],
+   "object_mentions": [
+    "stolen data"
+   ],
+   "subject_surface": "leak site",
+   "object_surface": "stolen data",
+   "subject_type": "Infrastructure",
+   "object_type": "Information",
+   "stage": "EA"
+  },
+  {
+   "subject": "RansomExx",
+   "relation": "remains active alongside",
+   "object": "RansomExx operators",
+   "subject_mentions": [
+    "RansomExx",
+    "ransomware"
+   ],
+   "object_mentions": [
+    "RansomExx operators",
+    "LockBit"
+   ],
+   "subject_surface": "RansomExx",
+   "object_surface": "LockBit",
+   "subject_type": "Malware",
+   "object_type": "Attacker",
+   "stage": "EA"
+  },
+  {
+   "subject": "RansomExx",
+   "relation": "remains active alongside",
+   "object": "Conti",
+   "subject_mentions": [
+    "RansomExx",
+    "ransomware"
+   ],
+   "object_mentions": [
+    "Conti"
+   ],
+   "subject_surface": "RansomExx",
+   "object_surface": "Conti",
+   "subject_type": "Malware",
+   "object_type": "Attacker",
+   "stage": "EA"
+  },
+  {
+   "subject": "RansomExx operators",
+   "relation": "published information stolen from",
+   "object": "government agencies",
+   "subject_mentions": [
+    "RansomExx operators",
+    "LockBit"
+   ],
+   "object_mentions": [
+    "government agencies"
+   ],
+   "subject_surface": "RansomExx operators",
+   "object_surface": "government agencies",
+   "subject_type": "Attacker",
+   "object_type": "Organization",
+   "stage": "EA"
+  },
+  {
+   "subject": "RansomExx operators",
+   "relation": "attacked",
+   "object": "Scottish mental health charity",
+   "subject_mentions": [
+    "RansomExx operators",
+    "LockBit"
+   ],
+   "object_mentions": [
+    "Scottish mental health charity"
+   ],
+   "subject_surface": "RansomExx operators",
+   "object_surface": "Scottish mental health charity",
+   "subject_type": "Attacker",
+   "object_type": "Organization",
+   "stage": "EA"
+  },
+  {
+   "subject": "attack on Scottish mental health charity",
+   "relation": "occurred in",
+   "object": "March 2022",
+   "subject_mentions": [
+    "attack on Scottish mental health charity"
+   ],
+   "object_mentions": [
+    "March 2022",
+    "2018",
+    "2020"
+   ],
+   "subject_surface": "attack on Scottish mental health charity",
+   "object_surface": "March 2022",
+   "subject_type": "Event",
+   "object_type": "Time",
+   "stage": "EA"
+  },
+  {
+   "subject": "RansomExx operators",
+   "relation": "published data from",
+   "object": "Scottish mental health charity",
+   "subject_mentions": [
+    "RansomExx operators",
+    "LockBit"
+   ],
+   "object_mentions": [
+    "Scottish mental health charity"
+   ],
+   "subject_surface": "RansomExx operators",
+   "object_surface": "Scottish mental health charity",
+   "subject_type": "Attacker",
+   "object_type": "Organization",
+   "stage": "EA"
+  },
+  {
+   "subject": "March 2022",
+   "relation": "is the time when an attack by",
+   "object": "RansomExx",
+   "subject_mentions": [
+    "March 2022"
+   ],
+   "object_mentions": [
+    "RansomExx"
+   ],
+   "stage": "LP"
+  }
+ ]
+}

@@ -1,0 +1,1700 @@
+{
+ "nodes": [
+  {
+   "id": "T1566",
+   "mentions": [
+    "leveraged email",
+    "email campaign",
+    "email campaigns"
+   ]
+  },
+  {
+   "id": "T1204",
+   "mentions": [
+    "clicking-through the link",
+    "entice fooled users to open"
+   ]
+  },
+  {
+   "id": "T1105",
+   "mentions": [
+    "file download",
+    "loaded FlawedGrace",
+    "Truebot loaded FlawedGrace onto the host",
+    "copied the initial malware to a new location",
+    "Cobalt Strike beacon payload was loaded",
+    "initiated the transfer",
+    "deploying MBR Killer"
+   ]
+  },
+  {
+   "id": "T1036",
+   "mentions": [
+    "appeared as a fake Adobe Acrobat document",
+    "imitated a PDF document by using an icon",
+    "created specific key names attempting to blend in",
+    "naming convention mimicking various system tasks",
+    "renaming itself to RuntimeBroker.exe",
+    "Runtimebroker.exe, the renamed executable",
+    "named the file C:\\ProgramData\\chrome.exe"
+   ]
+  },
+  {
+   "id": "T1070",
+   "mentions": [
+    "copied and renamed itself",
+    "The task was removed",
+    "Registry Items were removed",
+    "AdFind.exe being removed",
+    "Cobalt Strike beacon removal",
+    "deleted the text file using the ... del commands",
+    "task would then be deleted",
+    "removal of the local user account"
+   ]
+  },
+  {
+   "id": "T1112",
+   "mentions": [
+    "modifications to the registry",
+    "manipulate and populate further registry keys",
+    "deleting the service’s HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\Spooler\\RequiredPrivileges registry entry",
+    "deleting the RequiredPrivileges registry entry",
+    "storing payloads in the registry"
+   ]
+  },
+  {
+   "id": "T1548",
+   "mentions": [
+    "Print Spooler service to both escalate privileges",
+    "attempts to modify its process privileges to enable the SeShutdownPrivilege"
+   ]
+  },
+  {
+   "id": "T1543",
+   "mentions": [
+    "establish persistence",
+    "created an exact copy of itself",
+    "established persistence"
+   ]
+  },
+  {
+   "id": "T1027",
+   "mentions": [
+    "storing as well as extracting, encoded and encrypted payloads in registry",
+    "obfuscated PowerShell",
+    "encoding",
+    "encryption",
+    "command-line data was encoded",
+    "using patched NSIS installers relying on non-standard headers",
+    "wiper we observed was not packed"
+   ]
+  },
+  {
+   "id": "T1053",
+   "mentions": [
+    "creation of temporary scheduled tasks",
+    "create a new task called 2",
+    "Schedule.Service COM Object was used to create a new task",
+    "native PowerShell cmdlets to register a task",
+    "create additional scheduled tasks",
+    "scheduled tasks were configured",
+    "Scheduled tasks were used",
+    "initial execution tasks",
+    "leveraging the Task Scheduler service",
+    "registers a task"
+   ]
+  },
+  {
+   "id": "T1055",
+   "mentions": [
+    "injection of the final payload into msiexec.exe and svchost.exe",
+    "Truebot loaded Cobalt Strike into memory",
+    "remote thread created in the new process",
+    "create a new instance of spoolsv.exe",
+    "inject the DLL into the FlawedGrace msiexec.exe and svchost.exe processes",
+    "injecting into the newly created spoolsv.exe process",
+    "post-injection",
+    "process injection by all three malware families",
+    "Truebot used it to inject the Cobalt Strike payload",
+    "svchost.exe and msiexec.exe also contained telltale injection signs",
+    "injected svchost.exe process",
+    "injected into svchost and msiexec",
+    "FlawedGrace malware injected into svchost and msiexec"
+   ]
+  },
+  {
+   "id": "T1562",
+   "mentions": [
+    "disable Windows Defender Real-Time monitoring",
+    "added exclusions for executable files"
+   ]
+  },
+  {
+   "id": "T1136",
+   "mentions": [
+    "creating a temporary user",
+    "added a user account named adminr"
+   ]
+  },
+  {
+   "id": "T1572",
+   "mentions": [
+    "tunneled RDP connection",
+    "test RDP tunneling",
+    "RDP tunneling"
+   ]
+  },
+  {
+   "id": "T1098",
+   "mentions": [
+    "removed the user",
+    "added to the Local Administrators group and Remote Desktop Users group",
+    "added to the Remote Desktop Users group"
+   ]
+  },
+  {
+   "id": "T1069",
+   "mentions": [
+    "discovery surrounding the domain administrators and domain controllers",
+    "information about the administrator groups"
+   ]
+  },
+  {
+   "id": "T1057",
+   "mentions": [
+    "discovery commands using net, nltest, tasklist and AdFind.exe",
+    "tasklist command where threat actors used the /S parameter to retrieve the list of currently running processes from remote hosts",
+    "remotely retrieve the executable paths of all running processes",
+    "retrieve the executable paths of all running processes"
+   ]
+  },
+  {
+   "id": "T1003",
+   "mentions": [
+    "accessed LSASS memory",
+    "remote dumping tool to extract credentials",
+    "secretsdump"
+   ]
+  },
+  {
+   "id": "T1550",
+   "mentions": [
+    "leveraged a local administrator hash to perform pass-the-hash lateral movement",
+    "utilized Pass-The-Hash"
+   ]
+  },
+  {
+   "id": "T1021",
+   "mentions": [
+    "used Impacket’s atexec to execute discovery commands on remote hosts",
+    "Cobalt Strike’s jump psexec module",
+    "move around the network",
+    "used for lateral movement",
+    "run commands on remote hosts",
+    "atexec.py",
+    "Cobalt Strike’s jump psexec module to move to new hosts",
+    "atexec",
+    "executing the below command from the beachhead host toward a number of remote hosts"
+   ]
+  },
+  {
+   "id": "T1059",
+   "mentions": [
+    "used Impacket’s atexec",
+    "execute it",
+    "spawned an instance of C:\\Windows\\system32\\cmd.exe",
+    "spawn a new process",
+    "PowerShell script contained in the registry",
+    "spawning an instance of cmd.exe",
+    "using PowerShell",
+    "FlawedGrace PowerShell execution",
+    "viewed ... the text file using the type ... commands",
+    "execute the instructed command",
+    "facilitate the execution of this module",
+    "NSIS installer"
+   ]
+  },
+  {
+   "id": "T1082",
+   "mentions": [
+    "Get-MpComputerStatus",
+    "query information",
+    "collect operating system information",
+    "validate the existence of the first physical drive"
+   ]
+  },
+  {
+   "id": "T1033",
+   "mentions": [
+    "quser"
+   ]
+  },
+  {
+   "id": "T1620",
+   "mentions": [
+    "loaded FlawedGrace in memory",
+    "injected module beacon.dll"
+   ]
+  },
+  {
+   "id": "T1135",
+   "mentions": [
+    "discover network shares",
+    "net view",
+    "net view to find open shares"
+   ]
+  },
+  {
+   "id": "T1041",
+   "mentions": [
+    "data exfiltration",
+    "data has been exfiltrated",
+    "initiated the transfer",
+    "gigabytes of data were exfiltrated"
+   ]
+  },
+  {
+   "id": "T1485",
+   "mentions": [
+    "deployed the MBR Killer wiper",
+    "Numerous systems were left at the boot screen, inoperable"
+   ]
+  },
+  {
+   "id": "T1561",
+   "mentions": [
+    "overwrote the MBR",
+    "wiping a device’s MBR",
+    "attempts to wipe: - MFT",
+    "MBR Killer conditionally attempts to wipe: - MFT... - VBR... - EBR...",
+    "MBR Killer then proceeds to wipe the MBR",
+    "wiper"
+   ]
+  },
+  {
+   "id": "T1529",
+   "mentions": [
+    "triggered a reboot",
+    "forcing a reboot",
+    "initiates a reboot",
+    "MBR Killer script attempts a reboot",
+    "wiper performs a justified reboot"
+   ]
+  },
+  {
+   "id": "T1189",
+   "mentions": [
+    "drive-by downloads",
+    "drive-by download"
+   ]
+  },
+  {
+   "id": "T1129",
+   "mentions": [
+    "Truebot was used to load both Cobalt Strike and FlawedGrace",
+    "Truebot loaded another more complicated payload",
+    "import the taskschd.dll library"
+   ]
+  },
+  {
+   "id": "T1071",
+   "mentions": [
+    "reached out to the Truebot C2",
+    "reach out to the initial FlawedGrace C2",
+    "Communication to the Truebot C2 server",
+    "constant communication with its command and control server"
+   ]
+  },
+  {
+   "id": "T1569",
+   "mentions": [
+    "spawn instances of msiexec.exe",
+    "restarting the service",
+    "service called “RemoteRegistry” was instructed to start",
+    "new service was installed"
+   ]
+  },
+  {
+   "id": "T1140",
+   "mentions": [
+    "decodes the obfuscated string",
+    "decrypt the RC4 encrypted payload",
+    "decrypts the RC4 encrypted registry stored payload",
+    "extract the malicious NSIS script"
+   ]
+  },
+  {
+   "id": "T1012",
+   "mentions": [
+    "reads a value from the Windows Registry",
+    "access, modify, and manage the registry settings",
+    "registry hives would extract",
+    "examined the registry",
+    "examined the registry of the local host"
+   ]
+  },
+  {
+   "id": "T1559",
+   "mentions": [
+    "accessed by the FlawedGrace process svchost.exe",
+    "Standard Cobalt Strike named pipes"
+   ]
+  },
+  {
+   "id": "T1547",
+   "mentions": [
+    "set up for a BootTrigger"
+   ]
+  },
+  {
+   "id": "T1489",
+   "mentions": [
+    "stopping the Spooler service"
+   ]
+  },
+  {
+   "id": "T1074",
+   "mentions": [
+    "creation of two temporary files",
+    "saved as temp files under C:\\Windows\\System32",
+    "saved a list of all mapped shares in a text file",
+    "staged results from their discovery",
+    "redirected their results to C:\\ProgramData\\hosts_live.txt and C:\\ProgramData\\servers_live.txt"
+   ]
+  },
+  {
+   "id": "T1078",
+   "mentions": [
+    "local administrator user"
+   ]
+  },
+  {
+   "id": "T1083",
+   "mentions": [
+    "iterate through text files",
+    "dir command"
+   ]
+  },
+  {
+   "id": "T1016",
+   "mentions": [
+    "ping",
+    "discovery commands"
+   ]
+  },
+  {
+   "id": "T1047",
+   "mentions": [
+    "wmic command to execute the same action on a remote host",
+    "execution of this command came through atexec.py",
+    "uses Windows Management Instrumentation CommandLine (WMIC)",
+    "uses Windows Management Instrumentation CommandLine (WMIC) to remotely retrieve the executable paths"
+   ]
+  },
+  {
+   "id": "T1518",
+   "mentions": [
+    "used PowerShell along with the Get-MpComputerStatus cmdlet"
+   ]
+  },
+  {
+   "id": "T1087",
+   "mentions": [
+    "AdFind was used",
+    "specific attributes from the domain user objects",
+    "users"
+   ]
+  },
+  {
+   "id": "T1119",
+   "mentions": [
+    "populated and collected files"
+   ]
+  },
+  {
+   "id": "T1095",
+   "mentions": [
+    "uses a custom binary protocol",
+    "established the TCP connection"
+   ]
+  },
+  {
+   "id": "T1568",
+   "mentions": [
+    "pivoted to several command and control addresses"
+   ]
+  },
+  {
+   "id": "T1132",
+   "mentions": [
+    "other obfuscation/encryption methods"
+   ]
+  },
+  {
+   "id": "T1564",
+   "mentions": [
+    "MBR Killer visually hides itself by moving off-screen",
+    "issues the HideWindow NSIS call"
+   ]
+  },
+  {
+   "id": "T1497",
+   "mentions": [
+    "temporarily patching the native Windows ZwClose function"
+   ]
+  },
+  {
+   "id": "T1106",
+   "mentions": [
+    "closing a dummy handle through kernel32::CloseHandle(0x12345678)",
+    "MBR Killer calls ExitWindowsEx"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "T1566",
+   "target": "T1204",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1204",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1105",
+   "label": "OVERLAP",
+   "votes": 2,
+   "chunks": [
+    0,
+    27
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1070",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1070",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1112",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1112",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1548",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1543",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1543",
+   "target": "T1027",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1543",
+   "target": "T1053",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1543",
+   "target": "T1055",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1562",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1562",
+   "target": "T1136",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1136",
+   "target": "T1572",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1572",
+   "target": "T1098",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1098",
+   "target": "T1069",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1069",
+   "target": "T1055",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1057",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1057",
+   "target": "T1003",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1550",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1550",
+   "target": "T1021",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1082",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1033",
+   "target": "T1059",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1021",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1021",
+   "target": "T1620",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1041",
+   "target": "T1135",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1041",
+   "target": "T1485",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    4,
+    5
+   ]
+  },
+  {
+   "source": "T1485",
+   "target": "T1561",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1529",
+   "target": "T1561",
+   "label": "OVERLAP",
+   "votes": 2,
+   "chunks": [
+    4,
+    30
+   ]
+  },
+  {
+   "source": "T1566",
+   "target": "T1189",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    5,
+    6
+   ]
+  },
+  {
+   "source": "T1041",
+   "target": "T1566",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1189",
+   "target": "T1204",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1204",
+   "target": "T1129",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1189",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1543",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1071",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1055",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1620",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1620",
+   "target": "T1082",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1620",
+   "target": "T1021",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1620",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1129",
+   "target": "T1055",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1569",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1569",
+   "target": "T1071",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1053",
+   "target": "T1129",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1053",
+   "target": "T1070",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1140",
+   "target": "T1012",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1012",
+   "target": "T1112",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1112",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1112",
+   "target": "T1036",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1140",
+   "target": "T1055",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    9,
+    13
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1559",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1053",
+   "target": "T1059",
+   "label": "OVERLAP",
+   "votes": 2,
+   "chunks": [
+    10,
+    20
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1053",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1053",
+   "target": "T1547",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1053",
+   "target": "T1543",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1136",
+   "target": "T1098",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  },
+  {
+   "source": "T1489",
+   "target": "T1112",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  },
+  {
+   "source": "T1112",
+   "target": "T1569",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  },
+  {
+   "source": "T1569",
+   "target": "T1055",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1569",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  },
+  {
+   "source": "T1112",
+   "target": "T1055",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    12
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1036",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    12
+   ]
+  },
+  {
+   "source": "T1027",
+   "target": "T1112",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    12
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1559",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    13
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1070",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    14
+   ]
+  },
+  {
+   "source": "T1021",
+   "target": "T1070",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    14
+   ]
+  },
+  {
+   "source": "T1012",
+   "target": "T1569",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    15
+   ]
+  },
+  {
+   "source": "T1569",
+   "target": "T1003",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    15
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1012",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    15
+   ]
+  },
+  {
+   "source": "T1012",
+   "target": "T1074",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    15,
+    17
+   ]
+  },
+  {
+   "source": "T1021",
+   "target": "T1550",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    16
+   ]
+  },
+  {
+   "source": "T1078",
+   "target": "T1550",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    16
+   ]
+  },
+  {
+   "source": "T1021",
+   "target": "T1078",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    16
+   ]
+  },
+  {
+   "source": "T1083",
+   "target": "T1016",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    17
+   ]
+  },
+  {
+   "source": "T1083",
+   "target": "T1135",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    17
+   ]
+  },
+  {
+   "source": "T1135",
+   "target": "T1083",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    17
+   ]
+  },
+  {
+   "source": "T1083",
+   "target": "T1012",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    17
+   ]
+  },
+  {
+   "source": "T1012",
+   "target": "T1135",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    18
+   ]
+  },
+  {
+   "source": "T1135",
+   "target": "T1074",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    18
+   ]
+  },
+  {
+   "source": "T1074",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    18
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1070",
+   "label": "NEXT",
+   "votes": 3,
+   "chunks": [
+    18,
+    20,
+    21
+   ]
+  },
+  {
+   "source": "T1021",
+   "target": "T1518",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    18
+   ]
+  },
+  {
+   "source": "T1047",
+   "target": "T1087",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    19
+   ]
+  },
+  {
+   "source": "T1082",
+   "target": "T1087",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    19
+   ]
+  },
+  {
+   "source": "T1069",
+   "target": "T1087",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    19
+   ]
+  },
+  {
+   "source": "T1057",
+   "target": "T1021",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    19
+   ]
+  },
+  {
+   "source": "T1021",
+   "target": "T1053",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    20
+   ]
+  },
+  {
+   "source": "T1021",
+   "target": "T1047",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    21
+   ]
+  },
+  {
+   "source": "T1047",
+   "target": "T1057",
+   "label": "OVERLAP",
+   "votes": 2,
+   "chunks": [
+    21,
+    22
+   ]
+  },
+  {
+   "source": "T1057",
+   "target": "T1074",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    22
+   ]
+  },
+  {
+   "source": "T1016",
+   "target": "T1074",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    23
+   ]
+  },
+  {
+   "source": "T1074",
+   "target": "T1119",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    23
+   ]
+  },
+  {
+   "source": "T1071",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    23
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1095",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    24
+   ]
+  },
+  {
+   "source": "T1098",
+   "target": "T1070",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    24,
+    25
+   ]
+  },
+  {
+   "source": "T1572",
+   "target": "T1070",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    24
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1105",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    25
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1041",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    26
+   ]
+  },
+  {
+   "source": "T1041",
+   "target": "T1095",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    26
+   ]
+  },
+  {
+   "source": "T1041",
+   "target": "T1132",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    26
+   ]
+  },
+  {
+   "source": "T1041",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    27
+   ]
+  },
+  {
+   "source": "T1027",
+   "target": "T1105",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    27
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1561",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    27
+   ]
+  },
+  {
+   "source": "T1561",
+   "target": "T1529",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    27,
+    30
+   ]
+  },
+  {
+   "source": "T1564",
+   "target": "T1497",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    28
+   ]
+  },
+  {
+   "source": "T1497",
+   "target": "T1106",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    28
+   ]
+  },
+  {
+   "source": "T1497",
+   "target": "T1564",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    28
+   ]
+  },
+  {
+   "source": "T1564",
+   "target": "T1082",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    28
+   ]
+  },
+  {
+   "source": "T1082",
+   "target": "T1561",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    28
+   ]
+  },
+  {
+   "source": "T1561",
+   "target": "T1548",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    29
+   ]
+  },
+  {
+   "source": "T1548",
+   "target": "T1529",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    29
+   ]
+  },
+  {
+   "source": "T1106",
+   "target": "T1529",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    29
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1529",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    30
+   ]
+  }
+ ],
+ "merge_stats": {
+  "invalid_technique": 0,
+  "invalid_relation": 0,
+  "self_pair": 7,
+  "dangling": 0
+ },
+ "doc": "r-dfir-1",
+ "n_chunks": 31,
+ "parse_failures": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "In this case, Truebot was delivered through a Traffic Distribution System (TDS) reported by Proofpoint as “404 TDS”. This campaign, observed in May 2023, leveraged email for the initial delivery mechanism. After clicking-through the link in an email, the victim would be redirected through a series of URLs before being presented a file download at the final landing page. The file download was a Truebot executable, which appeared as a fake Adobe Acrobat document. After executing the file, Truebot copied and renamed itself. Minutes later, Truebot loaded FlawedGrace onto the host.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"leveraged email for the initial delivery mechanism\": Phishing -> T1566.\n   - \"clicking-through the link in an email\": User execution -> T1204.\n   - \"presented a file download\": Ingress Tool Transfer -> T1105.\n   - \"Truebot executable, which appeared as a fake Adobe Acrobat document\": Masquerading -> T1036.\n   - \"Truebot copied and renamed itself\": Indicator Removal (to hide/blend in) -> T1070.\n   - \"Truebot loaded FlawedGrace onto the host\": Ingress Tool Transfer -> T1105.\n\n2. Temporal relations:\n   - \"leveraged email\" -> \"clicking-through the link\": C0_A1 NEXT C0_A2.\n   - \"clicking-through the link\" -> \"file download\": C0_A2 NEXT C0_A3.\n   - \"file download\" -> \"appeared as a fake Adobe Acrobat document\": C0_A3 OVERLAP C0_A4 (the file is the download).\n   - \"executing the file\" -> \"copied and renamed itself\": C0_A4 NEXT C0_A5.\n   - \"copied and renamed itself\" -> \"loaded FlawedGrace\": C0_A5 NEXT C0_A6.\n\n3. Check:\n   - T1566, T1204, T1105, T1036, T1070, T1105 are all in the allowed list.\n   - Relations follow the temporal flow described in the text.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C0_A1\",\n      \"type\": \"T1566\",\n      \"mention\": \"leveraged email\"\n    },\n    {\n      \"id\": \"C0_A2\",\n      \"type\": \"T1204\",\n      \"mention\": \"clicking-through the link\"\n    },\n    {\n      \"id\": \"C0_A3\",\n      \"type\": \"T1105\",\n      \"mention\": \"file download\"\n    },\n    {\n      \"id\": \"C0_A4\",\n      \"type\": \"T1036\",\n      \"mention\": \"appeared as a fake Adobe Acrobat document\"\n    },\n    {\n      \"id\": \"C0_A5\",\n      \"type\": \"T1070\",\n      \"mention\": \"copied and renamed itself\"\n    },\n    {\n      \"id\": \"C0_A6\",\n      \"type\": \"T1105\",\n      \"mention\": \"loaded FlawedGrace\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C0_A1\",\n      \"target\": \"C0_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A2\",\n      \"target\": \"C0_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A3\",\n      \"target\": \"C0_A4\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C0_A4\",\n      \"target\": \"C0_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A5\",\n      \"target\": \"C0_A6\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 1,
+   "text": "Minutes later, Truebot loaded FlawedGrace onto the host. While loading this malware, it used a series of modifications to the registry and Print Spooler service to both escalate privileges and establish persistence. From there, FlawedGrace’s execution routine involved storing as well as extracting, encoded and encrypted payloads in registry; the creation of temporary scheduled tasks and the injection of the final payload into msiexec.exe and svchost.exe. After this execution, the threat actors proceeded to disable Windows Defender Real-Time monitoring and added exclusions for executable files on the host. We later observed FlawedGrace creating a temporary user within the local Administrators and Remote Desktop Users groups. With this user, a tunneled RDP connection was attempted from FlawedGrace’s C2 servers. Seemingly without success, the threat actors removed the user after 15 minutes before repeating the procedure a second time. After the second failed attempt, the threat actors removed the user and did not attempt further RDP communications.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"Truebot loaded FlawedGrace onto the host\": Ingress Tool Transfer -> T1105.\n   - \"modifications to the registry\": Modify Registry -> T1112.\n   - \"Print Spooler service to both escalate privileges\": Abuse Elevation Control Mechanism -> T1548.\n   - \"establish persistence\": Create or Modify System Process -> T1543.\n   - \"storing as well as extracting, encoded and encrypted payloads in registry\": Obfuscated Files or Information -> T1027.\n   - \"creation of temporary scheduled tasks\": Scheduled Task/Job -> T1053.\n   - \"injection of the final payload into msiexec.exe and svchost.exe\": Process Injection -> T1055.\n   - \"disable Windows Defender Real-Time monitoring\": Impair Defenses -> T1562.\n   - \"added exclusions for executable files\": Impair Defenses -> T1562.\n   - \"creating a temporary user\": Create Account -> T1136.\n   - \"tunneled RDP connection\": Protocol Tunneling -> T1572.\n   - \"removed the user\": Account Manipulation -> T1098.\n\n2. Temporal relations:\n   - \"Minutes later, Truebot loaded...\": C1_A1 (Load) NEXT C1_A2 (Registry mod).\n   - \"While loading... it used...\": C1_A1 OVERLAP C1_A2, C1_A1 OVERLAP C1_A3, C1_A1 OVERLAP C1_A4.\n   - \"From there, FlawedGrace’s execution routine involved...\": C1_A4 NEXT C1_A5, C1_A4 NEXT C1_A6, C1_A4 NEXT C1_A7.\n   - \"After this execution, the threat actors proceeded to disable...\": C1_A7 NEXT C1_A8, C1_A7 NEXT C1_A9.\n   - \"We later observed FlawedGrace creating a temporary user\": C1_A9 NEXT C1_A10.\n   - \"With this user, a tunneled RDP connection was attempted\": C1_A10 NEXT C1_A11.\n   - \"removed the user after 15 minutes\": C1_A11 NEXT C1_A12.\n\n3. Check: All techniques are in the allowed list. Relations follow the text flow.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    { \"id\": \"C1_A1\", \"type\": \"T1105\", \"mention\": \"Truebot loaded FlawedGrace onto the host\" },\n    { \"id\": \"C1_A2\", \"type\": \"T1112\", \"mention\": \"modifications to the registry\" },\n    { \"id\": \"C1_A3\", \"type\": \"T1548\", \"mention\": \"Print Spooler service to both escalate privileges\" },\n    { \"id\": \"C1_A4\", \"type\": \"T1543\", \"mention\": \"establish persistence\" },\n    { \"id\": \"C1_A5\", \"type\": \"T1027\", \"mention\": \"storing as well as extracting, encoded and encrypted payloads in registry\" },\n    { \"id\": \"C1_A6\", \"type\": \"T1053\", \"mention\": \"creation of temporary scheduled tasks\" },\n    { \"id\": \"C1_A7\", \"type\": \"T1055\", \"mention\": \"injection of the final payload into msiexec.exe and svchost.exe\" },\n    { \"id\": \"C1_A8\", \"type\": \"T1562\", \"mention\": \"disable Windows Defender Real-Time monitoring\" },\n    { \"id\": \"C1_A9\", \"type\": \"T1562\", \"mention\": \"added exclusions for executable files\" },\n    { \"id\": \"C1_A10\", \"type\": \"T1136\", \"mention\": \"creating a temporary user\" },\n    { \"id\": \"C1_A11\", \"type\": \"T1572\", \"mention\": \"tunneled RDP connection\" },\n    { \"id\": \"C1_A12\", \"type\": \"T1098\", \"mention\": \"removed the user\" }\n  ],\n  \"relations\": [\n    { \"source\": \"C1_A1\", \"target\": \"C1_A2\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C1_A1\", \"target\": \"C1_A2\", \"relation_type\": \"OVERLAP\" },\n    { \"source\": \"C1_A1\", \"target\": \"C1_A3\", \"relation_type\": \"OVERLAP\" },\n    { \"source\": \"C1_A1\", \"target\": \"C1_A4\", \"relation_type\": \"OVERLAP\" },\n    { \"source\": \"C1_A4\", \"target\": \"C1_A5\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C1_A4\", \"target\": \"C1_A6\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C1_A4\", \"target\": \"C1_A7\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C1_A7\", \"target\": \"C1_A8\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C1_A7\", \"target\": \"C1_A9\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C1_A9\", \"target\": \"C1_A10\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C1_A10\", \"target\": \"C1_A11\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C1_A11\", \"target\": \"C1_A12\", \"relation_type\": \"NEXT\" }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 2,
+   "text": "After the second failed attempt, the threat actors removed the user and did not attempt further RDP communications. The FlawedGrace process then performed discovery surrounding the domain administrators and domain controllers. Approximately two hours after the initial execution, Truebot loaded Cobalt Strike into memory and then went dormant for the next two hours. This ended the use of Truebot for the rest of the intrusion, with FlawedGrace and Cobalt Strike being leveraged for the rest of the threat actors activity. Now, four hours into the intrusion the threat actors, through the Cobalt Strike beacon, started another round of discovery commands using net, nltest, tasklist and AdFind.exe. After having accessed LSASS memory on the beachhead host, the threat actors leveraged a local administrator hash to perform pass-the-hash lateral movement through the environment. The threat actors used Impacket’s atexec to execute discovery commands on remote hosts.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"removed the user\": Account manipulation/removal -> T1098.\n   - \"discovery surrounding the domain administrators and domain controllers\": Permission Groups Discovery -> T1069.\n   - \"Truebot loaded Cobalt Strike into memory\": Process Injection -> T1055.\n   - \"discovery commands using net, nltest, tasklist and AdFind.exe\": System Information/Process/Account Discovery -> T1057 (Process Discovery), T1082 (System Information Discovery), T1087 (Account Discovery). Given the list, I will map the discovery commands to T1057 and T1082.\n   - \"accessed LSASS memory\": OS Credential Dumping -> T1003.\n   - \"leveraged a local administrator hash to perform pass-the-hash lateral movement\": Use Alternate Authentication Material -> T1550.\n   - \"used Impacket’s atexec to execute discovery commands on remote hosts\": Remote Services -> T1021.\n\n2. Temporal relations:\n   - \"FlawedGrace process then performed discovery\": C2_A1 NEXT C2_A2.\n   - \"Truebot loaded Cobalt Strike into memory\": C2_A2 NEXT C2_A3.\n   - \"four hours into the intrusion... started another round of discovery\": C2_A3 NEXT C2_A4.\n   - \"After having accessed LSASS memory... leveraged a local administrator hash\": C2_A5 NEXT C2_A6.\n   - \"The threat actors used Impacket’s atexec to execute discovery commands\": C2_A6 NEXT C2_A7.\n\n3. Refinement:\n   - C2_A1: T1098 (removed the user)\n   - C2_A2: T1069 (discovery surrounding domain admins)\n   - C2_A3: T1055 (loaded Cobalt Strike into memory)\n   - C2_A4: T1057 (discovery commands using net, nltest, tasklist, AdFind)\n   - C2_A5: T1003 (accessed LSASS memory)\n   - C2_A6: T1550 (pass-the-hash)\n   - C2_A7: T1021 (atexec to execute commands on remote hosts)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C2_A1\",\n      \"type\": \"T1098\",\n      \"mention\": \"removed the user\"\n    },\n    {\n      \"id\": \"C2_A2\",\n      \"type\": \"T1069\",\n      \"mention\": \"discovery surrounding the domain administrators and domain controllers\"\n    },\n    {\n      \"id\": \"C2_A3\",\n      \"type\": \"T1055\",\n      \"mention\": \"Truebot loaded Cobalt Strike into memory\"\n    },\n    {\n      \"id\": \"C2_A4\",\n      \"type\": \"T1057\",\n      \"mention\": \"discovery commands using net, nltest, tasklist and AdFind.exe\"\n    },\n    {\n      \"id\": \"C2_A5\",\n      \"type\": \"T1003\",\n      \"mention\": \"accessed LSASS memory\"\n    },\n    {\n      \"id\": \"C2_A6\",\n      \"type\": \"T1550\",\n      \"mention\": \"leveraged a local administrator hash to perform pass-the-hash lateral movement\"\n    },\n    {\n      \"id\": \"C2_A7\",\n      \"type\": \"T1021\",\n      \"mention\": \"used Impacket’s atexec to execute discovery commands on remote hosts\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C2_A1\",\n      \"target\": \"C2_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A2\",\n      \"target\": \"C2_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A3\",\n      \"target\": \"C2_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A4\",\n      \"target\": \"C2_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A5\",\n      \"target\": \"C2_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A6\",\n      \"target\": \"C2_A7\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 3,
+   "text": "The threat actors used Impacket’s atexec to execute discovery commands on remote hosts. These discovery commands included the PowerShell, cmdlet Get-MpComputerStatus, and quser. After these discovery commands, the threat actors used Cobalt Strike’s jump psexec module to further move between hosts. Following each lateral movement action, Cobalt Strike loaded FlawedGrace in memory on all hosts accessed by the adversary. Around five hours post initial access, the threat actors went silent. FlawedGrace and Cobalt Strike went dormant on all hosts except the beachhead system.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"used Impacket’s atexec to execute discovery commands\": T1059 (Command and Scripting Interpreter).\n   - \"Get-MpComputerStatus\": T1082 (System Information Discovery).\n   - \"quser\": T1033 (System Owner/User Discovery).\n   - \"used Cobalt Strike’s jump psexec module to further move between hosts\": T1021 (Remote Services).\n   - \"Cobalt Strike loaded FlawedGrace in memory\": T1620 (Reflective Code Loading).\n\n2. Temporal relations:\n   - \"used Impacket’s atexec to execute discovery commands... These discovery commands included...\": The execution of the tool (atexec) overlaps with the execution of the commands (Get-MpComputerStatus, quser).\n   - \"After these discovery commands, the threat actors used Cobalt Strike’s jump psexec module\": NEXT relation.\n   - \"Following each lateral movement action, Cobalt Strike loaded FlawedGrace\": NEXT relation.\n\n3. Refinement:\n   - C3_A1 (T1059): \"used Impacket’s atexec\"\n   - C3_A2 (T1082): \"Get-MpComputerStatus\"\n   - C3_A3 (T1033): \"quser\"\n   - C3_A4 (T1021): \"Cobalt Strike’s jump psexec module\"\n   - C3_A5 (T1620): \"loaded FlawedGrace in memory\"\n\n   - Relations:\n     - C3_A1 OVERLAP C3_A2\n     - C3_A1 OVERLAP C3_A3\n     - C3_A1 NEXT C3_A4\n     - C3_A4 NEXT C3_A5\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C3_A1\",\n      \"type\": \"T1059\",\n      \"mention\": \"used Impacket’s atexec\"\n    },\n    {\n      \"id\": \"C3_A2\",\n      \"type\": \"T1082\",\n      \"mention\": \"Get-MpComputerStatus\"\n    },\n    {\n      \"id\": \"C3_A3\",\n      \"type\": \"T1033\",\n      \"mention\": \"quser\"\n    },\n    {\n      \"id\": \"C3_A4\",\n      \"type\": \"T1021\",\n      \"mention\": \"Cobalt Strike’s jump psexec module\"\n    },\n    {\n      \"id\": \"C3_A5\",\n      \"type\": \"T1620\",\n      \"mention\": \"loaded FlawedGrace in memory\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C3_A1\",\n      \"target\": \"C3_A2\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C3_A1\",\n      \"target\": \"C3_A3\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C3_A1\",\n      \"target\": \"C3_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A4\",\n      \"target\": \"C3_A5\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 4,
+   "text": "FlawedGrace and Cobalt Strike went dormant on all hosts except the beachhead system. Seventeen hours later, the threat actors returned to the network and issued enumeration commands to discover network shares. Around that time, we observed signs of data exfiltration from the environment. Roughly four hours after the exfiltration began, merely 29 hours into the intrusion, the threat actors deployed the MBR Killer wiper on all hosts where FlawedGrace had been running, including a file server. This executable overwrote the MBR (Master Boot Record) and triggered a reboot, rendering the hosts unusable. Numerous systems were left at the boot screen, inoperable.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"issued enumeration commands to discover network shares\": T1135 (Network Share Discovery).\n   - \"data exfiltration from the environment\": T1041 (Exfiltration Over C2 Channel).\n   - \"deployed the MBR Killer wiper\": T1485 (Data Destruction).\n   - \"overwrote the MBR\": T1561 (Disk Wipe).\n   - \"triggered a reboot\": T1529 (System Shutdown/Reboot).\n\n2. Temporal cues and relations:\n   - \"Seventeen hours later... issued enumeration commands\": This is the start of the sequence.\n   - \"Around that time, we observed signs of data exfiltration\": \"Around that time\" implies concurrency with the enumeration or immediately following. Given the context of \"Around that time\", I will map it as concurrent with the enumeration phase.\n   - \"Roughly four hours after the exfiltration began... deployed the MBR Killer\": C4_A2 NEXT C4_A3.\n   - \"This executable overwrote the MBR and triggered a reboot\": The wiper deployment (C4_A3) leads to the overwrite (C4_A4) and the reboot (C4_A5). C4_A3 NEXT C4_A4, C4_A4 NEXT C4_A5.\n   - \"overwrote the MBR and triggered a reboot\": These are part of the same destructive process, but the overwrite is the mechanism for the reboot. C4_A4 OVERLAP C4_A5.\n\n3. Check:\n   - C4_A1 (T1135)\n   - C4_A2 (T1041)\n   - C4_A3 (T1485)\n   - C4_A4 (T1561)\n   - C4_A5 (T1529)\n   - Relations: C4_A1 CONCURRENT C4_A2, C4_A2 NEXT C4_A3, C4_A3 NEXT C4_A4, C4_A4 OVERLAP C4_A5.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C4_A1\",\n      \"type\": \"T1135\",\n      \"mention\": \"discover network shares\"\n    },\n    {\n      \"id\": \"C4_A2\",\n      \"type\": \"T1041\",\n      \"mention\": \"data exfiltration\"\n    },\n    {\n      \"id\": \"C4_A3\",\n      \"type\": \"T1485\",\n      \"mention\": \"deployed the MBR Killer wiper\"\n    },\n    {\n      \"id\": \"C4_A4\",\n      \"type\": \"T1561\",\n      \"mention\": \"overwrote the MBR\"\n    },\n    {\n      \"id\": \"C4_A5\",\n      \"type\": \"T1529\",\n      \"mention\": \"triggered a reboot\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C4_A1\",\n      \"target\": \"C4_A2\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C4_A2\",\n      \"target\": \"C4_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A3\",\n      \"target\": \"C4_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A4\",\n      \"target\": \"C4_A5\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 5,
+   "text": "Numerous systems were left at the boot screen, inoperable. Following these actions, the threat actors lost all footholds to the network. While data has been exfiltrated, no responsibility has been claimed and no extortion notes were found. As is the case for many intrusions, initial access was obtained through an email campaign. Reports by Proofpoint point to this campaign using the 404 Traffic Distribution System (TDS) service. The following Proofpoint screenshots highlight how “404 TDS” is leveraged to turn email campaigns into drive-by downloads.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"initial access was obtained through an email campaign\": Phishing -> T1566.\n   - \"turn email campaigns into drive-by downloads\": Drive-by Compromise -> T1189.\n   - \"data has been exfiltrated\": Exfiltration -> T1041.\n   - \"Numerous systems were left at the boot screen, inoperable\": Data Destruction -> T1485.\n\n2. Temporal relations:\n   - \"initial access was obtained through an email campaign\": The email campaign leads to the drive-by download: C5_A1 NEXT C5_A2.\n   - \"Following these actions, the threat actors lost all footholds\": The destruction happens after the exfiltration: C5_A3 NEXT C5_A4.\n   - The text implies the exfiltration occurred during the intrusion phase: C5_A1 OVERLAP C5_A3.\n\n3. Check:\n   - T1566 (Phishing), T1189 (Drive-by Compromise), T1041 (Exfiltration Over C2 Channel), T1485 (Data Destruction) are all in the allowed list.\n   - Relations follow the logic of the attack lifecycle described.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C5_A1\",\n      \"type\": \"T1566\",\n      \"mention\": \"email campaign\"\n    },\n    {\n      \"id\": \"C5_A2\",\n      \"type\": \"T1189\",\n      \"mention\": \"drive-by downloads\"\n    },\n    {\n      \"id\": \"C5_A3\",\n      \"type\": \"T1041\",\n      \"mention\": \"data has been exfiltrated\"\n    },\n    {\n      \"id\": \"C5_A4\",\n      \"type\": \"T1485\",\n      \"mention\": \"Numerous systems were left at the boot screen, inoperable\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C5_A1\",\n      \"target\": \"C5_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A1\",\n      \"target\": \"C5_A3\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C5_A3\",\n      \"target\": \"C5_A4\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 6,
+   "text": "The following Proofpoint screenshots highlight how “404 TDS” is leveraged to turn email campaigns into drive-by downloads. During this intrusion, the TDS redirection was reported by Proofpoint as follows: The resulting hxxps[://]ecorfan[.]org/base/sj/Document_may_24_16654[. ]exe URL performed a drive-by download, delivering the initial Truebot payload Document_may_24_16654.exe. The usage of the deceptive Document_may_24_16654.exe naming would then entice fooled users to open what they believe is a recent document. Truebot was used to load both Cobalt Strike and FlawedGrace on the initial host. The payload, Document_may_24_16654.exe, imitated a PDF document by using an icon of an Adobe Acrobat document. This was further enforced upon the user when the malware created the following message claiming Adobe Acrobat failed to open the file (even if Acrobat was not installed on the target system).",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"turn email campaigns into drive-by downloads\": The initial access via email -> T1566.\n   - \"performed a drive-by download\": The user visits a site and downloads the payload -> T1189.\n   - \"entice fooled users to open\": The user executes the file -> T1204.\n   - \"Truebot was used to load both Cobalt Strike and FlawedGrace\": Loading malicious payloads -> T1129.\n   - \"imitated a PDF document by using an icon\": Masquerading as a document -> T1036.\n\n2. Temporal relations:\n   - The email campaign leads to the drive-by download: C6_A1 NEXT C6_A2.\n   - The drive-by download results in the file being on the system, which the user then opens: C6_A2 NEXT C6_A3.\n   - The file is opened (executed), which then loads the other payloads: C6_A3 NEXT C6_A4.\n   - The masquerading (icon) is part of the file's delivery/presentation to the user: C6_A2 OVERLAP C6_A5.\n\n3. Check:\n   - T1566 (Phishing), T1189 (Drive-by Compromise), T1204 (User Execution), T1129 (Shared Modules), T1036 (Masquerading). All are in the allowed list.\n   - Relations follow the logic of the attack flow.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C6_A1\",\n      \"type\": \"T1566\",\n      \"mention\": \"email campaigns\"\n    },\n    {\n      \"id\": \"C6_A2\",\n      \"type\": \"T1189\",\n      \"mention\": \"drive-by download\"\n    },\n    {\n      \"id\": \"C6_A3\",\n      \"type\": \"T1204\",\n      \"mention\": \"entice fooled users to open\"\n    },\n    {\n      \"id\": \"C6_A4\",\n      \"type\": \"T1129\",\n      \"mention\": \"Truebot was used to load both Cobalt Strike and FlawedGrace\"\n    },\n    {\n      \"id\": \"C6_A5\",\n      \"type\": \"T1036\",\n      \"mention\": \"imitated a PDF document by using an icon\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C6_A1\",\n      \"target\": \"C6_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C6_A2\",\n      \"target\": \"C6_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C6_A3\",\n      \"target\": \"C6_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C6_A2\",\n      \"target\": \"C6_A5\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 7,
+   "text": "This was further enforced upon the user when the malware created the following message claiming Adobe Acrobat failed to open the file (even if Acrobat was not installed on the target system). Truebot’s first action was to create an exact copy of itself in the following path and then execute it. The newly created copy reached out to the Truebot C2 of essadonio[. ]com (45.182.189[.]71). Truebot spawned an instance of C:\\Windows\\system32\\cmd.exe which was followed-up by a remote thread created in the new process. The memory of cmd.exe clearly indicated signs of injection, as seen below, where a section of memory was set to execute and read write as well as the telltale MZ (0x4d5a) header of a PE binary. Further investigation identified the injected module beacon.dll at the same offset as above (0x164a2fb0000) in the loaded modules of the target process. This is the default naming convention for generating payloads from Cobalt Strike, and stands out further as the DLL did not have a path on disk. This Cobalt Strike beacon was used both to query information and move around the network which will be discussed in later sections. During the intrusion, the process running the beacon spawned the following process command line: As we have observed in previous cases, threat actors make mistakes too! In this case, the shell argument is a beacon command to spawn a new process. Here, we see it mashed between two commands indicating human error.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"created an exact copy of itself\": File creation/persistence -> T1543 (Create or Modify System Process).\n   - \"execute it\": Execution of the copy -> T1059 (Command and Scripting Interpreter).\n   - \"reached out to the Truebot C2\": C2 communication -> T1071 (Application Layer Protocol).\n   - \"spawned an instance of C:\\Windows\\system32\\cmd.exe\": Process creation -> T1059 (Command and Scripting Interpreter).\n   - \"remote thread created in the new process\": Process injection -> T1055 (Process Injection).\n   - \"injected module beacon.dll\": Reflective loading of the beacon -> T1620 (Reflective Code Loading).\n   - \"query information\": System discovery -> T1082 (System Information Discovery).\n   - \"move around the network\": Lateral movement -> T1021 (Remote Services).\n   - \"spawn a new process\": Process execution via beacon -> T1059 (Command and Scripting Interpreter).\n\n2. Temporal relations:\n   - \"Truebot’s first action was to create... and then execute it\": C7_A1 NEXT C7_A2.\n   - \"The newly created copy reached out to the Truebot C2\": C7_A2 NEXT C7_A3.\n   - \"Truebot spawned an instance of... cmd.exe which was followed-up by a remote thread\": C7_A4 NEXT C7_A5.\n   - \"injected module beacon.dll\": This happens through the remote thread injection: C7_A5 OVERLAP C7_A6.\n   - \"Cobalt Strike beacon was used both to query information and move around the network\": C7_A6 NEXT C7_A7, C7_A6 NEXT C7_A8.\n   - \"spawn a new process\": This is a command issued by the beacon: C7_A6 NEXT C7_A9.\n\n3. Check: All techniques are in the allowed list. Relations follow the temporal flow described in the text.\n</thinking>\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C7_A1\",\n      \"type\": \"T1543\",\n      \"mention\": \"created an exact copy of itself\"\n    },\n    {\n      \"id\": \"C7_A2\",\n      \"type\": \"T1059\",\n      \"mention\": \"execute it\"\n    },\n    {\n      \"id\": \"C7_A3\",\n      \"type\": \"T1071\",\n      \"mention\": \"reached out to the Truebot C2\"\n    },\n    {\n      \"id\": \"C7_A4\",\n      \"type\": \"T1059\",\n      \"mention\": \"spawned an instance of C:\\\\Windows\\\\system32\\\\cmd.exe\"\n    },\n    {\n      \"id\": \"C7_A5\",\n      \"type\": \"T1055\",\n      \"mention\": \"remote thread created in the new process\"\n    },\n    {\n      \"id\": \"C7_A6\",\n      \"type\": \"T1620\",\n      \"mention\": \"injected module beacon.dll\"\n    },\n    {\n      \"id\": \"C7_A7\",\n      \"type\": \"T1082\",\n      \"mention\": \"query information\"\n    },\n    {\n      \"id\": \"C7_A8\",\n      \"type\": \"T1021\",\n      \"mention\": \"move around the network\"\n    },\n    {\n      \"id\": \"C7_A9\",\n      \"type\": \"T1059\",\n      \"mention\": \"spawn a new process\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C7_A1\",\n      \"target\": \"C7_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C7_A2\",\n      \"target\": \"C7_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C7_A4\",\n      \"target\": \"C7_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C7_A5\",\n      \"target\": \"C7_A6\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C7_A6\",\n      \"target\": \"C7_A7\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C7_A6\",\n      \"target\": \"C7_A8\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C7_A6\",\n      \"target\": \"C7_A9\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 8,
+   "text": "Here, we see it mashed between two commands indicating human error. Truebot loaded another more complicated payload alongside Cobalt Strike, the Remote Access Trojan (RAT) “FlawedGrace.” The initial execution chain of this malware was observed across multiple endpoints when they were first infected. The first observed behavior of this chain was to create a new instance of spoolsv.exe that was shortly accessed by the Truebot process (RuntimeBroker.exe). This process would then spawn instances of msiexec.exe, which would reach out to the initial FlawedGrace C2 of 92.118.36[.]199. Instead of creating a task through schtasks.exe, FlawedGrace used three different methods to create new scheduled tasks. The first was to import the taskschd.dll library into the main host process to create a new task called 2. The task was removed as soon as the new command gained SYSTEM-level privileges. The second was observed within obfuscated PowerShell, where the Schedule.Service COM Object was used to create a new task. The last method was to use native PowerShell cmdlets to register a task. The initial task \\2 ran the following command which was scheduled for the next minute after creation: The first working part of the command decodes the obfuscated string and results in the following PowerShell code: The decoded code sets the variable $j to the value {8D81676C-7F63-8F81-676E-666B6C67818D}. It then reads a value from the Windows Registry under the SOFTWARE\\2\\CLSID\\{8D81676C-7F63-8F81-676E-666B6C67818D}\\Type key, converts the value to a UTF-8 string, and executes it. Based on script block logging, the PowerShell script contained in the registry would manipulate and populate further registry keys in the HKLM:\\Software\\Classes\\CLSID\\ key using HKLM:\\Software\\2\\CLSID as a staging location.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"Truebot loaded another more complicated payload\": Loading a payload -> T1129 (Shared Modules).\n   - \"create a new instance of spoolsv.exe\": Process creation/injection -> T1055 (Process Injection).\n   - \"spawn instances of msiexec.exe\": Execution via system process -> T1569 (System Services).\n   - \"reach out to the initial FlawedGrace C2\": C2 communication -> T1071 (Application Layer Protocol).\n   - \"import the taskschd.dll library\": Loading shared modules for task creation -> T1129 (Shared Modules).\n   - \"create a new task called 2\": Scheduled task creation -> T1053 (Scheduled Task/Job).\n   - \"The task was removed\": Indicator removal -> T1070 (Indicator Removal).\n   - \"obfuscated PowerShell\": Obfuscated code -> T1027 (Obfuscated Files or Information).\n   - \"Schedule.Service COM Object was used to create a new task\": Scheduled task creation -> T1053 (Scheduled Task/Job).\n   - \"native PowerShell cmdlets to register a task\": Scheduled task creation -> T1053 (Scheduled Task/Job).\n   - \"decodes the obfuscated string\": Deobfuscation -> T1140 (Deobfuscate/Decode Files or Information).\n   - \"reads a value from the Windows Registry\": Query Registry -> T1012 (Query Registry).\n   - \"manipulate and populate further registry keys\": Modify Registry -> T1112 (Modify Registry).\n\n2. Temporal relations:\n   - \"Truebot loaded...\": C8_A1.\n   - \"create a new instance of spoolsv.exe\": C8_A2.\n   - \"spawn instances of msiexec.exe\": C8_A3.\n   - \"reach out to... C2\": C8_A4.\n   - C8_A1 NEXT C8_A2, C8_A2 NEXT C8_A3, C8_A3 NEXT C8_A4.\n   - \"import the taskschd.dll... to create a new task\": C8_A5 OVERLAP C8_A6.\n   - \"task was removed as soon as...\": C8_A6 NEXT C8_A7.\n   - \"decodes... and results in...\": C8_A11 NEXT C8_A12.\n   - \"reads a value... and executes it\": C8_A12 NEXT C8_A13.\n   - \"manipulate and populate...\": C8_A13 NEXT C8_A14.\n\n3. Check: All techniques are in the allowed list. Relations follow the logic of the text.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    { \"id\": \"C8_A1\", \"type\": \"T1129\", \"mention\": \"Truebot loaded another more complicated payload\" },\n    { \"id\": \"C8_A2\", \"type\": \"T1055\", \"mention\": \"create a new instance of spoolsv.exe\" },\n    { \"id\": \"C8_A3\", \"type\": \"T1569\", \"mention\": \"spawn instances of msiexec.exe\" },\n    { \"id\": \"C8_A4\", \"type\": \"T1071\", \"mention\": \"reach out to the initial FlawedGrace C2\" },\n    { \"id\": \"C8_A5\", \"type\": \"T1129\", \"mention\": \"import the taskschd.dll library\" },\n    { \"id\": \"C8_A6\", \"type\": \"T1053\", \"mention\": \"create a new task called 2\" },\n    { \"id\": \"C8_A7\", \"type\": \"T1070\", \"mention\": \"The task was removed\" },\n    { \"id\": \"C8_A8\", \"type\": \"T1027\", \"mention\": \"obfuscated PowerShell\" },\n    { \"id\": \"C8_A9\", \"type\": \"T1053\", \"mention\": \"Schedule.Service COM Object was used to create a new task\" },\n    { \"id\": \"C8_A10\", \"type\": \"T1053\", \"mention\": \"native PowerShell cmdlets to register a task\" },\n    { \"id\": \"C8_A11\", \"type\": \"T1140\", \"mention\": \"decodes the obfuscated string\" },\n    { \"id\": \"C8_A12\", \"type\": \"T1012\", \"mention\": \"reads a value from the Windows Registry\" },\n    { \"id\": \"C8_A13\", \"type\": \"T1112\", \"mention\": \"manipulate and populate further registry keys\" }\n  ],\n  \"relations\": [\n    { \"source\": \"C8_A1\", \"target\": \"C8_A2\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C8_A2\", \"target\": \"C8_A3\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C8_A3\", \"target\": \"C8_A4\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C8_A5\", \"target\": \"C8_A6\", \"relation_type\": \"OVERLAP\" },\n    { \"source\": \"C8_A6\", \"target\": \"C8_A7\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C8_A11\", \"target\": \"C8_A12\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C8_A12\", \"target\": \"C8_A13\", \"relation_type\": \"NEXT\" }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 9,
+   "text": "Based on script block logging, the PowerShell script contained in the registry would manipulate and populate further registry keys in the HKLM:\\Software\\Classes\\CLSID\\ key using HKLM:\\Software\\2\\CLSID as a staging location. The malware created specific key names attempting to blend in with other COM objects which were also kept within this location. The malware would create additional scheduled tasks using one of the following names selected randomly: The final loaded PowerShell script was stored here: The PowerShell code in TypeLib would decrypt the RC4 encrypted payload stored in ProgID using a key based on the hostname ($env:COMPUTERNAME) of the target host and then inject the DLL into the FlawedGrace msiexec.exe and svchost.exe processes. We manually reversed the RC4 function to decrypt the DLL, which matched the same hash as the FlawedGrace processes in memory (c.dll) The PE details of the injected module c.dll was of a DLL with an original name of icuin.dll, claiming to be part of the International Components for Unicode libraries, as see below: When FlawedGrace attempted to run certain commands on the target host, it displayed the specific behavior of spawning an instance of cmd.exe as a sacrificial intermediate process. Shortly after these instances of cmd.exe were spawned, they would be accessed by the FlawedGrace process svchost.exe. Of note, the arguments in these processes command lines used flags that do not exist (/I, /SI, /O, /SO): A Sigma rule to detect this activity can be found at the end of the report.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"PowerShell script contained in the registry\": Execution via script -> T1059.\n   - \"manipulate and populate further registry keys\": Modifying registry -> T1112.\n   - \"malware created specific key names attempting to blend in\": Masquerading -> T1036.\n   - \"malware would create additional scheduled tasks\": Persistence via scheduled task -> T1053.\n   - \"decrypt the RC4 encrypted payload\": Deobfuscation -> T1140.\n   - \"inject the DLL into the FlawedGrace msiexec.exe and svchost.exe processes\": Process injection -> T1055.\n   - \"spawning an instance of cmd.exe as a sacrificial intermediate process\": Command execution -> T1059.\n   - \"accessed by the FlawedGrace process svchost.exe\": Inter-process communication -> T1559.\n\n2. Temporal relations:\n   - \"PowerShell script ... would manipulate and populate further registry keys\": C9_A1 NEXT C9_A2.\n   - \"malware created specific key names ... to blend in\": C9_A2 NEXT C9_A3.\n   - \"decrypt the RC4 encrypted payload ... and then inject the DLL\": C9_A5 NEXT C9_A6.\n   - \"spawning an instance of cmd.exe ... shortly after ... accessed by the FlawedGrace process\": C9_A7 NEXT C9_A8.\n\n3. Check:\n   - T1059, T1112, T1036, T1053, T1140, T1055, T1559 are all in the allowed list.\n   - Relations follow the temporal flow described in the text.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C9_A1\",\n      \"type\": \"T1059\",\n      \"mention\": \"PowerShell script contained in the registry\"\n    },\n    {\n      \"id\": \"C9_A2\",\n      \"type\": \"T1112\",\n      \"mention\": \"manipulate and populate further registry keys\"\n    },\n    {\n      \"id\": \"C9_A3\",\n      \"type\": \"T1036\",\n      \"mention\": \"created specific key names attempting to blend in\"\n    },\n    {\n      \"id\": \"C9_A4\",\n      \"type\": \"T1053\",\n      \"mention\": \"create additional scheduled tasks\"\n    },\n    {\n      \"id\": \"C9_A5\",\n      \"type\": \"T1140\",\n      \"mention\": \"decrypt the RC4 encrypted payload\"\n    },\n    {\n      \"id\": \"C9_A6\",\n      \"type\": \"T1055\",\n      \"mention\": \"inject the DLL into the FlawedGrace msiexec.exe and svchost.exe processes\"\n    },\n    {\n      \"id\": \"C9_A7\",\n      \"type\": \"T1059\",\n      \"mention\": \"spawning an instance of cmd.exe\"\n    },\n    {\n      \"id\": \"C9_A8\",\n      \"type\": \"T1559\",\n      \"mention\": \"accessed by the FlawedGrace process svchost.exe\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C9_A1\",\n      \"target\": \"C9_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C9_A2\",\n      \"target\": \"C9_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C9_A5\",\n      \"target\": \"C9_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C9_A7\",\n      \"target\": \"C9_A8\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 10,
+   "text": "Of note, the arguments in these processes command lines used flags that do not exist (/I, /SI, /O, /SO): A Sigma rule to detect this activity can be found at the end of the report. Threat actors established persistence on all infected hosts they pivoted to in the network. The scheduled tasks were configured to load FlawedGrace using PowerShell. While the tasks created initially to run FlawedGrace were registered with the task name of \\2 , tasks created for persistence used a naming convention mimicking various system tasks and placed under the \\Microsoft\\Windows\\ task path. These tasks were then set up for a BootTrigger to restart the malware. Please refer to the “FlawedGrace” portion of the Execution section for details on the different execution methods threat actors used to register these scheduled tasks.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"established persistence\": General persistence activity -> T1543 (Create or Modify System Process).\n   - \"scheduled tasks were configured to load FlawedGrace\": Scheduled task creation -> T1053.\n   - \"using PowerShell\": Execution via command interpreter -> T1059.\n   - \"tasks created for persistence used a naming convention mimicking various system tasks\": Masquerading -> T1036.\n   - \"set up for a BootTrigger to restart the malware\": Boot or Logon Autostart Execution -> T1547.\n\n2. Temporal relations:\n   - \"scheduled tasks were configured to load FlawedGrace using PowerShell\": The task configuration (T1053) and the use of PowerShell (T1059) occur together to achieve the loading -> OVERLAP.\n   - \"tasks created for persistence used a naming convention...\": This describes the configuration of the tasks -> OVERLAP with T1053.\n   - \"These tasks were then set up for a BootTrigger\": The trigger configuration happens after the task creation -> NEXT.\n\n3. Refinement:\n   - C10_A1: T1053 (scheduled tasks were configured)\n   - C10_A2: T1059 (using PowerShell)\n   - C10_A3: T1036 (naming convention mimicking system tasks)\n   - C10_A4: T1547 (set up for a BootTrigger)\n   - C10_A5: T1543 (established persistence)\n\n   Relations:\n   - C10_A1 OVERLAP C10_A2 (PowerShell used to load the task)\n   - C10_A1 OVERLAP C10_A3 (Naming convention applied to the task)\n   - C10_A1 NEXT C10_A4 (Trigger set after task creation)\n   - C10_A1 NEXT C10_A5 (Persistence established via these tasks)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C10_A1\",\n      \"type\": \"T1053\",\n      \"mention\": \"scheduled tasks were configured\"\n    },\n    {\n      \"id\": \"C10_A2\",\n      \"type\": \"T1059\",\n      \"mention\": \"using PowerShell\"\n    },\n    {\n      \"id\": \"C10_A3\",\n      \"type\": \"T1036\",\n      \"mention\": \"naming convention mimicking various system tasks\"\n    },\n    {\n      \"id\": \"C10_A4\",\n      \"type\": \"T1547\",\n      \"mention\": \"set up for a BootTrigger\"\n    },\n    {\n      \"id\": \"C10_A5\",\n      \"type\": \"T1543\",\n      \"mention\": \"established persistence\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C10_A1\",\n      \"target\": \"C10_A2\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C10_A1\",\n      \"target\": \"C10_A3\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C10_A1\",\n      \"target\": \"C10_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C10_A1\",\n      \"target\": \"C10_A5\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 11,
+   "text": "Please refer to the “FlawedGrace” portion of the Execution section for details on the different execution methods threat actors used to register these scheduled tasks. On the beachhead host, the threat actors added a user account named adminr. This account was then added to the Local Administrators group and Remote Desktop Users group. The account was observed being used to test RDP tunneling in the environment. This account was added and removed several times, but after the first three hours of access, it was deleted and not re-added by the threat actors. We believe that to elevate their privileges, the threat actor might have abused an odd default Windows behavior surrounding changing service permissions: The change in required [service] privileges takes effect the next time the service is started. [… ] If you do not set the required privileges, the SCM uses all the privileges assigned by default to the process token. – Source To abuse this SCM behavior, the threat actors were seen stopping the Spooler service before deleting the service’s HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\Spooler\\RequiredPrivileges registry entry, restarting the service and injecting into the newly created spoolsv.exe process. The effect of deleting the RequiredPrivileges registry entry can be observed in the following screenshots where the post-modification spoolsv.exe process is seen with a flurry of additional permissions, all of which the threat actors may enjoy post-injection.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"added a user account named adminr\": T1136 (Create Account).\n   - \"added to the Local Administrators group and Remote Desktop Users group\": T1098 (Account Manipulation).\n   - \"test RDP tunneling\": T1572 (Protocol Tunneling).\n   - \"stopping the Spooler service\": T1489 (Service Stop).\n   - \"deleting the service’s ... RequiredPrivileges registry entry\": T1112 (Modify Registry).\n   - \"restarting the service\": T1569 (System Services).\n   - \"injecting into the newly created spoolsv.exe process\": T1055 (Process Injection).\n\n2. Temporal relations:\n   - \"added a user account... This account was then added to the Local Administrators group\": C11_A1 NEXT C11_A2.\n   - \"stopping the Spooler service before deleting...\": C11_A4 NEXT C11_A5.\n   - \"deleting... registry entry, restarting the service\": C11_A5 NEXT C11_A6.\n   - \"restarting the service and injecting into...\": C11_A6 NEXT C11_A7.\n   - The injection happens *into* the service that was just restarted: C11_A6 OVERLAP C11_A7.\n\n3. Check:\n   - All techniques are in the allowed list.\n   - Relations follow the logic of the text.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C11_A1\",\n      \"type\": \"T1136\",\n      \"mention\": \"added a user account named adminr\"\n    },\n    {\n      \"id\": \"C11_A2\",\n      \"type\": \"T1098\",\n      \"mention\": \"added to the Local Administrators group and Remote Desktop Users group\"\n    },\n    {\n      \"id\": \"C11_A3\",\n      \"type\": \"T1572\",\n      \"mention\": \"test RDP tunneling\"\n    },\n    {\n      \"id\": \"C11_A4\",\n      \"type\": \"T1489\",\n      \"mention\": \"stopping the Spooler service\"\n    },\n    {\n      \"id\": \"C11_A5\",\n      \"type\": \"T1112\",\n      \"mention\": \"deleting the service’s HKEY_LOCAL_MACHINE\\\\SYSTEM\\\\ControlSet001\\\\Services\\\\Spooler\\\\RequiredPrivileges registry entry\"\n    },\n    {\n      \"id\": \"C11_A6\",\n      \"type\": \"T1569\",\n      \"mention\": \"restarting the service\"\n    },\n    {\n      \"id\": \"C11_A7\",\n      \"type\": \"T1055\",\n      \"mention\": \"injecting into the newly created spoolsv.exe process\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C11_A1\",\n      \"target\": \"C11_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C11_A4\",\n      \"target\": \"C11_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C11_A5\",\n      \"target\": \"C11_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C11_A6\",\n      \"target\": \"C11_A7\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C11_A6\",\n      \"target\": \"C11_A7\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 12,
+   "text": "The effect of deleting the RequiredPrivileges registry entry can be observed in the following screenshots where the post-modification spoolsv.exe process is seen with a flurry of additional permissions, all of which the threat actors may enjoy post-injection. Scheduled tasks were used by the threat actors to run much of their malware as SYSTEM. The initial execution tasks for FlawedGrace used the \\2 registered task were created to run under SYSTEM as seen by the Author in the task details. This could then be seen with the user NT AUTHORITY\\SYSTEM running the task command and arguments in process creation logs. Shortly after execution, the Truebot malware copied the initial malware to a new location renaming itself to RuntimeBroker.exe, masquerading as an executable responsible for managing certain application permissions. As covered in the execution section, FlawedGrace uses a number of techniques to perform evasion, including encoding, encryption, and storing payloads in the registry. When executing, command-line data was encoded. See the Execution section for a breakdown of the encoding.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"deleting the RequiredPrivileges registry entry\": T1112 (Modify Registry).\n   - \"post-injection\": T1055 (Process Injection).\n   - \"Scheduled tasks were used... to run much of their malware\": T1053 (Scheduled Task/Job).\n   - \"initial execution tasks... created to run under SYSTEM\": T1053 (Scheduled Task/Job).\n   - \"copied the initial malware to a new location\": T1105 (Ingress Tool Transfer - moving/copying files).\n   - \"renaming itself to RuntimeBroker.exe\": T1036 (Masquerading).\n   - \"encoding\": T1027 (Obfuscated Files or Information).\n   - \"encryption\": T1027 (Obfuscated Files or Information).\n   - \"storing payloads in the registry\": T1112 (Modify Registry).\n   - \"command-line data was encoded\": T1027 (Obfuscated Files or Information).\n\n2. Temporal relations:\n   - \"deleting the RequiredPrivileges registry entry\" happens before \"post-injection\" (implied by the context of gaining permissions for the injection): C12_A1 NEXT C12_A2.\n   - \"Scheduled tasks were used... to run... malware\": C12_A3.\n   - \"initial execution tasks... created\": C12_A4.\n   - \"copied the initial malware... renaming itself\": C12_A5 NEXT C12_A6.\n   - \"encoding\", \"encryption\", \"storing payloads in the registry\" are techniques used by FlawedGrace: C12_A7, C12_A8, C12_A9.\n   - \"When executing, command-line data was encoded\": C12_A10.\n\n3. Refinement:\n   - C12_A1 (T1112) NEXT C12_A2 (T1055).\n   - C12_A5 (T1105) NEXT C12_A6 (T1036).\n   - C12_A7, C12_A8, C12_A9 are concurrent techniques used for evasion.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C12_A1\",\n      \"type\": \"T1112\",\n      \"mention\": \"deleting the RequiredPrivileges registry entry\"\n    },\n    {\n      \"id\": \"C12_A2\",\n      \"type\": \"T1055\",\n      \"mention\": \"post-injection\"\n    },\n    {\n      \"id\": \"C12_A3\",\n      \"type\": \"T1053\",\n      \"mention\": \"Scheduled tasks were used\"\n    },\n    {\n      \"id\": \"C12_A4\",\n      \"type\": \"T1053\",\n      \"mention\": \"initial execution tasks\"\n    },\n    {\n      \"id\": \"C12_A5\",\n      \"type\": \"T1105\",\n      \"mention\": \"copied the initial malware to a new location\"\n    },\n    {\n      \"id\": \"C12_A6\",\n      \"type\": \"T1036\",\n      \"mention\": \"renaming itself to RuntimeBroker.exe\"\n    },\n    {\n      \"id\": \"C12_A7\",\n      \"type\": \"T1027\",\n      \"mention\": \"encoding\"\n    },\n    {\n      \"id\": \"C12_A8\",\n      \"type\": \"T1027\",\n      \"mention\": \"encryption\"\n    },\n    {\n      \"id\": \"C12_A9\",\n      \"type\": \"T1112\",\n      \"mention\": \"storing payloads in the registry\"\n    },\n    {\n      \"id\": \"C12_A10\",\n      \"type\": \"T1027\",\n      \"mention\": \"command-line data was encoded\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C12_A1\",\n      \"target\": \"C12_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C12_A5\",\n      \"target\": \"C12_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C12_A7\",\n      \"target\": \"C12_A8\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C12_A8\",\n      \"target\": \"C12_A9\",\n      \"relation_type\": \"CONCURRENT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 13,
+   "text": "See the Execution section for a breakdown of the encoding. During runtime, the FlawedGrace malware decrypts the RC4 encrypted registry stored payload: We observed process injection by all three malware families in this intrusion. First, Truebot used it to inject the Cobalt Strike payload into a cmd.exe process. Reviewing memory dumps, the injected MZ header for the Cobalt Strike beacon is easily observable in the injected cmd.exe process. Cobalt Strike was not the only injection with observable headers, each svchost.exe and msiexec.exe also contained telltale injection signs like PAGE_EXECUTE_READWRITE protection and MZ file headers. Standard Cobalt Strike named pipes using the postex_* patterns were observed throughout the intrusion.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"decrypts the RC4 encrypted registry stored payload\": Deobfuscation/decoding -> T1140.\n   - \"process injection by all three malware families\": Process Injection -> T1055.\n   - \"Truebot used it to inject the Cobalt Strike payload into a cmd.exe process\": Process Injection -> T1055.\n   - \"each svchost.exe and msiexec.exe also contained telltale injection signs\": Process Injection -> T1055.\n   - \"Standard Cobalt Strike named pipes\": Inter-Process Communication -> T1559.\n\n2. Temporal relations:\n   - \"During runtime, the FlawedGrace malware decrypts...\": This happens before the injection activities.\n   - \"We observed process injection... First, Truebot used it...\": The general observation of injection overlaps with the specific instances.\n   - \"Standard Cobalt Strike named pipes... were observed throughout the intrusion\": This overlaps with the injection activities as it is a C2/communication mechanism used during the process execution.\n\n3. Refinement:\n   - C13_A1 (T1140): \"decrypts the RC4 encrypted registry stored payload\"\n   - C13_A2 (T1055): \"process injection by all three malware families\"\n   - C13_A3 (T1055): \"Truebot used it to inject the Cobalt Strike payload\"\n   - C13_A4 (T1055): \"svchost.exe and msiexec.exe also contained telltale injection signs\"\n   - C13_A5 (T1559): \"Standard Cobalt Strike named pipes\"\n   - Relations: C13_A1 NEXT C13_A2. C13_A2 OVERLAP C13_A3. C13_A2 OVERLAP C13_A4. C13_A3 CONCURRENT C13_A4. C13_A2 OVERLAP C13_A5.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C13_A1\",\n      \"type\": \"T1140\",\n      \"mention\": \"decrypts the RC4 encrypted registry stored payload\"\n    },\n    {\n      \"id\": \"C13_A2\",\n      \"type\": \"T1055\",\n      \"mention\": \"process injection by all three malware families\"\n    },\n    {\n      \"id\": \"C13_A3\",\n      \"type\": \"T1055\",\n      \"mention\": \"Truebot used it to inject the Cobalt Strike payload\"\n    },\n    {\n      \"id\": \"C13_A4\",\n      \"type\": \"T1055\",\n      \"mention\": \"svchost.exe and msiexec.exe also contained telltale injection signs\"\n    },\n    {\n      \"id\": \"C13_A5\",\n      \"type\": \"T1559\",\n      \"mention\": \"Standard Cobalt Strike named pipes\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C13_A1\",\n      \"target\": \"C13_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C13_A2\",\n      \"target\": \"C13_A3\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C13_A2\",\n      \"target\": \"C13_A4\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C13_A3\",\n      \"target\": \"C13_A4\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C13_A2\",\n      \"target\": \"C13_A5\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 14,
+   "text": "Standard Cobalt Strike named pipes using the postex_* patterns were observed throughout the intrusion. Some Registry Items were removed during the FlawedGrace PowerShell execution, specifically the items stored in HKLM:\\SOFTWARE\\2\\: File removal was observed with AdFind.exe being removed by the threat actors as well as Cobalt Strike beacon removal, after being used for lateral movement. Approximately one hour after the initial infection, we observed the threat actors using a remote dumping tool to extract credentials via the registry hives. At this time, we cannot confidently name the tool that they used. The logs of the credential access activity resemble those of secretsdump , which is a tool that is part of the Impacket library. We noticed the creation of two temporary files in the C:\\Windows\\System32\\ directory. The names of these files consisted of eight randomly generated characters.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"Standard Cobalt Strike named pipes using the postex_* patterns\": Cobalt Strike uses named pipes for inter-process communication -> T1559.\n   - \"Registry Items were removed\": Indicator removal via registry modification -> T1070.\n   - \"FlawedGrace PowerShell execution\": Command and Scripting Interpreter -> T1059.\n   - \"File removal was observed with AdFind.exe being removed\": Indicator removal -> T1070.\n   - \"Cobalt Strike beacon removal\": Indicator removal -> T1070.\n   - \"used for lateral movement\": Lateral movement (implied context of beacon usage) -> T1021.\n   - \"remote dumping tool to extract credentials via the registry hives\": OS Credential Dumping -> T1003.\n   - \"creation of two temporary files\": File creation/staging -> T1074.\n\n2. Temporal relations:\n   - \"Registry Items were removed during the FlawedGrace PowerShell execution\": C14_A2 OVERLAP C14_A3.\n   - \"AdFind.exe being removed... after being used for lateral movement\": C14_A6 NEXT C14_A4.\n   - \"Cobalt Strike beacon removal, after being used for lateral movement\": C14_A6 NEXT C14_A5.\n   - \"Approximately one hour after the initial infection, we observed the threat actors using a remote dumping tool\": C14_A7 (Credential dumping) happens after the initial phase.\n\n3. Refinement:\n   - C14_A1: T1559 (Named pipes)\n   - C14_A2: T1070 (Registry removal)\n   - C14_A3: T1059 (PowerShell)\n   - C14_A4: T1070 (AdFind removal)\n   - C14_A5: T1070 (Beacon removal)\n   - C14_A6: T1021 (Lateral movement)\n   - C14_A7: T1003 (Credential dumping)\n   - C14_A8: T1074 (Temporary files)\n\n4. Check:\n   - C14_A2 OVERLAP C14_A3 (Registry removal during PowerShell execution).\n   - C14_A6 NEXT C14_A4 (Lateral movement before removal).\n   - C14_A6 NEXT C14_A5 (Lateral movement before removal).\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C14_A1\",\n      \"type\": \"T1559\",\n      \"mention\": \"Standard Cobalt Strike named pipes\"\n    },\n    {\n      \"id\": \"C14_A2\",\n      \"type\": \"T1070\",\n      \"mention\": \"Registry Items were removed\"\n    },\n    {\n      \"id\": \"C14_A3\",\n      \"type\": \"T1059\",\n      \"mention\": \"FlawedGrace PowerShell execution\"\n    },\n    {\n      \"id\": \"C14_A4\",\n      \"type\": \"T1070\",\n      \"mention\": \"AdFind.exe being removed\"\n    },\n    {\n      \"id\": \"C14_A5\",\n      \"type\": \"T1070\",\n      \"mention\": \"Cobalt Strike beacon removal\"\n    },\n    {\n      \"id\": \"C14_A6\",\n      \"type\": \"T1021\",\n      \"mention\": \"used for lateral movement\"\n    },\n    {\n      \"id\": \"C14_A7\",\n      \"type\": \"T1003\",\n      \"mention\": \"remote dumping tool to extract credentials\"\n    },\n    {\n      \"id\": \"C14_A8\",\n      \"type\": \"T1074\",\n      \"mention\": \"creation of two temporary files\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C14_A2\",\n      \"target\": \"C14_A3\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C14_A6\",\n      \"target\": \"C14_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C14_A6\",\n      \"target\": \"C14_A5\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 15,
+   "text": "The names of these files consisted of eight randomly generated characters. Prior to that, a service called “RemoteRegistry” was instructed to start. The Remote Registry allows administrators to access, modify, and manage the registry settings of other computers on a network. Once again, an example of this approach can be seen through secretsdump ( secretsdump.py#L374 ). We believe that the threat actors utilized an older version of the impacket Library. This is because as of May 4th, 2023, version 0.10.0 modified the location where the registry hives would extract. They are now saved as temp files under C:\\Windows\\Temp directory. However, as with this case, we observed the temp files under C:\\Windows\\System32, which indicates the use of an older version of impacket.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"service called “RemoteRegistry” was instructed to start\": Starting a system service -> T1569.\n   - \"access, modify, and manage the registry settings\": Interacting with the registry -> T1012.\n   - \"secretsdump\": Tool used for credential dumping -> T1003.\n   - \"registry hives would extract\": Extracting registry data -> T1012 (Note: T1012 is used for registry interaction/querying/extraction).\n   - \"saved as temp files under C:\\Windows\\System32\": Staging collected data -> T1074.\n\n2. Temporal relations:\n   - \"Prior to that, a service called “RemoteRegistry” was instructed to start\": The service start happens before the subsequent registry operations.\n   - \"The Remote Registry allows...\": The service enables the registry access: C15_A1 OVERLAP C15_A2.\n   - \"secretsdump\": This tool is used to perform the extraction: C15_A3 OVERLAP C15_A4.\n   - \"registry hives would extract... They are now saved\": The extraction leads to the saving of files: C15_A4 NEXT C15_A5.\n\n3. Refinement:\n   - C15_A1: T1569 (System Services) - \"service called “RemoteRegistry” was instructed to start\"\n   - C15_A2: T1012 (Query Registry) - \"access, modify, and manage the registry settings\"\n   - C15_A3: T1003 (OS Credential Dumping) - \"secretsdump\"\n   - C15_A4: T1012 (Query Registry) - \"registry hives would extract\"\n   - C15_A5: T1074 (Data Staged) - \"saved as temp files under C:\\Windows\\System32\"\n\n4. Relations:\n   - C15_A1 OVERLAP C15_A2 (Service enables registry access)\n   - C15_A3 OVERLAP C15_A4 (Tool performs the extraction)\n   - C15_A1 NEXT C15_A3 (Service started prior to dumping)\n   - C15_A4 NEXT C15_A5 (Extraction results in staging)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C15_A1\",\n      \"type\": \"T1569\",\n      \"mention\": \"service called “RemoteRegistry” was instructed to start\"\n    },\n    {\n      \"id\": \"C15_A2\",\n      \"type\": \"T1012\",\n      \"mention\": \"access, modify, and manage the registry settings\"\n    },\n    {\n      \"id\": \"C15_A3\",\n      \"type\": \"T1003\",\n      \"mention\": \"secretsdump\"\n    },\n    {\n      \"id\": \"C15_A4\",\n      \"type\": \"T1012\",\n      \"mention\": \"registry hives would extract\"\n    },\n    {\n      \"id\": \"C15_A5\",\n      \"type\": \"T1074\",\n      \"mention\": \"saved as temp files under C:\\\\Windows\\\\System32\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C15_A1\",\n      \"target\": \"C15_A2\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C15_A1\",\n      \"target\": \"C15_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C15_A3\",\n      \"target\": \"C15_A4\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C15_A4\",\n      \"target\": \"C15_A5\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 16,
+   "text": "However, as with this case, we observed the temp files under C:\\Windows\\System32, which indicates the use of an older version of impacket. After reviewing the Security event logs for event ID 4624 and the Sysmon event logs (event ID 1 & 10) on the beachhead host, we have determined that the attackers utilized Pass-The-Hash to run commands on remote hosts as the local administrator user. When considering this evidence, the time sequence is a crucial factor. To prevent false positives, defenders can group related events together based on their time of execution. However, we have also included specific Sigma rules that are capable of identifying these execution patterns in isolation. Please refer to these rules in the Detections section of this report.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"utilized Pass-The-Hash\": This is a technique for using alternate authentication material -> T1550.\n   - \"run commands on remote hosts\": This is the execution of commands via remote services -> T1021.\n   - \"as the local administrator user\": This implies the use of valid accounts -> T1078.\n\n2. Temporal cues and relations:\n   - The text states the attackers \"utilized Pass-The-Hash to run commands\". This implies the Pass-The-Hash (T1550) is the method used to perform the remote command execution (T1021). Therefore, these actions overlap.\n   - The use of \"local administrator user\" (T1078) is the context for the Pass-The-Hash (T1550) and the remote execution (T1021). Since the account is used *to* perform the action, it overlaps with the execution.\n\n3. Refinement:\n   - C16_A1: T1550 (Pass-The-Hash)\n   - C16_A2: T1021 (Remote Services - running commands on remote hosts)\n   - C16_A3: T1078 (Valid Accounts - local administrator user)\n   - Relation: C16_A1 OVERLAP C16_A2 (The hash is used to facilitate the remote command execution).\n   - Relation: C16_A3 OVERLAP C16_A1 (The valid account is the identity used for the Pass-The-Hash).\n   - Relation: C16_A3 OVERLAP C16_A2 (The valid account is used to execute the remote commands).\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C16_A1\",\n      \"type\": \"T1550\",\n      \"mention\": \"utilized Pass-The-Hash\"\n    },\n    {\n      \"id\": \"C16_A2\",\n      \"type\": \"T1021\",\n      \"mention\": \"run commands on remote hosts\"\n    },\n    {\n      \"id\": \"C16_A3\",\n      \"type\": \"T1078\",\n      \"mention\": \"local administrator user\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C16_A1\",\n      \"target\": \"C16_A2\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C16_A3\",\n      \"target\": \"C16_A1\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C16_A3\",\n      \"target\": \"C16_A2\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 17,
+   "text": "Please refer to these rules in the Detections section of this report. We also observed the threat actors utilizing for loops to iterate through text files located in the C:\\ProgramData directory. These files contained the hostname of all workstations and servers within the network environment. The aim of this loop was to execute discovery commands using ping to locate live endpoints and net view to enumerate their open shares. In addition, they used the dir command to test the feasibility of connecting to remote servers within the network through the local administrator’s account. In addition to using net view to find open shares, the attackers also examined the registry of the local host and saved a list of all mapped shares in a text file called 1.txt.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"utilizing for loops to iterate through text files\": Enumerating files -> T1083.\n   - \"execute discovery commands using ping\": System Network Configuration Discovery -> T1016.\n   - \"net view to enumerate their open shares\": Network Share Discovery -> T1135.\n   - \"used the dir command to test the feasibility of connecting to remote servers\": File and Directory Discovery -> T1083.\n   - \"examined the registry of the local host\": Query Registry -> T1012.\n   - \"saved a list of all mapped shares in a text file\": Data Staged -> T1074.\n\n2. Temporal relations:\n   - The loop iterates through files (T1083) to perform discovery (T1016, T1135). These are sequential steps in the discovery process.\n   - \"In addition, they used the dir command\": This follows the previous discovery steps.\n   - \"In addition to using net view... the attackers also examined the registry\": The registry examination follows the network share discovery.\n   - \"saved a list... in a text file\": This happens after examining the registry.\n\n3. Refined mapping:\n   - C17_A1 (T1083): \"iterate through text files\"\n   - C17_A2 (T1016): \"ping\"\n   - C17_A3 (T1135): \"net view\"\n   - C17_A4 (T1083): \"dir command\"\n   - C17_A5 (T1012): \"examined the registry\"\n   - C17_A6 (T1074): \"saved a list of all mapped shares in a text file\"\n\n4. Relations:\n   - C17_A1 NEXT C17_A2\n   - C17_A1 NEXT C17_A3\n   - C17_A3 NEXT C17_A4\n   - C17_A4 NEXT C17_A5\n   - C17_A5 NEXT C17_A6\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C17_A1\",\n      \"type\": \"T1083\",\n      \"mention\": \"iterate through text files\"\n    },\n    {\n      \"id\": \"C17_A2\",\n      \"type\": \"T1016\",\n      \"mention\": \"ping\"\n    },\n    {\n      \"id\": \"C17_A3\",\n      \"type\": \"T1135\",\n      \"mention\": \"net view\"\n    },\n    {\n      \"id\": \"C17_A4\",\n      \"type\": \"T1083\",\n      \"mention\": \"dir command\"\n    },\n    {\n      \"id\": \"C17_A5\",\n      \"type\": \"T1012\",\n      \"mention\": \"examined the registry\"\n    },\n    {\n      \"id\": \"C17_A6\",\n      \"type\": \"T1074\",\n      \"mention\": \"saved a list of all mapped shares in a text file\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C17_A1\",\n      \"target\": \"C17_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C17_A1\",\n      \"target\": \"C17_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C17_A3\",\n      \"target\": \"C17_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C17_A4\",\n      \"target\": \"C17_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C17_A5\",\n      \"target\": \"C17_A6\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 18,
+   "text": "In addition to using net view to find open shares, the attackers also examined the registry of the local host and saved a list of all mapped shares in a text file called 1.txt. We also observed them using the wmic command to execute the same action on a remote host. They later viewed and deleted the text file using the type and del commands respectively. To check the status of the antimalware software that is installed, they used PowerShell along with the Get-MpComputerStatus cmdlet. This command was run on multiple hosts in the environment. We believe the execution of this command came through atexec.py, which is part of the impacket collection.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"net view to find open shares\": Network Share Discovery -> T1135.\n   - \"examined the registry of the local host\": Query Registry -> T1012.\n   - \"saved a list of all mapped shares in a text file\": Data Staged -> T1074.\n   - \"wmic command to execute the same action on a remote host\": Windows Management Instrumentation -> T1047.\n   - \"viewed ... the text file using the type ... commands\": Command and Scripting Interpreter -> T1059.\n   - \"deleted the text file using the ... del commands\": Indicator Removal -> T1070.\n   - \"used PowerShell ... Get-MpComputerStatus\": Software Discovery -> T1518.\n   - \"execution of this command came through atexec.py\": Remote Services -> T1021.\n\n2. Temporal relations:\n   - \"In addition to using net view... attackers also examined the registry\": C18_A1 and C18_A2 are concurrent.\n   - \"saved a list ... in a text file\": C18_A3 follows the discovery actions.\n   - \"wmic command to execute the same action on a remote host\": C18_A4 happens after the initial discovery.\n   - \"They later viewed and deleted the text file\": C18_A5 and C18_A6 happen after the file is created (C18_A3).\n   - \"viewed and deleted ... using the type and del commands\": C18_A5 and C18_A6 are sequential.\n   - \"execution of this command [PowerShell] came through atexec.py\": C18_A8 OVERLAP C18_A7 (the command is executed through the remote service).\n\n3. Refinement:\n   - C18_A1 (T1135) CONCURRENT C18_A2 (T1012)\n   - C18_A1 NEXT C18_A3 (T1074)\n   - C18_A3 NEXT C18_A5 (T1059)\n   - C18_A5 NEXT C18_A6 (T1070)\n   - C18_A8 (T1021) OVERLAP C18_A7 (T1518)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C18_A1\",\n      \"type\": \"T1135\",\n      \"mention\": \"net view to find open shares\"\n    },\n    {\n      \"id\": \"C18_A2\",\n      \"type\": \"T1012\",\n      \"mention\": \"examined the registry of the local host\"\n    },\n    {\n      \"id\": \"C18_A3\",\n      \"type\": \"T1074\",\n      \"mention\": \"saved a list of all mapped shares in a text file\"\n    },\n    {\n      \"id\": \"C18_A4\",\n      \"type\": \"T1047\",\n      \"mention\": \"wmic command to execute the same action on a remote host\"\n    },\n    {\n      \"id\": \"C18_A5\",\n      \"type\": \"T1059\",\n      \"mention\": \"viewed ... the text file using the type ... commands\"\n    },\n    {\n      \"id\": \"C18_A6\",\n      \"type\": \"T1070\",\n      \"mention\": \"deleted the text file using the ... del commands\"\n    },\n    {\n      \"id\": \"C18_A7\",\n      \"type\": \"T1518\",\n      \"mention\": \"used PowerShell along with the Get-MpComputerStatus cmdlet\"\n    },\n    {\n      \"id\": \"C18_A8\",\n      \"type\": \"T1021\",\n      \"mention\": \"atexec.py\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C18_A1\",\n      \"target\": \"C18_A2\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C18_A1\",\n      \"target\": \"C18_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C18_A3\",\n      \"target\": \"C18_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C18_A5\",\n      \"target\": \"C18_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C18_A8\",\n      \"target\": \"C18_A7\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 19,
+   "text": "We believe the execution of this command came through atexec.py, which is part of the impacket collection. AdFind was used in this intrusion, however, the threat actors limited the output only to collect operating system information and specific attributes from the domain user objects. We also observed some other miscellaneous commands that we tend to see in every intrusion. These discovery commands collected information about the administrator groups and users. Although, there was one notable use of the tasklist command where threat actors used the /S parameter to retrieve the list of currently running processes from remote hosts. The threat actors predominately used Cobalt Strike’s jump psexec module to move to new hosts.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"execution of this command came through atexec.py\": atexec.py uses SMB/WMI to execute commands remotely -> T1047.\n   - \"AdFind was used\": AdFind is a tool for querying Active Directory -> T1087 (Account Discovery).\n   - \"collect operating system information\": discovery of OS info -> T1082.\n   - \"collect ... specific attributes from the domain user objects\": discovery of user attributes -> T1087.\n   - \"discovery commands collected information about the administrator groups\": discovery of permission groups -> T1069.\n   - \"discovery commands collected information about ... users\": discovery of accounts -> T1087.\n   - \"tasklist command where threat actors used the /S parameter to retrieve the list of currently running processes from remote hosts\": remote process discovery -> T1057.\n   - \"Cobalt Strike’s jump psexec module to move to new hosts\": lateral movement using remote services -> T1021.\n\n2. Temporal relations:\n   - \"AdFind was used ... to collect ...\": The tool usage and the collection are concurrent/overlap -> C19_A2 OVERLAP C19_A3, C19_A2 OVERLAP C19_A4.\n   - \"discovery commands collected information about the administrator groups and users\": These are concurrent -> C19_A5 CONCURRENT C19_A6.\n   - The text lists these activities as part of the intrusion process. Since they are described as distinct phases or tools used during the intrusion, I will map the logical flow.\n\n3. Refinement:\n   - C19_A1 (T1047): atexec.py execution.\n   - C19_A2 (T1087): AdFind usage.\n   - C19_A3 (T1082): OS info collection.\n   - C19_A4 (T1087): User object attribute collection.\n   - C19_A5 (T1069): Admin group discovery.\n   - C19_A6 (T1087): User discovery.\n   - C19_A7 (T1057): Remote process discovery (tasklist /S).\n   - C19_A8 (T1021): Lateral movement (psexec).\n\n4. Relations:\n   - C19_A2 OVERLAP C19_A3 (AdFind used to collect OS info).\n   - C19_A2 OVERLAP C19_A4 (AdFind used to collect user attributes).\n   - C19_A5 CONCURRENT C19_A6 (Discovery commands performed together).\n   - C19_A1 NEXT C19_A2 (Initial execution leads to discovery).\n   - C19_A7 NEXT C19_A8 (Discovery leads to lateral movement).\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C19_A1\",\n      \"type\": \"T1047\",\n      \"mention\": \"execution of this command came through atexec.py\"\n    },\n    {\n      \"id\": \"C19_A2\",\n      \"type\": \"T1087\",\n      \"mention\": \"AdFind was used\"\n    },\n    {\n      \"id\": \"C19_A3\",\n      \"type\": \"T1082\",\n      \"mention\": \"collect operating system information\"\n    },\n    {\n      \"id\": \"C19_A4\",\n      \"type\": \"T1087\",\n      \"mention\": \"specific attributes from the domain user objects\"\n    },\n    {\n      \"id\": \"C19_A5\",\n      \"type\": \"T1069\",\n      \"mention\": \"information about the administrator groups\"\n    },\n    {\n      \"id\": \"C19_A6\",\n      \"type\": \"T1087\",\n      \"mention\": \"users\"\n    },\n    {\n      \"id\": \"C19_A7\",\n      \"type\": \"T1057\",\n      \"mention\": \"tasklist command where threat actors used the /S parameter to retrieve the list of currently running processes from remote hosts\"\n    },\n    {\n      \"id\": \"C19_A8\",\n      \"type\": \"T1021\",\n      \"mention\": \"Cobalt Strike’s jump psexec module to move to new hosts\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C19_A1\",\n      \"target\": \"C19_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C19_A2\",\n      \"target\": \"C19_A3\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C19_A2\",\n      \"target\": \"C19_A4\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C19_A5\",\n      \"target\": \"C19_A6\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C19_A7\",\n      \"target\": \"C19_A8\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 20,
+   "text": "The threat actors predominately used Cobalt Strike’s jump psexec module to move to new hosts. The event ID 7045 (A new service was installed in the system) in System.evtx showed clear evidence of the malicious service being installed. The DFIR Report’s defender’s guide to Cobalt Strike discusses this in further detail. As seen below, when filtered to these events, we observed the threat actor moving to a new system every 5-20 minutes. As we mentioned in the discovery phase, threat actors also used atexec to execute commands on remote hosts. Impacket’s atexec module allows the remote execution of commands on a Windows system by leveraging the Task Scheduler service. The module registers a task on a remote system that would execute the instructed command. The task would then be deleted upon successful execution.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"Cobalt Strike’s jump psexec module to move to new hosts\": This is a remote service execution for lateral movement -> T1021.\n   - \"event ID 7045 (A new service was installed in the system)\": Installation of a service for execution -> T1569.\n   - \"atexec to execute commands on remote hosts\": Remote execution of commands -> T1021.\n   - \"leveraging the Task Scheduler service\": Use of Task Scheduler -> T1053.\n   - \"registers a task on a remote system\": Task creation -> T1053.\n   - \"execute the instructed command\": Command execution -> T1059.\n   - \"task would then be deleted\": Indicator removal -> T1070.\n\n2. Temporal relations:\n   - \"The module registers a task... that would execute the instructed command\": The registration (T1053) is the mechanism for the execution (T1059), so they OVERLAP.\n   - \"The task would then be deleted upon successful execution\": The execution (T1059) happens before the deletion (T1070), so NEXT.\n   - \"atexec to execute commands... by leveraging the Task Scheduler\": The use of the tool (T1021) and the task scheduling (T1053) are concurrent/overlapping in the context of the module's operation.\n\n3. Refinement:\n   - C20_A1: T1021 (psexec)\n   - C20_A2: T1569 (service installation)\n   - C20_A3: T1021 (atexec)\n   - C20_A4: T1053 (Task Scheduler usage)\n   - C20_A5: T1053 (register task)\n   - C20_A6: T1059 (execute command)\n   - C20_A7: T1070 (delete task)\n\n   Relations:\n   - C20_A3 OVERLAP C20_A4\n   - C20_A4 NEXT C20_A5\n   - C20_A5 OVERLAP C20_A6\n   - C20_A6 NEXT C20_A7\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C20_A1\",\n      \"type\": \"T1021\",\n      \"mention\": \"Cobalt Strike’s jump psexec module\"\n    },\n    {\n      \"id\": \"C20_A2\",\n      \"type\": \"T1569\",\n      \"mention\": \"new service was installed\"\n    },\n    {\n      \"id\": \"C20_A3\",\n      \"type\": \"T1021\",\n      \"mention\": \"atexec\"\n    },\n    {\n      \"id\": \"C20_A4\",\n      \"type\": \"T1053\",\n      \"mention\": \"leveraging the Task Scheduler service\"\n    },\n    {\n      \"id\": \"C20_A5\",\n      \"type\": \"T1053\",\n      \"mention\": \"registers a task\"\n    },\n    {\n      \"id\": \"C20_A6\",\n      \"type\": \"T1059\",\n      \"mention\": \"execute the instructed command\"\n    },\n    {\n      \"id\": \"C20_A7\",\n      \"type\": \"T1070\",\n      \"mention\": \"task would then be deleted\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C20_A3\",\n      \"target\": \"C20_A4\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C20_A4\",\n      \"target\": \"C20_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C20_A5\",\n      \"target\": \"C20_A6\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C20_A6\",\n      \"target\": \"C20_A7\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 21,
+   "text": "The task would then be deleted upon successful execution. The example below is from the Security event logs, event ID 4698. To showcase the hardcoded lines of code responsible for the observed execution flow, we have included a snippet from atexec’s official GitHub page in the screenshot above. Threat actors used Cobalt Strike to facilitate the execution of this module. In some other cases, we saw threat actors executing the below command from the beachhead host toward a number of remote hosts. This command uses Windows Management Instrumentation CommandLine (WMIC) to remotely retrieve the executable paths of all running processes from a number of remote hosts.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"task would then be deleted\": The adversary removes the scheduled task after execution -> T1070.\n   - \"Threat actors used Cobalt Strike to facilitate the execution of this module\": Cobalt Strike is used to execute code/commands -> T1059.\n   - \"executing the below command from the beachhead host toward a number of remote hosts\": Lateral movement/remote execution -> T1021.\n   - \"uses Windows Management Instrumentation CommandLine (WMIC)\": Abuse of WMI for execution -> T1047.\n   - \"remotely retrieve the executable paths of all running processes\": Discovery of processes on remote systems -> T1057.\n\n2. Temporal relations:\n   - \"The task would then be deleted upon successful execution\": The execution (T1059) happens before the deletion (T1070) -> C21_A2 NEXT C21_A1.\n   - \"This command uses Windows Management Instrumentation... to remotely retrieve\": The WMI command (T1047) is the mechanism used to perform the process discovery (T1057) -> C21_A4 OVERLAP C21_A5.\n   - The command is executed from the beachhead (T1021) to perform the WMI action (T1047) -> C21_A3 NEXT C21_A4.\n\n3. Check:\n   - C21_A1: T1070 (Indicator Removal)\n   - C21_A2: T1059 (Command and Scripting Interpreter)\n   - C21_A3: T1021 (Remote Services)\n   - C21_A4: T1047 (Windows Management Instrumentation)\n   - C21_A5: T1057 (Process Discovery)\n   - All techniques are in the allowed list.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C21_A1\",\n      \"type\": \"T1070\",\n      \"mention\": \"task would then be deleted\"\n    },\n    {\n      \"id\": \"C21_A2\",\n      \"type\": \"T1059\",\n      \"mention\": \"facilitate the execution of this module\"\n    },\n    {\n      \"id\": \"C21_A3\",\n      \"type\": \"T1021\",\n      \"mention\": \"executing the below command from the beachhead host toward a number of remote hosts\"\n    },\n    {\n      \"id\": \"C21_A4\",\n      \"type\": \"T1047\",\n      \"mention\": \"uses Windows Management Instrumentation CommandLine (WMIC)\"\n    },\n    {\n      \"id\": \"C21_A5\",\n      \"type\": \"T1057\",\n      \"mention\": \"remotely retrieve the executable paths of all running processes\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C21_A2\",\n      \"target\": \"C21_A1\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C21_A3\",\n      \"target\": \"C21_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C21_A4\",\n      \"target\": \"C21_A5\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 22,
+   "text": "This command uses Windows Management Instrumentation CommandLine (WMIC) to remotely retrieve the executable paths of all running processes from a number of remote hosts. /node:<remote host>: specifies the remote host. process: represents the WMI class to be queried; in this case, it’s related to running processes on the target system. get executablepath: is to retrieve the property ‘ExecutablePath’, which contains the complete path to the executable for each running process. We’ve created a chart displaying the times (UTC) when threat actors were active in the network. The data is based on a sample of affected hosts, but the pattern of activity remained consistent throughout the intrusion. Throughout the intrusion, the attackers staged results from their discovery within either the temporary directory or C:\\ProgramData. As a reminder, the following discovery commands redirected their results to C:\\ProgramData\\hosts_live.txt and C:\\ProgramData\\servers_live.txt.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"uses Windows Management Instrumentation CommandLine (WMIC) to remotely retrieve the executable paths of all running processes from a number of remote hosts\": This is an abuse of WMI for remote execution/discovery -> T1047.\n   - \"retrieve the executable paths of all running processes\": This is process discovery -> T1057.\n   - \"attackers staged results from their discovery\": Staging collected data -> T1074.\n   - \"redirected their results to C:\\ProgramData\\hosts_live.txt and C:\\ProgramData\\servers_live.txt\": This is part of the staging process -> T1074 (already identified).\n\n2. Temporal relations:\n   - \"uses WMIC to ... retrieve ... processes\": The WMI command (T1047) is the mechanism used to perform the process discovery (T1057). Therefore, they overlap.\n   - \"Throughout the intrusion, the attackers staged results from their discovery\": The staging (T1074) happens during/throughout the discovery process (T1057).\n\n3. Check:\n   - C22_A1 (T1047) OVERLAP C22_A2 (T1057)\n   - C22_A2 (T1057) OVERLAP C22_A3 (T1074)\n</thinking>\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C22_A1\",\n      \"type\": \"T1047\",\n      \"mention\": \"uses Windows Management Instrumentation CommandLine (WMIC) to remotely retrieve the executable paths\"\n    },\n    {\n      \"id\": \"C22_A2\",\n      \"type\": \"T1057\",\n      \"mention\": \"retrieve the executable paths of all running processes\"\n    },\n    {\n      \"id\": \"C22_A3\",\n      \"type\": \"T1074\",\n      \"mention\": \"staged results from their discovery\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C22_A1\",\n      \"target\": \"C22_A2\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C22_A2\",\n      \"target\": \"C22_A3\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 23,
+   "text": "As a reminder, the following discovery commands redirected their results to C:\\ProgramData\\hosts_live.txt and C:\\ProgramData\\servers_live.txt. Additionally, populated and collected files included: The extensive creation of text files (.txt and .csv) within the C:\\ProgramData directory provides detection and hunting opportunities as legitimate software commonly leverages sub-folders of this directory. Communication to the Truebot C2 server at 45.182.189[. ]71 began shortly after the execution of the initial access executable. This connection, however, only lasted for around two hours on the beachhead host, and activity ceased after the Cobalt Strike beacon payload was loaded on the host. Looking at memory collected from the beachhead host, we can observe the connection to the Truebot command and control server made by Runtimebroker.exe, the renamed executable copied from the initial malware payload. The FlawedGrace malware is unlike any command and control we’ve covered in previous reports as it uses a custom binary protocol as opposed to the more common usage of application layer protocols like HTTP/s, RDP, or SSH.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"discovery commands redirected their results to C:\\ProgramData\\hosts_live.txt and C:\\ProgramData\\servers_live.txt\": This implies discovery (T1016/T1018) followed by staging (T1074).\n   - \"populated and collected files\": T1119 (Automated Collection).\n   - \"Communication to the Truebot C2 server\": T1071 (Application Layer Protocol - implied by the context of C2).\n   - \"Cobalt Strike beacon payload was loaded on the host\": T1105 (Ingress Tool Transfer).\n   - \"connection to the Truebot command and control server made by Runtimebroker.exe\": T1036 (Masquerading).\n   - \"uses a custom binary protocol\": T1095 (Non-Application Layer Protocol).\n\n2. Temporal relations:\n   - \"discovery commands redirected their results\": Discovery (T1016/T1018) NEXT Staging (T1074).\n   - \"Communication... began shortly after the execution of the initial access executable\": Initial Access (T1566/T1190 - implied) NEXT C2 (T1071).\n   - \"activity ceased after the Cobalt Strike beacon payload was loaded\": C2 (T1071) NEXT Ingress Tool Transfer (T1105).\n   - \"Runtimebroker.exe, the renamed executable\": Masquerading (T1036) OVERLAP Execution (T1059/T1106 - implied).\n\n3. Refinement based on vocabulary:\n   - C23_A1: T1016 (System Network Configuration Discovery) - \"discovery commands\"\n   - C23_A2: T1074 (Data Staged) - \"redirected their results to C:\\ProgramData\\...\"\n   - C23_A3: T1119 (Automated Collection) - \"populated and collected files\"\n   - C23_A4: T1071 (Application Layer Protocol) - \"Communication to the Truebot C2 server\"\n   - C23_A5: T1105 (Ingress Tool Transfer) - \"Cobalt Strike beacon payload was loaded\"\n   - C23_A6: T1036 (Masquerading) - \"Runtimebroker.exe, the renamed executable\"\n   - C23_A7: T1095 (Non-Application Layer Protocol) - \"uses a custom binary protocol\"\n\n4. Relations:\n   - C23_A1 NEXT C23_A2\n   - C23_A2 NEXT C23_A3\n   - C23_A4 NEXT C23_A5\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C23_A1\",\n      \"type\": \"T1016\",\n      \"mention\": \"discovery commands\"\n    },\n    {\n      \"id\": \"C23_A2\",\n      \"type\": \"T1074\",\n      \"mention\": \"redirected their results to C:\\\\ProgramData\\\\hosts_live.txt and C:\\\\ProgramData\\\\servers_live.txt\"\n    },\n    {\n      \"id\": \"C23_A3\",\n      \"type\": \"T1119\",\n      \"mention\": \"populated and collected files\"\n    },\n    {\n      \"id\": \"C23_A4\",\n      \"type\": \"T1071\",\n      \"mention\": \"Communication to the Truebot C2 server\"\n    },\n    {\n      \"id\": \"C23_A5\",\n      \"type\": \"T1105\",\n      \"mention\": \"Cobalt Strike beacon payload was loaded\"\n    },\n    {\n      \"id\": \"C23_A6\",\n      \"type\": \"T1036\",\n      \"mention\": \"Runtimebroker.exe, the renamed executable\"\n    },\n    {\n      \"id\": \"C23_A7\",\n      \"type\": \"T1095\",\n      \"mention\": \"uses a custom binary protocol\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C23_A1\",\n      \"target\": \"C23_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C23_A2\",\n      \"target\": \"C23_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C23_A4\",\n      \"target\": \"C23_A5\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 24,
+   "text": "The FlawedGrace malware is unlike any command and control we’ve covered in previous reports as it uses a custom binary protocol as opposed to the more common usage of application layer protocols like HTTP/s, RDP, or SSH. Over the course of the intrusion, the threat actors pivoted to several command and control addresses with times of overlap between several C2 addresses. This activity took place several times over the course of the intrusion. As well as pivoting between command and control servers, the threat actors started communication from various hosts over the course of the intrusion with no host maintaining constant beaconing. As this malware uses a custom protocol, normal indicators like SSL certificate or JA3 were not present. Traces of command and control activity were present in memory on several hosts from the beachhead to multiple servers. Most no longer showed the responsible process, but at least one host had an active connection from an injected svchost.exe process to FlawedGrace command and control visible. During the first day of the intrusion, we observed a network signature hit for RDP tunneling from one of the FlawedGrace command and control servers, but due to no follow-up activity, it would appear that this did not function properly for the threat actors. This likely also explains the removal of the local user account that had been added to the Remote Desktop Users group.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"uses a custom binary protocol\": C2 communication using non-application layer protocol -> T1095.\n   - \"pivoted to several command and control addresses\": C2 infrastructure usage -> T1568 (Dynamic Resolution).\n   - \"active connection from an injected svchost.exe process\": Process Injection -> T1055.\n   - \"RDP tunneling\": Protocol Tunneling -> T1572.\n   - \"removal of the local user account\": Indicator Removal -> T1070.\n   - \"added to the Remote Desktop Users group\": Account Manipulation -> T1098.\n\n2. Temporal relations:\n   - \"active connection from an injected svchost.exe process to FlawedGrace command and control\": The injection (T1055) is the mechanism for the C2 (T1095) -> C24_A3 OVERLAP C24_A1.\n   - \"removal of the local user account that had been added\": The addition (T1098) happened before the removal (T1070) -> C24_A6 NEXT C24_A5.\n   - \"RDP tunneling ... due to no follow-up activity\": The tunneling (T1572) occurred, and the removal (T1070) followed the failed attempt -> C24_A4 NEXT C24_A5.\n\n3. Check:\n   - T1095 (Non-Application Layer Protocol) - Used for custom binary protocol.\n   - T1568 (Dynamic Resolution) - Used for pivoting C2 addresses.\n   - T1055 (Process Injection) - Used for svchost.exe injection.\n   - T1572 (Protocol Tunneling) - Used for RDP tunneling.\n   - T1070 (Indicator Removal) - Used for account removal.\n   - T1098 (Account Manipulation) - Used for adding user to group.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C24_A1\",\n      \"type\": \"T1095\",\n      \"mention\": \"uses a custom binary protocol\"\n    },\n    {\n      \"id\": \"C24_A2\",\n      \"type\": \"T1568\",\n      \"mention\": \"pivoted to several command and control addresses\"\n    },\n    {\n      \"id\": \"C24_A3\",\n      \"type\": \"T1055\",\n      \"mention\": \"injected svchost.exe process\"\n    },\n    {\n      \"id\": \"C24_A4\",\n      \"type\": \"T1572\",\n      \"mention\": \"RDP tunneling\"\n    },\n    {\n      \"id\": \"C24_A5\",\n      \"type\": \"T1070\",\n      \"mention\": \"removal of the local user account\"\n    },\n    {\n      \"id\": \"C24_A6\",\n      \"type\": \"T1098\",\n      \"mention\": \"added to the Remote Desktop Users group\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C24_A3\",\n      \"target\": \"C24_A1\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C24_A6\",\n      \"target\": \"C24_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C24_A4\",\n      \"target\": \"C24_A5\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 25,
+   "text": "This likely also explains the removal of the local user account that had been added to the Remote Desktop Users group. Cobalt Strike, unlike the other two malware families observed, remained in constant communication with its command and control server after the first beacon was loaded until the end of the intrusion. While the Cobalt Strike command and control stayed active over the intrusion the threat actors did selectively deploy and remove it on hosts with only the beachhead host maintaining beaconing activity for the whole duration. Cobalt Strike beacon configuration: On the second day of the intrusion, a connection from a file server began to the IP 139.60.160[. ]166 over port 4433. The process tree indicates the FlawedGrace malware injected into svchost and msiexec on the file server and initiated the transfer.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"removal of the local user account\": T1070 (Indicator Removal - removing artifacts/accounts).\n   - \"added to the Remote Desktop Users group\": T1098 (Account Manipulation - modifying group membership).\n   - \"Cobalt Strike ... constant communication with its command and control server\": T1071 (Application Layer Protocol - C2 communication).\n   - \"FlawedGrace malware injected into svchost and msiexec\": T1055 (Process Injection).\n   - \"initiated the transfer\": T1105 (Ingress Tool Transfer - or data transfer, but in context of malware initiating, T1105 fits).\n\n2. Temporal relations:\n   - \"removal of the local user account that had been added\": The addition (T1098) happened before the removal (T1070).\n   - \"FlawedGrace malware injected into svchost and msiexec ... and initiated the transfer\": The injection (T1055) is the mechanism for the transfer (T1105), so they OVERLAP.\n\n3. Check:\n   - C25_A1 (T1098) NEXT C25_A2 (T1070).\n   - C25_A3 (T1055) OVERLAP C25_A4 (T1105).\n   - C25_A5 (T1071) is an ongoing activity.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C25_A1\",\n      \"type\": \"T1098\",\n      \"mention\": \"added to the Remote Desktop Users group\"\n    },\n    {\n      \"id\": \"C25_A2\",\n      \"type\": \"T1070\",\n      \"mention\": \"removal of the local user account\"\n    },\n    {\n      \"id\": \"C25_A3\",\n      \"type\": \"T1055\",\n      \"mention\": \"injected into svchost and msiexec\"\n    },\n    {\n      \"id\": \"C25_A4\",\n      \"type\": \"T1105\",\n      \"mention\": \"initiated the transfer\"\n    },\n    {\n      \"id\": \"C25_A5\",\n      \"type\": \"T1071\",\n      \"mention\": \"constant communication with its command and control server\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C25_A1\",\n      \"target\": \"C25_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C25_A3\",\n      \"target\": \"C25_A4\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 26,
+   "text": "The process tree indicates the FlawedGrace malware injected into svchost and msiexec on the file server and initiated the transfer. Other reports have indicated Truebot/FlawedGrace intrusions have deployed custom tools for exfiltration. We did not observe any additional binary dropped to disk to perform the exfiltration. As the FlawedGrace process established the TCP connection, we assess with moderate confidence the capability was included in the FlawedGrace malware itself. Two distinct exfiltration periods were observed taking place around two hours apart. The network traffic was not sent over a TLS connection but just the TCP protocol. This data was not observable in plain text, indicating likely other obfuscation/encryption methods in use.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"FlawedGrace malware injected into svchost and msiexec\": Process injection -> T1055.\n   - \"initiated the transfer\": Exfiltration over C2 channel -> T1041.\n   - \"established the TCP connection\": Non-application layer protocol (TCP) -> T1095.\n   - \"other obfuscation/encryption methods in use\": Data encoding/obfuscation -> T1132.\n\n2. Temporal relations:\n   - \"injected into svchost and msiexec ... and initiated the transfer\": Injection happens before the transfer -> C26_A1 NEXT C26_A2.\n   - \"As the FlawedGrace process established the TCP connection\": The connection is the mechanism for the transfer -> C26_A2 OVERLAP C26_A3.\n   - \"This data was not observable in plain text, indicating likely other obfuscation/encryption methods\": The obfuscation is applied to the data being transferred -> C26_A2 OVERLAP C26_A4.\n\n3. Check:\n   - T1055 (Process Injection) - Correct.\n   - T1041 (Exfiltration Over C2 Channel) - Correct.\n   - T1095 (Non-Application Layer Protocol) - Correct.\n   - T1132 (Data Encoding) - Correct.\n   - Relations: NEXT and OVERLAP used correctly.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C26_A1\",\n      \"type\": \"T1055\",\n      \"mention\": \"FlawedGrace malware injected into svchost and msiexec\"\n    },\n    {\n      \"id\": \"C26_A2\",\n      \"type\": \"T1041\",\n      \"mention\": \"initiated the transfer\"\n    },\n    {\n      \"id\": \"C26_A3\",\n      \"type\": \"T1095\",\n      \"mention\": \"established the TCP connection\"\n    },\n    {\n      \"id\": \"C26_A4\",\n      \"type\": \"T1132\",\n      \"mention\": \"other obfuscation/encryption methods\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C26_A1\",\n      \"target\": \"C26_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C26_A2\",\n      \"target\": \"C26_A3\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C26_A2\",\n      \"target\": \"C26_A4\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 27,
+   "text": "This data was not observable in plain text, indicating likely other obfuscation/encryption methods in use. Using flow data between the two sessions, we were able to verify gigabytes of data were exfiltrated. Within four hours of the completed exfiltration, merely 29 hours after initial execution, the threat actors started deploying MBR Killer (aka KillDisk), well-known for its usage during the 2016 Banco de Chile attack. As documented by Flashpoint, the wiper is an NSIS (Nullsoft Scriptable Install System) script capable of wiping a device’s MBR (Master Boot Record), MFT (Master File Table), VBR (Volume Boot Record) and EBR (Extended Boot Record) before forcing a reboot to render a device inoperable. During this destructive stage, the threat actors named the file C:\\ProgramData\\chrome.exe on the beachhead, while on other servers the C:\\Windows\\Temp\\[0-9a-f]{32}.exe naming pattern was used. As a defense-evasion technique, MBR Killer has been observed using patched NSIS installers relying on non-standard headers. Once the payload signature is corrected, NSIS decompilers such as 7zip (9.34 – 15.05) are able to extract the malicious NSIS script.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"gigabytes of data were exfiltrated\": Exfiltration -> T1041 (Exfiltration Over C2 Channel).\n   - \"deploying MBR Killer\": The act of placing the wiper on the system -> T1105 (Ingress Tool Transfer).\n   - \"named the file C:\\ProgramData\\chrome.exe\": Masquerading as a legitimate process -> T1036 (Masquerading).\n   - \"wiping a device’s MBR...\": Data destruction -> T1561 (Disk Wipe).\n   - \"forcing a reboot\": System shutdown/reboot -> T1529 (System Shutdown/Reboot).\n   - \"using patched NSIS installers relying on non-standard headers\": Obfuscation of the file -> T1027 (Obfuscated Files or Information).\n\n2. Temporal relations:\n   - \"Within four hours of the completed exfiltration... the threat actors started deploying MBR Killer\": C27_A1 NEXT C27_A2.\n   - \"During this destructive stage, the threat actors named the file...\": The naming (masquerading) happens during the deployment/execution of the wiper: C27_A2 OVERLAP C27_A3.\n   - \"wiping a device’s MBR... before forcing a reboot\": C27_A4 NEXT C27_A5.\n   - \"MBR Killer has been observed using patched NSIS installers\": This is the state of the file being deployed: C27_A2 OVERLAP C27_A6.\n\n3. Check:\n   - C27_A1 (T1041) NEXT C27_A2 (T1105)\n   - C27_A2 (T1105) OVERLAP C27_A3 (T1036)\n   - C27_A2 (T1105) OVERLAP C27_A6 (T1027)\n   - C27_A4 (T1561) NEXT C27_A5 (T1529)\n   - C27_A2 (T1105) NEXT C27_A4 (T1561)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C27_A1\",\n      \"type\": \"T1041\",\n      \"mention\": \"gigabytes of data were exfiltrated\"\n    },\n    {\n      \"id\": \"C27_A2\",\n      \"type\": \"T1105\",\n      \"mention\": \"deploying MBR Killer\"\n    },\n    {\n      \"id\": \"C27_A3\",\n      \"type\": \"T1036\",\n      \"mention\": \"named the file C:\\\\ProgramData\\\\chrome.exe\"\n    },\n    {\n      \"id\": \"C27_A4\",\n      \"type\": \"T1561\",\n      \"mention\": \"wiping a device’s MBR\"\n    },\n    {\n      \"id\": \"C27_A5\",\n      \"type\": \"T1529\",\n      \"mention\": \"forcing a reboot\"\n    },\n    {\n      \"id\": \"C27_A6\",\n      \"type\": \"T1027\",\n      \"mention\": \"using patched NSIS installers relying on non-standard headers\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C27_A1\",\n      \"target\": \"C27_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C27_A2\",\n      \"target\": \"C27_A3\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C27_A2\",\n      \"target\": \"C27_A6\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C27_A2\",\n      \"target\": \"C27_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C27_A4\",\n      \"target\": \"C27_A5\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 28,
+   "text": "Once the payload signature is corrected, NSIS decompilers such as 7zip (9.34 – 15.05) are able to extract the malicious NSIS script. This customization provides defenders with a detection opportunity as outlined within the hereafter-provided YARA rules. During initialization, MBR Killer visually hides itself by moving off-screen. Once hidden, the malicious installer verifies whether it is being emulated by temporarily patching the native Windows ZwClose function (part of ntdll.dll) to immediately succeed with STATUS_SUCCESS before closing a dummy handle through kernel32::CloseHandle(0x12345678) and validating that, although the handle was invalid, the CloseHandle method succeeded. If the anti-analysis check succeeds, the script issues the HideWindow NSIS call, which hides the installer and proceeds to validate the existence of the first physical drive \\\\.\\PHYSICALDRIVE0 by opening it. Once the first \\\\.\\PHYSICALDRIVE0 drive opened, MBR Killer conditionally attempts to wipe: - MFT (Master File Table) contains metadata about files and directories, such as names, dates and sizes.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"extract the malicious NSIS script\": The adversary uses tools to unpack the payload -> T1140 (Deobfuscate/Decode Files or Information).\n   - \"MBR Killer visually hides itself by moving off-screen\": Hiding the window/process -> T1564 (Hide Artifacts).\n   - \"temporarily patching the native Windows ZwClose function\": Evasion technique to detect emulation -> T1497 (Virtualization/Sandbox Evasion).\n   - \"closing a dummy handle through kernel32::CloseHandle(0x12345678)\": Interacting with native API -> T1106 (Native API).\n   - \"issues the HideWindow NSIS call\": Hiding the installer window -> T1564 (Hide Artifacts).\n   - \"validate the existence of the first physical drive \\\\.\\PHYSICALDRIVE0\": Discovery of system components -> T1082 (System Information Discovery).\n   - \"attempts to wipe: - MFT\": Destructive action -> T1561 (Disk Wipe).\n\n2. Temporal relations:\n   - \"During initialization, MBR Killer visually hides itself\": C28_A2 happens during initialization.\n   - \"Once hidden, the malicious installer verifies whether it is being emulated\": C28_A2 NEXT C28_A3.\n   - \"patching the native Windows ZwClose function ... before closing a dummy handle\": C28_A3 NEXT C28_A4.\n   - \"If the anti-analysis check succeeds, the script issues the HideWindow NSIS call\": C28_A3 NEXT C28_A5.\n   - \"proceeds to validate the existence of the first physical drive\": C28_A5 NEXT C28_A6.\n   - \"Once the first ... drive opened, MBR Killer ... attempts to wipe\": C28_A6 NEXT C28_A7.\n\n3. Check:\n   - T1140, T1564, T1497, T1106, T1082, T1561 are all in the allowed list.\n   - Relations follow the temporal flow described in the text.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C28_A1\",\n      \"type\": \"T1140\",\n      \"mention\": \"extract the malicious NSIS script\"\n    },\n    {\n      \"id\": \"C28_A2\",\n      \"type\": \"T1564\",\n      \"mention\": \"MBR Killer visually hides itself by moving off-screen\"\n    },\n    {\n      \"id\": \"C28_A3\",\n      \"type\": \"T1497\",\n      \"mention\": \"temporarily patching the native Windows ZwClose function\"\n    },\n    {\n      \"id\": \"C28_A4\",\n      \"type\": \"T1106\",\n      \"mention\": \"closing a dummy handle through kernel32::CloseHandle(0x12345678)\"\n    },\n    {\n      \"id\": \"C28_A5\",\n      \"type\": \"T1564\",\n      \"mention\": \"issues the HideWindow NSIS call\"\n    },\n    {\n      \"id\": \"C28_A6\",\n      \"type\": \"T1082\",\n      \"mention\": \"validate the existence of the first physical drive\"\n    },\n    {\n      \"id\": \"C28_A7\",\n      \"type\": \"T1561\",\n      \"mention\": \"attempts to wipe: - MFT\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C28_A2\",\n      \"target\": \"C28_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C28_A3\",\n      \"target\": \"C28_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C28_A3\",\n      \"target\": \"C28_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C28_A5\",\n      \"target\": \"C28_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C28_A6\",\n      \"target\": \"C28_A7\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 29,
+   "text": "Once the first \\\\.\\PHYSICALDRIVE0 drive opened, MBR Killer conditionally attempts to wipe: - MFT (Master File Table) contains metadata about files and directories, such as names, dates and sizes. - VBR (Volume Boot Record) contains, amongst others, code required to bootstrap the operating system. - EBR (Extended Boot Record) contains information to describe logical partitions. MBR Killer then proceeds to wipe the MBR (Master Boot Record) three times by writing 512 empty bytes at offset 0 and attempts to repeat the wiping on the next available disk (\\\\.\\PHYSICALDRIVE1, \\\\.\\PHYSICALDRIVE2, …). Once the MBR Killer wiper has done its damage, the script attempts to modify its process privileges to enable the SeShutdownPrivilege and initiates a reboot. To initiate the reboot, MBR Killer calls ExitWindowsEx with: - EWX_REBOOT (0x2) to cause a reboot - EWX_FORCE (0x4) to try to force the operation - SHTDN_REASON_MAJOR_SOFTWARE (0x00030000) to indicate it was software-caused - SHTDN_REASON_MINOR_UPGRADE (0x00000003) to indicate the software reason is an upgrade. Worth noting is that even-though the MBR Killer script attempts a reboot, the same functionality is implemented within the NSIS installer itself.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"MBR Killer conditionally attempts to wipe: - MFT... - VBR... - EBR...\": Data destruction on disk -> T1561.\n   - \"MBR Killer then proceeds to wipe the MBR\": Data destruction on disk -> T1561 (second occurrence).\n   - \"attempts to modify its process privileges to enable the SeShutdownPrivilege\": Abuse Elevation Control Mechanism -> T1548.\n   - \"initiates a reboot\": System Shutdown/Reboot -> T1529.\n   - \"MBR Killer calls ExitWindowsEx\": Native API usage to perform the reboot -> T1106.\n   - \"functionality is implemented within the NSIS installer itself\": The installer is the delivery/execution mechanism -> T1059 (Command and Scripting Interpreter, as NSIS is a scripting installer).\n\n2. Temporal relations:\n   - The wiping of MFT/VBR/EBR happens before the MBR wipe: C29_A1 NEXT C29_A2.\n   - After the wiping is done, the script modifies privileges: C29_A2 NEXT C29_A3.\n   - The privilege modification is required to initiate the reboot: C29_A3 NEXT C29_A4.\n   - The reboot is initiated by calling the Native API: C29_A4 OVERLAP C29_A5.\n\n3. Check:\n   - T1561 (Disk Wipe) is in the list.\n   - T1548 (Abuse Elevation Control Mechanism) is in the list.\n   - T1529 (System Shutdown/Reboot) is in the list.\n   - T1106 (Native API) is in the list.\n   - T1059 (Command and Scripting Interpreter) is in the list.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C29_A1\",\n      \"type\": \"T1561\",\n      \"mention\": \"MBR Killer conditionally attempts to wipe: - MFT... - VBR... - EBR...\"\n    },\n    {\n      \"id\": \"C29_A2\",\n      \"type\": \"T1561\",\n      \"mention\": \"MBR Killer then proceeds to wipe the MBR\"\n    },\n    {\n      \"id\": \"C29_A3\",\n      \"type\": \"T1548\",\n      \"mention\": \"attempts to modify its process privileges to enable the SeShutdownPrivilege\"\n    },\n    {\n      \"id\": \"C29_A4\",\n      \"type\": \"T1529\",\n      \"mention\": \"initiates a reboot\"\n    },\n    {\n      \"id\": \"C29_A5\",\n      \"type\": \"T1106\",\n      \"mention\": \"MBR Killer calls ExitWindowsEx\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C29_A1\",\n      \"target\": \"C29_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C29_A2\",\n      \"target\": \"C29_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C29_A3\",\n      \"target\": \"C29_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C29_A4\",\n      \"target\": \"C29_A5\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 30,
+   "text": "Worth noting is that even-though the MBR Killer script attempts a reboot, the same functionality is implemented within the NSIS installer itself. Upon reboot, the affected machines were rendered inoperable. While the wiper we observed was not packed using VM-Protect, the decompiled script is near-similar to the 2016 Banco de Chile wiper component and indicates the source-code was likely shared. Supporting this theory was the change in NSIS version from v3.0b2 (Released on August 4th, 2015) to v3.04 (Released on December 15th, 2018) alongside the removal of the MBR Killer branding. While the 2016 sample was bzip2-compressed, the recompiled version now uses the more performant zlib compression. Functionality-wise, our newly observed wiper performs a justified reboot (0x2, EWX_REBOOT) whereas the Banco de Chile variant merely performed an unjustified shut-down (0x8, EWX_POWEROFF).",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"MBR Killer script attempts a reboot\": The script performs a system reboot -> T1529.\n   - \"functionality is implemented within the NSIS installer\": The installer is the delivery/execution mechanism -> T1059 (Command and Scripting Interpreter).\n   - \"wiper we observed was not packed\": The wiper is the malicious payload -> T1027 (Obfuscated Files or Information - implied by the discussion of packing/compression).\n   - \"wiper performs a justified reboot\": The wiper executes the reboot -> T1529 (second occurrence).\n   - \"wiper ... 2016 Banco de Chile wiper component\": The wiper performs disk wiping -> T1561 (Disk Wipe).\n\n2. Temporal relations:\n   - The script (NSIS installer) contains the functionality that performs the reboot: C30_A2 OVERLAP C30_A1.\n   - The wiper (malicious payload) performs the reboot: C30_A4 OVERLAP C30_A5.\n   - The wiper performs the disk wipe and then the reboot: C30_A4 NEXT C30_A5.\n\n3. Refinement:\n   - C30_A1: T1529 (MBR Killer script reboot)\n   - C30_A2: T1059 (NSIS installer)\n   - C30_A3: T1027 (Wiper packing/compression)\n   - C30_A4: T1561 (Wiper disk wipe)\n   - C30_A5: T1529 (Wiper reboot)\n\n4. Check:\n   - C30_A2 OVERLAP C30_A1 (The script functionality is within the installer).\n   - C30_A4 NEXT C30_A5 (Wiper wipes then reboots).\n   - C30_A4 OVERLAP C30_A5 (The reboot is part of the wiper's execution flow).\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C30_A1\",\n      \"type\": \"T1529\",\n      \"mention\": \"MBR Killer script attempts a reboot\"\n    },\n    {\n      \"id\": \"C30_A2\",\n      \"type\": \"T1059\",\n      \"mention\": \"NSIS installer\"\n    },\n    {\n      \"id\": \"C30_A3\",\n      \"type\": \"T1027\",\n      \"mention\": \"wiper we observed was not packed\"\n    },\n    {\n      \"id\": \"C30_A4\",\n      \"type\": \"T1561\",\n      \"mention\": \"wiper\"\n    },\n    {\n      \"id\": \"C30_A5\",\n      \"type\": \"T1529\",\n      \"mention\": \"wiper performs a justified reboot\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C30_A2\",\n      \"target\": \"C30_A1\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C30_A4\",\n      \"target\": \"C30_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C30_A4\",\n      \"target\": \"C30_A5\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  }
+ ]
+}

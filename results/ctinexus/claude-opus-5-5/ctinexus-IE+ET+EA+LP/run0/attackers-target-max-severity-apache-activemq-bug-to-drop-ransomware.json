@@ -1,0 +1,395 @@
+{
+ "doc": "attackers-target-max-severity-apache-activemq-bug-to-drop-ransomware",
+ "triples": [
+  {
+   "subject": "Apache ActiveMQ Servers",
+   "relation": "exposed to",
+   "object": "CVE-2023-46604",
+   "subject_mentions": [
+    "Apache ActiveMQ Servers",
+    "ActiveMQ message broker"
+   ],
+   "object_mentions": [
+    "CVE-2023-46604"
+   ],
+   "subject_surface": "Apache ActiveMQ Servers",
+   "object_surface": "CVE-2023-46604",
+   "subject_type": "Infrastructure",
+   "object_type": "Vulnerability",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2023-46604",
+   "relation": "is a",
+   "object": "remote code execution",
+   "subject_mentions": [
+    "CVE-2023-46604"
+   ],
+   "object_mentions": [
+    "remote code execution"
+   ],
+   "subject_surface": "CVE-2023-46604",
+   "object_surface": "remote code execution",
+   "subject_type": "Vulnerability",
+   "object_type": "Vulnerability",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2023-46604",
+   "relation": "affects",
+   "object": "Apache ActiveMQ",
+   "subject_mentions": [
+    "CVE-2023-46604"
+   ],
+   "object_mentions": [
+    "Apache ActiveMQ",
+    "outdated versions of Apache ActiveMQ"
+   ],
+   "subject_surface": "CVE-2023-46604",
+   "object_surface": "Apache ActiveMQ",
+   "subject_type": "Vulnerability",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "Apache Software Foundation",
+   "relation": "disclosed",
+   "object": "CVE-2023-46604",
+   "subject_mentions": [
+    "Apache Software Foundation"
+   ],
+   "object_mentions": [
+    "CVE-2023-46604"
+   ],
+   "subject_surface": "Apache Software Foundation",
+   "object_surface": "CVE-2023-46604",
+   "subject_type": "Organization",
+   "object_type": "Vulnerability",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2023-46604",
+   "relation": "disclosed on",
+   "object": "2020",
+   "subject_mentions": [
+    "CVE-2023-46604"
+   ],
+   "object_mentions": [
+    "2020",
+    "Oct. 27"
+   ],
+   "subject_surface": "CVE-2023-46604",
+   "object_surface": "Oct. 27",
+   "subject_type": "Vulnerability",
+   "object_type": "Time",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2023-46604",
+   "relation": "allows remote attacker to",
+   "object": "execute arbitrary commands on affected systems",
+   "subject_mentions": [
+    "CVE-2023-46604"
+   ],
+   "object_mentions": [
+    "execute arbitrary commands on affected systems"
+   ],
+   "subject_surface": "CVE-2023-46604",
+   "object_surface": "execute arbitrary commands on affected systems",
+   "subject_type": "Vulnerability",
+   "object_type": "Malware Characteristic:Capability",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2023-46604",
+   "relation": "requires access to",
+   "object": "Apache ActiveMQ Servers",
+   "subject_mentions": [
+    "CVE-2023-46604"
+   ],
+   "object_mentions": [
+    "Apache ActiveMQ Servers",
+    "ActiveMQ message broker"
+   ],
+   "subject_surface": "CVE-2023-46604",
+   "object_surface": "ActiveMQ message broker",
+   "subject_type": "Vulnerability",
+   "object_type": "Infrastructure",
+   "stage": "EA"
+  },
+  {
+   "subject": "Proof-of-concept exploit code",
+   "relation": "publicly available for",
+   "object": "CVE-2023-46604",
+   "subject_mentions": [
+    "Proof-of-concept exploit code"
+   ],
+   "object_mentions": [
+    "CVE-2023-46604"
+   ],
+   "subject_surface": "Proof-of-concept exploit code",
+   "object_surface": "CVE-2023-46604",
+   "subject_type": "Tool",
+   "object_type": "Vulnerability",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rapid7",
+   "relation": "observed exploit activity targeting",
+   "object": "CVE-2023-46604",
+   "subject_mentions": [
+    "Rapid7"
+   ],
+   "object_mentions": [
+    "CVE-2023-46604"
+   ],
+   "subject_surface": "Rapid7",
+   "object_surface": "CVE-2023-46604",
+   "subject_type": "Organization",
+   "object_type": "Vulnerability",
+   "stage": "EA"
+  },
+  {
+   "subject": "exploit activity",
+   "relation": "observed at",
+   "object": "two customer locations",
+   "subject_mentions": [
+    "exploit activity"
+   ],
+   "object_mentions": [
+    "two customer locations"
+   ],
+   "subject_surface": "exploit activity",
+   "object_surface": "two customer locations",
+   "subject_type": "Event",
+   "object_type": "Location",
+   "stage": "EA"
+  },
+  {
+   "subject": "HelloKitty",
+   "relation": "exploits",
+   "object": "CVE-2023-46604",
+   "subject_mentions": [
+    "HelloKitty"
+   ],
+   "object_mentions": [
+    "CVE-2023-46604"
+   ],
+   "subject_surface": "HelloKitty",
+   "object_surface": "CVE-2023-46604",
+   "subject_type": "Attacker",
+   "object_type": "Vulnerability",
+   "stage": "EA"
+  },
+  {
+   "subject": "HelloKitty",
+   "relation": "deploys",
+   "object": "ransomware",
+   "subject_mentions": [
+    "HelloKitty"
+   ],
+   "object_mentions": [
+    "ransomware",
+    "ransomware binaries"
+   ],
+   "subject_surface": "HelloKitty",
+   "object_surface": "ransomware binaries",
+   "subject_type": "Attacker",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "HelloKitty",
+   "relation": "targeted",
+   "object": "Apache ActiveMQ",
+   "subject_mentions": [
+    "HelloKitty"
+   ],
+   "object_mentions": [
+    "Apache ActiveMQ",
+    "outdated versions of Apache ActiveMQ"
+   ],
+   "subject_surface": "HelloKitty",
+   "object_surface": "outdated versions of Apache ActiveMQ",
+   "subject_type": "Attacker",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rapid7",
+   "relation": "attributed malicious activity to",
+   "object": "HelloKitty",
+   "subject_mentions": [
+    "Rapid7"
+   ],
+   "object_mentions": [
+    "HelloKitty"
+   ],
+   "subject_surface": "Rapid7",
+   "object_surface": "HelloKitty",
+   "subject_type": "Organization",
+   "object_type": "Attacker",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rapid7",
+   "relation": "attributed based on",
+   "object": "ransom note",
+   "subject_mentions": [
+    "Rapid7"
+   ],
+   "object_mentions": [
+    "ransom note"
+   ],
+   "subject_surface": "Rapid7",
+   "object_surface": "ransom note",
+   "subject_type": "Organization",
+   "object_type": "Information",
+   "stage": "EA"
+  },
+  {
+   "subject": "HelloKitty",
+   "relation": "is a",
+   "object": "ransomware",
+   "subject_mentions": [
+    "HelloKitty"
+   ],
+   "object_mentions": [
+    "ransomware",
+    "ransomware binaries"
+   ],
+   "subject_surface": "HelloKitty",
+   "object_surface": "ransomware",
+   "subject_type": "Malware",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "HelloKitty",
+   "relation": "active since",
+   "object": "2020",
+   "subject_mentions": [
+    "HelloKitty"
+   ],
+   "object_mentions": [
+    "2020",
+    "Oct. 27"
+   ],
+   "subject_surface": "HelloKitty",
+   "object_surface": "2020",
+   "subject_type": "Attacker",
+   "object_type": "Time",
+   "stage": "EA"
+  },
+  {
+   "subject": "HelloKitty",
+   "relation": "uses",
+   "object": "double-extortion attacks",
+   "subject_mentions": [
+    "HelloKitty"
+   ],
+   "object_mentions": [
+    "double-extortion attacks",
+    "encrypting data",
+    "stealing data",
+    "encrypt data"
+   ],
+   "subject_surface": "HelloKitty",
+   "object_surface": "double-extortion attacks",
+   "subject_type": "Attacker",
+   "object_type": "Malware Characteristic:Behavior",
+   "stage": "EA"
+  },
+  {
+   "subject": "double-extortion attacks",
+   "relation": "involves",
+   "object": "double-extortion attacks",
+   "subject_mentions": [
+    "double-extortion attacks",
+    "encrypting data",
+    "stealing data",
+    "encrypt data"
+   ],
+   "object_mentions": [
+    "double-extortion attacks",
+    "encrypting data",
+    "stealing data",
+    "encrypt data"
+   ],
+   "subject_surface": "double-extortion attacks",
+   "object_surface": "encrypting data",
+   "subject_type": "Malware Characteristic:Behavior",
+   "object_type": "Malware Characteristic:Behavior",
+   "stage": "EA"
+  },
+  {
+   "subject": "double-extortion attacks",
+   "relation": "involves",
+   "object": "double-extortion attacks",
+   "subject_mentions": [
+    "double-extortion attacks",
+    "encrypting data",
+    "stealing data",
+    "encrypt data"
+   ],
+   "object_mentions": [
+    "double-extortion attacks",
+    "stealing data",
+    "encrypting data",
+    "encrypt data"
+   ],
+   "subject_surface": "double-extortion attacks",
+   "object_surface": "stealing data",
+   "subject_type": "Malware Characteristic:Behavior",
+   "object_type": "Malware Characteristic:Behavior",
+   "stage": "EA"
+  },
+  {
+   "subject": "HelloKitty",
+   "relation": "made multiple attempts to",
+   "object": "double-extortion attacks",
+   "subject_mentions": [
+    "HelloKitty"
+   ],
+   "object_mentions": [
+    "double-extortion attacks",
+    "encrypt data",
+    "encrypting data",
+    "stealing data"
+   ],
+   "subject_surface": "HelloKitty",
+   "object_surface": "encrypt data",
+   "subject_type": "Attacker",
+   "object_type": "Malware Characteristic:Behavior",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rapid7",
+   "relation": "labeled threat actor as",
+   "object": "clumsy",
+   "subject_mentions": [
+    "Rapid7"
+   ],
+   "object_mentions": [
+    "clumsy"
+   ],
+   "subject_surface": "Rapid7",
+   "object_surface": "clumsy",
+   "subject_type": "Organization",
+   "object_type": "Information",
+   "stage": "EA"
+  },
+  {
+   "subject": "exploit activity",
+   "relation": "targets",
+   "object": "CVE-2023-46604",
+   "subject_mentions": [
+    "exploit activity"
+   ],
+   "object_mentions": [
+    "CVE-2023-46604"
+   ],
+   "stage": "LP"
+  }
+ ]
+}

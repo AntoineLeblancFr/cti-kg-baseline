@@ -1,0 +1,314 @@
+{
+ "nodes": [
+  {
+   "id": "T1189",
+   "mentions": [
+    "potential watering hole hosted on a login page of a legitimate Israeli shipping company",
+    "the watering hole"
+   ]
+  },
+  {
+   "id": "T1071",
+   "mentions": [
+    "sending a POST request with preliminary data about the logged user to an attacker controlled non-ASCII Punycode domain",
+    "using HTTPs-based communication",
+    "using SMTP for C2 communication"
+   ]
+  },
+  {
+   "id": "T1566",
+   "mentions": [
+    "utilize a .xls lure file designed as a fake job offer",
+    "uses a fake NexisLexis job offer as a lure"
+   ]
+  },
+  {
+   "id": "T1105",
+   "mentions": [
+    "installs SUGARDUMP",
+    "downloaded from a known UNC3890 C2"
+   ]
+  },
+  {
+   "id": "T1583",
+   "mentions": [
+    "usage of domains with similar themes"
+   ]
+  },
+  {
+   "id": "T1095",
+   "mentions": [
+    "establishes a reverse shell over TCP to a hardcoded C&C address"
+   ]
+  },
+  {
+   "id": "T1543",
+   "mentions": [
+    "create a new service called “Service1”"
+   ]
+  },
+  {
+   "id": "T1571",
+   "mentions": [
+    "establish a new TCP connection to an embedded C&C address via port 4585"
+   ]
+  },
+  {
+   "id": "T1059",
+   "mentions": [
+    "interpreted as a CMD command for execution"
+   ]
+  },
+  {
+   "id": "T1555",
+   "mentions": [
+    "harvesting credentials from Chrome, Opera and Edge Chromium browsers",
+    "browser credential harvesting tool",
+    "harvest credentials from the following browsers",
+    "harvests credentials from Chromium-based browsers Chrome, Opera and Edge"
+   ]
+  },
+  {
+   "id": "T1074",
+   "mentions": [
+    "stores the credentials",
+    "saves the stolen credentials under in a .txt file",
+    "The data is saved in a new file under %TEMP%\\DebugLogWindowsDefender.txt"
+   ]
+  },
+  {
+   "id": "T1048",
+   "mentions": [
+    "utilizes Yahoo, Yandex and Gmail addresses for exfiltration",
+    "send the file “CrashLog.txt” via email"
+   ]
+  },
+  {
+   "id": "T1083",
+   "mentions": [
+    "attempts to locate the folder"
+   ]
+  },
+  {
+   "id": "T1036",
+   "mentions": [
+    "copy itself into “TabRoaming” folder again under the name “CrashReporter.exe”"
+   ]
+  },
+  {
+   "id": "T1053",
+   "mentions": [
+    "a scheduled task is created",
+    "The scheduled task is configured to execute CrashReporter.exe during user logon"
+   ]
+  },
+  {
+   "id": "T1218",
+   "mentions": [
+    "execute an embedded PE file using RunDLL"
+   ]
+  },
+  {
+   "id": "T1041",
+   "mentions": [
+    "sends the stolen credentials to an UNC3890 C2 server",
+    "sent over HTTP to an UNC3890 C2 server"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "T1189",
+   "target": "T1071",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1566",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    1,
+    2
+   ]
+  },
+  {
+   "source": "T1571",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1555",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1083",
+   "target": "T1036",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1053",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1053",
+   "target": "T1555",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1555",
+   "target": "T1048",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1218",
+   "target": "T1555",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1555",
+   "target": "T1041",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1555",
+   "target": "T1074",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  },
+  {
+   "source": "T1074",
+   "target": "T1041",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  }
+ ],
+ "merge_stats": {
+  "invalid_technique": 0,
+  "invalid_relation": 0,
+  "self_pair": 0,
+  "dangling": 0
+ },
+ "doc": "r-1122",
+ "n_chunks": 12,
+ "parse_failures": 0,
+ "refusals": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "While Mandiant primarily identified post-exploitation implants utilized by UNC3890, there are some findings that shed light about their initial access methodologies. Mandiant identified UNC3890 potentially used the following initial access vectors: Watering holes – Mandiant identified a potential watering hole hosted on a login page of a legitimate Israeli shipping company, which was likely compromised by UNC3890. The watering hole was active at least until November 2021, and upon entering the legitimate login page, the user would be sending a POST request with preliminary data about the logged user to an attacker controlled non-ASCII Punycode domain (lirıkedin[. ]com, interpreted as xn--lirkedin-vkb[.]com). The URL structure of the POST request: hxxps[:]//xn--lirkedin-vkb[.]com/object[.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C0_A1\",\n      \"type\": \"T1189\",\n      \"mention\": \"potential watering hole hosted on a login page of a legitimate Israeli shipping company\"\n    },\n    {\n      \"id\": \"C0_A2\",\n      \"type\": \"T1071\",\n      \"mention\": \"sending a POST request with preliminary data about the logged user to an attacker controlled non-ASCII Punycode domain\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C0_A1\",\n      \"target\": \"C0_A2\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 1,
+   "text": "The URL structure of the POST request: hxxps[:]//xn--lirkedin-vkb[.]com/object[. ]php?browser=<user_browser>&ip=<user_ip> When we inspected the watering hole, it was already inactive, but it was most likely used to target clients and users of that Israeli shipping company, in particular, one’s shipping or handling heat-sensitive cargo (based on the nature of the compromised website). We have an additional indication of an attempted targeting of another major Israeli shipping company by UNC3890, which is consistent with the watering hole. Credentials harvesting by masquerading as legitimate services – we uncovered several domains resolving to UNC3890’s C2 servers. Some of the domains were masquerading as legitimate services and entities, as can be observed in the table below. UNC3890 may have used these domains to harvest credentials to legitimate services, to send phishing lures, or to overall mask their activity and blend in with expected network traffic. It should be noted that many of these domains were hosted on the same infrastructure used by UNC3890, but date back to late 2020, which is before we can corroborate UNC3890 has been active. In addition, we identified an UNC3890 server that hosted several ZIP files containing scraped contents of Facebook and Instagram accounts of legitimate individuals. It is possible they were targeted by UNC3890, or used as lures in a social engineering effort. Fake job offers, potentially as part of a phishing or watering hole campaign – we observed UNC3890 utilize a .xls lure file designed as a fake job offer (MD5: 639f83fa4265ddbb43e85b763fe3dbac) which installs SUGARDUMP, a credential harvesting tool.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C1_A1\",\n      \"type\": \"T1189\",\n      \"mention\": \"the watering hole\"\n    },\n    {\n      \"id\": \"C1_A2\",\n      \"type\": \"T1566\",\n      \"mention\": \"utilize a .xls lure file designed as a fake job offer\"\n    },\n    {\n      \"id\": \"C1_A3\",\n      \"type\": \"T1105\",\n      \"mention\": \"installs SUGARDUMP\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C1_A2\",\n      \"target\": \"C1_A3\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 2,
+   "text": "Fake job offers, potentially as part of a phishing or watering hole campaign – we observed UNC3890 utilize a .xls lure file designed as a fake job offer (MD5: 639f83fa4265ddbb43e85b763fe3dbac) which installs SUGARDUMP, a credential harvesting tool. The job offer was for a software developer position in LexisNexis, a company offering a data analytics solution. Fake commercials for AI-based robotic dolls – one of UNC3890’s most recent endeavor to target victims includes the usage of a video commercial for AI-based robotic dolls, used as a lure to deliver SUGARDUMP. In addition, we observed UNC3890 usage of domains with similar themes such as naturaldolls[. ]store (hosting a fake Outlook login page) and xxx-doll[.]com. In addition, UNC3890 infrastructure hosted a fake page for the alleged purchasing of robotic dolls, redirecting victims to an attacker controlled infrastructure. After gaining initial access, UNC3890 utilizes a broad toolset to access and control the victim’s environment. In this sector we will focus on the analysis of two of UNC3890’s proprietary tools we identified in our investigation: the SUGARUSH backdoor, and the SUGARDUMP credential harvesting tool. We will also provide a brief analysis of the public tools utilized by UNC3890. Most of the tools were available for download directly from UNC3890 controlled infrastructure, indicating they may have been served as 1st stage implants. Alternatively, they may have been used as 2nd stages (or later), but UNC3890 may have misconfigured their infrastructure, making it publicly accessible.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C2_A1\",\n      \"type\": \"T1566\",\n      \"mention\": \"utilize a .xls lure file designed as a fake job offer\"\n    },\n    {\n      \"id\": \"C2_A2\",\n      \"type\": \"T1105\",\n      \"mention\": \"installs SUGARDUMP\"\n    },\n    {\n      \"id\": \"C2_A3\",\n      \"type\": \"T1583\",\n      \"mention\": \"usage of domains with similar themes\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C2_A1\",\n      \"target\": \"C2_A2\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 3,
+   "text": "Alternatively, they may have been used as 2nd stages (or later), but UNC3890 may have misconfigured their infrastructure, making it publicly accessible. SUGARUSH is a small custom backdoor that establishes a reverse shell over TCP to a hardcoded C&C address. Upon first execution, SUGARUSH will create a new service called “Service1”. Subsequently, SUGARUSH creates a logging folder called “Logs”, and stores it under its current execution path. A new folder named “ServiceLog” is created in the “Logs” folder, and a new log file is written with the message “Service is started at <current_date>”. The name of the log files is the current date of the infected machine.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C3_A1\",\n      \"type\": \"T1095\",\n      \"mention\": \"establishes a reverse shell over TCP to a hardcoded C&C address\"\n    },\n    {\n      \"id\": \"C3_A2\",\n      \"type\": \"T1543\",\n      \"mention\": \"create a new service called “Service1”\"\n    }\n  ],\n  \"relations\": []\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 4,
+   "text": "The name of the log files is the current date of the infected machine. SUGARUSH will then check for internet connectivity of the host and will create a log file indicating the result with message “You are online at <current_date>” or “You are offline at <current_date>”. If the attempt for internet connection is successful, SUGARUSH will establish a new TCP connection to an embedded C&C address via port 4585. SUGARUSH then waits to receive an answer from the C2 which will be interpreted as a CMD command for execution. SUGARUSH Samples: SUGARDUMP is a small custom utility used for harvesting credentials from Chrome, Opera and Edge Chromium browsers. When executed SUGARDUMP will access the following paths: Out of each path SUGARDUMP will attempt collect specific folders: Afterwards, SUGARDUMP will extract all of the available usernames and passwords from these folders. The collected information is subsequently stored in the following format: We observed several versions of SUGARDUMP: - SUGARDUMP first known version, dated to early 2021.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C4_A1\",\n      \"type\": \"T1571\",\n      \"mention\": \"establish a new TCP connection to an embedded C&C address via port 4585\"\n    },\n    {\n      \"id\": \"C4_A2\",\n      \"type\": \"T1059\",\n      \"mention\": \"interpreted as a CMD command for execution\"\n    },\n    {\n      \"id\": \"C4_A3\",\n      \"type\": \"T1555\",\n      \"mention\": \"harvesting credentials from Chrome, Opera and Edge Chromium browsers\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C4_A1\",\n      \"target\": \"C4_A2\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 5,
+   "text": "The collected information is subsequently stored in the following format: We observed several versions of SUGARDUMP: - SUGARDUMP first known version, dated to early 2021. This early version stores the credentials without exfiltrating them. It is possible it was an unfinished version, or that UNC3890 used other tools and/or manually connect to the victim to exfiltrate the stolen credentials. - SUGARDUMP using SMTP-based communication, dated to late 2021-early 2022. This version utilizes Yahoo, Yandex and Gmail addresses for exfiltration, and uses a commercial AI-driven robotic dolls as a lure. - SUGARDUMP using HTTPs-based communication, dated to April 2022.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C5_A1\",\n      \"type\": \"T1074\",\n      \"mention\": \"stores the credentials\"\n    },\n    {\n      \"id\": \"C5_A2\",\n      \"type\": \"T1048\",\n      \"mention\": \"utilizes Yahoo, Yandex and Gmail addresses for exfiltration\"\n    },\n    {\n      \"id\": \"C5_A3\",\n      \"type\": \"T1071\",\n      \"mention\": \"using HTTPs-based communication\"\n    }\n  ],\n  \"relations\": []\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 6,
+   "text": "- SUGARDUMP using HTTPs-based communication, dated to April 2022. This version uses a fake NexisLexis job offer as a lure. SUGARDUMP first known version – dated to early 2021, we observed two variants of this version: the first one saves the stolen credentials under in a .txt file under the path: “C:\\\\Users\\\\User\\\\Desktop\\\\test2.txt”. The second variant prints the stolen credentials as a CMD output. We observed two PDB paths contained in SUGARDUMP samples: - C:\\Users\\User\\source\\repos \\passrecover\\passrecover\\obj\\Release\\passrecover.pdb – we observed a similar PDB path (the part in bold ) used in a toolset (for example, MD5: 69b2ab3369823032991d4b306a170425) by UNC2448, an actor affiliated with Iran, which was mentioned in a U.S. government statement in November 17, 2021. Since this is a rather generic PDB path, this similarity may be circumstantial, and we consider it a weak link.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C6_A1\",\n      \"type\": \"T1071\",\n      \"mention\": \"using HTTPs-based communication\"\n    },\n    {\n      \"id\": \"C6_A2\",\n      \"type\": \"T1566\",\n      \"mention\": \"uses a fake NexisLexis job offer as a lure\"\n    },\n    {\n      \"id\": \"C6_A3\",\n      \"type\": \"T1074\",\n      \"mention\": \"saves the stolen credentials under in a .txt file\"\n    }\n  ],\n  \"relations\": []\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 7,
+   "text": "Since this is a rather generic PDB path, this similarity may be circumstantial, and we consider it a weak link. - C:\\Users\\User\\Desktop\\sourc\\Chrome-Password-Recovery-master\\Chrome-Password-Recovery-master\\obj\\Debug\\ChromeRecovery.pdb SUGARDUMP using SMTP for C2 communication – dated to late 2021-early 2022. This variant was downloaded from a known UNC3890 C2 (URL: hxxp://128.199.6[. ]246/3-Video-VLC.exe), and is a slightly more advanced version with similar credential harvesting functionality. The downloaded file “3-Video-VLC.exe” (MD5: ae0a16b6feddd53d1d52ff50d85a42d5) is a Windows installer which, upon execution, drops and executes two files under the path %AppData%\\\\Roaming\\\\: - CrashReporter.exe (MD5: 084ad50044d6650f9ed314e99351a608) – a browser credential harvesting tool (SUGARDUMP). - RealDo1080.mp4 (MD5: d8fb3b6f5681cf5eec2b89be9b632b05) – a social engineering video, played using Windows Media Player while CrashReporter.exe is executed.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C7_A1\",\n      \"type\": \"T1071\",\n      \"mention\": \"using SMTP for C2 communication\"\n    },\n    {\n      \"id\": \"C7_A2\",\n      \"type\": \"T1105\",\n      \"mention\": \"downloaded from a known UNC3890 C2\"\n    },\n    {\n      \"id\": \"C7_A3\",\n      \"type\": \"T1555\",\n      \"mention\": \"browser credential harvesting tool\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C7_A2\",\n      \"target\": \"C7_A3\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 8,
+   "text": "- RealDo1080.mp4 (MD5: d8fb3b6f5681cf5eec2b89be9b632b05) – a social engineering video, played using Windows Media Player while CrashReporter.exe is executed. The video contains a commercial for AI-driven robotic dolls. Upon first execution, CrashReporter.exe (SUGARDUMP) attempts to locate the folder: %AppData%\\\\Microsoft\\\\Edge\\\\User Data\\\\CrashPad\\\\ If it wasn’t found it will search for folder: %AppData%\\\\Microsoft\\\\Internet Explorer\\\\TabRoaming\\\\ If the latter folder is not found as well, the malware proceeds to create it. The malware will then copy itself into “TabRoaming” folder again under the name “CrashReporter.exe”. Subsequently, a scheduled task is created, which ensures the persistence of this version of SUGARDUMP: - In Windows 7 the scheduled task is called: \"MicrosoftInternetExplorerCrashRepoeterTaskMachineUA\", and contains the description \"Keep your Microsoft software without any bugs. If this task is disabled or stopped, your Microsoft software may not work properly, meaning bugs that may arise cannot be fixed and features may not work.” - In other Windows OS versions the scheduled task is called: \"MicrosoftEdgeCrashRepoeterTaskMachineUA\", and contains the description “Keep your Microsoft software without any bugs. If this task is disabled or stopped, your Edge browser may not work properly, meaning bugs that may arise cannot be fixed and features may not work.”",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C8_A1\",\n      \"type\": \"T1083\",\n      \"mention\": \"attempts to locate the folder\"\n    },\n    {\n      \"id\": \"C8_A2\",\n      \"type\": \"T1036\",\n      \"mention\": \"copy itself into “TabRoaming” folder again under the name “CrashReporter.exe”\"\n    },\n    {\n      \"id\": \"C8_A3\",\n      \"type\": \"T1053\",\n      \"mention\": \"a scheduled task is created\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C8_A1\",\n      \"target\": \"C8_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C8_A2\",\n      \"target\": \"C8_A3\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 9,
+   "text": "If this task is disabled or stopped, your Edge browser may not work properly, meaning bugs that may arise cannot be fixed and features may not work.” The scheduled task is configured to execute CrashReporter.exe during user logon. The malware then attempts to connect to “smtp.yandex.com” and “smtp.mail.yahoo.com” via port 587. If the attempt is successful, the malware starts to harvest bowser related information on the host. This version of SUGARDUMP harvest credentials from the following browsers: - Firefox (added functionality with relation to the previous version ) - Chrome - Opera - Edge For each browser the malware attempts to extract login credentials from the following paths: This version of SUGARDUMP also extracts the browser’s version, browsing history, bookmarks, and cookies. The extracted data structure looks as follows: The collected data is subsequently encoded using base64 and stored under: %<malware_execution_folder>%\\\\CrashLog.txt The malware will then send the file “CrashLog.txt” via email, by connecting and sending it from one of the two following email addresses: The email is sent to one of these four email addresses: The subject for each message would be “VLC Player”, with “CrashLog.txt” attached. If SUGARDUMP fails to send the message, it creates a new file under: %<malware_current_execution_path>%\\\\CrashLogName.txt, and writes to the file the error details. \"CrashLogName.txt\" is also sent via email, using the same method mentioned above.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C9_A1\",\n      \"type\": \"T1053\",\n      \"mention\": \"The scheduled task is configured to execute CrashReporter.exe during user logon\"\n    },\n    {\n      \"id\": \"C9_A2\",\n      \"type\": \"T1555\",\n      \"mention\": \"harvest credentials from the following browsers\"\n    },\n    {\n      \"id\": \"C9_A3\",\n      \"type\": \"T1048\",\n      \"mention\": \"send the file “CrashLog.txt” via email\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C9_A1\",\n      \"target\": \"C9_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C9_A2\",\n      \"target\": \"C9_A3\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 10,
+   "text": "\"CrashLogName.txt\" is also sent via email, using the same method mentioned above. Afterwards, the malware terminates its execution. SUGARDUMP using HTTP for C2 communication – dated to April 2022, this version sends the stolen credentials to an UNC3890 C2 server (144.202.123[.]248:80). We observed this version dropped by a .xls file which contains a fake job offer to a software developer position in NexisLexis, a data analytics platform (MD5: 639f83fa4265ddbb43e85b763fe3dbac). The .xls file contains a Macro, which upon enablement attempts to execute an embedded PE file using RunDLL (MD5: e125ed072fc4529687d98cf4c62e283e). The PE file is the newest version of SUGARDUMP we observed so far. Like previous versions, this version of SUGARDUMP harvests credentials from Chromium-based browsers Chrome, Opera and Edge.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C10_A1\",\n      \"type\": \"T1218\",\n      \"mention\": \"execute an embedded PE file using RunDLL\"\n    },\n    {\n      \"id\": \"C10_A2\",\n      \"type\": \"T1555\",\n      \"mention\": \"harvests credentials from Chromium-based browsers Chrome, Opera and Edge\"\n    },\n    {\n      \"id\": \"C10_A3\",\n      \"type\": \"T1041\",\n      \"mention\": \"sends the stolen credentials to an UNC3890 C2 server\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C10_A1\",\n      \"target\": \"C10_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C10_A2\",\n      \"target\": \"C10_A3\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 11,
+   "text": "Like previous versions, this version of SUGARDUMP harvests credentials from Chromium-based browsers Chrome, Opera and Edge. The data is saved in a new file under %TEMP%\\\\DebugLogWindowsDefender.txt. The collected data is subsequently encrypted using AES encryption using Cipher Block Chaining (CBC) mode. The encryption key is the Sha256 of an embedded password: “1qazXSW@3edc123456be name KHODA 110 ! !)1qazXSW@3edc”. The word “KHODA” means god in Farsi. After the encryption process, the data is also encoded using Base64, and subsequently sent over HTTP to an UNC3890 C2 server: 144.202.123[.]248:80. The .NET project for this version of SUGARDUMP was named \"yaal\", which is the Farsi word for a horse’s mane. This, along with the use of the word “KHODA” in SUGARDUMP’s encryption key, may strengthen the possibility that the developers of SUGARDUMP are Farsi speakers. SUGARDUMP Samples:",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C11_A1\",\n      \"type\": \"T1555\",\n      \"mention\": \"harvests credentials from Chromium-based browsers Chrome, Opera and Edge\"\n    },\n    {\n      \"id\": \"C11_A2\",\n      \"type\": \"T1074\",\n      \"mention\": \"The data is saved in a new file under %TEMP%\\\\DebugLogWindowsDefender.txt\"\n    },\n    {\n      \"id\": \"C11_A3\",\n      \"type\": \"T1041\",\n      \"mention\": \"sent over HTTP to an UNC3890 C2 server\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C11_A1\",\n      \"target\": \"C11_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C11_A2\",\n      \"target\": \"C11_A3\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  }
+ ]
+}

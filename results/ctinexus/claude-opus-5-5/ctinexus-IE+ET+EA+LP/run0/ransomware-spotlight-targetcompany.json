@@ -1,0 +1,260 @@
+{
+ "doc": "ransomware-spotlight-targetcompany",
+ "triples": [
+  {
+   "subject": "TargetCompany",
+   "relation": "gave interview in",
+   "object": "January 2023",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    "January 2023",
+    "mid- to late 2022"
+   ],
+   "subject_surface": "TargetCompany",
+   "object_surface": "January 2023",
+   "subject_type": "Attacker",
+   "object_type": "Time",
+   "stage": "EA"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "changes encryption algorithm with each",
+   "object": "major update",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    "major update"
+   ],
+   "subject_surface": "TargetCompany",
+   "object_surface": "major update",
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic:Variants",
+   "stage": "EA"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "earlier variants provided",
+   "object": ".onion contact site",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    ".onion contact site"
+   ],
+   "subject_surface": "TargetCompany",
+   "object_surface": ".onion contact site",
+   "subject_type": "Malware",
+   "object_type": "Indicator:URL",
+   "stage": "EA"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "earlier variants dropped ransom note",
+   "object": "How to decrypt files.txt",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    "How to decrypt files.txt",
+    "HOW TO RECOVER!!.txt"
+   ],
+   "subject_surface": "TargetCompany",
+   "object_surface": "How to decrypt files.txt",
+   "subject_type": "Malware",
+   "object_type": "Indicator:File",
+   "stage": "EA"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "earlier variants used as file name extension",
+   "object": "name of targeted enterprise",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    "name of targeted enterprise"
+   ],
+   "subject_surface": "TargetCompany",
+   "object_surface": "name of targeted enterprise",
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic:Feature",
+   "stage": "EA"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "was given the name",
+   "object": "Fargo",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    "Fargo",
+    "Mallox"
+   ],
+   "subject_surface": "TargetCompany",
+   "object_surface": "Fargo",
+   "subject_type": "Attacker",
+   "object_type": "Attacker",
+   "stage": "EA"
+  },
+  {
+   "subject": "Fargo",
+   "relation": "was named in",
+   "object": "January 2023",
+   "subject_mentions": [
+    "Fargo",
+    "Mallox"
+   ],
+   "object_mentions": [
+    "January 2023",
+    "mid- to late 2022"
+   ],
+   "subject_surface": "Fargo",
+   "object_surface": "mid- to late 2022",
+   "subject_type": "Attacker",
+   "object_type": "Time",
+   "stage": "EA"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "uses file extension",
+   "object": ".mallox",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    ".mallox",
+    ".xollam"
+   ],
+   "subject_surface": "TargetCompany",
+   "object_surface": ".mallox",
+   "subject_type": "Malware",
+   "object_type": "Indicator:File",
+   "stage": "EA"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "uses file extension",
+   "object": ".mallox",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    ".mallox",
+    ".xollam"
+   ],
+   "subject_surface": "TargetCompany",
+   "object_surface": ".xollam",
+   "subject_type": "Malware",
+   "object_type": "Indicator:File",
+   "stage": "EA"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "uses encryption algorithm",
+   "object": "Chacha20",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    "Chacha20",
+    "Curve 25519",
+    "AES-128"
+   ],
+   "subject_surface": "TargetCompany",
+   "object_surface": "Chacha20",
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic:Feature",
+   "stage": "EA"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "uses encryption algorithm",
+   "object": "Chacha20",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    "Chacha20",
+    "Curve 25519",
+    "AES-128"
+   ],
+   "subject_surface": "TargetCompany",
+   "object_surface": "Curve 25519",
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic:Feature",
+   "stage": "EA"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "uses encryption algorithm",
+   "object": "Chacha20",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    "Chacha20",
+    "AES-128",
+    "Curve 25519"
+   ],
+   "subject_surface": "TargetCompany",
+   "object_surface": "AES-128",
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic:Feature",
+   "stage": "EA"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "established data leak site under name",
+   "object": "Fargo",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    "Fargo",
+    "Mallox"
+   ],
+   "subject_surface": "TargetCompany",
+   "object_surface": "Mallox",
+   "subject_type": "Attacker",
+   "object_type": "Attacker",
+   "stage": "EA"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "later variants dropped ransom note",
+   "object": "How to decrypt files.txt",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    "How to decrypt files.txt",
+    "HOW TO RECOVER!!.txt"
+   ],
+   "subject_surface": "TargetCompany",
+   "object_surface": "HOW TO RECOVER!!.txt",
+   "subject_type": "Malware",
+   "object_type": "Indicator:File",
+   "stage": "EA"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "operates",
+   "object": "TargetCompany",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    "TargetCompany"
+   ],
+   "subject_surface": "TargetCompany",
+   "object_surface": "TargetCompany",
+   "subject_type": "Attacker",
+   "object_type": "Malware",
+   "stage": "EA"
+  }
+ ]
+}

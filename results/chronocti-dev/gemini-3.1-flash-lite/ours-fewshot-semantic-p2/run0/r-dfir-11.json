@@ -1,0 +1,864 @@
+{
+ "nodes": [
+  {
+   "id": "T1566",
+   "mentions": [
+    "email which included a link to download said zip file",
+    "distributed through email campaigns"
+   ]
+  },
+  {
+   "id": "T1204",
+   "mentions": [
+    "user double clicks",
+    "lures the user to open a document.lnk file"
+   ]
+  },
+  {
+   "id": "T1059",
+   "mentions": [
+    "start a hidden file, a DLL (namr.dll)",
+    "PowerShell to download and execute a new Cobalt Strike PowerShell beacon",
+    "two batch scripts were dropped and run",
+    "execute the malicious DLL loader",
+    "PowerShell one-liner was executed",
+    "Invoke-Kerberoast command was executed",
+    "rundll32.exe executed PowerShell",
+    "runs a rundll32.exe process"
+   ]
+  },
+  {
+   "id": "T1071",
+   "mentions": [
+    "reached out to the Bumblebee C2 servers",
+    "beaconing to (108.62.12[.]174/dofixifa[. ]co)",
+    "continuous usage of the first C2 server (45.153.243[.]142/fuvataren[. ]com)",
+    "C2 server"
+   ]
+  },
+  {
+   "id": "T1105",
+   "mentions": [
+    "Bumblebee dropped a Cobalt Strike beacon named wab.exe",
+    "downloaded obfuscated PowerShell",
+    "dropped procdump.exe and procdump64.exe",
+    "dropped two binaries named vulnrecon.dll and vulnrecon.exe",
+    "transferred AnyDesk (1).exe file",
+    "transferred ProcDump",
+    "dropped several payloads",
+    "remotely dropped the AnyDesk binary"
+   ]
+  },
+  {
+   "id": "T1055",
+   "mentions": [
+    "inject into various other processes",
+    "injecting into various processes",
+    "processes they injected into",
+    "Cobalt Strike was injected into",
+    "process injection technique was used",
+    "inject code into explorer.exe and rundll32.exe",
+    "created a remote thread in svchost.exe",
+    "injected into",
+    "process injections in svchost process via CreateRemoteThread",
+    "injected into multiple processes"
+   ]
+  },
+  {
+   "id": "T1057",
+   "mentions": [
+    "discovery tasks using Windows utilities like ping and tasklist",
+    "enumerate processes"
+   ]
+  },
+  {
+   "id": "T1021",
+   "mentions": [
+    "used RDP to access a server",
+    "accessed the server via RDP",
+    "used remote services to execute Procdump",
+    "used remote services",
+    "move laterally to workstations and at least one server",
+    "execute a Cobalt Strike beacon remotely",
+    "create a remote service on a Domain Controller to move laterally",
+    "lateral movement from the beachhead to the server using RDP",
+    "create a remote service over RPC"
+   ]
+  },
+  {
+   "id": "T1219",
+   "mentions": [
+    "deployed AnyDesk",
+    "accessed the server via Anydesk",
+    "AnyDesk"
+   ]
+  },
+  {
+   "id": "T1087",
+   "mentions": [
+    "Active Directory discovery using Adfind",
+    "enumerate Active Directory"
+   ]
+  },
+  {
+   "id": "T1068",
+   "mentions": [
+    "identify local privilege escalation paths",
+    "ran VulnRecon",
+    "getsystem command... used to get SYSTEM privileges",
+    "gaining privilege escalation"
+   ]
+  },
+  {
+   "id": "T1069",
+   "mentions": [
+    "AdFind was used",
+    "enumerated the local administrators group and domain privileged"
+   ]
+  },
+  {
+   "id": "T1570",
+   "mentions": [
+    "transferred Sysinternals tool Procdump over SMB",
+    "lateral tool transfer"
+   ]
+  },
+  {
+   "id": "T1003",
+   "mentions": [
+    "dump LSASS",
+    "Credential dumping",
+    "dumped the LSASS process"
+   ]
+  },
+  {
+   "id": "T1046",
+   "mentions": [
+    "executed VulnRecon"
+   ]
+  },
+  {
+   "id": "T1082",
+   "mentions": [
+    "executed Seatbelt",
+    "System Information",
+    "discover potential security misconfigurations"
+   ]
+  },
+  {
+   "id": "T1558",
+   "mentions": [
+    "executed the PowerShell module Invoke-Kerberoast",
+    "kerberoasted",
+    "Kerberos Service Tickets were requested",
+    "kerberoasted service accounts"
+   ]
+  },
+  {
+   "id": "T1018",
+   "mentions": [
+    "AdFind was run",
+    "identify all online servers and workstations"
+   ]
+  },
+  {
+   "id": "T1047",
+   "mentions": [
+    "wab.exe executed by WMI"
+   ]
+  },
+  {
+   "id": "T1110",
+   "mentions": [
+    "cracked offline",
+    "password was weak and cracked offline"
+   ]
+  },
+  {
+   "id": "T1620",
+   "mentions": [
+    "executed it in memory"
+   ]
+  },
+  {
+   "id": "T1505",
+   "mentions": [
+    "AnyDesk and its installation as a service was used in order to persist"
+   ]
+  },
+  {
+   "id": "T1078",
+   "mentions": [
+    "obtained and abused credentials of privilege domain accounts",
+    "service account logged into one of the Domain Controllers",
+    "using the local Administrator account"
+   ]
+  },
+  {
+   "id": "T1083",
+   "mentions": [
+    "Enumeration",
+    "created the ShareFinder.txt output file"
+   ]
+  },
+  {
+   "id": "T1070",
+   "mentions": [
+    "deleting their tools"
+   ]
+  },
+  {
+   "id": "T1518",
+   "mentions": [
+    "Software Discovery"
+   ]
+  },
+  {
+   "id": "T1016",
+   "mentions": [
+    "ping the hosts"
+   ]
+  },
+  {
+   "id": "T1135",
+   "mentions": [
+    "share enumeration"
+   ]
+  },
+  {
+   "id": "T1090",
+   "mentions": [
+    "initiate a proxied RDP connection"
+   ]
+  },
+  {
+   "id": "T1559",
+   "mentions": [
+    "RPC connections were initiated",
+    "Named pipes were created in order to establish communication between CS processes"
+   ]
+  },
+  {
+   "id": "T1543",
+   "mentions": [
+    "CreateServiceA was used by the malware in order to create a remote service",
+    "A new service was created"
+   ]
+  },
+  {
+   "id": "T1036",
+   "mentions": [
+    "service name and service file name, e.g. “<7-alphanumeric-characters>.exe”"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "T1566",
+   "target": "T1204",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    0,
+    4
+   ]
+  },
+  {
+   "source": "T1204",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    0,
+    4
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1071",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1071",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1055",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    0,
+    11
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1057",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1057",
+   "target": "T1021",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1021",
+   "target": "T1219",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1219",
+   "target": "T1087",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1021",
+   "target": "T1068",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1068",
+   "target": "T1069",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1069",
+   "target": "T1570",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1570",
+   "target": "T1021",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1021",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1021",
+   "target": "T1003",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1021",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1219",
+   "target": "T1046",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1046",
+   "target": "T1082",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1055",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1558",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1558",
+   "target": "T1003",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1018",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1018",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1018",
+   "target": "T1059",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1047",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    4,
+    5
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1105",
+   "label": "OVERLAP",
+   "votes": 2,
+   "chunks": [
+    4,
+    5
+   ]
+  },
+  {
+   "source": "T1558",
+   "target": "T1110",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1110",
+   "target": "T1021",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1620",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1068",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1078",
+   "target": "T1068",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1083",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1003",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1083",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1070",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1003",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1059",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1558",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1110",
+   "target": "T1078",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1082",
+   "target": "T1518",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1110",
+   "target": "T1057",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1057",
+   "target": "T1069",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1069",
+   "target": "T1087",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1087",
+   "target": "T1016",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1016",
+   "target": "T1135",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1083",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1090",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1090",
+   "target": "T1021",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1559",
+   "target": "T1543",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1021",
+   "target": "T1036",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1558",
+   "target": "T1021",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1021",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1071",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  },
+  {
+   "source": "T1570",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    12
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1543",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    12
+   ]
+  },
+  {
+   "source": "T1543",
+   "target": "T1219",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    12
+   ]
+  },
+  {
+   "source": "T1078",
+   "target": "T1219",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    12
+   ]
+  }
+ ],
+ "merge_stats": {
+  "invalid_technique": 0,
+  "invalid_relation": 0,
+  "self_pair": 4,
+  "dangling": 0
+ },
+ "doc": "r-dfir-11",
+ "n_chunks": 13,
+ "parse_failures": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "In this intrusion, the threat actors operated in an environment over an 11 day dwell period. The intrusion began with a password protected zipped ISO file that we assess with medium to high confidence due to other reports, likely arrived via an email which included a link to download said zip file. The execution phase started with that password protected zip, which after extracting would show the user an ISO file that after the user double clicks would mount like a CD or external media device on Windows and present the user with a single file named documents in the directory. When the user double clicks or opens the lnk file, they inadvertently start a hidden file, a DLL (namr.dll) containing the Bumblebee malware loader. From there, the loader reached out to the Bumblebee C2 servers. At first, things remained fairly quiet, just C2 communications; until around 3 hours later, Bumblebee dropped a Cobalt Strike beacon named wab.exe on the beachhead host. This Cobalt Strike beacon was subsequently executed and then proceeded to inject into various other processes on the host (explorer.exe, rundll32.exe). From these injected processes, the threat actors began discovery tasks using Windows utilities like ping and tasklist. Four hours after initial access, the threat actor used RDP to access a server using the local Administrator account. The threat actor then deployed AnyDesk, which was the only observed persistence mechanism used during the intrusion. The threat actor then started Active Directory discovery using Adfind. After this activity, the threat actors went silent.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C0_A1\",\n      \"type\": \"T1566\",\n      \"mention\": \"email which included a link to download said zip file\"\n    },\n    {\n      \"id\": \"C0_A2\",\n      \"type\": \"T1204\",\n      \"mention\": \"user double clicks\"\n    },\n    {\n      \"id\": \"C0_A3\",\n      \"type\": \"T1059\",\n      \"mention\": \"start a hidden file, a DLL (namr.dll)\"\n    },\n    {\n      \"id\": \"C0_A4\",\n      \"type\": \"T1071\",\n      \"mention\": \"reached out to the Bumblebee C2 servers\"\n    },\n    {\n      \"id\": \"C0_A5\",\n      \"type\": \"T1105\",\n      \"mention\": \"Bumblebee dropped a Cobalt Strike beacon named wab.exe\"\n    },\n    {\n      \"id\": \"C0_A6\",\n      \"type\": \"T1055\",\n      \"mention\": \"inject into various other processes\"\n    },\n    {\n      \"id\": \"C0_A7\",\n      \"type\": \"T1057\",\n      \"mention\": \"discovery tasks using Windows utilities like ping and tasklist\"\n    },\n    {\n      \"id\": \"C0_A8\",\n      \"type\": \"T1021\",\n      \"mention\": \"used RDP to access a server\"\n    },\n    {\n      \"id\": \"C0_A9\",\n      \"type\": \"T1219\",\n      \"mention\": \"deployed AnyDesk\"\n    },\n    {\n      \"id\": \"C0_A10\",\n      \"type\": \"T1087\",\n      \"mention\": \"Active Directory discovery using Adfind\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C0_A1\",\n      \"target\": \"C0_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A2\",\n      \"target\": \"C0_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A3\",\n      \"target\": \"C0_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A4\",\n      \"target\": \"C0_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A5\",\n      \"target\": \"C0_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A6\",\n      \"target\": \"C0_A7\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A7\",\n      \"target\": \"C0_A8\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A8\",\n      \"target\": \"C0_A9\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A9\",\n      \"target\": \"C0_A10\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 1,
+   "text": "After this activity, the threat actors went silent. Then, the next day, they accessed the server via RDP and deployed a bespoke tool, VulnRecon, designed to identify local privilege escalation paths on a Windows host. The next check in from the threat actors, occurred on the 4th day, where the threat actors again ran VulnRecon, but from the beachhead host instead of the server. AdFind was used again as well. Next, the threat actor transferred Sysinternals tool Procdump over SMB, to the ProgramData folders on multiple hosts in the environment. They then used remote services to execute Procdump, which was used to dump LSASS.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C1_A1\",\n      \"type\": \"T1021\",\n      \"mention\": \"accessed the server via RDP\"\n    },\n    {\n      \"id\": \"C1_A2\",\n      \"type\": \"T1068\",\n      \"mention\": \"identify local privilege escalation paths\"\n    },\n    {\n      \"id\": \"C1_A3\",\n      \"type\": \"T1068\",\n      \"mention\": \"ran VulnRecon\"\n    },\n    {\n      \"id\": \"C1_A4\",\n      \"type\": \"T1069\",\n      \"mention\": \"AdFind was used\"\n    },\n    {\n      \"id\": \"C1_A5\",\n      \"type\": \"T1570\",\n      \"mention\": \"transferred Sysinternals tool Procdump over SMB\"\n    },\n    {\n      \"id\": \"C1_A6\",\n      \"type\": \"T1021\",\n      \"mention\": \"used remote services to execute Procdump\"\n    },\n    {\n      \"id\": \"C1_A7\",\n      \"type\": \"T1003\",\n      \"mention\": \"dump LSASS\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C1_A1\",\n      \"target\": \"C1_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A2\",\n      \"target\": \"C1_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A3\",\n      \"target\": \"C1_A4\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C1_A4\",\n      \"target\": \"C1_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A5\",\n      \"target\": \"C1_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A6\",\n      \"target\": \"C1_A7\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 2,
+   "text": "They then used remote services to execute Procdump, which was used to dump LSASS. At this point, the actors appeared to be searching for more access then they currently had. While they were able to move laterally to workstations and at least one server, it seemed that they had not yet taken control of an account that provided them the access they were seeking, likely a Domain Admin or similarly highly privileged account. After that activity, the threat actors then disappeared until the 7th day, at which time they accessed the server via Anydesk. Again, they executed VulnRecon and then also executed Seatbelt, a red team tool for preforming various host based discovery. On the final day of the intrusion, the 11th day since the initial entry by the threat actor, they appeared to be preparing to act on final objectives.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C2_A1\",\n      \"type\": \"T1021\",\n      \"mention\": \"used remote services\"\n    },\n    {\n      \"id\": \"C2_A2\",\n      \"type\": \"T1003\",\n      \"mention\": \"dump LSASS\"\n    },\n    {\n      \"id\": \"C2_A3\",\n      \"type\": \"T1021\",\n      \"mention\": \"move laterally to workstations and at least one server\"\n    },\n    {\n      \"id\": \"C2_A4\",\n      \"type\": \"T1219\",\n      \"mention\": \"accessed the server via Anydesk\"\n    },\n    {\n      \"id\": \"C2_A5\",\n      \"type\": \"T1046\",\n      \"mention\": \"executed VulnRecon\"\n    },\n    {\n      \"id\": \"C2_A6\",\n      \"type\": \"T1082\",\n      \"mention\": \"executed Seatbelt\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C2_A1\",\n      \"target\": \"C2_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A2\",\n      \"target\": \"C2_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A4\",\n      \"target\": \"C2_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A5\",\n      \"target\": \"C2_A6\",\n      \"relation_type\": \"CONCURRENT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 3,
+   "text": "On the final day of the intrusion, the 11th day since the initial entry by the threat actor, they appeared to be preparing to act on final objectives. The threat actors used PowerShell to download and execute a new Cobalt Strike PowerShell beacon in memory on the beachhead host. After injecting into various processes, the threat actors executed the PowerShell module Invoke-Kerberoast. Next, they used yet another technique to dump LSASS on the beachhead host, this time using a built in Windows tool comsvcs.dll. AdFind was run for a 3rd time in the network, and then two batch scripts were dropped and run. These batch scripts’ purposes were to identify all online servers and workstations in the environment, often a precursor to ransomware deployment by creating the target list for that deployment.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C3_A1\",\n      \"type\": \"T1059\",\n      \"mention\": \"PowerShell to download and execute a new Cobalt Strike PowerShell beacon\"\n    },\n    {\n      \"id\": \"C3_A2\",\n      \"type\": \"T1055\",\n      \"mention\": \"injecting into various processes\"\n    },\n    {\n      \"id\": \"C3_A3\",\n      \"type\": \"T1558\",\n      \"mention\": \"executed the PowerShell module Invoke-Kerberoast\"\n    },\n    {\n      \"id\": \"C3_A4\",\n      \"type\": \"T1003\",\n      \"mention\": \"dump LSASS\"\n    },\n    {\n      \"id\": \"C3_A5\",\n      \"type\": \"T1018\",\n      \"mention\": \"AdFind was run\"\n    },\n    {\n      \"id\": \"C3_A6\",\n      \"type\": \"T1059\",\n      \"mention\": \"two batch scripts were dropped and run\"\n    },\n    {\n      \"id\": \"C3_A7\",\n      \"type\": \"T1018\",\n      \"mention\": \"identify all online servers and workstations\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C3_A1\",\n      \"target\": \"C3_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A2\",\n      \"target\": \"C3_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A3\",\n      \"target\": \"C3_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A4\",\n      \"target\": \"C3_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A5\",\n      \"target\": \"C3_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A6\",\n      \"target\": \"C3_A7\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 4,
+   "text": "These batch scripts’ purposes were to identify all online servers and workstations in the environment, often a precursor to ransomware deployment by creating the target list for that deployment. After the scripts ran, a new Cobalt Strike executable beacon was run on the beachhead. Next, the threat actors used a service account to execute a Cobalt Strike beacon remotely on a Domain Controller. This service account had a weak password, which was most likely cracked offline after being kerberoasted earlier in the intrusion. The threat actors were then evicted from the environment before any final actions could be taken. We assess based on the level of access and discovery activity from the final day, the likely final actions would have been a domain wide ransom deployment. The threat actors managed to get access to the beachhead host after the successful execution of a lnk file within an ISO, which are usually distributed through email campaigns. The initial payload named BC_invoice_Report_CORP_46.iso, is an ISO image that once mounted, lures the user to open a document.lnk file which will execute the malicious DLL loader using the following command line: Running Eric Zimmerman’s tool LECmd revealed additional details related to the threat actors. The metadata included TA machine’s hostname, MAC address, and the LNK document creation date: The successful execution of BumbleBee payload (namr.dll) resulted in the dropping and the execution of several payloads using multiple techniques. The graph below shows all the payloads dropped by BumbleBee, the way they were executed, and the different processes they injected into: Sysmon File Created event showing wab.exe created by rundll32.exe Sysmon Event Code 1 showing wab.exe executed by WMI The following PowerShell one-liner was executed from wab.exe during day 11, which downloaded obfuscated PowerShell and executed it in memory: Since the download took place over an unencrypted HTTP channel, the network traffic was plainly visible.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C4_A1\",\n      \"type\": \"T1566\",\n      \"mention\": \"distributed through email campaigns\"\n    },\n    {\n      \"id\": \"C4_A2\",\n      \"type\": \"T1204\",\n      \"mention\": \"lures the user to open a document.lnk file\"\n    },\n    {\n      \"id\": \"C4_A3\",\n      \"type\": \"T1059\",\n      \"mention\": \"execute the malicious DLL loader\"\n    },\n    {\n      \"id\": \"C4_A4\",\n      \"type\": \"T1055\",\n      \"mention\": \"processes they injected into\"\n    },\n    {\n      \"id\": \"C4_A5\",\n      \"type\": \"T1047\",\n      \"mention\": \"wab.exe executed by WMI\"\n    },\n    {\n      \"id\": \"C4_A6\",\n      \"type\": \"T1059\",\n      \"mention\": \"PowerShell one-liner was executed\"\n    },\n    {\n      \"id\": \"C4_A7\",\n      \"type\": \"T1105\",\n      \"mention\": \"downloaded obfuscated PowerShell\"\n    },\n    {\n      \"id\": \"C4_A8\",\n      \"type\": \"T1018\",\n      \"mention\": \"identify all online servers and workstations\"\n    },\n    {\n      \"id\": \"C4_A9\",\n      \"type\": \"T1558\",\n      \"mention\": \"kerberoasted\"\n    },\n    {\n      \"id\": \"C4_A10\",\n      \"type\": \"T1110\",\n      \"mention\": \"cracked offline\"\n    },\n    {\n      \"id\": \"C4_A11\",\n      \"type\": \"T1021\",\n      \"mention\": \"execute a Cobalt Strike beacon remotely\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C4_A1\",\n      \"target\": \"C4_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A2\",\n      \"target\": \"C4_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A5\",\n      \"target\": \"C4_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A6\",\n      \"target\": \"C4_A7\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C4_A9\",\n      \"target\": \"C4_A10\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A10\",\n      \"target\": \"C4_A11\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 5,
+   "text": "The graph below shows all the payloads dropped by BumbleBee, the way they were executed, and the different processes they injected into: Sysmon File Created event showing wab.exe created by rundll32.exe Sysmon Event Code 1 showing wab.exe executed by WMI The following PowerShell one-liner was executed from wab.exe during day 11, which downloaded obfuscated PowerShell and executed it in memory: Since the download took place over an unencrypted HTTP channel, the network traffic was plainly visible. This payload can be deobfuscated using the following CyberChef recipe: Once deobfuscated, we can spot the MZRE header, which is part of the default configuration of Cobalt Strike: One of the easiest ways to extract valuable information from this Shellcode is using Didier Stevens 1768.py tool: The command and control server was hosted on (108.62.12[.]174/dofixifa[.]co). The full config extraction, detailing the Malleable C2 profile, is available in Command and Control section. AnyDesk and its installation as a service was used in order to persist and create a backdoor to the network. Threat actors made a mistake by launching the getsystem command in the wrong console (shell console rather than the beacon console). The parent process of this command was C:\\Windows\\system32\\svchost.exe -k ClipboardSvcGroup -p -s cbdhsvc , a process where Cobalt Strike was injected into: This command is a built-in Cobalt Strike command that is used to get SYSTEM privileges. A detailed write-up of this feature is documented in the official Cobalt Strike blog and was also detailed in our Cobalt Strike, a Defender’s Guide blog post.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C5_A1\",\n      \"type\": \"T1047\",\n      \"mention\": \"wab.exe executed by WMI\"\n    },\n    {\n      \"id\": \"C5_A2\",\n      \"type\": \"T1059\",\n      \"mention\": \"PowerShell one-liner was executed\"\n    },\n    {\n      \"id\": \"C5_A3\",\n      \"type\": \"T1105\",\n      \"mention\": \"downloaded obfuscated PowerShell\"\n    },\n    {\n      \"id\": \"C5_A4\",\n      \"type\": \"T1620\",\n      \"mention\": \"executed it in memory\"\n    },\n    {\n      \"id\": \"C5_A5\",\n      \"type\": \"T1505\",\n      \"mention\": \"AnyDesk and its installation as a service was used in order to persist\"\n    },\n    {\n      \"id\": \"C5_A6\",\n      \"type\": \"T1055\",\n      \"mention\": \"Cobalt Strike was injected into\"\n    },\n    {\n      \"id\": \"C5_A7\",\n      \"type\": \"T1068\",\n      \"mention\": \"getsystem command... used to get SYSTEM privileges\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C5_A1\",\n      \"target\": \"C5_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A2\",\n      \"target\": \"C5_A3\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C5_A3\",\n      \"target\": \"C5_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A6\",\n      \"target\": \"C5_A7\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 6,
+   "text": "A detailed write-up of this feature is documented in the official Cobalt Strike blog and was also detailed in our Cobalt Strike, a Defender’s Guide blog post. Threat actors obtained and abused credentials of privilege domain accounts as a means of gaining privilege escalation on the domain. They also utilized local administrator accounts. A service account, with Domain Admin permissions, was used to create a remote service on a Domain Controller to move laterally. The process injection technique was used multiple times to inject into different processes. Almost every post-exploitation job was launched from an injected process. Right after its execution, the wab.exe process created two remote threads in order to inject code into explorer.exe and rundll32.exe: Threat actors also created a remote thread in svchost.exe: Multiple processes were then spawned by : to perform various techniques (Enumeration, Credential dumping, etc.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C6_A1\",\n      \"type\": \"T1078\",\n      \"mention\": \"obtained and abused credentials of privilege domain accounts\"\n    },\n    {\n      \"id\": \"C6_A2\",\n      \"type\": \"T1068\",\n      \"mention\": \"gaining privilege escalation\"\n    },\n    {\n      \"id\": \"C6_A3\",\n      \"type\": \"T1021\",\n      \"mention\": \"create a remote service on a Domain Controller to move laterally\"\n    },\n    {\n      \"id\": \"C6_A4\",\n      \"type\": \"T1055\",\n      \"mention\": \"process injection technique was used\"\n    },\n    {\n      \"id\": \"C6_A5\",\n      \"type\": \"T1055\",\n      \"mention\": \"inject code into explorer.exe and rundll32.exe\"\n    },\n    {\n      \"id\": \"C6_A6\",\n      \"type\": \"T1055\",\n      \"mention\": \"created a remote thread in svchost.exe\"\n    },\n    {\n      \"id\": \"C6_A7\",\n      \"type\": \"T1083\",\n      \"mention\": \"Enumeration\"\n    },\n    {\n      \"id\": \"C6_A8\",\n      \"type\": \"T1003\",\n      \"mention\": \"Credential dumping\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C6_A1\",\n      \"target\": \"C6_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C6_A4\",\n      \"target\": \"C6_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C6_A5\",\n      \"target\": \"C6_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C6_A6\",\n      \"target\": \"C6_A7\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C6_A6\",\n      \"target\": \"C6_A8\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C6_A7\",\n      \"target\": \"C6_A8\",\n      \"relation_type\": \"CONCURRENT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 7,
+   "text": "Right after its execution, the wab.exe process created two remote threads in order to inject code into explorer.exe and rundll32.exe: Threat actors also created a remote thread in svchost.exe: Multiple processes were then spawned by : to perform various techniques (Enumeration, Credential dumping, etc. ): A Yara scan of process memory using the Malpedia Cobalt Strike rule revealed the various injections across hosts. Indicator Removal on Host: File Deletion We observed the threat actors deleting their tools (Procdump, Network scanning scripts, etc.) from hosts. The table below shows an example of ProcDump deletion from the ProgramData folder of all targeted workstations after dumping their LSASS process: Threat actors dumped the LSASS process from the beachhead using the comsvcs.dll MiniDump technique via the C:\\Windows\\system32\\svchost.exe -k ClipboardSvcGroup -p -s cbdhsvc beacon: Threat actors also dropped procdump.exe and procdump64.exe on multiple workstations remotely, dumped LSASS, and deleted them from the ProgramData folder: The ProcDump utility was executed on those workstations using the following command line: Invoke-Kerberoast command was executed from the beachhead through svchost.exe, a process where the threat actors injected: Here is an extract of PowerShell EventID 800 showing different Invoke-Kerberoast options used by threat actors, including HashCat output format: Right after the execution of Invoke-Kerberoast, DC logs show that multiple Kerberos Service Tickets were requested from the beachhead host, with ticket encryption type set to 0x17 (RC4) and ticket options to 0x40810000, for service accounts. Around 3 hours later, one of the service accounts logged into one of the Domain Controllers from the beachhead. We assess with high confidence that the service account password was weak and cracked offline by threat actors.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C7_A1\",\n      \"type\": \"T1055\",\n      \"mention\": \"inject code into explorer.exe and rundll32.exe\"\n    },\n    {\n      \"id\": \"C7_A2\",\n      \"type\": \"T1055\",\n      \"mention\": \"created a remote thread in svchost.exe\"\n    },\n    {\n      \"id\": \"C7_A3\",\n      \"type\": \"T1070\",\n      \"mention\": \"deleting their tools\"\n    },\n    {\n      \"id\": \"C7_A4\",\n      \"type\": \"T1003\",\n      \"mention\": \"dumped the LSASS process\"\n    },\n    {\n      \"id\": \"C7_A5\",\n      \"type\": \"T1105\",\n      \"mention\": \"dropped procdump.exe and procdump64.exe\"\n    },\n    {\n      \"id\": \"C7_A6\",\n      \"type\": \"T1059\",\n      \"mention\": \"Invoke-Kerberoast command was executed\"\n    },\n    {\n      \"id\": \"C7_A7\",\n      \"type\": \"T1558\",\n      \"mention\": \"Kerberos Service Tickets were requested\"\n    },\n    {\n      \"id\": \"C7_A8\",\n      \"type\": \"T1078\",\n      \"mention\": \"service account logged into one of the Domain Controllers\"\n    },\n    {\n      \"id\": \"C7_A9\",\n      \"type\": \"T1110\",\n      \"mention\": \"password was weak and cracked offline\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C7_A1\",\n      \"target\": \"C7_A2\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C7_A4\",\n      \"target\": \"C7_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C7_A5\",\n      \"target\": \"C7_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C7_A4\",\n      \"target\": \"C7_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C7_A2\",\n      \"target\": \"C7_A6\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C7_A6\",\n      \"target\": \"C7_A7\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C7_A9\",\n      \"target\": \"C7_A8\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 8,
+   "text": "We assess with high confidence that the service account password was weak and cracked offline by threat actors. System Information & Software Discovery The following commands were launched by the wab.exe beacon: Using the same beacon, wab.exe, tasklist was also used in order to enumerate processes on multiple hosts remotely: As we have already observed in multiple cases, the threat actors enumerated the local administrators group and domain privileged (Enterprise and DAs) administrators groups mainly using net command: Threat actors failed on a part of their tasks, by executing the command in the wrong console: We can assert with high confidence that the recon stage was not fully automated, and threat actors manually executed commands and made a mistake in one of those. To enumerate Active Directory, the threat actors executed AdFind from the beachhead host, on three different occasions: The source of execution, the initiating parent process, was different on each occasion and the name of AdFind binary and the result files were different on one occasion, which could indicate multiple Threat actors accessing the network. Threat actors used two scripts named s.bat (for servers) and w.bat (for workstations) to ping the hosts and store the results in two log files: Both of those scripts were executed from the PowerShell Cobalt Strike beacon (powershell.exe). Invoke-ShareFinder is a PowerShell module which is part of PowerView. Invoke-ShareFinder – finds (non-standard) shares on hosts in the local domain Threat actors performed share enumeration using Invoke-ShareFinder. Because rundll32.exe executed PowerShell, we can see that rundll32.exe created the ShareFinder.txt output file in C:\\ProgramData\\.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C8_A1\",\n      \"type\": \"T1110\",\n      \"mention\": \"cracked offline\"\n    },\n    {\n      \"id\": \"C8_A2\",\n      \"type\": \"T1082\",\n      \"mention\": \"System Information\"\n    },\n    {\n      \"id\": \"C8_A3\",\n      \"type\": \"T1518\",\n      \"mention\": \"Software Discovery\"\n    },\n    {\n      \"id\": \"C8_A4\",\n      \"type\": \"T1057\",\n      \"mention\": \"enumerate processes\"\n    },\n    {\n      \"id\": \"C8_A5\",\n      \"type\": \"T1069\",\n      \"mention\": \"enumerated the local administrators group and domain privileged\"\n    },\n    {\n      \"id\": \"C8_A6\",\n      \"type\": \"T1087\",\n      \"mention\": \"enumerate Active Directory\"\n    },\n    {\n      \"id\": \"C8_A7\",\n      \"type\": \"T1016\",\n      \"mention\": \"ping the hosts\"\n    },\n    {\n      \"id\": \"C8_A8\",\n      \"type\": \"T1135\",\n      \"mention\": \"share enumeration\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C8_A2\",\n      \"target\": \"C8_A3\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C8_A1\",\n      \"target\": \"C8_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C8_A4\",\n      \"target\": \"C8_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C8_A5\",\n      \"target\": \"C8_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C8_A6\",\n      \"target\": \"C8_A7\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C8_A7\",\n      \"target\": \"C8_A8\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 9,
+   "text": "Because rundll32.exe executed PowerShell, we can see that rundll32.exe created the ShareFinder.txt output file in C:\\ProgramData\\. The tool SeatBelt was used by the threat actors on a server in order to discover potential security misconfigurations. Seatbelt is a C# project that performs a number of security oriented host-survey “safety checks” relevant from both offensive and defensive security perspectives. Threat actors performed a full reconnaissance by specifying the flag -group=all : Threat actors dropped two binaries named vulnrecon.dll and vulnrecon.exe on two hosts. This is the first time we’ve observed this tool. This library seems to be a custom tool developed to assist threat actors with Windows local privilege escalation enumeration. The table below summarizes the capabilities of the tool: Below is the list of all of the currently supported (or implemented) CVE enumeration via installed KBs mapping: Threat actors executed this tool on patient 0 with low-level privileges multiple times, and again on a server with Administrator privileges. Below are all the command lines run by the adversaries: Using the Cobalt Strike beacon, the threat actors transferred AnyDesk (1).exe file from the beachhead to a server: The threat actors also transferred ProcDump from the beachhead to multiple workstations: Threat actors used explorer.exe, where they were previously injected into, to initiate a proxied RDP connection to a server: Threat actors performed the first lateral movement from the beachhead to the server using RDP with an Administrator account: This first lateral movement was performed in order to drop and install AnyDesk. Multiple RPC connections were initiated from the rundll32.exe process where wab.exe previously injected into: These RPC connections targeted multiple hosts, including workstations, servers, and DCs. As we can see with one server, which was targeted, the win32 function CreateServiceA was used by the malware in order to create a remote service over RPC on the server.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C9_A1\",\n      \"type\": \"T1059\",\n      \"mention\": \"rundll32.exe executed PowerShell\"\n    },\n    {\n      \"id\": \"C9_A2\",\n      \"type\": \"T1083\",\n      \"mention\": \"created the ShareFinder.txt output file\"\n    },\n    {\n      \"id\": \"C9_A3\",\n      \"type\": \"T1082\",\n      \"mention\": \"discover potential security misconfigurations\"\n    },\n    {\n      \"id\": \"C9_A4\",\n      \"type\": \"T1105\",\n      \"mention\": \"dropped two binaries named vulnrecon.dll and vulnrecon.exe\"\n    },\n    {\n      \"id\": \"C9_A5\",\n      \"type\": \"T1105\",\n      \"mention\": \"transferred AnyDesk (1).exe file\"\n    },\n    {\n      \"id\": \"C9_A6\",\n      \"type\": \"T1105\",\n      \"mention\": \"transferred ProcDump\"\n    },\n    {\n      \"id\": \"C9_A7\",\n      \"type\": \"T1055\",\n      \"mention\": \"injected into\"\n    },\n    {\n      \"id\": \"C9_A8\",\n      \"type\": \"T1090\",\n      \"mention\": \"initiate a proxied RDP connection\"\n    },\n    {\n      \"id\": \"C9_A9\",\n      \"type\": \"T1021\",\n      \"mention\": \"lateral movement from the beachhead to the server using RDP\"\n    },\n    {\n      \"id\": \"C9_A10\",\n      \"type\": \"T1559\",\n      \"mention\": \"RPC connections were initiated\"\n    },\n    {\n      \"id\": \"C9_A11\",\n      \"type\": \"T1543\",\n      \"mention\": \"CreateServiceA was used by the malware in order to create a remote service\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C9_A1\",\n      \"target\": \"C9_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C9_A7\",\n      \"target\": \"C9_A8\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C9_A8\",\n      \"target\": \"C9_A9\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C9_A10\",\n      \"target\": \"C9_A11\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 10,
+   "text": "As we can see with one server, which was targeted, the win32 function CreateServiceA was used by the malware in order to create a remote service over RPC on the server. Threat actors used the built-in Cobalt Strike jump psexec command to move laterally. On each usage of this feature, a remote service was created with random alphanumeric characters, service name and service file name, e.g. “<7-alphanumeric-characters>.exe”. Below is an example of the service edc603a that was created on a Domain Controller: The account used to perform this lateral movement was one of the kerberoasted service accounts. The service runs a rundll32.exe process without any arguments.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C10_A1\",\n      \"type\": \"T1021\",\n      \"mention\": \"create a remote service over RPC\"\n    },\n    {\n      \"id\": \"C10_A2\",\n      \"type\": \"T1036\",\n      \"mention\": \"service name and service file name, e.g. “<7-alphanumeric-characters>.exe”\"\n    },\n    {\n      \"id\": \"C10_A3\",\n      \"type\": \"T1558\",\n      \"mention\": \"kerberoasted service accounts\"\n    },\n    {\n      \"id\": \"C10_A4\",\n      \"type\": \"T1059\",\n      \"mention\": \"runs a rundll32.exe process\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C10_A1\",\n      \"target\": \"C10_A2\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C10_A3\",\n      \"target\": \"C10_A1\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C10_A1\",\n      \"target\": \"C10_A4\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 11,
+   "text": "The service runs a rundll32.exe process without any arguments. This process was beaconing to (108.62.12[.]174/dofixifa[. ]co), the second Cobalt Strike C2, used during the last day of this intrusion. We observed this beacon performing various techniques (process injections in svchost process via CreateRemoteThread, default named pipes, etc.) The graph below shows all communications to malicious IP addresses made by the dropped payloads or processes which threat actors injected into: Cobalt Strike (CS) was extensively used during this intrusion, the threat actors used CS as the main Command and Control tool, dropped several payloads, and injected into multiple processes on different hosts. Two CS C2 servers were used during this intrusion. The graph below shows beaconing activity over time, we can notice the continuous usage of the first C2 server (45.153.243[.]142/fuvataren[. ]com) from day 1 and the second C2 server (108.62.12[.]174/dofixifa[.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C11_A1\",\n      \"type\": \"T1055\",\n      \"mention\": \"process injections in svchost process via CreateRemoteThread\"\n    },\n    {\n      \"id\": \"C11_A2\",\n      \"type\": \"T1071\",\n      \"mention\": \"beaconing to (108.62.12[.]174/dofixifa[. ]co)\"\n    },\n    {\n      \"id\": \"C11_A3\",\n      \"type\": \"T1105\",\n      \"mention\": \"dropped several payloads\"\n    },\n    {\n      \"id\": \"C11_A4\",\n      \"type\": \"T1055\",\n      \"mention\": \"injected into multiple processes\"\n    },\n    {\n      \"id\": \"C11_A5\",\n      \"type\": \"T1071\",\n      \"mention\": \"continuous usage of the first C2 server (45.153.243[.]142/fuvataren[. ]com)\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C11_A1\",\n      \"target\": \"C11_A2\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C11_A3\",\n      \"target\": \"C11_A4\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 12,
+   "text": "]com) from day 1 and the second C2 server (108.62.12[.]174/dofixifa[. ]co) during the last day of intrusion only (day 11): The main beacon wab.exe: The PowerShell beacon: The threat actors used default CS configuration and default named pipes. Named pipes were created in order to establish communication between CS processes: In this particular case, threat actors used default post-exploitation jobs, which have a pattern of postex_[0-9a-f]{4} . Below is the full list of all default named pipes spotted during this intrusion: Named pipes are commonly used by Cobalt Strike to perform various techniques. Here is a Guide to Named Pipes and Hunting for Cobalt Strike Pipes from one of our contributors @svch0st. As mentioned before in the lateral tool transfer section, threat actors remotely dropped the AnyDesk binary on a server from the beachhead: A new service was created (Event ID 7045) upon the execution of AnyDesk installer: AnyDesk logs, %ProgramData%\\AnyDesk\\ad_svc.trace and %AppData%\\AnyDesk\\ad.trace , show that it was used during Day 1 and Day 7 of this intrusion, using the local Administrator account each time. The usage of AnyDesk can be relatively easy to spot if you have the right logs (*.anydesk.com domains, AnyDesk user agent, etc. ): The usage of AnyDesk also triggered two ET signatures: ET POLICY SSL/TLS Certificate Observed (AnyDesk Remote Desktop Software) ET USER_AGENTS AnyDesk Remote Desktop Software User-Agent Again, those are quick wins to add to your detection capabilities to detect the usage of unauthorized remote administration tools, commonly used by ransomware operators AnyDesk configuration file and the network logs revealed that the id used was 159889039 and the source IP was 108.177.235.25 (LeaseWeb USA – Cloud Provider). There was no impact (exfiltration, data encryption, or destruction) during this intrusion. However, the observed TTPs show common cybercrime threat actors tradecraft which may have lead to domain wide ransomware had the threat actors had enough time.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C12_A1\",\n      \"type\": \"T1071\",\n      \"mention\": \"C2 server\"\n    },\n    {\n      \"id\": \"C12_A2\",\n      \"type\": \"T1559\",\n      \"mention\": \"Named pipes were created in order to establish communication between CS processes\"\n    },\n    {\n      \"id\": \"C12_A3\",\n      \"type\": \"T1570\",\n      \"mention\": \"lateral tool transfer\"\n    },\n    {\n      \"id\": \"C12_A4\",\n      \"type\": \"T1105\",\n      \"mention\": \"remotely dropped the AnyDesk binary\"\n    },\n    {\n      \"id\": \"C12_A5\",\n      \"type\": \"T1543\",\n      \"mention\": \"A new service was created\"\n    },\n    {\n      \"id\": \"C12_A6\",\n      \"type\": \"T1219\",\n      \"mention\": \"AnyDesk\"\n    },\n    {\n      \"id\": \"C12_A7\",\n      \"type\": \"T1078\",\n      \"mention\": \"using the local Administrator account\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C12_A3\",\n      \"target\": \"C12_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C12_A4\",\n      \"target\": \"C12_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C12_A5\",\n      \"target\": \"C12_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C12_A6\",\n      \"target\": \"C12_A7\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}",
+   "parse_error": null
+  }
+ ]
+}

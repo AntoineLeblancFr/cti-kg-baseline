@@ -1,0 +1,416 @@
+{
+ "nodes": [
+  {
+   "id": "T1003",
+   "mentions": [
+    "dumping lsass and ntds.dit",
+    "dumping passwords from lsass",
+    "dumps NTDS.dit to disk"
+   ]
+  },
+  {
+   "id": "T1087",
+   "mentions": [
+    "AdFind",
+    "ran the AdFind utility for domain discovery"
+   ]
+  },
+  {
+   "id": "T1018",
+   "mentions": [
+    "Nltest",
+    "Nltest commands",
+    "ping command was then used to test connectivity to the domain controllers and other systems"
+   ]
+  },
+  {
+   "id": "T1069",
+   "mentions": [
+    "Net"
+   ]
+  },
+  {
+   "id": "T1482",
+   "mentions": [
+    "Bloodhound",
+    "Bloodhound was ran for domain attack path enumeration"
+   ]
+  },
+  {
+   "id": "T1083",
+   "mentions": [
+    "PowerView"
+   ]
+  },
+  {
+   "id": "T1059",
+   "mentions": [
+    "PowerShell",
+    "Trickbot was manually executed",
+    "batch file that was dropped and then executed",
+    "execute PowerShell"
+   ]
+  },
+  {
+   "id": "T1021",
+   "mentions": [
+    "SMB",
+    "using a remote service to execute PowerShell"
+   ]
+  },
+  {
+   "id": "T1047",
+   "mentions": [
+    "WMI",
+    "executed using wmic",
+    "on remote systems using wmic"
+   ]
+  },
+  {
+   "id": "T1550",
+   "mentions": [
+    "Overpass-the-hash",
+    "overpass-the-hash"
+   ]
+  },
+  {
+   "id": "T1566",
+   "mentions": [
+    "malicious email"
+   ]
+  },
+  {
+   "id": "T1068",
+   "mentions": [
+    "elevate privileges"
+   ]
+  },
+  {
+   "id": "T1055",
+   "mentions": [
+    "injected itself into the Window Error Reporting Manager",
+    "injected wermgr.exe"
+   ]
+  },
+  {
+   "id": "T1071",
+   "mentions": [
+    "command and control traffic"
+   ]
+  },
+  {
+   "id": "T1016",
+   "mentions": [
+    "net commands"
+   ]
+  },
+  {
+   "id": "T1140",
+   "mentions": [
+    "decoding the above command"
+   ]
+  },
+  {
+   "id": "T1570",
+   "mentions": [
+    "SMB transfer and exec of batch files",
+    "SMB was also used to transfer Cobalt Strike Beacon executables to the ADMIN$ share"
+   ]
+  },
+  {
+   "id": "T1105",
+   "mentions": [
+    "transfer Cobalt Strike Beacon executables to the ADMIN$ share"
+   ]
+  },
+  {
+   "id": "T1569",
+   "mentions": [
+    "executed via a service"
+   ]
+  },
+  {
+   "id": "T1558",
+   "mentions": [
+    "Kerberos service ticket requests"
+   ]
+  },
+  {
+   "id": "T1486",
+   "mentions": [
+    "ransomware deployment"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "T1018",
+   "target": "T1087",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1018",
+   "target": "T1069",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1069",
+   "target": "T1482",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1083",
+   "target": "T1482",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1021",
+   "target": "T1059",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1021",
+   "target": "T1047",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1550",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1566",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1068",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1055",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1071",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1047",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1047",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1087",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1087",
+   "target": "T1016",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1016",
+   "target": "T1018",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1018",
+   "target": "T1482",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1140",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1021",
+   "target": "T1570",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1047",
+   "target": "T1570",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1569",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1570",
+   "target": "T1569",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1550",
+   "target": "T1558",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1558",
+   "target": "T1486",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  }
+ ],
+ "merge_stats": {
+  "invalid_technique": 0,
+  "invalid_relation": 0,
+  "self_pair": 1,
+  "dangling": 0
+ },
+ "doc": "r-dfir-38",
+ "n_chunks": 7,
+ "parse_failures": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "The Trickbot threat actors used Cobalt Strike to pivot through-out the domain, dumping lsass and ntds.dit as they went. They used tools such as AdFind, Nltest, Net, Bloodhound, and PowerView to peruse the domain, looking for high privileged credentials to accomplish their mission. They used PowerShell, SMB, and WMI to move laterally. After acquiring the necessary credentials, the threat actors used a technique called Overpass-the-hash to move to a backup server, before being kicked off the network. We believe if this attack had been allowed to continue, it would have ended in domain wide ransomware, specifically Ryuk.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C0_A1\",\n      \"type\": \"T1003\",\n      \"mention\": \"dumping lsass and ntds.dit\"\n    },\n    {\n      \"id\": \"C0_A2\",\n      \"type\": \"T1087\",\n      \"mention\": \"AdFind\"\n    },\n    {\n      \"id\": \"C0_A3\",\n      \"type\": \"T1018\",\n      \"mention\": \"Nltest\"\n    },\n    {\n      \"id\": \"C0_A4\",\n      \"type\": \"T1069\",\n      \"mention\": \"Net\"\n    },\n    {\n      \"id\": \"C0_A5\",\n      \"type\": \"T1482\",\n      \"mention\": \"Bloodhound\"\n    },\n    {\n      \"id\": \"C0_A6\",\n      \"type\": \"T1083\",\n      \"mention\": \"PowerView\"\n    },\n    {\n      \"id\": \"C0_A7\",\n      \"type\": \"T1059\",\n      \"mention\": \"PowerShell\"\n    },\n    {\n      \"id\": \"C0_A8\",\n      \"type\": \"T1021\",\n      \"mention\": \"SMB\"\n    },\n    {\n      \"id\": \"C0_A9\",\n      \"type\": \"T1047\",\n      \"mention\": \"WMI\"\n    },\n    {\n      \"id\": \"C0_A10\",\n      \"type\": \"T1550\",\n      \"mention\": \"Overpass-the-hash\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C0_A2\",\n      \"target\": \"C0_A3\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C0_A3\",\n      \"target\": \"C0_A4\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C0_A4\",\n      \"target\": \"C0_A5\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C0_A5\",\n      \"target\": \"C0_A6\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C0_A7\",\n      \"target\": \"C0_A8\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C0_A8\",\n      \"target\": \"C0_A9\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C0_A1\",\n      \"target\": \"C0_A10\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 1,
+   "text": "We believe if this attack had been allowed to continue, it would have ended in domain wide ransomware, specifically Ryuk. The original delivery mechanism was not found, but likely to have been a malicious email based on previous known Trickbot campaigns. Trickbot was manually executed on a single endpoint. Source: Hatching Triage | Behavioral Report During the intrusion, we witnessed the threat actors elevate privileges on several systems using the built-in GetSystem named pipe privilege escalation tool in Cobalt Strike. After executing on the infected endpoint, the Trickbot executable injected itself into the Window Error Reporting Manager (wermgr.exe). Subsequent Trickbot command and control traffic then originated from the injected wermgr.exe process going forward.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C1_A1\",\n      \"type\": \"T1566\",\n      \"mention\": \"malicious email\"\n    },\n    {\n      \"id\": \"C1_A2\",\n      \"type\": \"T1059\",\n      \"mention\": \"Trickbot was manually executed\"\n    },\n    {\n      \"id\": \"C1_A3\",\n      \"type\": \"T1068\",\n      \"mention\": \"elevate privileges\"\n    },\n    {\n      \"id\": \"C1_A4\",\n      \"type\": \"T1055\",\n      \"mention\": \"injected itself into the Window Error Reporting Manager\"\n    },\n    {\n      \"id\": \"C1_A5\",\n      \"type\": \"T1071\",\n      \"mention\": \"command and control traffic\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C1_A1\",\n      \"target\": \"C1_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A2\",\n      \"target\": \"C1_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A2\",\n      \"target\": \"C1_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A4\",\n      \"target\": \"C1_A5\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 2,
+   "text": "Subsequent Trickbot command and control traffic then originated from the injected wermgr.exe process going forward. Using the YARA rule generated by Malpedia we were able to locate Cobalt Strike injections in the following processes. The threat actors employed a couple different credential access techniques. The first technique used was dumping passwords from lsass on the beachhead machine. After they gained access to a domain controller, we witnessed them use ntdsutil to run the following command: The above command was executed from a batch file that was dropped and then executed using wmic. This command, which is included in DPAT, dumps NTDS.dit to disk and has been used by Trickbot actors in the past.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C2_A1\",\n      \"type\": \"T1055\",\n      \"mention\": \"injected wermgr.exe\"\n    },\n    {\n      \"id\": \"C2_A2\",\n      \"type\": \"T1003\",\n      \"mention\": \"dumping passwords from lsass\"\n    },\n    {\n      \"id\": \"C2_A3\",\n      \"type\": \"T1003\",\n      \"mention\": \"dumps NTDS.dit to disk\"\n    },\n    {\n      \"id\": \"C2_A4\",\n      \"type\": \"T1059\",\n      \"mention\": \"batch file that was dropped and then executed\"\n    },\n    {\n      \"id\": \"C2_A5\",\n      \"type\": \"T1047\",\n      \"mention\": \"executed using wmic\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C2_A4\",\n      \"target\": \"C2_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A5\",\n      \"target\": \"C2_A3\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 3,
+   "text": "This command, which is included in DPAT, dumps NTDS.dit to disk and has been used by Trickbot actors in the past. The above technique has been around since at least 2014 @chriscampell. The threat actors ran the AdFind utility for domain discovery. The following net commands were used by the threat actor. While on systems, we also saw them use the following commands. The following Nltest commands were executed several times by the threat actors over the course of the intrusion. The ping command was then used to test connectivity to the domain controllers and other systems. Bloodhound was ran for domain attack path enumeration.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C3_A1\",\n      \"type\": \"T1003\",\n      \"mention\": \"dumps NTDS.dit to disk\"\n    },\n    {\n      \"id\": \"C3_A2\",\n      \"type\": \"T1087\",\n      \"mention\": \"ran the AdFind utility for domain discovery\"\n    },\n    {\n      \"id\": \"C3_A3\",\n      \"type\": \"T1016\",\n      \"mention\": \"net commands\"\n    },\n    {\n      \"id\": \"C3_A4\",\n      \"type\": \"T1018\",\n      \"mention\": \"Nltest commands\"\n    },\n    {\n      \"id\": \"C3_A5\",\n      \"type\": \"T1018\",\n      \"mention\": \"ping command was then used to test connectivity to the domain controllers and other systems\"\n    },\n    {\n      \"id\": \"C3_A6\",\n      \"type\": \"T1482\",\n      \"mention\": \"Bloodhound was ran for domain attack path enumeration\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C3_A1\",\n      \"target\": \"C3_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A2\",\n      \"target\": \"C3_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A3\",\n      \"target\": \"C3_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A4\",\n      \"target\": \"C3_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A5\",\n      \"target\": \"C3_A6\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 4,
+   "text": "Bloodhound was ran for domain attack path enumeration. The threat actors utilized several lateral movement techniques. The first of which was using a remote service to execute PowerShell from the registry. After decoding the above command a couple times and xoring you are left with the following shellcode, which appears to include a named pipe. This CyberChef Recipe was used to decode the above PS command The next lateral movement method used is SMB transfer and exec of batch files. This file was seen executed locally via cmd, and on remote systems using wmic. SMB was also used to transfer Cobalt Strike Beacon executables to the ADMIN$ share on systems, which were then executed via a service.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C4_A1\",\n      \"type\": \"T1482\",\n      \"mention\": \"Bloodhound was ran for domain attack path enumeration\"\n    },\n    {\n      \"id\": \"C4_A2\",\n      \"type\": \"T1021\",\n      \"mention\": \"using a remote service to execute PowerShell\"\n    },\n    {\n      \"id\": \"C4_A3\",\n      \"type\": \"T1140\",\n      \"mention\": \"decoding the above command\"\n    },\n    {\n      \"id\": \"C4_A4\",\n      \"type\": \"T1059\",\n      \"mention\": \"execute PowerShell\"\n    },\n    {\n      \"id\": \"C4_A5\",\n      \"type\": \"T1570\",\n      \"mention\": \"SMB transfer and exec of batch files\"\n    },\n    {\n      \"id\": \"C4_A6\",\n      \"type\": \"T1047\",\n      \"mention\": \"on remote systems using wmic\"\n    },\n    {\n      \"id\": \"C4_A7\",\n      \"type\": \"T1105\",\n      \"mention\": \"transfer Cobalt Strike Beacon executables to the ADMIN$ share\"\n    },\n    {\n      \"id\": \"C4_A8\",\n      \"type\": \"T1569\",\n      \"mention\": \"executed via a service\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C4_A3\",\n      \"target\": \"C4_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A2\",\n      \"target\": \"C4_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A5\",\n      \"target\": \"C4_A6\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C4_A7\",\n      \"target\": \"C4_A8\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 5,
+   "text": "SMB was also used to transfer Cobalt Strike Beacon executables to the ADMIN$ share on systems, which were then executed via a service. Additionally, we also witnessed the use of overpass-the-hash. Here we can see a 4624 event with seclogo as the logon process and logon type 9 which tells us some form of pass the hash occurred. Shortly after we see a couple Kerberos service ticket requests for that user. This alert fired a couple times based on network activity. Here’s some helpful information when looking for PTH or OPTH from Stealthbits Cobalt Strike C2 #1: Extracted Cobalt Strike Config: Cobalt Strike C2 #2: Trickbot Mor1 Based on the activity seen, we assess that the likely final actions would have been ransomware deployment across the domain environment. Based on research from late last year by Kyle Ehmke, we can assess that the likely ransom deployment would have been Ryuk (Wizard Spider / UNC1878).",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C5_A1\",\n      \"type\": \"T1570\",\n      \"mention\": \"SMB was also used to transfer Cobalt Strike Beacon executables to the ADMIN$ share\"\n    },\n    {\n      \"id\": \"C5_A2\",\n      \"type\": \"T1569\",\n      \"mention\": \"executed via a service\"\n    },\n    {\n      \"id\": \"C5_A3\",\n      \"type\": \"T1550\",\n      \"mention\": \"overpass-the-hash\"\n    },\n    {\n      \"id\": \"C5_A4\",\n      \"type\": \"T1558\",\n      \"mention\": \"Kerberos service ticket requests\"\n    },\n    {\n      \"id\": \"C5_A5\",\n      \"type\": \"T1486\",\n      \"mention\": \"ransomware deployment\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C5_A1\",\n      \"target\": \"C5_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A3\",\n      \"target\": \"C5_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A4\",\n      \"target\": \"C5_A5\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 6,
+   "text": "Based on research from late last year by Kyle Ehmke, we can assess that the likely ransom deployment would have been Ryuk (Wizard Spider / UNC1878). Enjoy our report? Please consider donating $1 or more to the project using Patreon. Thank you for your support! We also have pcaps, files, and Kape packages available here. No memory captures are available for this case.",
+   "raw": "{\n  \"entities\": [],\n  \"relations\": []\n}",
+   "parse_error": null
+  }
+ ]
+}

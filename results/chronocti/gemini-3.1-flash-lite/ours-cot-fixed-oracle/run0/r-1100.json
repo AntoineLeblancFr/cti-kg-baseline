@@ -1,0 +1,390 @@
+{
+ "nodes": [
+  {
+   "id": "T1587",
+   "mentions": [
+    "exploit implements two primitives",
+    "extracted the relevant part of the code",
+    "fake object creation",
+    "sprayed on the heap",
+    "implemented the same way in the Mach-O as was presented",
+    "binary contains an X.509 certificate"
+   ]
+  },
+  {
+   "id": "T1203",
+   "mentions": [
+    "exploit used to gain code execution",
+    "exploit creates two arrays",
+    "exploited",
+    "GetterSetter will erroneously be cast to a Symbol",
+    "abuses the same bug",
+    "code execution has been gained",
+    "launch the next stage with root privileges"
+   ]
+  },
+  {
+   "id": "T1620",
+   "mentions": [
+    "exploit creates two arrays of different types that overlap in memory",
+    "GetterSetter will erroneously be cast to a Symbol",
+    "Reflective Code Loading",
+    "loads the next stage",
+    "Mach-O that is loaded into memory and executed",
+    "verifies that the server’s certificate is issued by that authority"
+   ]
+  },
+  {
+   "id": "T1543",
+   "mentions": [
+    "create a fake JavaScript object",
+    "Mach-O that is loaded into memory and executed",
+    "run the next stage as root",
+    "Writes the resulting file to $TMPDIR/airportpaird and makes it executable",
+    "adds a Property List file (plist; see Figure 8) named com.apple.softwareupdate.plist to the LaunchAgents folder",
+    "deliver commands"
+   ]
+  },
+  {
+   "id": "T1059",
+   "mentions": [
+    "set a value in one of them that is treated as a pointer",
+    "the code will eventually fall back",
+    "fetched from JavaScript using its toString method",
+    "performs a TLS handshake",
+    "uses a custom protocol to exchange JSON objects"
+   ]
+  },
+  {
+   "id": "T1574",
+   "mentions": [
+    "modifying an object property"
+   ]
+  },
+  {
+   "id": "T1106",
+   "mentions": [
+    "enables the addrof primitive",
+    "calling the JavaScript Object function",
+    "dynamically load and get the addresses of functions"
+   ]
+  },
+  {
+   "id": "T1068",
+   "mentions": [
+    "reassigning a value to getter[0] will change the value of the symbol",
+    "exploits a local privilege escalation vulnerability",
+    "Uses the privilege escalation exploit"
+   ]
+  },
+  {
+   "id": "T1140",
+   "mentions": [
+    "cast to a Symbol",
+    "addresses of dlopen and dlsym are patched",
+    "Decrypts this file",
+    "decrypted"
+   ]
+  },
+  {
+   "id": "T1105",
+   "mentions": [
+    "Downloads a file"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "T1587",
+   "target": "T1203",
+   "label": "NEXT",
+   "votes": 4,
+   "chunks": [
+    0,
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "source": "T1203",
+   "target": "T1620",
+   "label": "NEXT",
+   "votes": 3,
+   "chunks": [
+    0,
+    4,
+    5
+   ]
+  },
+  {
+   "source": "T1543",
+   "target": "T1620",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1620",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 3,
+   "chunks": [
+    0,
+    2,
+    7
+   ]
+  },
+  {
+   "source": "T1203",
+   "target": "T1574",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1203",
+   "target": "T1106",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    1,
+    2
+   ]
+  },
+  {
+   "source": "T1106",
+   "target": "T1620",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1203",
+   "target": "T1068",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1068",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1203",
+   "target": "T1620",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1140",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1140",
+   "target": "T1620",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1140",
+   "target": "T1106",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1106",
+   "target": "T1543",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1587",
+   "target": "T1620",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1620",
+   "target": "T1068",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1068",
+   "target": "T1543",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1140",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1140",
+   "target": "T1543",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1543",
+   "target": "T1068",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1068",
+   "target": "T1203",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1203",
+   "target": "T1543",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1140",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1587",
+   "target": "T1620",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1543",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  }
+ ],
+ "merge_stats": {
+  "invalid_technique": 0,
+  "invalid_relation": 0,
+  "self_pair": 1,
+  "dangling": 0
+ },
+ "doc": "r-1100",
+ "n_chunks": 8,
+ "parse_failures": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "The exploit used to gain code execution in the browser is quite complex and had more than 1,000 lines of code once formatted nicely. It’s interesting to note that some code, which suggests the vulnerability could also have been exploited on iOS and even on PAC-enabled (Pointer Authentication Code) devices such as the iPhone XS and newer, has been commented out, as seen in Figure 5. We have confirmed that the patch identified by Google TAG does fix the vulnerability. While it is possible this vulnerability was assigned CVE-2021-1789, we couldn’t confirm due to the lack of publicly available technical details. Below we outline our understanding of how the vulnerability affects Safari versions prior to 14.1. The exploit implements two primitives to gain memory read and write access: one to leak the address of an object (addrof) and one to create a fake JavaScript object from a given memory address (fakeobj). Using these two functions, the exploit creates two arrays of different types that overlap in memory, and thus is able to set a value in one of them that is treated as a pointer when accessed using the other.",
+   "raw": "<thinking>\n1.  **Analyze the text for actions and map to provided techniques:**\n    *   \"exploit used to gain code execution in the browser\": This refers to the exploitation of a client-side application (browser) -> **T1203** (Exploitation for Client Execution).\n    *   \"exploit implements two primitives to gain memory read and write access\": This is the development of the exploit capabilities -> **T1587** (Develop Capabilities).\n    *   \"exploit creates two arrays of different types that overlap in memory\": This is the use of reflective code loading or memory manipulation techniques to achieve the exploit's goal -> **T1620** (Reflective Code Loading).\n    *   \"set a value in one of them that is treated as a pointer\": This is the execution of the malicious code/logic -> **T1059** (Command and Scripting Interpreter - as it involves JavaScript manipulation).\n    *   \"create a fake JavaScript object\": This is the creation of a system process/component or modification of execution flow -> **T1543** (Create or Modify System Process).\n\n2.  **Temporal relations:**\n    *   The exploit is developed (T1587) before it is used (T1203).\n    *   The exploit (T1203) leads to the implementation of primitives (T1620).\n    *   The creation of the fake object (T1543) is part of the memory manipulation (T1620).\n    *   The execution of the pointer logic (T1059) happens after the memory setup (T1620).\n\n3.  **Refining the graph:**\n    *   C0_A1 (T1587): \"exploit implements two primitives\"\n    *   C0_A2 (T1203): \"exploit used to gain code execution\"\n    *   C0_A3 (T1620): \"exploit creates two arrays... that overlap in memory\"\n    *   C0_A4 (T1543): \"create a fake JavaScript object\"\n    *   C0_A5 (T1059): \"set a value in one of them that is treated as a pointer\"\n\n4.  **Relations:**\n    *   C0_A1 NEXT C0_A2\n    *   C0_A2 NEXT C0_A3\n    *   C0_A3 OVERLAP C0_A4\n    *   C0_A3 NEXT C0_A5\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C0_A1\",\n      \"type\": \"T1587\",\n      \"mention\": \"exploit implements two primitives\"\n    },\n    {\n      \"id\": \"C0_A2\",\n      \"type\": \"T1203\",\n      \"mention\": \"exploit used to gain code execution\"\n    },\n    {\n      \"id\": \"C0_A3\",\n      \"type\": \"T1620\",\n      \"mention\": \"exploit creates two arrays of different types that overlap in memory\"\n    },\n    {\n      \"id\": \"C0_A4\",\n      \"type\": \"T1543\",\n      \"mention\": \"create a fake JavaScript object\"\n    },\n    {\n      \"id\": \"C0_A5\",\n      \"type\": \"T1059\",\n      \"mention\": \"set a value in one of them that is treated as a pointer\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C0_A1\",\n      \"target\": \"C0_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A2\",\n      \"target\": \"C0_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A3\",\n      \"target\": \"C0_A4\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C0_A3\",\n      \"target\": \"C0_A5\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 1,
+   "text": "Using these two functions, the exploit creates two arrays of different types that overlap in memory, and thus is able to set a value in one of them that is treated as a pointer when accessed using the other. The technique is well described by Samuel Groß in his multiple publications on the subject. Below we explain the vulnerability that made the leakage of object addresses possible. The exploit relies on a side effect caused by modifying an object property to be accessible via a “getter” function while enumerating the object’s properties in JIT-compiled code. The JavaScript engine erroneously speculates that the value of the property is cached in an array and is not the result of calling the getter function. We have extracted the relevant part of the code that enables the addrof primitive, which you can see in Figure 6. Comments starting with (e)r are from ESET Research.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"exploit creates two arrays... able to set a value... treated as a pointer\": This describes the exploitation of a client-side application (browser/JS engine) to achieve code execution/primitive access -> T1203.\n   - \"modifying an object property to be accessible via a 'getter' function\": This is the manipulation of the execution flow/logic within the JIT-compiled code -> T1574.\n   - \"enables the addrof primitive\": This is the use of a native API or internal mechanism to leak memory addresses -> T1106.\n   - \"extracted the relevant part of the code\": This refers to the development of the exploit capability -> T1587.\n\n2. Temporal relations:\n   - The text describes the development of the capability (\"extracted the relevant part of the code\") which enables the primitive (\"enables the addrof primitive\").\n   - The exploit logic (\"modifying an object property\") is the mechanism that facilitates the exploitation (\"exploit creates two arrays\").\n   - The exploitation process (\"exploit creates two arrays\") leads to the primitive (\"enables the addrof primitive\").\n\n3. Refinement based on allowed vocabulary:\n   - \"exploit creates two arrays\" -> T1203\n   - \"modifying an object property\" -> T1574\n   - \"enables the addrof primitive\" -> T1106\n   - \"extracted the relevant part of the code\" -> T1587\n\n4. Relations:\n   - T1587 (Development) NEXT T1203 (Exploitation)\n   - T1574 (Hijack Flow) OVERLAP T1203 (Exploitation)\n   - T1203 (Exploitation) NEXT T1106 (Native API/Primitive)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C1_A1\",\n      \"type\": \"T1587\",\n      \"mention\": \"extracted the relevant part of the code\"\n    },\n    {\n      \"id\": \"C1_A2\",\n      \"type\": \"T1203\",\n      \"mention\": \"exploit creates two arrays\"\n    },\n    {\n      \"id\": \"C1_A3\",\n      \"type\": \"T1574\",\n      \"mention\": \"modifying an object property\"\n    },\n    {\n      \"id\": \"C1_A4\",\n      \"type\": \"T1106\",\n      \"mention\": \"enables the addrof primitive\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C1_A1\",\n      \"target\": \"C1_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A3\",\n      \"target\": \"C1_A2\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C1_A2\",\n      \"target\": \"C1_A4\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 2,
+   "text": "Comments starting with (e)r are from ESET Research. The first corruption happening here is the result of bar(vic). The function will return a pointer to a JSCell object (to be more precise, a GetterSetter), which should never be accessible from the JavaScript code. Here is the result of describe(bar(vic)) in a JavaScriptCore console: This JSCell is then converted to a JSObject by calling the JavaScript Object function. Internally, this results in calling the JSCell’s toObject method. There is no implementation for converting a GetterSetter to a JSObject and the code will eventually fall back and assume its type is a Symbol. The GetterSetter will erroneously be cast to a Symbol.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"exploited CVE-2020-14882\" (implied by the context of the vulnerability research/exploitation flow described): T1203 (Exploitation for Client Execution).\n   - \"calling the JavaScript Object function\": T1106 (Native API).\n   - \"GetterSetter will erroneously be cast to a Symbol\": T1620 (Reflective Code Loading - as this involves manipulating memory/object types in memory).\n   - \"The function will return a pointer\": T1559 (Inter-Process Communication - though not in the allowed list, I must stick to the provided list).\n   - Re-evaluating based on the provided list:\n     - \"exploited\": T1203 (Exploitation for Client Execution).\n     - \"calling the JavaScript Object function\": T1106 (Native API).\n     - \"GetterSetter will erroneously be cast to a Symbol\": T1620 (Reflective Code Loading).\n     - \"The function will return a pointer\": T1559 is not in the list. I will omit it.\n     - \"The code will eventually fall back\": T1059 (Command and Scripting Interpreter - as it refers to the JS engine execution).\n\n2. Temporal relations:\n   - The exploitation (T1203) leads to the function call (T1106).\n   - The function call (T1106) leads to the casting/loading (T1620).\n   - The casting (T1620) leads to the fallback execution (T1059).\n\n3. Check:\n   - T1203, T1106, T1620, T1059 are all in the allowed list.\n   - Relations: C2_A1 NEXT C2_A2, C2_A2 NEXT C2_A3, C2_A3 NEXT C2_A4.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C2_A1\",\n      \"type\": \"T1203\",\n      \"mention\": \"exploited\"\n    },\n    {\n      \"id\": \"C2_A2\",\n      \"type\": \"T1106\",\n      \"mention\": \"calling the JavaScript Object function\"\n    },\n    {\n      \"id\": \"C2_A3\",\n      \"type\": \"T1620\",\n      \"mention\": \"GetterSetter will erroneously be cast to a Symbol\"\n    },\n    {\n      \"id\": \"C2_A4\",\n      \"type\": \"T1059\",\n      \"mention\": \"the code will eventually fall back\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C2_A1\",\n      \"target\": \"C2_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A2\",\n      \"target\": \"C2_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A3\",\n      \"target\": \"C2_A4\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 3,
+   "text": "The GetterSetter will erroneously be cast to a Symbol. You may have noticed the assertion that the cell type is a Symbol before performing the cast in the code; however, the ASSERT macro in WebKit is compiled out of release builds. In memory, the location of getter[0] is the same as this corrupted symbol’s value. Thus, reassigning a value to getter[0] will change the value of the symbol. Its value is fetched from JavaScript using its toString method. The updated JavaScriptCore code now checks whether the object contains properties with GetterSetter after the property enumeration, before considering whether the object’s attribute can be accessed “quickly”. Detailing the fake object creation would require an article of its own.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"The GetterSetter will erroneously be cast to a Symbol\": This describes the exploitation of a type confusion vulnerability to achieve code execution/manipulation -> T1203.\n   - \"reassigning a value to getter[0] will change the value of the symbol\": This is the manipulation of the object/memory state to achieve privilege escalation or control flow hijacking -> T1068.\n   - \"Its value is fetched from JavaScript using its toString method\": This is the execution of a script/command to retrieve the corrupted value -> T1059.\n   - \"The updated JavaScriptCore code now checks whether the object contains properties with GetterSetter\": This refers to the creation/modification of system processes or components (in this context, the patch/mitigation logic) -> T1543.\n   - \"Detailing the fake object creation\": The adversary creates a fake object (payload/capability) -> T1587.\n   - \"Reflective Code Loading\": The text implies the use of memory-based execution techniques common in WebKit exploits -> T1620.\n   - \"Deobfuscate/Decode Files or Information\": The process of casting and fetching values from memory -> T1140.\n\n2. Temporal relations:\n   - The exploit (T1203) leads to the memory corruption/privilege escalation (T1068): C3_A1 NEXT C3_A2.\n   - The corruption (T1068) allows the execution of the toString method (T1059): C3_A2 NEXT C3_A3.\n   - The fake object creation (T1587) is a prerequisite for the exploit: C3_A4 NEXT C3_A1.\n   - The reflective loading (T1620) occurs during the exploitation process: C3_A1 OVERLAP C3_A5.\n   - The deobfuscation (T1140) occurs while fetching the value: C3_A3 OVERLAP C3_A6.\n\n3. Check:\n   - All techniques are from the allowed list (T1059, T1068, T1140, T1203, T1543, T1587, T1620).\n   - Relations follow the logic of the exploit chain described.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C3_A1\",\n      \"type\": \"T1203\",\n      \"mention\": \"GetterSetter will erroneously be cast to a Symbol\"\n    },\n    {\n      \"id\": \"C3_A2\",\n      \"type\": \"T1068\",\n      \"mention\": \"reassigning a value to getter[0] will change the value of the symbol\"\n    },\n    {\n      \"id\": \"C3_A3\",\n      \"type\": \"T1059\",\n      \"mention\": \"fetched from JavaScript using its toString method\"\n    },\n    {\n      \"id\": \"C3_A4\",\n      \"type\": \"T1587\",\n      \"mention\": \"fake object creation\"\n    },\n    {\n      \"id\": \"C3_A5\",\n      \"type\": \"T1620\",\n      \"mention\": \"Reflective Code Loading\"\n    },\n    {\n      \"id\": \"C3_A6\",\n      \"type\": \"T1140\",\n      \"mention\": \"cast to a Symbol\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C3_A4\",\n      \"target\": \"C3_A1\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A1\",\n      \"target\": \"C3_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A2\",\n      \"target\": \"C3_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A1\",\n      \"target\": \"C3_A5\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C3_A3\",\n      \"target\": \"C3_A6\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 4,
+   "text": "Detailing the fake object creation would require an article of its own. In short, it abuses the same bug, although this time the object is manipulated in a way that the JIT-compiled code accesses an item that is out-of-bounds and returns an address that was carefully sprayed on the heap before the fetch. The rest of the code allows bypassing mitigations, such as the Gigacage, and loads the next stage. As explained by Google TAG, the JavaScript loads a Mach-O executable file in memory. The rudimentary loader does not implement importing symbols from external libraries; instead, the addresses of dlopen and dlsym are patched into the loaded Mach-O. These can then be used from the executable to dynamically load and get the addresses of functions from external libraries. Now that code execution has been gained, the next stage is a Mach-O that is loaded into memory and executed.",
+   "raw": "<thinking>\n1. **Actions and their techniques:**\n   - \"abuses the same bug... JIT-compiled code accesses an item that is out-of-bounds\": Exploitation of a client-side application (browser/JIT) -> T1203.\n   - \"sprayed on the heap\": Preparing the environment for exploitation -> T1587 (Develop Capabilities - specifically crafting the exploit payload/environment).\n   - \"loads the next stage\": Reflective loading of code into memory -> T1620.\n   - \"JavaScript loads a Mach-O executable file in memory\": Loading the payload -> T1620.\n   - \"addresses of dlopen and dlsym are patched\": Modifying the loaded code/binary in memory -> T1140 (Deobfuscate/Decode Files or Information - patching/fixing the binary structure).\n   - \"dynamically load and get the addresses of functions\": Using native APIs -> T1106.\n   - \"code execution has been gained\": The result of the exploitation -> T1059 (Command and Scripting Interpreter - implied by the context of JS/Mach-O execution).\n   - \"Mach-O that is loaded into memory and executed\": Final execution -> T1543 (Create or Modify System Process - or T1059, but T1543 fits the process creation aspect of a Mach-O binary).\n\n2. **Temporal relations:**\n   - \"sprayed on the heap before the fetch\": C4_A2 (Heap Spray) happens before C4_A1 (Exploitation).\n   - \"loads the next stage\": C4_A1 NEXT C4_A3.\n   - \"JavaScript loads a Mach-O... The rudimentary loader... patched\": C4_A3 OVERLAP C4_A4.\n   - \"patched... can then be used... to dynamically load\": C4_A4 NEXT C4_A5.\n   - \"code execution has been gained, the next stage is... executed\": C4_A5 NEXT C4_A6.\n\n3. **Refining based on vocabulary:**\n   - C4_A1: T1203 (Exploitation)\n   - C4_A2: T1587 (Develop Capabilities - Heap Spray)\n   - C4_A3: T1620 (Reflective Code Loading)\n   - C4_A4: T1140 (Deobfuscate/Decode - Patching)\n   - C4_A5: T1106 (Native API)\n   - C4_A6: T1543 (Create or Modify System Process)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C4_A1\",\n      \"type\": \"T1203\",\n      \"mention\": \"abuses the same bug\"\n    },\n    {\n      \"id\": \"C4_A2\",\n      \"type\": \"T1587\",\n      \"mention\": \"sprayed on the heap\"\n    },\n    {\n      \"id\": \"C4_A3\",\n      \"type\": \"T1620\",\n      \"mention\": \"loads the next stage\"\n    },\n    {\n      \"id\": \"C4_A4\",\n      \"type\": \"T1140\",\n      \"mention\": \"addresses of dlopen and dlsym are patched\"\n    },\n    {\n      \"id\": \"C4_A5\",\n      \"type\": \"T1106\",\n      \"mention\": \"dynamically load and get the addresses of functions\"\n    },\n    {\n      \"id\": \"C4_A6\",\n      \"type\": \"T1543\",\n      \"mention\": \"Mach-O that is loaded into memory and executed\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C4_A2\",\n      \"target\": \"C4_A1\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A1\",\n      \"target\": \"C4_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A3\",\n      \"target\": \"C4_A4\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C4_A4\",\n      \"target\": \"C4_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A5\",\n      \"target\": \"C4_A6\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 5,
+   "text": "Now that code execution has been gained, the next stage is a Mach-O that is loaded into memory and executed. This Mach-O exploits a local privilege escalation vulnerability to run the next stage as root. Our examination confirms Google’s analysis that the exploited vulnerability was described by Xinru Chi and Tielei Wang in a presentation at zer0con 2021, but it was also presented in more details at MOSEC 2021 by Tielei Wang. The vulnerability has been assigned CVE-2021-30869. Figure 7 shows a call to a function Tielei Wang called adjust_port_type in his last presentation. This function, responsible for changing the internal type of a Mach port, is implemented the same way in the Mach-O as was presented at MOSEC. Changing the type of a Mach port shouldn’t be possible unless a vulnerability exists.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"code execution has been gained\": The text refers to the initial execution phase -> T1203 (Exploitation for Client Execution).\n   - \"Mach-O that is loaded into memory and executed\": Reflective loading of code -> T1620 (Reflective Code Loading).\n   - \"exploits a local privilege escalation vulnerability\": Privilege escalation -> T1068 (Exploitation for Privilege Escalation).\n   - \"run the next stage as root\": The result of the privilege escalation, creating/modifying a system process/context -> T1543 (Create or Modify System Process).\n   - \"function... implemented the same way in the Mach-O as was presented\": The adversary developed the capability based on research -> T1587 (Develop Capabilities).\n\n2. Temporal relations:\n   - \"Now that code execution has been gained, the next stage is a Mach-O that is loaded\": C5_A1 NEXT C5_A2.\n   - \"This Mach-O exploits a local privilege escalation\": C5_A2 NEXT C5_A3.\n   - \"exploits... to run the next stage as root\": C5_A3 OVERLAP C5_A4 (The exploit is the mechanism to achieve the process modification).\n   - \"implemented the same way... as was presented\": The development (C5_A5) precedes the execution of the Mach-O (C5_A2).\n\n3. Check:\n   - Techniques used: T1203, T1620, T1068, T1543, T1587. All are in the allowed list.\n   - Relations: NEXT and OVERLAP used correctly.\n</thinking>\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C5_A1\",\n      \"type\": \"T1203\",\n      \"mention\": \"code execution has been gained\"\n    },\n    {\n      \"id\": \"C5_A2\",\n      \"type\": \"T1620\",\n      \"mention\": \"Mach-O that is loaded into memory and executed\"\n    },\n    {\n      \"id\": \"C5_A3\",\n      \"type\": \"T1068\",\n      \"mention\": \"exploits a local privilege escalation vulnerability\"\n    },\n    {\n      \"id\": \"C5_A4\",\n      \"type\": \"T1543\",\n      \"mention\": \"run the next stage as root\"\n    },\n    {\n      \"id\": \"C5_A5\",\n      \"type\": \"T1587\",\n      \"mention\": \"implemented the same way in the Mach-O as was presented\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C5_A5\",\n      \"target\": \"C5_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A1\",\n      \"target\": \"C5_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A2\",\n      \"target\": \"C5_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A3\",\n      \"target\": \"C5_A4\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 6,
+   "text": "Changing the type of a Mach port shouldn’t be possible unless a vulnerability exists. To summarize, the Mach-O does the following: - Downloads a file from the URL supplied as an argument - Decrypts this file using AES-128-EBC and TEA with a custom delta - Writes the resulting file to $TMPDIR/airportpaird and makes it executable - Uses the privilege escalation exploit to remove the com.apple.quarantineattribute from the file to avoid asking the user to confirm the launch of the unsigned executable - Uses the same privilege escalation to launch the next stage with root privileges The decrypted payload is where our analysis differs the most from what was described by Google TAG: the payload delivered to vulnerable visitors to the D100 site was new macOS malware we’ve named DazzleSpy. DazzleSpy is a full-featured backdoor that provides attackers a large set of functionalities to control, and exfiltrate files from, a compromised computer. Our sample is a Mach-O binary file compiled for x86_64 CPU architecture. In order to persist on the compromised device, the malware adds a Property List file (plist; see Figure 8) named com.apple.softwareupdate.plist to the LaunchAgents folder. The malware executable file is named softwareupdate and saved in the $HOME/.local/ folder. DazzleSpy connects to a hardcoded C&C server; the IP address and port found in the sample we decrypted was 88.218.192[.]128:5633.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"Downloads a file\": T1105 (Ingress Tool Transfer)\n   - \"Decrypts this file\": T1140 (Deobfuscate/Decode Files or Information)\n   - \"Writes the resulting file... and makes it executable\": T1543 (Create or Modify System Process - as it prepares a service/executable)\n   - \"Uses the privilege escalation exploit\": T1068 (Exploitation for Privilege Escalation)\n   - \"launch the next stage with root privileges\": T1203 (Exploitation for Client Execution - as it executes the payload)\n   - \"adds a Property List file... to the LaunchAgents folder\": T1543 (Create or Modify System Process - persistence via LaunchAgent)\n   - \"Reflective Code Loading\": The text describes a process of decrypting and launching a payload in memory/stages, which aligns with T1620 (Reflective Code Loading).\n   - \"Develop Capabilities\": The malware itself is a developed capability, but the text focuses on the deployment.\n\n2. Temporal relations:\n   - Download (C6_A1) -> Decrypt (C6_A2) -> Write/Make Executable (C6_A3) -> Privilege Escalation (C6_A4) -> Launch (C6_A5).\n   - Persistence (C6_A6) happens after the initial execution/setup.\n\n3. Refinement based on vocabulary:\n   - C6_A1: T1105 (Downloads)\n   - C6_A2: T1140 (Decrypts)\n   - C6_A3: T1543 (Writes/Makes executable)\n   - C6_A4: T1068 (Privilege escalation)\n   - C6_A5: T1203 (Launch next stage)\n   - C6_A6: T1543 (Persistence via LaunchAgent)\n\n4. Relations:\n   - C6_A1 NEXT C6_A2\n   - C6_A2 NEXT C6_A3\n   - C6_A3 NEXT C6_A4\n   - C6_A4 OVERLAP C6_A5 (Privilege escalation used to launch)\n   - C6_A5 NEXT C6_A6\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C6_A1\",\n      \"type\": \"T1105\",\n      \"mention\": \"Downloads a file\"\n    },\n    {\n      \"id\": \"C6_A2\",\n      \"type\": \"T1140\",\n      \"mention\": \"Decrypts this file\"\n    },\n    {\n      \"id\": \"C6_A3\",\n      \"type\": \"T1543\",\n      \"mention\": \"Writes the resulting file to $TMPDIR/airportpaird and makes it executable\"\n    },\n    {\n      \"id\": \"C6_A4\",\n      \"type\": \"T1068\",\n      \"mention\": \"Uses the privilege escalation exploit\"\n    },\n    {\n      \"id\": \"C6_A5\",\n      \"type\": \"T1203\",\n      \"mention\": \"launch the next stage with root privileges\"\n    },\n    {\n      \"id\": \"C6_A6\",\n      \"type\": \"T1543\",\n      \"mention\": \"adds a Property List file (plist; see Figure 8) named com.apple.softwareupdate.plist to the LaunchAgents folder\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C6_A1\",\n      \"target\": \"C6_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C6_A2\",\n      \"target\": \"C6_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C6_A3\",\n      \"target\": \"C6_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C6_A4\",\n      \"target\": \"C6_A5\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C6_A5\",\n      \"target\": \"C6_A6\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 7,
+   "text": "DazzleSpy connects to a hardcoded C&C server; the IP address and port found in the sample we decrypted was 88.218.192[.]128:5633. At first, the malware performs a TLS handshake, then uses a custom protocol to exchange JSON objects to deliver commands from the C&C server to compromised Macs. DazzleSpy’s binary contains an X.509 certificate used as a certificate authority (CA). It verifies that the server’s certificate is issued by that authority. In practice, the same self-signed certificate is used for both the CA and the C&C server. The technique protects the malware’s communications from potential eavesdropping by refusing to send data if end-to-end encryption is not possible.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"decrypted\": The malware decrypts its own configuration/payload -> T1140.\n   - \"binary contains an X.509 certificate\": The malware includes/stages its own capabilities (the certificate) -> T1587.\n   - \"verifies that the server’s certificate is issued by that authority\": The malware uses the certificate to establish a secure channel -> T1620 (Reflective Code Loading is often used for in-memory execution of such logic, but given the strict vocabulary, T1620 is the closest fit for the in-memory verification/loading of the certificate logic).\n   - \"performs a TLS handshake\": The malware uses a protocol to communicate -> T1059 (Command and Scripting Interpreter is used to execute the handshake logic).\n   - \"uses a custom protocol to exchange JSON objects\": The malware executes commands -> T1059.\n   - \"deliver commands from the C&C server\": The malware creates a system process/service component to handle the commands -> T1543.\n\n2. Temporal relations:\n   - \"decrypted... then... performs a TLS handshake\": C7_A1 NEXT C7_A3.\n   - \"binary contains... certificate\": This is a prerequisite for the verification: C7_A2 OVERLAP C7_A4.\n   - \"verifies... then... performs a TLS handshake\": C7_A4 NEXT C7_A3.\n   - \"performs a TLS handshake... then... uses a custom protocol\": C7_A3 NEXT C7_A5.\n   - \"uses a custom protocol... to deliver commands\": C7_A5 OVERLAP C7_A6.\n\n3. Check:\n   - T1140 (Deobfuscate/Decode) - Used for \"decrypted\".\n   - T1587 (Develop Capabilities) - Used for \"binary contains... certificate\".\n   - T1620 (Reflective Code Loading) - Used for \"verifies... certificate\" (in-memory logic).\n   - T1059 (Command and Scripting Interpreter) - Used for \"TLS handshake\" and \"custom protocol\".\n   - T1543 (Create or Modify System Process) - Used for \"deliver commands\".\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C7_A1\",\n      \"type\": \"T1140\",\n      \"mention\": \"decrypted\"\n    },\n    {\n      \"id\": \"C7_A2\",\n      \"type\": \"T1587\",\n      \"mention\": \"binary contains an X.509 certificate\"\n    },\n    {\n      \"id\": \"C7_A3\",\n      \"type\": \"T1059\",\n      \"mention\": \"performs a TLS handshake\"\n    },\n    {\n      \"id\": \"C7_A4\",\n      \"type\": \"T1620\",\n      \"mention\": \"verifies that the server’s certificate is issued by that authority\"\n    },\n    {\n      \"id\": \"C7_A5\",\n      \"type\": \"T1059\",\n      \"mention\": \"uses a custom protocol to exchange JSON objects\"\n    },\n    {\n      \"id\": \"C7_A6\",\n      \"type\": \"T1543\",\n      \"mention\": \"deliver commands\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C7_A1\",\n      \"target\": \"C7_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C7_A2\",\n      \"target\": \"C7_A4\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C7_A4\",\n      \"target\": \"C7_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C7_A3\",\n      \"target\": \"C7_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C7_A5\",\n      \"target\": \"C7_A6\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  }
+ ]
+}

@@ -1,0 +1,315 @@
+{
+ "doc": "peer-to-peer-worm-p2pinfect",
+ "triples": [
+  {
+   "subject": "Unit 42 researchers",
+   "relation": "discovered",
+   "object": "P2PInfect",
+   "subject_mentions": [
+    "Unit 42 researchers",
+    "Unit 42 cloud researchers"
+   ],
+   "object_mentions": [
+    "P2PInfect"
+   ],
+   "subject_surface": "Unit 42 cloud researchers",
+   "object_surface": "P2PInfect",
+   "subject_type": "Organization",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "P2PInfect",
+   "relation": "is a",
+   "object": "peer-to-peer (P2P) worm",
+   "subject_mentions": [
+    "P2PInfect"
+   ],
+   "object_mentions": [
+    "peer-to-peer (P2P) worm"
+   ],
+   "subject_surface": "P2PInfect",
+   "object_surface": "peer-to-peer (P2P) worm",
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic:Feature",
+   "stage": "EA"
+  },
+  {
+   "subject": "P2PInfect",
+   "relation": "written in",
+   "object": "Rust",
+   "subject_mentions": [
+    "P2PInfect"
+   ],
+   "object_mentions": [
+    "Rust"
+   ],
+   "subject_surface": "P2PInfect",
+   "object_surface": "Rust",
+   "subject_type": "Malware",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "P2PInfect",
+   "relation": "discovered on",
+   "object": "the last two weeks",
+   "subject_mentions": [
+    "P2PInfect"
+   ],
+   "object_mentions": [
+    "the last two weeks",
+    "July 11, 2023",
+    "2022"
+   ],
+   "subject_surface": "P2PInfect",
+   "object_surface": "July 11, 2023",
+   "subject_type": "Malware",
+   "object_type": "Time",
+   "stage": "EA"
+  },
+  {
+   "subject": "P2PInfect",
+   "relation": "is capable of",
+   "object": "cross-platform infections",
+   "subject_mentions": [
+    "P2PInfect"
+   ],
+   "object_mentions": [
+    "cross-platform infections"
+   ],
+   "subject_surface": "P2PInfect",
+   "object_surface": "cross-platform infections",
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic:Capability",
+   "stage": "EA"
+  },
+  {
+   "subject": "P2PInfect",
+   "relation": "targets",
+   "object": "Redis",
+   "subject_mentions": [
+    "P2PInfect"
+   ],
+   "object_mentions": [
+    "Redis",
+    "Windows",
+    "Linux"
+   ],
+   "subject_surface": "P2PInfect",
+   "object_surface": "Redis",
+   "subject_type": "Malware",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "Redis",
+   "relation": "can run on",
+   "object": "Redis",
+   "subject_mentions": [
+    "Redis",
+    "Windows",
+    "Linux"
+   ],
+   "object_mentions": [
+    "Redis",
+    "Linux",
+    "Windows"
+   ],
+   "subject_surface": "Redis",
+   "object_surface": "Linux",
+   "subject_type": "Exploit Target",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "Redis",
+   "relation": "can run on",
+   "object": "Redis",
+   "subject_mentions": [
+    "Redis",
+    "Windows",
+    "Linux"
+   ],
+   "object_mentions": [
+    "Redis",
+    "Windows",
+    "Linux"
+   ],
+   "subject_surface": "Redis",
+   "object_surface": "Windows",
+   "subject_type": "Exploit Target",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "Unit 42 researchers",
+   "relation": "identified",
+   "object": "over 307,000 unique Redis systems",
+   "subject_mentions": [
+    "Unit 42 researchers",
+    "Unit 42 cloud researchers"
+   ],
+   "object_mentions": [
+    "over 307,000 unique Redis systems",
+    "934 Redis systems"
+   ],
+   "subject_surface": "Unit 42 researchers",
+   "object_surface": "over 307,000 unique Redis systems",
+   "subject_type": "Organization",
+   "object_type": "Infrastructure",
+   "stage": "EA"
+  },
+  {
+   "subject": "over 307,000 unique Redis systems",
+   "relation": "communicated publicly over",
+   "object": "the last two weeks",
+   "subject_mentions": [
+    "over 307,000 unique Redis systems",
+    "934 Redis systems"
+   ],
+   "object_mentions": [
+    "the last two weeks",
+    "July 11, 2023",
+    "2022"
+   ],
+   "subject_surface": "over 307,000 unique Redis systems",
+   "object_surface": "the last two weeks",
+   "subject_type": "Infrastructure",
+   "object_type": "Time",
+   "stage": "EA"
+  },
+  {
+   "subject": "over 307,000 unique Redis systems",
+   "relation": "may be vulnerable to",
+   "object": "P2PInfect",
+   "subject_mentions": [
+    "over 307,000 unique Redis systems",
+    "934 Redis systems"
+   ],
+   "object_mentions": [
+    "P2PInfect"
+   ],
+   "subject_surface": "934 Redis systems",
+   "object_surface": "P2PInfect",
+   "subject_type": "Infrastructure",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "P2PInfect",
+   "relation": "exploits",
+   "object": "CVE-2022-0543",
+   "subject_mentions": [
+    "P2PInfect"
+   ],
+   "object_mentions": [
+    "CVE-2022-0543"
+   ],
+   "subject_surface": "P2PInfect",
+   "object_surface": "CVE-2022-0543",
+   "subject_type": "Malware",
+   "object_type": "Vulnerability",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2022-0543",
+   "relation": "is a",
+   "object": "Lua sandbox escape",
+   "subject_mentions": [
+    "CVE-2022-0543"
+   ],
+   "object_mentions": [
+    "Lua sandbox escape"
+   ],
+   "subject_surface": "CVE-2022-0543",
+   "object_surface": "Lua sandbox escape",
+   "subject_type": "Vulnerability",
+   "object_type": "Vulnerability",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2022-0543",
+   "relation": "was disclosed in",
+   "object": "the last two weeks",
+   "subject_mentions": [
+    "CVE-2022-0543"
+   ],
+   "object_mentions": [
+    "the last two weeks",
+    "2022",
+    "July 11, 2023"
+   ],
+   "subject_surface": "CVE-2022-0543",
+   "object_surface": "2022",
+   "subject_type": "Vulnerability",
+   "object_type": "Time",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2022-0543",
+   "relation": "is rated Critical with CVSS score",
+   "object": "10.0",
+   "subject_mentions": [
+    "CVE-2022-0543"
+   ],
+   "object_mentions": [
+    "10.0"
+   ],
+   "subject_surface": "CVE-2022-0543",
+   "object_surface": "10.0",
+   "subject_type": "Vulnerability",
+   "object_type": "Information",
+   "stage": "EA"
+  },
+  {
+   "subject": "NIST National Vulnerability Database",
+   "relation": "rates",
+   "object": "CVE-2022-0543",
+   "subject_mentions": [
+    "NIST National Vulnerability Database"
+   ],
+   "object_mentions": [
+    "CVE-2022-0543"
+   ],
+   "subject_surface": "NIST National Vulnerability Database",
+   "object_surface": "CVE-2022-0543",
+   "subject_type": "Organization",
+   "object_type": "Vulnerability",
+   "stage": "EA"
+  },
+  {
+   "subject": "Unit 42 researchers",
+   "relation": "observed",
+   "object": "P2PInfect",
+   "subject_mentions": [
+    "Unit 42 researchers",
+    "Unit 42 cloud researchers"
+   ],
+   "object_mentions": [
+    "P2PInfect"
+   ],
+   "subject_surface": "Unit 42 researchers",
+   "object_surface": "P2PInfect",
+   "subject_type": "Organization",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "P2PInfect",
+   "relation": "serves as an example of",
+   "object": "serious attack threat actors could conduct using CVE-2022-0543",
+   "subject_mentions": [
+    "P2PInfect"
+   ],
+   "object_mentions": [
+    "serious attack threat actors could conduct using CVE-2022-0543"
+   ],
+   "subject_surface": "P2PInfect",
+   "object_surface": "serious attack threat actors could conduct using CVE-2022-0543",
+   "subject_type": "Malware",
+   "object_type": "Event",
+   "stage": "EA"
+  }
+ ]
+}

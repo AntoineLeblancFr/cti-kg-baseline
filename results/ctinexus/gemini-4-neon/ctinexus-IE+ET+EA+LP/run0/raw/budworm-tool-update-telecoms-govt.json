@@ -1,0 +1,357 @@
+{
+ "text": "The Budworm advanced persistent threat (APT) group continues to actively develop its toolset. Most recently, the Threat Hunter Team in Symantec, part of Broadcom, discovered Budworm using an updated version of one of its key tools to target a Middle Eastern telecommunications organization and an Asian government. Both attacks occurred in August 2023. Budworm (aka LuckyMouse, Emissary Panda, APT27) deployed a previously unseen variant of its SysUpdate backdoor (SysUpdate DLL inicore_v2.3.30.dll). SysUpdate is exclusively used by Budworm. As well as its custom malware, Budworm also used a variety of living-off-the-land and publicly available tools in these attacks. It appears the activity by the group may have been stopped early in the attack chain as the only malicious activity seen on infected machines is credential harvesting.",
+ "IE": {
+  "triplets": [
+   {
+    "subject": "Budworm (Threat Actor)",
+    "relation": "also known as",
+    "object": "APT27 (Threat Actor)"
+   },
+   {
+    "subject": "Budworm (Threat Actor)",
+    "relation": "targeted",
+    "object": "Middle Eastern telecommunications (Orginzation)"
+   },
+   {
+    "subject": "Budworm (Threat Actor)",
+    "relation": "targeted",
+    "object": "Asian government (Orginzation)"
+   },
+   {
+    "subject": "Budworm (Threat Actor)",
+    "relation": "deployed",
+    "object": "SysUpdate (Malware)"
+   },
+   {
+    "subject": "SysUpdate (Malware)",
+    "relation": "is a",
+    "object": "backdoor (Malware Type)"
+   },
+   {
+    "subject": "Budworm (Threat Actor)",
+    "relation": "performed",
+    "object": "credential harvesting (Attack Pattern)"
+   }
+  ],
+  "triples_count": 6,
+  "model_usage": {
+   "model": "gemini-4-neon",
+   "input": {
+    "tokens": 2879,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 1749,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 4628,
+    "cost": 0
+   }
+  },
+  "response_time": 46.26601028442383,
+  "Prompt": {
+   "prompt_template": "ie.jinja",
+   "demo_retriever": "kNN",
+   "demos": [
+    [
+     "in-depth-look-at-apt35-aka-charming-kitten.json",
+     0.11644207857731467
+    ],
+    [
+     "grayfly-china-sidewalk-malware.json",
+     0.12454229048861669
+    ],
+    [
+     "iran-apt-seedworm-africa-telecoms.json",
+     0.2105402753091587
+    ]
+   ],
+   "demo_number": 3,
+   "permutation": "asc"
+  }
+ },
+ "ET": {
+  "typed_triplets": [
+   {
+    "subject": {
+     "text": "Budworm (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "also known as",
+    "object": {
+     "text": "APT27 (Threat Actor)",
+     "class": "Attacker"
+    }
+   },
+   {
+    "subject": {
+     "text": "Budworm (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "targeted",
+    "object": {
+     "text": "Middle Eastern telecommunications (Orginzation)",
+     "class": "Organization"
+    }
+   },
+   {
+    "subject": {
+     "text": "Budworm (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "targeted",
+    "object": {
+     "text": "Asian government (Orginzation)",
+     "class": "Organization"
+    }
+   },
+   {
+    "subject": {
+     "text": "Budworm (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "deployed",
+    "object": {
+     "text": "SysUpdate (Malware)",
+     "class": "Malware"
+    }
+   },
+   {
+    "subject": {
+     "text": "SysUpdate (Malware)",
+     "class": "Malware"
+    },
+    "relation": "is a",
+    "object": {
+     "text": "backdoor (Malware Type)",
+     "class": "Malware"
+    }
+   },
+   {
+    "subject": {
+     "text": "Budworm (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "performed",
+    "object": {
+     "text": "credential harvesting (Attack Pattern)",
+     "class": "Event"
+    }
+   }
+  ],
+  "response_time": 18.5774347782135,
+  "model_usage": {
+   "model": "gemini-4-neon",
+   "input": {
+    "tokens": 1361,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 1931,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 3292,
+    "cost": 0
+   }
+  }
+ },
+ "EA": {
+  "aligned_triplets": [
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Budworm (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [
+      "APT27 (Threat Actor)"
+     ],
+     "entity_text": "Budworm (Threat Actor)"
+    },
+    "relation": "also known as",
+    "object": {
+     "mention_id": 1,
+     "mention_text": "APT27 (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [
+      "Budworm (Threat Actor)"
+     ],
+     "entity_text": "Budworm (Threat Actor)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Budworm (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [
+      "APT27 (Threat Actor)"
+     ],
+     "entity_text": "Budworm (Threat Actor)"
+    },
+    "relation": "targeted",
+    "object": {
+     "mention_id": 2,
+     "mention_text": "Middle Eastern telecommunications (Orginzation)",
+     "mention_class": "Organization",
+     "entity_id": 1,
+     "mention_merged": [
+      "Asian government (Orginzation)"
+     ],
+     "entity_text": "Middle Eastern telecommunications (Orginzation)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Budworm (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [
+      "APT27 (Threat Actor)"
+     ],
+     "entity_text": "Budworm (Threat Actor)"
+    },
+    "relation": "targeted",
+    "object": {
+     "mention_id": 3,
+     "mention_text": "Asian government (Orginzation)",
+     "mention_class": "Organization",
+     "entity_id": 1,
+     "mention_merged": [
+      "Middle Eastern telecommunications (Orginzation)"
+     ],
+     "entity_text": "Middle Eastern telecommunications (Orginzation)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Budworm (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [
+      "APT27 (Threat Actor)"
+     ],
+     "entity_text": "Budworm (Threat Actor)"
+    },
+    "relation": "deployed",
+    "object": {
+     "mention_id": 4,
+     "mention_text": "SysUpdate (Malware)",
+     "mention_class": "Malware",
+     "entity_id": 2,
+     "mention_merged": [
+      "backdoor (Malware Type)"
+     ],
+     "entity_text": "SysUpdate (Malware)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 4,
+     "mention_text": "SysUpdate (Malware)",
+     "mention_class": "Malware",
+     "entity_id": 2,
+     "mention_merged": [
+      "backdoor (Malware Type)"
+     ],
+     "entity_text": "SysUpdate (Malware)"
+    },
+    "relation": "is a",
+    "object": {
+     "mention_id": 5,
+     "mention_text": "backdoor (Malware Type)",
+     "mention_class": "Malware",
+     "entity_id": 2,
+     "mention_merged": [
+      "SysUpdate (Malware)"
+     ],
+     "entity_text": "SysUpdate (Malware)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Budworm (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [
+      "APT27 (Threat Actor)"
+     ],
+     "entity_text": "Budworm (Threat Actor)"
+    },
+    "relation": "performed",
+    "object": {
+     "mention_id": 6,
+     "mention_text": "credential harvesting (Attack Pattern)",
+     "mention_class": "Event",
+     "entity_id": 3,
+     "mention_merged": [],
+     "entity_text": "credential harvesting (Attack Pattern)"
+    }
+   }
+  ],
+  "mentions_num": 7,
+  "entity_num": 4,
+  "model_usage": {
+   "model": "gpt-4.1",
+   "input": {
+    "tokens": 49,
+    "cost": 9.8e-05
+   },
+   "output": {
+    "tokens": 0,
+    "cost": 0.0
+   },
+   "total": {
+    "tokens": 49,
+    "cost": 9.8e-05
+   }
+  },
+  "response_time": 0.39188718795776367
+ },
+ "LP": {
+  "predicted_links": [],
+  "response_time": 0,
+  "model_usage": {
+   "model": "gemini-4-neon",
+   "input": {
+    "tokens": 0,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 0,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 0,
+    "cost": 0
+   }
+  },
+  "topic_node": {
+   "mention_id": 0,
+   "mention_text": "Budworm (Threat Actor)",
+   "mention_class": "Attacker",
+   "entity_id": 0,
+   "mention_merged": [
+    "APT27 (Threat Actor)"
+   ],
+   "entity_text": "Budworm (Threat Actor)"
+  },
+  "main_nodes": [],
+  "subgraphs": [
+   [
+    0,
+    1,
+    2,
+    3
+   ]
+  ],
+  "subgraph_num": 1
+ }
+}

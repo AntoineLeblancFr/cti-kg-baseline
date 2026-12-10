@@ -1,0 +1,481 @@
+{
+ "nodes": [
+  {
+   "id": "G1",
+   "type": "Malware",
+   "mentions": [
+    "Rhysida ransomware"
+   ]
+  },
+  {
+   "id": "G2",
+   "type": "Time",
+   "mentions": [
+    "May 2023"
+   ]
+  },
+  {
+   "id": "G3",
+   "type": "Attacker",
+   "mentions": [
+    "The group"
+   ]
+  },
+  {
+   "id": "G4",
+   "type": "Organization",
+   "mentions": [
+    "Chilean Army"
+   ]
+  },
+  {
+   "id": "G5",
+   "type": "Information",
+   "mentions": [
+    "stolen documents"
+   ]
+  },
+  {
+   "id": "G6",
+   "type": "Infrastructure",
+   "mentions": [
+    "data leak site"
+   ]
+  },
+  {
+   "id": "G7",
+   "type": "Organization",
+   "mentions": [
+    "Prospect Medical Holdings"
+   ]
+  },
+  {
+   "id": "G8",
+   "type": "Location",
+   "mentions": [
+    "U.S."
+   ]
+  },
+  {
+   "id": "G9",
+   "type": "Organization",
+   "mentions": [
+    "U.S. Department of Health and Human Services (HC3)"
+   ]
+  },
+  {
+   "id": "G10",
+   "type": "Organization",
+   "mentions": [
+    "healthcare sector"
+   ]
+  },
+  {
+   "id": "G11",
+   "type": "Tool",
+   "mentions": [
+    "Cobalt Strike"
+   ]
+  },
+  {
+   "id": "G12",
+   "type": "Tool",
+   "mentions": [
+    "PsExec"
+   ]
+  },
+  {
+   "id": "G13",
+   "type": "Indicator:File",
+   "mentions": [
+    "g.ps1"
+   ]
+  },
+  {
+   "id": "G14",
+   "type": "Malware",
+   "mentions": [
+    "Trojan.PS1.SILENTKILL.A"
+   ]
+  },
+  {
+   "id": "G15",
+   "type": "Malware Characteristic:Behavior",
+   "mentions": [
+    "file encryption"
+   ]
+  },
+  {
+   "id": "G16",
+   "type": "Indicator:File",
+   "mentions": [
+    "CriticalBreachDetected.pdf"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "G1",
+   "target": "G2",
+   "relation": "came to public attention in",
+   "chunk": 0,
+   "source_surface": "Rhysida ransomware",
+   "target_surface": "May 2023"
+  },
+  {
+   "source": "G3",
+   "target": "G4",
+   "relation": "attacked",
+   "chunk": 0,
+   "source_surface": "The group",
+   "target_surface": "Chilean Army"
+  },
+  {
+   "source": "G3",
+   "target": "G5",
+   "relation": "leaked",
+   "chunk": 0,
+   "source_surface": "The group",
+   "target_surface": "stolen documents"
+  },
+  {
+   "source": "G5",
+   "target": "G6",
+   "relation": "leaked on",
+   "chunk": 0,
+   "source_surface": "stolen documents",
+   "target_surface": "data leak site"
+  },
+  {
+   "source": "G3",
+   "target": "G7",
+   "relation": "attacked",
+   "chunk": 0,
+   "source_surface": "The group",
+   "target_surface": "Prospect Medical Holdings"
+  },
+  {
+   "source": "G7",
+   "target": "G8",
+   "relation": "located in",
+   "chunk": 0,
+   "source_surface": "Prospect Medical Holdings",
+   "target_surface": "U.S."
+  },
+  {
+   "source": "G9",
+   "target": "G3",
+   "relation": "classified as a substantial threat",
+   "chunk": 0,
+   "source_surface": "U.S. Department of Health and Human Services (HC3)",
+   "target_surface": "The group"
+  },
+  {
+   "source": "G3",
+   "target": "G10",
+   "relation": "threatens",
+   "chunk": 0,
+   "source_surface": "The group",
+   "target_surface": "healthcare sector"
+  },
+  {
+   "source": "G3",
+   "target": "G11",
+   "relation": "uses",
+   "chunk": 0,
+   "source_surface": "The group",
+   "target_surface": "Cobalt Strike"
+  },
+  {
+   "source": "G3",
+   "target": "G12",
+   "relation": "uses",
+   "chunk": 0,
+   "source_surface": "The group",
+   "target_surface": "PsExec"
+  },
+  {
+   "source": "G12",
+   "target": "G13",
+   "relation": "deploys",
+   "chunk": 0,
+   "source_surface": "PsExec",
+   "target_surface": "g.ps1"
+  },
+  {
+   "source": "G12",
+   "target": "G1",
+   "relation": "deploys",
+   "chunk": 0,
+   "source_surface": "PsExec",
+   "target_surface": "Rhysida ransomware"
+  },
+  {
+   "source": "G13",
+   "target": "G14",
+   "relation": "identified as",
+   "chunk": 0,
+   "source_surface": "g.ps1",
+   "target_surface": "Trojan.PS1.SILENTKILL.A"
+  },
+  {
+   "source": "G1",
+   "target": "G15",
+   "relation": "performs",
+   "chunk": 0,
+   "source_surface": "Rhysida ransomware",
+   "target_surface": "file encryption"
+  },
+  {
+   "source": "G1",
+   "target": "G16",
+   "relation": "deposits",
+   "chunk": 0,
+   "source_surface": "Rhysida ransomware",
+   "target_surface": "CriticalBreachDetected.pdf"
+  }
+ ],
+ "triples": [
+  {
+   "subject": "Rhysida ransomware",
+   "relation": "came to public attention in",
+   "object": "May 2023",
+   "subject_surface": "Rhysida ransomware",
+   "object_surface": "May 2023",
+   "subject_mentions": [
+    "Rhysida ransomware"
+   ],
+   "object_mentions": [
+    "May 2023"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Time"
+  },
+  {
+   "subject": "The group",
+   "relation": "attacked",
+   "object": "Chilean Army",
+   "subject_surface": "The group",
+   "object_surface": "Chilean Army",
+   "subject_mentions": [
+    "The group"
+   ],
+   "object_mentions": [
+    "Chilean Army"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Organization"
+  },
+  {
+   "subject": "The group",
+   "relation": "leaked",
+   "object": "stolen documents",
+   "subject_surface": "The group",
+   "object_surface": "stolen documents",
+   "subject_mentions": [
+    "The group"
+   ],
+   "object_mentions": [
+    "stolen documents"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Information"
+  },
+  {
+   "subject": "stolen documents",
+   "relation": "leaked on",
+   "object": "data leak site",
+   "subject_surface": "stolen documents",
+   "object_surface": "data leak site",
+   "subject_mentions": [
+    "stolen documents"
+   ],
+   "object_mentions": [
+    "data leak site"
+   ],
+   "subject_type": "Information",
+   "object_type": "Infrastructure"
+  },
+  {
+   "subject": "The group",
+   "relation": "attacked",
+   "object": "Prospect Medical Holdings",
+   "subject_surface": "The group",
+   "object_surface": "Prospect Medical Holdings",
+   "subject_mentions": [
+    "The group"
+   ],
+   "object_mentions": [
+    "Prospect Medical Holdings"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Organization"
+  },
+  {
+   "subject": "Prospect Medical Holdings",
+   "relation": "located in",
+   "object": "U.S.",
+   "subject_surface": "Prospect Medical Holdings",
+   "object_surface": "U.S.",
+   "subject_mentions": [
+    "Prospect Medical Holdings"
+   ],
+   "object_mentions": [
+    "U.S."
+   ],
+   "subject_type": "Organization",
+   "object_type": "Location"
+  },
+  {
+   "subject": "U.S. Department of Health and Human Services (HC3)",
+   "relation": "classified as a substantial threat",
+   "object": "The group",
+   "subject_surface": "U.S. Department of Health and Human Services (HC3)",
+   "object_surface": "The group",
+   "subject_mentions": [
+    "U.S. Department of Health and Human Services (HC3)"
+   ],
+   "object_mentions": [
+    "The group"
+   ],
+   "subject_type": "Organization",
+   "object_type": "Attacker"
+  },
+  {
+   "subject": "The group",
+   "relation": "threatens",
+   "object": "healthcare sector",
+   "subject_surface": "The group",
+   "object_surface": "healthcare sector",
+   "subject_mentions": [
+    "The group"
+   ],
+   "object_mentions": [
+    "healthcare sector"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Organization"
+  },
+  {
+   "subject": "The group",
+   "relation": "uses",
+   "object": "Cobalt Strike",
+   "subject_surface": "The group",
+   "object_surface": "Cobalt Strike",
+   "subject_mentions": [
+    "The group"
+   ],
+   "object_mentions": [
+    "Cobalt Strike"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Tool"
+  },
+  {
+   "subject": "The group",
+   "relation": "uses",
+   "object": "PsExec",
+   "subject_surface": "The group",
+   "object_surface": "PsExec",
+   "subject_mentions": [
+    "The group"
+   ],
+   "object_mentions": [
+    "PsExec"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Tool"
+  },
+  {
+   "subject": "PsExec",
+   "relation": "deploys",
+   "object": "g.ps1",
+   "subject_surface": "PsExec",
+   "object_surface": "g.ps1",
+   "subject_mentions": [
+    "PsExec"
+   ],
+   "object_mentions": [
+    "g.ps1"
+   ],
+   "subject_type": "Tool",
+   "object_type": "Indicator:File"
+  },
+  {
+   "subject": "PsExec",
+   "relation": "deploys",
+   "object": "Rhysida ransomware",
+   "subject_surface": "PsExec",
+   "object_surface": "Rhysida ransomware",
+   "subject_mentions": [
+    "PsExec"
+   ],
+   "object_mentions": [
+    "Rhysida ransomware"
+   ],
+   "subject_type": "Tool",
+   "object_type": "Malware"
+  },
+  {
+   "subject": "g.ps1",
+   "relation": "identified as",
+   "object": "Trojan.PS1.SILENTKILL.A",
+   "subject_surface": "g.ps1",
+   "object_surface": "Trojan.PS1.SILENTKILL.A",
+   "subject_mentions": [
+    "g.ps1"
+   ],
+   "object_mentions": [
+    "Trojan.PS1.SILENTKILL.A"
+   ],
+   "subject_type": "Indicator:File",
+   "object_type": "Malware"
+  },
+  {
+   "subject": "Rhysida ransomware",
+   "relation": "performs",
+   "object": "file encryption",
+   "subject_surface": "Rhysida ransomware",
+   "object_surface": "file encryption",
+   "subject_mentions": [
+    "Rhysida ransomware"
+   ],
+   "object_mentions": [
+    "file encryption"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic:Behavior"
+  },
+  {
+   "subject": "Rhysida ransomware",
+   "relation": "deposits",
+   "object": "CriticalBreachDetected.pdf",
+   "subject_surface": "Rhysida ransomware",
+   "object_surface": "CriticalBreachDetected.pdf",
+   "subject_mentions": [
+    "Rhysida ransomware"
+   ],
+   "object_mentions": [
+    "CriticalBreachDetected.pdf"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Indicator:File"
+  }
+ ],
+ "merge_stats": {
+  "removed_by_cleaner": 0,
+  "similarity_backend": "basel/ATTACK-BERT"
+ },
+ "doc": "an-in-depth-look-at-rhysida-ransomware",
+ "n_chunks": 1,
+ "parse_failures": 0,
+ "refusals": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "Rhysida ransomware came to public attention in May 2023. The group has been associated with several significant breaches, including an attack on the Chilean Army where they leaked stolen documents on their data leak site. The threat actor was also linked to an attack on Prospect Medical Holdings, impacting 17 hospitals and 166 clinics across the U.S. Following this attack, the U.S. Department of Health and Human Services (HC3) classified Rhysida as a substantial threat to the healthcare sector. Rhysida typically gains access to a victim's system through phishing tactics, followed by the use of Cobalt Strike for lateral movement within the system. Additionally, the threat actors use PsExec to deploy both PowerShell scripts and the Rhysida ransomware payload. The PowerShell script, known as g.ps1 and identified as Trojan.PS1.SILENTKILL.A, serves various purposes for the threat actors, including terminating antivirus processes and services, erasing shadow copies, altering remote desktop protocol (RDP) configurations, and modifying the active directory (AD) password. Notably, during the execution of the script (g.ps1), it appears that the threat actors updated it, ultimately leading to a PowerShell version of Rhysida ransomware. Rhysida uses a 4096-bit RSA key and AES-CTR for file encryption. After successfully encrypting files, it appends the .rhysida extension to them and deposits a ransom note named CriticalBreachDetected.pdf.",
+   "raw": "<thinking>\n1. Entities: Rhysida ransomware (Malware), May 2023 (Time), threat actors / Rhysida (Attacker), Chilean Army (Organization), stolen documents (Information), data leak site (Infrastructure), Prospect Medical Holdings (Organization), U.S. (Location), U.S. Department of Health and Human Services (HC3) (Organization), healthcare sector (Organization), Cobalt Strike (Tool), PsExec (Tool), g.ps1 (Indicator:File), Trojan.PS1.SILENTKILL.A (Malware), CriticalBreachDetected.pdf (Indicator:File), and key encryption/defense-evasion behaviors (Malware Characteristic:Behavior).\n2. Facts: Rhysida ransomware emerged in May 2023; the group attacked the Chilean Army (leaking stolen documents on their data leak site) and Prospect Medical Holdings in the U.S.; HC3 classified Rhysida as a threat to the healthcare sector; the actors use Cobalt Strike and PsExec to deploy the g.ps1 script (Trojan.PS1.SILENTKILL.A) and the ransomware payload; the ransomware encrypts files using 4096-bit RSA and AES-CTR, appends .rhysida, and drops CriticalBreachDetected.pdf.\n3. Check: All entity IDs start with C0_, mentions match text substrings, and relations reflect stated facts.\n</thinking>\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C0_E1\",\n      \"type\": \"Malware\",\n      \"mention\": \"Rhysida ransomware\"\n    },\n    {\n      \"id\": \"C0_E2\",\n      \"type\": \"Time\",\n      \"mention\": \"May 2023\"\n    },\n    {\n      \"id\": \"C0_E3\",\n      \"type\": \"Attacker\",\n      \"mention\": \"The group\"\n    },\n    {\n      \"id\": \"C0_E4\",\n      \"type\": \"Organization\",\n      \"mention\": \"Chilean Army\"\n    },\n    {\n      \"id\": \"C0_E5\",\n      \"type\": \"Information\",\n      \"mention\": \"stolen documents\"\n    },\n    {\n      \"id\": \"C0_E6\",\n      \"type\": \"Infrastructure\",\n      \"mention\": \"data leak site\"\n    },\n    {\n      \"id\": \"C0_E7\",\n      \"type\": \"Organization\",\n      \"mention\": \"Prospect Medical Holdings\"\n    },\n    {\n      \"id\": \"C0_E8\",\n      \"type\": \"Location\",\n      \"mention\": \"U.S.\"\n    },\n    {\n      \"id\": \"C0_E9\",\n      \"type\": \"Organization\",\n      \"mention\": \"U.S. Department of Health and Human Services (HC3)\"\n    },\n    {\n      \"id\": \"C0_E10\",\n      \"type\": \"Organization\",\n      \"mention\": \"healthcare sector\"\n    },\n    {\n      \"id\": \"C0_E11\",\n      \"type\": \"Tool\",\n      \"mention\": \"Cobalt Strike\"\n    },\n    {\n      \"id\": \"C0_E12\",\n      \"type\": \"Tool\",\n      \"mention\": \"PsExec\"\n    },\n    {\n      \"id\": \"C0_E13\",\n      \"type\": \"Indicator:File\",\n      \"mention\": \"g.ps1\"\n    },\n    {\n      \"id\": \"C0_E14\",\n      \"type\": \"Malware\",\n      \"mention\": \"Trojan.PS1.SILENTKILL.A\"\n    },\n    {\n      \"id\": \"C0_E15\",\n      \"type\": \"Malware Characteristic:Behavior\",\n      \"mention\": \"file encryption\"\n    },\n    {\n      \"id\": \"C0_E16\",\n      \"type\": \"Indicator:File\",\n      \"mention\": \"CriticalBreachDetected.pdf\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C0_E1\",\n      \"target\": \"C0_E2\",\n      \"relation_type\": \"came to public attention in\"\n    },\n    {\n      \"source\": \"C0_E3\",\n      \"target\": \"C0_E4\",\n      \"relation_type\": \"attacked\"\n    },\n    {\n      \"source\": \"C0_E3\",\n      \"target\": \"C0_E5\",\n      \"relation_type\": \"leaked\"\n    },\n    {\n      \"source\": \"C0_E5\",\n      \"target\": \"C0_E6\",\n      \"relation_type\": \"leaked on\"\n    },\n    {\n      \"source\": \"C0_E3\",\n      \"target\": \"C0_E7\",\n      \"relation_type\": \"attacked\"\n    },\n    {\n      \"source\": \"C0_E7\",\n      \"target\": \"C0_E8\",\n      \"relation_type\": \"located in\"\n    },\n    {\n      \"source\": \"C0_E9\",\n      \"target\": \"C0_E3\",\n      \"relation_type\": \"classified as a substantial threat\"\n    },\n    {\n      \"source\": \"C0_E3\",\n      \"target\": \"C0_E10\",\n      \"relation_type\": \"threatens\"\n    },\n    {\n      \"source\": \"C0_E3\",\n      \"target\": \"C0_E11\",\n      \"relation_type\": \"uses\"\n    },\n    {\n      \"source\": \"C0_E3\",\n      \"target\": \"C0_E12\",\n      \"relation_type\": \"uses\"\n    },\n    {\n      \"source\": \"C0_E12\",\n      \"target\": \"C0_E13\",\n      \"relation_type\": \"deploys\"\n    },\n    {\n      \"source\": \"C0_E12\",\n      \"target\": \"C0_E1\",\n      \"relation_type\": \"deploys\"\n    },\n    {\n      \"source\": \"C0_E13\",\n      \"target\": \"C0_E14\",\n      \"relation_type\": \"identified as\"\n    },\n    {\n      \"source\": \"C0_E1\",\n      \"target\": \"C0_E15\",\n      \"relation_type\": \"performs\"\n    },\n    {\n      \"source\": \"C0_E1\",\n      \"target\": \"C0_E16\",\n      \"relation_type\": \"deposits\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  }
+ ]
+}

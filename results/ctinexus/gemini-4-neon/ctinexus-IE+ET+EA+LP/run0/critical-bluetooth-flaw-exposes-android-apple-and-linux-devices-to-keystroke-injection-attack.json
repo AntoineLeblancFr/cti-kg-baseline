@@ -1,0 +1,71 @@
+{
+ "doc": "critical-bluetooth-flaw-exposes-android-apple-and-linux-devices-to-keystroke-injection-attack",
+ "triples": [
+  {
+   "subject": "CVE-2023-45866",
+   "relation": "is a",
+   "object": "keystroke injection",
+   "subject_mentions": [
+    "CVE-2023-45866"
+   ],
+   "object_mentions": [
+    "keystroke injection"
+   ],
+   "subject_surface": "CVE-2023-45866",
+   "object_surface": "keystroke injection",
+   "subject_type": "Vulnerability",
+   "object_type": "Vulnerability",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2023-45866",
+   "relation": "resides in",
+   "object": "Bluetooth",
+   "subject_mentions": [
+    "CVE-2023-45866"
+   ],
+   "object_mentions": [
+    "Bluetooth",
+    "macOS, iOS, Android, and Linux"
+   ],
+   "subject_surface": "CVE-2023-45866",
+   "object_surface": "Bluetooth",
+   "subject_type": "Vulnerability",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2023-45866",
+   "relation": "affects",
+   "object": "Bluetooth",
+   "subject_mentions": [
+    "CVE-2023-45866"
+   ],
+   "object_mentions": [
+    "Bluetooth",
+    "macOS, iOS, Android, and Linux"
+   ],
+   "subject_surface": "CVE-2023-45866",
+   "object_surface": "macOS, iOS, Android, and Linux",
+   "subject_type": "Vulnerability",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2023-45866",
+   "relation": "enables",
+   "object": "unconfirmed Bluetooth pairing",
+   "subject_mentions": [
+    "CVE-2023-45866"
+   ],
+   "object_mentions": [
+    "unconfirmed Bluetooth pairing"
+   ],
+   "subject_surface": "CVE-2023-45866",
+   "object_surface": "unconfirmed Bluetooth pairing",
+   "subject_type": "Vulnerability",
+   "object_type": "Event",
+   "stage": "EA"
+  }
+ ]
+}

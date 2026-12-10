@@ -1,0 +1,431 @@
+{
+ "text": "In May 2023, Kroll Cyber Threat Intelligence analysts published their discoveries of a new ransomware variant referred to as CACTUS, which has been actively targeting large commercial entities since March 2023. The name CACTUS is derived from the filename found within the ransom note, cAcTuS.readme.txt, and is also self-declared within the note. Encrypted files carry the extension .cts1, although variations in the appended number have been observed across different incidents and victims. CACTUS uses a unique tactic by requiring a key for decrypting the binary, likely implemented to evade antivirus detection. This key is embedded within a file named ntuser.dat, loaded through a scheduled task. Kroll's research noted instances of data exfiltration and victim extortion over Tox, a peer-to-peer messaging service, but no known victim leak site was identified.In its operations, CACTUS demonstrates a consistent set of tactics, techniques, and procedures (TTPs). The initial exploit involves the exploitation of vulnerable VPN appliances, a prevalent method observed across multiple CACTUS incidents. Once inside the network, the threat actor conducts internal scouting using tools like SoftPerfect Network Scanner and PowerShell commands to enumerate endpoints, identify user accounts, and ping remote endpoints. To maintain persistence, CACTUS deploys various remote access methods, including legitimate tools like Splashtop, AnyDesk, and SuperOps RMM, along with malicious tools like Cobalt Strike and Chisel. The threat actor attempts to disable security software using custom scripts, such as TotalExec, and uninstall common antivirus software.",
+ "IE": {
+  "triplets": [
+   {
+    "subject": "Kroll Cyber Threat Intelligence (Orginzation)",
+    "relation": "published report on",
+    "object": "CACTUS (Malware)"
+   },
+   {
+    "subject": "Kroll Cyber Threat Intelligence (Orginzation)",
+    "relation": "published report in",
+    "object": "May 2023 (Time)"
+   },
+   {
+    "subject": "CACTUS (Malware)",
+    "relation": "is a",
+    "object": "ransomware (Malware Type)"
+   },
+   {
+    "subject": "CACTUS (Malware)",
+    "relation": "has been active since",
+    "object": "March 2023 (Time)"
+   },
+   {
+    "subject": "CACTUS (Malware)",
+    "relation": "gains initial access through",
+    "object": "exploitation of vulnerable VPN appliances (Attack Pattern)"
+   },
+   {
+    "subject": "CACTUS (Malware)",
+    "relation": "conducts",
+    "object": "data exfiltration (Attack Pattern)"
+   },
+   {
+    "subject": "CACTUS (Malware)",
+    "relation": "conducts extortion over",
+    "object": "Tox (Application)"
+   },
+   {
+    "subject": "CACTUS (Malware)",
+    "relation": "maintains persistence with",
+    "object": "Cobalt Strike (Malware)"
+   }
+  ],
+  "triples_count": 8,
+  "model_usage": {
+   "model": "gemini-4-neon",
+   "input": {
+    "tokens": 3326,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 2325,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 5651,
+    "cost": 0
+   }
+  },
+  "response_time": 57.429999113082886,
+  "Prompt": {
+   "prompt_template": "ie.jinja",
+   "demo_retriever": "kNN",
+   "demos": [
+    [
+     "ransomware-spotlight-akira.json",
+     0.11107466668015062
+    ],
+    [
+     "grayfly-china-sidewalk-malware.json",
+     0.1145590952654318
+    ],
+    [
+     "fivehands-ransomware-overview.json",
+     0.12399393396154604
+    ]
+   ],
+   "demo_number": 3,
+   "permutation": "asc"
+  }
+ },
+ "ET": {
+  "typed_triplets": [
+   {
+    "subject": {
+     "text": "Kroll Cyber Threat Intelligence (Orginzation)",
+     "class": "Organization"
+    },
+    "relation": "published report on",
+    "object": {
+     "text": "CACTUS (Malware)",
+     "class": "Malware"
+    }
+   },
+   {
+    "subject": {
+     "text": "Kroll Cyber Threat Intelligence (Orginzation)",
+     "class": "Organization"
+    },
+    "relation": "published report in",
+    "object": {
+     "text": "May 2023 (Time)",
+     "class": "Time"
+    }
+   },
+   {
+    "subject": {
+     "text": "CACTUS (Malware)",
+     "class": "Malware"
+    },
+    "relation": "is a",
+    "object": {
+     "text": "ransomware (Malware Type)",
+     "class": "Malware"
+    }
+   },
+   {
+    "subject": {
+     "text": "CACTUS (Malware)",
+     "class": "Malware"
+    },
+    "relation": "has been active since",
+    "object": {
+     "text": "March 2023 (Time)",
+     "class": "Time"
+    }
+   },
+   {
+    "subject": {
+     "text": "CACTUS (Malware)",
+     "class": "Malware"
+    },
+    "relation": "gains initial access through",
+    "object": {
+     "text": "exploitation of vulnerable VPN appliances (Attack Pattern)",
+     "class": "Malware Characteristic"
+    }
+   },
+   {
+    "subject": {
+     "text": "CACTUS (Malware)",
+     "class": "Malware"
+    },
+    "relation": "conducts",
+    "object": {
+     "text": "data exfiltration (Attack Pattern)",
+     "class": "Malware Characteristic"
+    }
+   },
+   {
+    "subject": {
+     "text": "CACTUS (Malware)",
+     "class": "Malware"
+    },
+    "relation": "conducts extortion over",
+    "object": {
+     "text": "Tox (Application)",
+     "class": "Tool"
+    }
+   },
+   {
+    "subject": {
+     "text": "CACTUS (Malware)",
+     "class": "Malware"
+    },
+    "relation": "maintains persistence with",
+    "object": {
+     "text": "Cobalt Strike (Malware)",
+     "class": "Malware"
+    }
+   }
+  ],
+  "response_time": 36.98980402946472,
+  "model_usage": {
+   "model": "gemini-4-neon",
+   "input": {
+    "tokens": 2062,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 1843,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 3905,
+    "cost": 0
+   }
+  }
+ },
+ "EA": {
+  "aligned_triplets": [
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Kroll Cyber Threat Intelligence (Orginzation)",
+     "mention_class": "Organization",
+     "entity_id": 0,
+     "mention_merged": [],
+     "entity_text": "Kroll Cyber Threat Intelligence (Orginzation)"
+    },
+    "relation": "published report on",
+    "object": {
+     "mention_id": 1,
+     "mention_text": "CACTUS (Malware)",
+     "mention_class": "Malware",
+     "entity_id": 1,
+     "mention_merged": [
+      "Cobalt Strike (Malware)"
+     ],
+     "entity_text": "CACTUS (Malware)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Kroll Cyber Threat Intelligence (Orginzation)",
+     "mention_class": "Organization",
+     "entity_id": 0,
+     "mention_merged": [],
+     "entity_text": "Kroll Cyber Threat Intelligence (Orginzation)"
+    },
+    "relation": "published report in",
+    "object": {
+     "mention_id": 2,
+     "mention_text": "May 2023 (Time)",
+     "mention_class": "Time",
+     "entity_id": 3,
+     "mention_merged": [
+      "March 2023 (Time)"
+     ],
+     "entity_text": "May 2023 (Time)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 1,
+     "mention_text": "CACTUS (Malware)",
+     "mention_class": "Malware",
+     "entity_id": 1,
+     "mention_merged": [
+      "Cobalt Strike (Malware)"
+     ],
+     "entity_text": "CACTUS (Malware)"
+    },
+    "relation": "is a",
+    "object": {
+     "mention_id": 3,
+     "mention_text": "ransomware (Malware Type)",
+     "mention_class": "Malware",
+     "entity_id": 2,
+     "mention_merged": [],
+     "entity_text": "ransomware (Malware Type)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 1,
+     "mention_text": "CACTUS (Malware)",
+     "mention_class": "Malware",
+     "entity_id": 1,
+     "mention_merged": [
+      "Cobalt Strike (Malware)"
+     ],
+     "entity_text": "CACTUS (Malware)"
+    },
+    "relation": "has been active since",
+    "object": {
+     "mention_id": 4,
+     "mention_text": "March 2023 (Time)",
+     "mention_class": "Time",
+     "entity_id": 3,
+     "mention_merged": [
+      "May 2023 (Time)"
+     ],
+     "entity_text": "May 2023 (Time)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 1,
+     "mention_text": "CACTUS (Malware)",
+     "mention_class": "Malware",
+     "entity_id": 1,
+     "mention_merged": [
+      "Cobalt Strike (Malware)"
+     ],
+     "entity_text": "CACTUS (Malware)"
+    },
+    "relation": "gains initial access through",
+    "object": {
+     "mention_id": 5,
+     "mention_text": "exploitation of vulnerable VPN appliances (Attack Pattern)",
+     "mention_class": "Malware Characteristic",
+     "entity_id": 4,
+     "mention_merged": [
+      "data exfiltration (Attack Pattern)"
+     ],
+     "entity_text": "exploitation of vulnerable VPN appliances (Attack Pattern)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 1,
+     "mention_text": "CACTUS (Malware)",
+     "mention_class": "Malware",
+     "entity_id": 1,
+     "mention_merged": [
+      "Cobalt Strike (Malware)"
+     ],
+     "entity_text": "CACTUS (Malware)"
+    },
+    "relation": "conducts",
+    "object": {
+     "mention_id": 6,
+     "mention_text": "data exfiltration (Attack Pattern)",
+     "mention_class": "Malware Characteristic",
+     "entity_id": 4,
+     "mention_merged": [
+      "exploitation of vulnerable VPN appliances (Attack Pattern)"
+     ],
+     "entity_text": "exploitation of vulnerable VPN appliances (Attack Pattern)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 1,
+     "mention_text": "CACTUS (Malware)",
+     "mention_class": "Malware",
+     "entity_id": 1,
+     "mention_merged": [
+      "Cobalt Strike (Malware)"
+     ],
+     "entity_text": "CACTUS (Malware)"
+    },
+    "relation": "conducts extortion over",
+    "object": {
+     "mention_id": 7,
+     "mention_text": "Tox (Application)",
+     "mention_class": "Tool",
+     "entity_id": 5,
+     "mention_merged": [],
+     "entity_text": "Tox (Application)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 1,
+     "mention_text": "CACTUS (Malware)",
+     "mention_class": "Malware",
+     "entity_id": 1,
+     "mention_merged": [
+      "Cobalt Strike (Malware)"
+     ],
+     "entity_text": "CACTUS (Malware)"
+    },
+    "relation": "maintains persistence with",
+    "object": {
+     "mention_id": 8,
+     "mention_text": "Cobalt Strike (Malware)",
+     "mention_class": "Malware",
+     "entity_id": 1,
+     "mention_merged": [
+      "CACTUS (Malware)"
+     ],
+     "entity_text": "CACTUS (Malware)"
+    }
+   }
+  ],
+  "mentions_num": 9,
+  "entity_num": 6,
+  "model_usage": {
+   "model": "gpt-4.1",
+   "input": {
+    "tokens": 69,
+    "cost": 0.000138
+   },
+   "output": {
+    "tokens": 0,
+    "cost": 0.0
+   },
+   "total": {
+    "tokens": 69,
+    "cost": 0.000138
+   }
+  },
+  "response_time": 0.5155601501464844
+ },
+ "LP": {
+  "predicted_links": [],
+  "response_time": 0,
+  "model_usage": {
+   "model": "gemini-4-neon",
+   "input": {
+    "tokens": 0,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 0,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 0,
+    "cost": 0
+   }
+  },
+  "topic_node": {
+   "mention_id": 1,
+   "mention_text": "CACTUS (Malware)",
+   "mention_class": "Malware",
+   "entity_id": 1,
+   "mention_merged": [
+    "Cobalt Strike (Malware)"
+   ],
+   "entity_text": "CACTUS (Malware)"
+  },
+  "main_nodes": [],
+  "subgraphs": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  ],
+  "subgraph_num": 1
+ }
+}

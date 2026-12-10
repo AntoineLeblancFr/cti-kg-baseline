@@ -1,0 +1,20 @@
+{
+  "benchmark": "chronocti",
+  "strategy": "cot",
+  "chunking": "semantic",
+  "oracle": true,
+  "clean": true,
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "gen_config": {
+    "temperature": 0.0,
+    "top_k": 1,
+    "top_p": 0.0
+  },
+  "theta": 0.35,
+  "m": 5,
+  "o": 1,
+  "fixed_size": 7,
+  "vocabulary": "ChronoCTI (120 ATT&CK techniques; NEXT / OVERLAP / CONCURRENT)",
+  "example_source": "ChronoCTI training report r-dfir-40 (train split; gold relations of the dataset)"
+}

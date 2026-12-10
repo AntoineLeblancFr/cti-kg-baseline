@@ -1,0 +1,441 @@
+{
+ "nodes": [
+  {
+   "id": "T1566",
+   "mentions": [
+    "phishing emails",
+    "phishing email"
+   ]
+  },
+  {
+   "id": "T1105",
+   "mentions": [
+    "downloaded a Bazar Loader backdoor executable",
+    "deployment of Cobalt Strike beacons",
+    "bringing in Cobalt Strike",
+    "establishing another C2",
+    "deploy Cobalt Strike beacons on the domain controllers",
+    "download a report",
+    "establishing Cobalt Strike beacons",
+    "launching a Cobalt Strike beacon",
+    "Cobalt Strike executables were dropped",
+    "execuatables were also transferred over SMB"
+   ]
+  },
+  {
+   "id": "T1059",
+   "mentions": [
+    "initial Bazar execution",
+    "PowerShell Active Directory module",
+    "piping these commands into a batch file",
+    "PowerShell Active Directory module was loaded"
+   ]
+  },
+  {
+   "id": "T1482",
+   "mentions": [
+    "domain recon",
+    "using AdFind",
+    "using AdFind to continue domain discovery",
+    "targeted other severs",
+    "nltest /domain_trusts /all_trusts"
+   ]
+  },
+  {
+   "id": "T1543",
+   "mentions": [
+    "deploy persistence on the beachhead host"
+   ]
+  },
+  {
+   "id": "T1068",
+   "mentions": [
+    "employed the Zerologon exploit",
+    "Zerologon vulnerability CVE 2020-1472 was again exploited"
+   ]
+  },
+  {
+   "id": "T1055",
+   "mentions": [
+    "host process injection",
+    "Process injection"
+   ]
+  },
+  {
+   "id": "T1021",
+   "mentions": [
+    "moved laterally throughout the network using SMB and RDP",
+    "establishing RDP connections",
+    "RDP connections were initiated",
+    "RDP connections were initiated from one of the domain controllers"
+   ]
+  },
+  {
+   "id": "T1069",
+   "mentions": [
+    "discovery was done using the PowerShell Active Directory module",
+    "net localgroup \"administrator\"",
+    "net group \"domain admins\" /dom"
+   ]
+  },
+  {
+   "id": "T1204",
+   "mentions": [
+    "user interaction"
+   ]
+  },
+  {
+   "id": "T1486",
+   "mentions": [
+    "deploy Ryuk ransomware",
+    "encryption was started"
+   ]
+  },
+  {
+   "id": "T1570",
+   "mentions": [
+    "Executables transferred over SMB"
+   ]
+  },
+  {
+   "id": "T1569",
+   "mentions": [
+    "executed via a service",
+    "executed as a service",
+    "Ryuk executables were deployed and executed"
+   ]
+  },
+  {
+   "id": "T1053",
+   "mentions": [
+    "scheduled tasks"
+   ]
+  },
+  {
+   "id": "T1547",
+   "mentions": [
+    "run key"
+   ]
+  },
+  {
+   "id": "T1558",
+   "mentions": [
+    "Rubeus was used to kerberoast"
+   ]
+  },
+  {
+   "id": "T1018",
+   "mentions": [
+    "net view /all",
+    "net view /all /domain"
+   ]
+  },
+  {
+   "id": "T1082",
+   "mentions": [
+    "AdFind was used"
+   ]
+  },
+  {
+   "id": "T1048",
+   "mentions": [
+    "exfiltrated out of the network via FTP"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "T1566",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    0,
+    2
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1482",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1482",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    0,
+    1
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1543",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1068",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1068",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1068",
+   "target": "T1021",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1021",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    1,
+    5
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1069",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1566",
+   "target": "T1204",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1204",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1482",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1482",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1021",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1021",
+   "target": "T1486",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1570",
+   "target": "T1569",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1053",
+   "target": "T1547",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1068",
+   "target": "T1558",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1018",
+   "target": "T1482",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1069",
+   "target": "T1482",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1082",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1082",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1569",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1021",
+   "target": "T1569",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1486",
+   "target": "T1569",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  }
+ ],
+ "merge_stats": {
+  "invalid_technique": 0,
+  "invalid_relation": 0,
+  "self_pair": 3,
+  "dangling": 0
+ },
+ "doc": "r-1117",
+ "n_chunks": 6,
+ "parse_failures": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "Like in our prior two reports of Ryuk campaigns, the initial access came from phishing emails containing links to google drive that when clicked, downloaded a Bazar Loader backdoor executable. In our prior cases we generally saw a lag time, ranging hours to days, from the initial click to Ryuk. In this case, the time from initial Bazar execution to domain recon was 5 minutes, and deployment of Cobalt Strike beacons was within 10 minutes. This is by far the quickest we have seen them act. After bringing in Cobalt Strike, we saw familiar TTP’s with using AdFind to continue domain discovery activity.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"phishing emails\": T1566\n   - \"downloaded a Bazar Loader backdoor executable\": T1105\n   - \"initial Bazar execution\": T1059 (Bazar Loader is a command/scripting interpreter/backdoor)\n   - \"domain recon\": T1482 (Domain Trust Discovery)\n   - \"deployment of Cobalt Strike beacons\": T1105 (Ingress Tool Transfer)\n   - \"using AdFind\": T1482 (Domain Trust Discovery)\n\n2. Temporal relations:\n   - Phishing leads to download: C0_A1 NEXT C0_A2\n   - Download leads to execution: C0_A2 NEXT C0_A3\n   - Execution leads to domain recon: C0_A3 NEXT C0_A4\n   - Execution leads to Cobalt Strike deployment: C0_A3 NEXT C0_A5\n   - Cobalt Strike deployment leads to AdFind usage: C0_A5 NEXT C0_A6\n\n3. Check:\n   - T1566 (Phishing) - OK\n   - T1105 (Ingress Tool Transfer) - OK\n   - T1059 (Command and Scripting Interpreter) - OK\n   - T1482 (Domain Trust Discovery) - OK\n   - All relations follow the temporal flow described in the text.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C0_A1\",\n      \"type\": \"T1566\",\n      \"mention\": \"phishing emails\"\n    },\n    {\n      \"id\": \"C0_A2\",\n      \"type\": \"T1105\",\n      \"mention\": \"downloaded a Bazar Loader backdoor executable\"\n    },\n    {\n      \"id\": \"C0_A3\",\n      \"type\": \"T1059\",\n      \"mention\": \"initial Bazar execution\"\n    },\n    {\n      \"id\": \"C0_A4\",\n      \"type\": \"T1482\",\n      \"mention\": \"domain recon\"\n    },\n    {\n      \"id\": \"C0_A5\",\n      \"type\": \"T1105\",\n      \"mention\": \"deployment of Cobalt Strike beacons\"\n    },\n    {\n      \"id\": \"C0_A6\",\n      \"type\": \"T1482\",\n      \"mention\": \"using AdFind\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C0_A1\",\n      \"target\": \"C0_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A2\",\n      \"target\": \"C0_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A3\",\n      \"target\": \"C0_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A3\",\n      \"target\": \"C0_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A5\",\n      \"target\": \"C0_A6\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 1,
+   "text": "After bringing in Cobalt Strike, we saw familiar TTP’s with using AdFind to continue domain discovery activity. In this case, we saw them deploy persistence on the beachhead host, an action we had not previously seen in our other cases. After establishing another C2 for an additional Cobalt Strike beacon, they employed the Zerologon exploit (CVE 2020-1472) and obtained domain admin level privileges. We also saw host process injection on the beachhead used for obfuscation and privilege escalation. With domain administrator privileges obtained, the threat actors then moved laterally throughout the network using SMB and RDP to deploy Cobalt Strike beacons on the domain controllers around 1 hour after the initial execution of Bazar. On the domain controllers, some additional discovery was done using the PowerShell Active Directory module.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"bringing in Cobalt Strike\": Ingress tool transfer -> T1105.\n   - \"using AdFind to continue domain discovery\": Domain Trust Discovery -> T1482.\n   - \"deploy persistence on the beachhead host\": Create or Modify System Process -> T1543.\n   - \"establishing another C2\": Ingress tool transfer (for the beacon) -> T1105.\n   - \"employed the Zerologon exploit\": Exploitation for Privilege Escalation -> T1068.\n   - \"host process injection\": Process Injection -> T1055.\n   - \"moved laterally throughout the network using SMB and RDP\": Remote Services -> T1021.\n   - \"deploy Cobalt Strike beacons on the domain controllers\": Ingress tool transfer -> T1105.\n   - \"discovery was done using the PowerShell Active Directory module\": Permission Groups Discovery -> T1069.\n\n2. Temporal relations:\n   - \"After bringing in Cobalt Strike, we saw... AdFind\": C1_A1 NEXT C1_A2.\n   - \"deploy persistence... After establishing another C2\": C1_A4 NEXT C1_A3.\n   - \"After establishing another C2... they employed the Zerologon exploit\": C1_A4 NEXT C1_A5.\n   - \"host process injection... used for... privilege escalation\": C1_A6 OVERLAP C1_A5.\n   - \"With domain administrator privileges obtained, the threat actors then moved laterally\": C1_A5 NEXT C1_A7.\n   - \"moved laterally... to deploy Cobalt Strike beacons\": C1_A7 NEXT C1_A8.\n   - \"On the domain controllers, some additional discovery was done\": C1_A8 NEXT C1_A9.\n\n3. Check:\n   - All techniques are in the allowed list (T1105, T1482, T1543, T1068, T1055, T1021, T1069).\n   - Relations follow the temporal flow described in the text.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C1_A1\",\n      \"type\": \"T1105\",\n      \"mention\": \"bringing in Cobalt Strike\"\n    },\n    {\n      \"id\": \"C1_A2\",\n      \"type\": \"T1482\",\n      \"mention\": \"using AdFind to continue domain discovery\"\n    },\n    {\n      \"id\": \"C1_A3\",\n      \"type\": \"T1543\",\n      \"mention\": \"deploy persistence on the beachhead host\"\n    },\n    {\n      \"id\": \"C1_A4\",\n      \"type\": \"T1105\",\n      \"mention\": \"establishing another C2\"\n    },\n    {\n      \"id\": \"C1_A5\",\n      \"type\": \"T1068\",\n      \"mention\": \"employed the Zerologon exploit\"\n    },\n    {\n      \"id\": \"C1_A6\",\n      \"type\": \"T1055\",\n      \"mention\": \"host process injection\"\n    },\n    {\n      \"id\": \"C1_A7\",\n      \"type\": \"T1021\",\n      \"mention\": \"moved laterally throughout the network using SMB and RDP\"\n    },\n    {\n      \"id\": \"C1_A8\",\n      \"type\": \"T1105\",\n      \"mention\": \"deploy Cobalt Strike beacons on the domain controllers\"\n    },\n    {\n      \"id\": \"C1_A9\",\n      \"type\": \"T1069\",\n      \"mention\": \"discovery was done using the PowerShell Active Directory module\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C1_A1\",\n      \"target\": \"C1_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A4\",\n      \"target\": \"C1_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A4\",\n      \"target\": \"C1_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A6\",\n      \"target\": \"C1_A5\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C1_A5\",\n      \"target\": \"C1_A7\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A7\",\n      \"target\": \"C1_A8\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A8\",\n      \"target\": \"C1_A9\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 2,
+   "text": "On the domain controllers, some additional discovery was done using the PowerShell Active Directory module. From there, they targeted other severs in the environment; specifically, back up systems, file servers, and software deployment servers. After establishing Cobalt Strike beacons on those they felt ready to proceed to their final objectives. At the 2 hour mark the threat actors made the move to deploy Ryuk ransomware by establishing RDP connections from the domain controllers to servers. This continued for the next hour until the entire domain had been encrypted, with that work completing just 3 hours after the first Bazar Loader was executed. Initial access via a phishing email that linked to a google docs page that enticed the user to download a report, which was a Bazar Loader executable file instead Report-Review20-10.exe. Execution of the initial Bazar Loader malware relies on user interaction.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"phishing email\": T1566\n   - \"user interaction\": T1204\n   - \"Bazar Loader executable file\": T1105 (downloading the payload)\n   - \"discovery was done using the PowerShell Active Directory module\": T1059 (PowerShell)\n   - \"targeted other severs... domain trust discovery\": T1482\n   - \"establishing Cobalt Strike beacons\": T1105 (Ingress Tool Transfer)\n   - \"deploy Ryuk ransomware\": T1486 (Data Encrypted for Impact)\n   - \"establishing RDP connections\": T1021 (Remote Services)\n\n2. Temporal relations:\n   - Phishing (T1566) leads to User Execution (T1204) which leads to the download of the loader (T1105).\n   - Discovery (T1059) and Domain Trust Discovery (T1482) occur after initial access.\n   - Cobalt Strike beacons (T1105) are established after discovery.\n   - RDP connections (T1021) are used to deploy ransomware (T1486).\n\n3. Refinement based on provided vocabulary and constraints:\n   - C2_A1: T1566 (phishing email)\n   - C2_A2: T1204 (user interaction)\n   - C2_A3: T1105 (download Bazar Loader)\n   - C2_A4: T1059 (PowerShell discovery)\n   - C2_A5: T1482 (targeted other servers/domain discovery)\n   - C2_A6: T1105 (Cobalt Strike beacons)\n   - C2_A7: T1021 (RDP connections)\n   - C2_A8: T1486 (Ryuk ransomware)\n\n4. Relations:\n   - C2_A1 NEXT C2_A2\n   - C2_A2 NEXT C2_A3\n   - C2_A3 NEXT C2_A4\n   - C2_A4 CONCURRENT C2_A5\n   - C2_A5 NEXT C2_A6\n   - C2_A6 NEXT C2_A7\n   - C2_A7 OVERLAP C2_A8\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C2_A1\",\n      \"type\": \"T1566\",\n      \"mention\": \"phishing email\"\n    },\n    {\n      \"id\": \"C2_A2\",\n      \"type\": \"T1204\",\n      \"mention\": \"user interaction\"\n    },\n    {\n      \"id\": \"C2_A3\",\n      \"type\": \"T1105\",\n      \"mention\": \"download a report\"\n    },\n    {\n      \"id\": \"C2_A4\",\n      \"type\": \"T1059\",\n      \"mention\": \"PowerShell Active Directory module\"\n    },\n    {\n      \"id\": \"C2_A5\",\n      \"type\": \"T1482\",\n      \"mention\": \"targeted other severs\"\n    },\n    {\n      \"id\": \"C2_A6\",\n      \"type\": \"T1105\",\n      \"mention\": \"establishing Cobalt Strike beacons\"\n    },\n    {\n      \"id\": \"C2_A7\",\n      \"type\": \"T1021\",\n      \"mention\": \"establishing RDP connections\"\n    },\n    {\n      \"id\": \"C2_A8\",\n      \"type\": \"T1486\",\n      \"mention\": \"deploy Ryuk ransomware\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C2_A1\",\n      \"target\": \"C2_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A2\",\n      \"target\": \"C2_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A3\",\n      \"target\": \"C2_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A4\",\n      \"target\": \"C2_A5\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C2_A5\",\n      \"target\": \"C2_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A6\",\n      \"target\": \"C2_A7\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A7\",\n      \"target\": \"C2_A8\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 3,
+   "text": "Execution of the initial Bazar Loader malware relies on user interaction. Executables transferred over SMB during lateral movement were commonly executed via a service. This time, unlike prior investigations, clear persistence was found setup on the beachhead host. Firefox.exe created these scheduled tasks as well as the run key. The Zerologon vulnerability CVE 2020-1472 was again exploited to obtain domain admin level privileges. Rubeus was used to kerberoast the environment.",
+   "raw": "<thinking>\n1.  **Analyze Actions and Techniques:**\n    *   \"Execution of the initial Bazar Loader malware relies on user interaction\": User execution -> T1204.\n    *   \"Executables transferred over SMB\": Lateral tool transfer -> T1570.\n    *   \"executed via a service\": System services -> T1569.\n    *   \"scheduled tasks\": Scheduled Task/Job -> T1053.\n    *   \"run key\": Boot or Logon Autostart Execution -> T1547.\n    *   \"Zerologon vulnerability CVE 2020-1472 was again exploited\": Exploitation for Privilege Escalation -> T1068.\n    *   \"Rubeus was used to kerberoast\": Steal or Forge Kerberos Tickets -> T1558.\n\n2.  **Temporal Relations:**\n    *   \"Executables transferred... were commonly executed via a service\": T1570 NEXT T1569.\n    *   \"Firefox.exe created these scheduled tasks as well as the run key\": These are concurrent persistence mechanisms -> T1053 CONCURRENT T1547.\n    *   \"Zerologon... exploited to obtain domain admin level privileges\": This is a privilege escalation step.\n    *   \"Rubeus was used to kerberoast\": This follows the acquisition of privileges -> T1068 NEXT T1558.\n\n3.  **Refining and Mapping:**\n    *   C3_A1: T1204 (User execution)\n    *   C3_A2: T1570 (Lateral tool transfer)\n    *   C3_A3: T1569 (System services)\n    *   C3_A4: T1053 (Scheduled tasks)\n    *   C3_A5: T1547 (Run key)\n    *   C3_A6: T1068 (Exploitation for Privilege Escalation)\n    *   C3_A7: T1558 (Steal or Forge Kerberos Tickets)\n\n4.  **Check Relations:**\n    *   C3_A2 NEXT C3_A3 (Transfer then execute)\n    *   C3_A4 CONCURRENT C3_A5 (Both created by Firefox.exe for persistence)\n    *   C3_A6 NEXT C3_A7 (Privilege escalation enables Kerberoasting)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C3_A1\",\n      \"type\": \"T1204\",\n      \"mention\": \"user interaction\"\n    },\n    {\n      \"id\": \"C3_A2\",\n      \"type\": \"T1570\",\n      \"mention\": \"Executables transferred over SMB\"\n    },\n    {\n      \"id\": \"C3_A3\",\n      \"type\": \"T1569\",\n      \"mention\": \"executed via a service\"\n    },\n    {\n      \"id\": \"C3_A4\",\n      \"type\": \"T1053\",\n      \"mention\": \"scheduled tasks\"\n    },\n    {\n      \"id\": \"C3_A5\",\n      \"type\": \"T1547\",\n      \"mention\": \"run key\"\n    },\n    {\n      \"id\": \"C3_A6\",\n      \"type\": \"T1068\",\n      \"mention\": \"Zerologon vulnerability CVE 2020-1472 was again exploited\"\n    },\n    {\n      \"id\": \"C3_A7\",\n      \"type\": \"T1558\",\n      \"mention\": \"Rubeus was used to kerberoast\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C3_A2\",\n      \"target\": \"C3_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A4\",\n      \"target\": \"C3_A5\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C3_A6\",\n      \"target\": \"C3_A7\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 4,
+   "text": "Rubeus was used to kerberoast the environment. Process injection was used on the beachhead host to to inject into svchost.exe The Bazar Loader malware was using a code signing certificate signed by Digicert under the organization NOSOV SP Z O O At the time of delivery, the executable had a detection rate of 1/69 in Virustotal. The Cobalt Strike beacons used in the environment used similar code signing certificates. In previous cases, we generally saw some lag time between infection and further actions but this time things moved much quicker, starting with initial discovery executed by Bazar less than 5 minutes after initial execution. Discovery command run by Bazar: net view /all net view /all /domain nltest /domain_trusts /all_trusts net localgroup \"administrator\" net group \"domain admins\" /dom Seven minutes later, after launching a Cobalt Strike beacon, AdFind was used– running the same discovery pattern seen in previous reporting. This was started via a bat script. It appears that the threat actors are now piping these commands into a batch file one at a time instead of dropping adf.bat to disk.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"Rubeus was used to kerberoast\": T1558 (Steal or Forge Kerberos Tickets).\n   - \"Process injection was used on the beachhead host to to inject into svchost.exe\": T1055 (Process Injection).\n   - \"initial discovery executed by Bazar\": T1033 (System Owner/User Discovery - note: the prompt restricts to a specific list, I will map discovery commands to the most relevant available techniques).\n   - \"net view /all\": T1018 (Remote System Discovery).\n   - \"net view /all /domain\": T1018 (Remote System Discovery).\n   - \"nltest /domain_trusts /all_trusts\": T1482 (Domain Trust Discovery).\n   - \"net localgroup 'administrator'\": T1069 (Permission Groups Discovery).\n   - \"net group 'domain admins' /dom\": T1069 (Permission Groups Discovery).\n   - \"launching a Cobalt Strike beacon\": T1105 (Ingress Tool Transfer - beacon delivery).\n   - \"AdFind was used\": T1082 (System Information Discovery).\n   - \"piping these commands into a batch file\": T1059 (Command and Scripting Interpreter).\n\n2. Temporal relations:\n   - \"initial discovery executed by Bazar less than 5 minutes after initial execution\": C4_A3, C4_A4, C4_A5, C4_A6, C4_A7 are concurrent discovery actions.\n   - \"Seven minutes later, after launching a Cobalt Strike beacon, AdFind was used\": C4_A8 (Beacon) NEXT C4_A9 (AdFind).\n   - \"piping these commands into a batch file\": C4_A10 (Batch script) OVERLAP C4_A9 (AdFind).\n\n3. Refinement based on allowed vocabulary:\n   - T1558 (Kerberoasting)\n   - T1055 (Process Injection)\n   - T1018 (Remote System Discovery)\n   - T1482 (Domain Trust Discovery)\n   - T1069 (Permission Groups Discovery)\n   - T1105 (Ingress Tool Transfer)\n   - T1082 (System Information Discovery)\n   - T1059 (Command and Scripting Interpreter)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C4_A1\",\n      \"type\": \"T1558\",\n      \"mention\": \"Rubeus was used to kerberoast\"\n    },\n    {\n      \"id\": \"C4_A2\",\n      \"type\": \"T1055\",\n      \"mention\": \"Process injection\"\n    },\n    {\n      \"id\": \"C4_A3\",\n      \"type\": \"T1018\",\n      \"mention\": \"net view /all\"\n    },\n    {\n      \"id\": \"C4_A4\",\n      \"type\": \"T1018\",\n      \"mention\": \"net view /all /domain\"\n    },\n    {\n      \"id\": \"C4_A5\",\n      \"type\": \"T1482\",\n      \"mention\": \"nltest /domain_trusts /all_trusts\"\n    },\n    {\n      \"id\": \"C4_A6\",\n      \"type\": \"T1069\",\n      \"mention\": \"net localgroup \\\"administrator\\\"\"\n    },\n    {\n      \"id\": \"C4_A7\",\n      \"type\": \"T1069\",\n      \"mention\": \"net group \\\"domain admins\\\" /dom\"\n    },\n    {\n      \"id\": \"C4_A8\",\n      \"type\": \"T1105\",\n      \"mention\": \"launching a Cobalt Strike beacon\"\n    },\n    {\n      \"id\": \"C4_A9\",\n      \"type\": \"T1082\",\n      \"mention\": \"AdFind was used\"\n    },\n    {\n      \"id\": \"C4_A10\",\n      \"type\": \"T1059\",\n      \"mention\": \"piping these commands into a batch file\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C4_A3\",\n      \"target\": \"C4_A4\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C4_A4\",\n      \"target\": \"C4_A5\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C4_A5\",\n      \"target\": \"C4_A6\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C4_A6\",\n      \"target\": \"C4_A7\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C4_A8\",\n      \"target\": \"C4_A9\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A10\",\n      \"target\": \"C4_A9\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 5,
+   "text": "It appears that the threat actors are now piping these commands into a batch file one at a time instead of dropping adf.bat to disk. Once on the domain controller the PowerShell Active Directory module was loaded. RDP connections were initiated from Cobalt Strike Beacons running on the beachhead host to two domain controllers and then Cobalt Strike executables were dropped by these connections. In addition to using RDP to move around the environment execuatables were also transferred over SMB to ADMIN$ shares and executed as a service. Discovery data (AdFind and Rubeus outputs ) was exfiltrated out of the network via FTP. At roughly the 2 hour mark, we saw the threat actors begin to act on their final objectives. RDP connections were initiated from one of the domain controllers and the Ryuk executables were deployed and executed over these RDP connections. Servers such as the backup systems, file servers, and automation tools were targeted first, followed by workstations. Commands ran prior to ransom execution: While encryption was started 2 hours into the attack, by the 3 hour mark the actors had completed ransom of the entire environment.",
+   "raw": "<thinking>\n1. **Actions and Techniques:**\n   - \"piping these commands into a batch file\": T1059 (Command and Scripting Interpreter)\n   - \"PowerShell Active Directory module was loaded\": T1059 (Command and Scripting Interpreter)\n   - \"RDP connections were initiated\": T1021 (Remote Services)\n   - \"Cobalt Strike executables were dropped\": T1105 (Ingress Tool Transfer)\n   - \"execuatables were also transferred over SMB\": T1105 (Ingress Tool Transfer)\n   - \"executed as a service\": T1569 (System Services)\n   - \"Discovery data (AdFind and Rubeus outputs ) was exfiltrated\": T1048 (Exfiltration Over Alternative Protocol)\n   - \"Ryuk executables were deployed and executed over these RDP connections\": T1569 (System Services)\n   - \"encryption was started\": T1486 (Data Encrypted for Impact)\n\n2. **Temporal Relations:**\n   - \"Once on the domain controller the PowerShell... module was loaded\": C5_A1 NEXT C5_A2.\n   - \"RDP connections were initiated... and then Cobalt Strike executables were dropped\": C5_A3 NEXT C5_A4.\n   - \"execuatables were also transferred over SMB... and executed as a service\": C5_A5 NEXT C5_A6.\n   - \"Discovery data... was exfiltrated\": C5_A7 (This happens after discovery, but the text implies it follows the previous steps).\n   - \"RDP connections were initiated... and the Ryuk executables were deployed and executed\": C5_A8 NEXT C5_A9.\n   - \"encryption was started\": C5_A9 OVERLAP C5_A10 (The deployment/execution of Ryuk is the mechanism for encryption).\n\n3. **Refining and Mapping:**\n   - C5_A1: T1059 (piping commands)\n   - C5_A2: T1059 (PowerShell module)\n   - C5_A3: T1021 (RDP)\n   - C5_A4: T1105 (Drop CS)\n   - C5_A5: T1105 (SMB transfer)\n   - C5_A6: T1569 (Execute as service)\n   - C5_A7: T1048 (Exfiltration)\n   - C5_A8: T1021 (RDP for Ryuk)\n   - C5_A9: T1569 (Ryuk execution)\n   - C5_A10: T1486 (Encryption)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C5_A1\",\n      \"type\": \"T1059\",\n      \"mention\": \"piping these commands into a batch file\"\n    },\n    {\n      \"id\": \"C5_A2\",\n      \"type\": \"T1059\",\n      \"mention\": \"PowerShell Active Directory module was loaded\"\n    },\n    {\n      \"id\": \"C5_A3\",\n      \"type\": \"T1021\",\n      \"mention\": \"RDP connections were initiated\"\n    },\n    {\n      \"id\": \"C5_A4\",\n      \"type\": \"T1105\",\n      \"mention\": \"Cobalt Strike executables were dropped\"\n    },\n    {\n      \"id\": \"C5_A5\",\n      \"type\": \"T1105\",\n      \"mention\": \"execuatables were also transferred over SMB\"\n    },\n    {\n      \"id\": \"C5_A6\",\n      \"type\": \"T1569\",\n      \"mention\": \"executed as a service\"\n    },\n    {\n      \"id\": \"C5_A7\",\n      \"type\": \"T1048\",\n      \"mention\": \"exfiltrated out of the network via FTP\"\n    },\n    {\n      \"id\": \"C5_A8\",\n      \"type\": \"T1021\",\n      \"mention\": \"RDP connections were initiated from one of the domain controllers\"\n    },\n    {\n      \"id\": \"C5_A9\",\n      \"type\": \"T1569\",\n      \"mention\": \"Ryuk executables were deployed and executed\"\n    },\n    {\n      \"id\": \"C5_A10\",\n      \"type\": \"T1486\",\n      \"mention\": \"encryption was started\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C5_A1\",\n      \"target\": \"C5_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A3\",\n      \"target\": \"C5_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A5\",\n      \"target\": \"C5_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A8\",\n      \"target\": \"C5_A9\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A9\",\n      \"target\": \"C5_A10\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  }
+ ]
+}

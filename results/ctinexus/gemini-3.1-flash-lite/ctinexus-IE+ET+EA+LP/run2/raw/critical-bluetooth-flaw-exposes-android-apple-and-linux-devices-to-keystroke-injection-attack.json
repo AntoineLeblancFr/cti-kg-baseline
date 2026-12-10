@@ -1,0 +1,533 @@
+{
+ "text": "Attackers can exploit a critical Bluetooth security vulnerability that's been lurking largely unnoticed for years on macOS, iOS, Android, and Linux device platforms. The keystroke injection vulnerability allows an attacker to control the targeted device as if they were attached by a Bluetooth keyboard, performing various functions remotely depending on the endpoint. Tracked as CVE-2023-45866, the flaw exists in how in the Bluetooth protocol is implemented on various platforms. It works by tricking the Bluetooth host state-machine into pairing with a fake keyboard without user confirmation. The vulnerability enables an attacker to pair an emulated Bluetooth keyboard with a victim's phone or computer, implementing the keyboard as a Python script that runs on a Linux computer. The attacker can then inject keystrokes, typing on the target device as if they were a Bluetooth keyboard legitimately attached to the target.",
+ "IE": {
+  "triplets": [
+   {
+    "subject": "CVE-2023-45866",
+    "relation": "affects",
+    "object": "macOS"
+   },
+   {
+    "subject": "CVE-2023-45866",
+    "relation": "affects",
+    "object": "iOS"
+   },
+   {
+    "subject": "CVE-2023-45866",
+    "relation": "affects",
+    "object": "Android"
+   },
+   {
+    "subject": "CVE-2023-45866",
+    "relation": "affects",
+    "object": "Linux"
+   },
+   {
+    "subject": "CVE-2023-45866",
+    "relation": "is a",
+    "object": "keystroke injection vulnerability"
+   },
+   {
+    "subject": "keystroke injection vulnerability",
+    "relation": "allows",
+    "object": "attacker"
+   },
+   {
+    "subject": "attacker",
+    "relation": "can control",
+    "object": "targeted device"
+   },
+   {
+    "subject": "CVE-2023-45866",
+    "relation": "exists in",
+    "object": "Bluetooth protocol"
+   },
+   {
+    "subject": "attacker",
+    "relation": "can pair",
+    "object": "emulated Bluetooth keyboard"
+   },
+   {
+    "subject": "emulated Bluetooth keyboard",
+    "relation": "is implemented as",
+    "object": "Python script"
+   },
+   {
+    "subject": "attacker",
+    "relation": "can inject",
+    "object": "keystrokes"
+   }
+  ],
+  "triples_count": 11,
+  "model_usage": {
+   "model": "gemini-3.1-flash-lite",
+   "input": {
+    "tokens": 1731,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 442,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 2173,
+    "cost": 0
+   }
+  },
+  "response_time": 1.254169225692749,
+  "Prompt": {
+   "prompt_template": "ie.jinja",
+   "demo_retriever": "kNN",
+   "demos": [
+    [
+     "pegasus-forcedentry-protection.json",
+     0.08101787335171523
+    ],
+    [
+     "new-macos-vulnerability-migraine-could-bypass-system-integrity-protection.json",
+     0.09150244339452478
+    ],
+    [
+     "microsoft-zeroday-exploit.json",
+     0.1060543509383292
+    ]
+   ],
+   "demo_number": 3,
+   "permutation": "asc"
+  }
+ },
+ "ET": {
+  "typed_triplets": [
+   {
+    "subject": {
+     "text": "CVE-2023-45866",
+     "class": "Vulnerability"
+    },
+    "relation": "affects",
+    "object": {
+     "text": "macOS",
+     "class": "Exploit Target"
+    }
+   },
+   {
+    "subject": {
+     "text": "CVE-2023-45866",
+     "class": "Vulnerability"
+    },
+    "relation": "affects",
+    "object": {
+     "text": "iOS",
+     "class": "Exploit Target"
+    }
+   },
+   {
+    "subject": {
+     "text": "CVE-2023-45866",
+     "class": "Vulnerability"
+    },
+    "relation": "affects",
+    "object": {
+     "text": "Android",
+     "class": "Exploit Target"
+    }
+   },
+   {
+    "subject": {
+     "text": "CVE-2023-45866",
+     "class": "Vulnerability"
+    },
+    "relation": "affects",
+    "object": {
+     "text": "Linux",
+     "class": "Exploit Target"
+    }
+   },
+   {
+    "subject": {
+     "text": "CVE-2023-45866",
+     "class": "Vulnerability"
+    },
+    "relation": "is a",
+    "object": {
+     "text": "keystroke injection vulnerability",
+     "class": "Malware Characteristic:Capability"
+    }
+   },
+   {
+    "subject": {
+     "text": "keystroke injection vulnerability",
+     "class": "Malware Characteristic:Capability"
+    },
+    "relation": "allows",
+    "object": {
+     "text": "attacker",
+     "class": "Attacker"
+    }
+   },
+   {
+    "subject": {
+     "text": "attacker",
+     "class": "Attacker"
+    },
+    "relation": "can control",
+    "object": {
+     "text": "targeted device",
+     "class": "Exploit Target"
+    }
+   },
+   {
+    "subject": {
+     "text": "CVE-2023-45866",
+     "class": "Vulnerability"
+    },
+    "relation": "exists in",
+    "object": {
+     "text": "Bluetooth protocol",
+     "class": "This entity cannot be classified into any of the existing types"
+    }
+   },
+   {
+    "subject": {
+     "text": "attacker",
+     "class": "Attacker"
+    },
+    "relation": "can pair",
+    "object": {
+     "text": "emulated Bluetooth keyboard",
+     "class": "Tool"
+    }
+   },
+   {
+    "subject": {
+     "text": "emulated Bluetooth keyboard",
+     "class": "Tool"
+    },
+    "relation": "is implemented as",
+    "object": {
+     "text": "Python script",
+     "class": "Indicator:File"
+    }
+   },
+   {
+    "subject": {
+     "text": "attacker",
+     "class": "Attacker"
+    },
+    "relation": "can inject",
+    "object": {
+     "text": "keystrokes",
+     "class": "Malware Characteristic:Behavior"
+    }
+   }
+  ],
+  "response_time": 1.9946820735931396,
+  "model_usage": {
+   "model": "gemini-3.1-flash-lite",
+   "input": {
+    "tokens": 1504,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 729,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 2233,
+    "cost": 0
+   }
+  }
+ },
+ "EA": {
+  "aligned_triplets": [
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "CVE-2023-45866",
+     "mention_class": "Vulnerability",
+     "entity_id": 0,
+     "mention_merged": [],
+     "entity_text": "CVE-2023-45866"
+    },
+    "relation": "affects",
+    "object": {
+     "mention_id": 1,
+     "mention_text": "macOS",
+     "mention_class": "Exploit Target",
+     "entity_id": 3,
+     "mention_merged": [
+      "iOS",
+      "Android",
+      "targeted device"
+     ],
+     "entity_text": "macOS"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "CVE-2023-45866",
+     "mention_class": "Vulnerability",
+     "entity_id": 0,
+     "mention_merged": [],
+     "entity_text": "CVE-2023-45866"
+    },
+    "relation": "affects",
+    "object": {
+     "mention_id": 2,
+     "mention_text": "iOS",
+     "mention_class": "Exploit Target",
+     "entity_id": 3,
+     "mention_merged": [
+      "macOS",
+      "Android",
+      "targeted device"
+     ],
+     "entity_text": "macOS"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "CVE-2023-45866",
+     "mention_class": "Vulnerability",
+     "entity_id": 0,
+     "mention_merged": [],
+     "entity_text": "CVE-2023-45866"
+    },
+    "relation": "affects",
+    "object": {
+     "mention_id": 3,
+     "mention_text": "Android",
+     "mention_class": "Exploit Target",
+     "entity_id": 3,
+     "mention_merged": [
+      "macOS",
+      "iOS",
+      "targeted device"
+     ],
+     "entity_text": "macOS"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "CVE-2023-45866",
+     "mention_class": "Vulnerability",
+     "entity_id": 0,
+     "mention_merged": [],
+     "entity_text": "CVE-2023-45866"
+    },
+    "relation": "affects",
+    "object": {
+     "mention_id": 4,
+     "mention_text": "Linux",
+     "mention_class": "Exploit Target",
+     "entity_id": 2,
+     "mention_merged": [
+      "macOS",
+      "iOS",
+      "Android"
+     ],
+     "entity_text": "macOS"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "CVE-2023-45866",
+     "mention_class": "Vulnerability",
+     "entity_id": 0,
+     "mention_merged": [],
+     "entity_text": "CVE-2023-45866"
+    },
+    "relation": "is a",
+    "object": {
+     "mention_id": 5,
+     "mention_text": "keystroke injection vulnerability",
+     "mention_class": "Malware Characteristic:Capability",
+     "entity_id": 4,
+     "mention_merged": [],
+     "entity_text": "keystroke injection vulnerability"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 5,
+     "mention_text": "keystroke injection vulnerability",
+     "mention_class": "Malware Characteristic:Capability",
+     "entity_id": 4,
+     "mention_merged": [],
+     "entity_text": "keystroke injection vulnerability"
+    },
+    "relation": "allows",
+    "object": {
+     "mention_id": 6,
+     "mention_text": "attacker",
+     "mention_class": "Attacker",
+     "entity_id": 5,
+     "mention_merged": [],
+     "entity_text": "attacker"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 6,
+     "mention_text": "attacker",
+     "mention_class": "Attacker",
+     "entity_id": 5,
+     "mention_merged": [],
+     "entity_text": "attacker"
+    },
+    "relation": "can control",
+    "object": {
+     "mention_id": 7,
+     "mention_text": "targeted device",
+     "mention_class": "Exploit Target",
+     "entity_id": 3,
+     "mention_merged": [
+      "macOS",
+      "iOS",
+      "Android"
+     ],
+     "entity_text": "macOS"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "CVE-2023-45866",
+     "mention_class": "Vulnerability",
+     "entity_id": 0,
+     "mention_merged": [],
+     "entity_text": "CVE-2023-45866"
+    },
+    "relation": "exists in",
+    "object": {
+     "mention_id": 8,
+     "mention_text": "Bluetooth protocol",
+     "mention_class": "This entity cannot be classified into any of the existing types",
+     "entity_id": 6,
+     "mention_merged": [],
+     "entity_text": "Bluetooth protocol"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 6,
+     "mention_text": "attacker",
+     "mention_class": "Attacker",
+     "entity_id": 5,
+     "mention_merged": [],
+     "entity_text": "attacker"
+    },
+    "relation": "can pair",
+    "object": {
+     "mention_id": 9,
+     "mention_text": "emulated Bluetooth keyboard",
+     "mention_class": "Tool",
+     "entity_id": 7,
+     "mention_merged": [],
+     "entity_text": "emulated Bluetooth keyboard"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 9,
+     "mention_text": "emulated Bluetooth keyboard",
+     "mention_class": "Tool",
+     "entity_id": 7,
+     "mention_merged": [],
+     "entity_text": "emulated Bluetooth keyboard"
+    },
+    "relation": "is implemented as",
+    "object": {
+     "mention_id": 10,
+     "mention_text": "Python script",
+     "mention_class": "Indicator:File",
+     "entity_id": 8,
+     "mention_merged": [],
+     "entity_text": "Python script"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 6,
+     "mention_text": "attacker",
+     "mention_class": "Attacker",
+     "entity_id": 5,
+     "mention_merged": [],
+     "entity_text": "attacker"
+    },
+    "relation": "can inject",
+    "object": {
+     "mention_id": 11,
+     "mention_text": "keystrokes",
+     "mention_class": "Malware Characteristic:Behavior",
+     "entity_id": 9,
+     "mention_merged": [],
+     "entity_text": "keystrokes"
+    }
+   }
+  ],
+  "mentions_num": 12,
+  "entity_num": 10,
+  "model_usage": {
+   "model": "gpt-4.1",
+   "input": {
+    "tokens": 34,
+    "cost": 6.8e-05
+   },
+   "output": {
+    "tokens": 0,
+    "cost": 0.0
+   },
+   "total": {
+    "tokens": 34,
+    "cost": 6.8e-05
+   }
+  },
+  "response_time": 0.4475278854370117
+ },
+ "LP": {
+  "predicted_links": [],
+  "response_time": 0,
+  "model_usage": {
+   "model": "gemini-3.1-flash-lite",
+   "input": {
+    "tokens": 0,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 0,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 0,
+    "cost": 0
+   }
+  },
+  "topic_node": {
+   "mention_id": 0,
+   "mention_text": "CVE-2023-45866",
+   "mention_class": "Vulnerability",
+   "entity_id": 0,
+   "mention_merged": [],
+   "entity_text": "CVE-2023-45866"
+  },
+  "main_nodes": [],
+  "subgraphs": [
+   [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  ],
+  "subgraph_num": 1
+ }
+}

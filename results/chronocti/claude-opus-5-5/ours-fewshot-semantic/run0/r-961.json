@@ -1,0 +1,443 @@
+{
+ "nodes": [
+  {
+   "id": "T1005",
+   "mentions": [
+    "collecting data"
+   ]
+  },
+  {
+   "id": "T1027",
+   "mentions": [
+    "obfuscation",
+    "malicious components masked as encrypted files embedded in PE section",
+    "retrieves the resources within the PE file to drop the components"
+   ]
+  },
+  {
+   "id": "T1622",
+   "mentions": [
+    "antidebugging"
+   ]
+  },
+  {
+   "id": "T1480",
+   "mentions": [
+    "The dropper requires an argument to run",
+    "needs an argument to run and infect machines"
+   ]
+  },
+  {
+   "id": "T1140",
+   "mentions": [
+    "decrypts the three resources",
+    "These resources are decrypted by the dropper",
+    "decrypts several strings in memory",
+    "decrypts two files used later",
+    "retrieves the resources within the PE file to drop the components",
+    "The resource decrypted is the driver ElRawDisk.sys"
+   ]
+  },
+  {
+   "id": "T1543",
+   "mentions": [
+    "creates the service MaintenaceSrv",
+    "creates the new malicious service MaintenaceSrv",
+    "changes the configuration parameter of the service",
+    "It creates the service with the option Autostart",
+    "it changes the configuration parameter of the service",
+    "The wiper creates a service to run the driver"
+   ]
+  },
+  {
+   "id": "T1569",
+   "mentions": [
+    "runs the wiper",
+    "enables the service RemoteRegistry",
+    "runs the service with its own process"
+   ]
+  },
+  {
+   "id": "T1561",
+   "mentions": [
+    "wiper",
+    "uses ElRawDisk.sys to access the user’s raw disk and overwrites all data in all folders and disk sectors",
+    "wipes the disk"
+   ]
+  },
+  {
+   "id": "T1036",
+   "mentions": [
+    "MaintenaceSrv",
+    "The files dropped on the system are stored in C:\\\\Windows\\System32\\"
+   ]
+  },
+  {
+   "id": "T1529",
+   "mentions": [
+    "it finally reboots",
+    "it forces the reboot"
+   ]
+  },
+  {
+   "id": "T1082",
+   "mentions": [
+    "gather information on the system"
+   ]
+  },
+  {
+   "id": "T1105",
+   "mentions": [
+    "drops the file key8854321.pub",
+    "The wiper component is dropped into the System32 folder"
+   ]
+  },
+  {
+   "id": "T1112",
+   "mentions": [
+    "enabling the registry key LocalAccountTokenFilterPolicy"
+   ]
+  },
+  {
+   "id": "T1548",
+   "mentions": [
+    "disables remote user account control"
+   ]
+  },
+  {
+   "id": "T1135",
+   "mentions": [
+    "checks whether the following shares exist"
+   ]
+  },
+  {
+   "id": "T1570",
+   "mentions": [
+    "copy itself and spread"
+   ]
+  },
+  {
+   "id": "T1007",
+   "mentions": [
+    "queries the service to retrieve specific information related to the LocalService account"
+   ]
+  },
+  {
+   "id": "T1070",
+   "mentions": [
+    "sets the time to August 2012 as an antiforensic trick",
+    "the date is briefly modified on the system, faking the date of each file"
+   ]
+  },
+  {
+   "id": "T1485",
+   "mentions": [
+    "any file it can destroy",
+    "The malware overwrites every file in c:\\Windows\\System32"
+   ]
+  },
+  {
+   "id": "T1134",
+   "mentions": [
+    "elevates its privilege by impersonating the token"
+   ]
+  },
+  {
+   "id": "T1106",
+   "mentions": [
+    "uses LogonUser and ImpersonateLoggedOnUser, then ImpersonateNamedPipeClient"
+   ]
+  },
+  {
+   "id": "T1018",
+   "mentions": [
+    "scan for the local network"
+   ]
+  },
+  {
+   "id": "T1071",
+   "mentions": [
+    "connect to a potential control server"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "T1480",
+   "target": "T1140",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    0,
+    1
+   ]
+  },
+  {
+   "source": "T1140",
+   "target": "T1543",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    0,
+    5
+   ]
+  },
+  {
+   "source": "T1543",
+   "target": "T1569",
+   "label": "NEXT",
+   "votes": 3,
+   "chunks": [
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "source": "T1561",
+   "target": "T1569",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1027",
+   "target": "T1622",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1543",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1569",
+   "target": "T1561",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1561",
+   "target": "T1529",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1027",
+   "target": "T1140",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1082",
+   "target": "T1140",
+   "label": "OVERLAP",
+   "votes": 2,
+   "chunks": [
+    1,
+    2
+   ]
+  },
+  {
+   "source": "T1112",
+   "target": "T1548",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1135",
+   "target": "T1570",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1007",
+   "target": "T1027",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1569",
+   "target": "T1112",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1140",
+   "target": "T1070",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1070",
+   "target": "T1485",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1140",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1106",
+   "target": "T1134",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1134",
+   "target": "T1543",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1543",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1140",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1543",
+   "target": "T1561",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1485",
+   "target": "T1561",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1485",
+   "target": "T1529",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1018",
+   "target": "T1071",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  }
+ ],
+ "merge_stats": {
+  "invalid_technique": 0,
+  "invalid_relation": 0,
+  "self_pair": 1,
+  "dangling": 0
+ },
+ "doc": "r-961",
+ "n_chunks": 6,
+ "parse_failures": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "Shamoon is a dropper that carries three resources. The dropper is responsible for collecting data as well as embedding evasion techniques such as obfuscation, antidebugging, or antiforensic tricks. The dropper requires an argument to run. It decrypts the three resources and installs them on the system in the %System% folder. It also creates the service MaintenaceSrv, which runs the wiper.",
+   "raw": "{\"entities\":[{\"id\":\"C0_A1\",\"type\":\"T1005\",\"mention\":\"collecting data\"},{\"id\":\"C0_A2\",\"type\":\"T1027\",\"mention\":\"obfuscation\"},{\"id\":\"C0_A3\",\"type\":\"T1622\",\"mention\":\"antidebugging\"},{\"id\":\"C0_A4\",\"type\":\"T1480\",\"mention\":\"The dropper requires an argument to run\"},{\"id\":\"C0_A5\",\"type\":\"T1140\",\"mention\":\"decrypts the three resources\"},{\"id\":\"C0_A6\",\"type\":\"T1543\",\"mention\":\"creates the service MaintenaceSrv\"},{\"id\":\"C0_A7\",\"type\":\"T1569\",\"mention\":\"runs the wiper\"},{\"id\":\"C0_A8\",\"type\":\"T1561\",\"mention\":\"wiper\"}],\"relations\":[{\"source\":\"C0_A4\",\"target\":\"C0_A5\",\"relation_type\":\"NEXT\"},{\"source\":\"C0_A5\",\"target\":\"C0_A6\",\"relation_type\":\"NEXT\"},{\"source\":\"C0_A6\",\"target\":\"C0_A7\",\"relation_type\":\"NEXT\"},{\"source\":\"C0_A7\",\"target\":\"C0_A8\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C0_A2\",\"target\":\"C0_A3\",\"relation_type\":\"CONCURRENT\"}]}",
+   "parse_error": null
+  },
+  {
+   "chunk": 1,
+   "text": "It also creates the service MaintenaceSrv, which runs the wiper. The typo in the service name eases detection. The Advanced Threat Research team has watched this service evolve over the years. The following tables highlight the differences: The wiper uses ElRawDisk.sys to access the user’s raw disk and overwrites all data in all folders and disk sectors, causing a critical state of the infected machine before it finally reboots. The result is either a blue screen or driver error that renders the machine unusable. The dropper contains other malicious components masked as encrypted files embedded in PE section. These resources are decrypted by the dropper and contain: - MNU: The communication module - LNG: The wiper component - PIC: The 64-bit version of the dropper Shamoon 2018 needs an argument to run and infect machines. It decrypts several strings in memory that gather information on the system and determine whether to drop the 32-bit or 64-bit version.",
+   "raw": "{\"entities\":[{\"id\":\"C1_A1\",\"type\":\"T1543\",\"mention\":\"creates the service MaintenaceSrv\"},{\"id\":\"C1_A2\",\"type\":\"T1569\",\"mention\":\"runs the wiper\"},{\"id\":\"C1_A3\",\"type\":\"T1036\",\"mention\":\"MaintenaceSrv\"},{\"id\":\"C1_A4\",\"type\":\"T1561\",\"mention\":\"uses ElRawDisk.sys to access the user’s raw disk and overwrites all data in all folders and disk sectors\"},{\"id\":\"C1_A5\",\"type\":\"T1529\",\"mention\":\"it finally reboots\"},{\"id\":\"C1_A6\",\"type\":\"T1027\",\"mention\":\"malicious components masked as encrypted files embedded in PE section\"},{\"id\":\"C1_A7\",\"type\":\"T1140\",\"mention\":\"These resources are decrypted by the dropper\"},{\"id\":\"C1_A8\",\"type\":\"T1480\",\"mention\":\"needs an argument to run and infect machines\"},{\"id\":\"C1_A9\",\"type\":\"T1140\",\"mention\":\"decrypts several strings in memory\"},{\"id\":\"C1_A10\",\"type\":\"T1082\",\"mention\":\"gather information on the system\"}],\"relations\":[{\"source\":\"C1_A1\",\"target\":\"C1_A2\",\"relation_type\":\"NEXT\"},{\"source\":\"C1_A1\",\"target\":\"C1_A3\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C1_A2\",\"target\":\"C1_A4\",\"relation_type\":\"NEXT\"},{\"source\":\"C1_A4\",\"target\":\"C1_A5\",\"relation_type\":\"NEXT\"},{\"source\":\"C1_A6\",\"target\":\"C1_A7\",\"relation_type\":\"NEXT\"},{\"source\":\"C1_A8\",\"target\":\"C1_A9\",\"relation_type\":\"NEXT\"},{\"source\":\"C1_A9\",\"target\":\"C1_A10\",\"relation_type\":\"OVERLAP\"}]}",
+   "parse_error": null
+  },
+  {
+   "chunk": 2,
+   "text": "It decrypts several strings in memory that gather information on the system and determine whether to drop the 32-bit or 64-bit version. It also drops the file key8854321.pub (MD5: 41f8cd9ac3fb6b1771177e5770537518) in the folder c:\\Windows\\Temp\\key8854321.pub. The malware decrypts two files used later: Shamoon enables the service RemoteRegistry, which allows a program to remotely modify the registry. It also disables remote user account control by enabling the registry key LocalAccountTokenFilterPolicy. The malware checks whether the following shares exist to copy itself and spread: Shamoon queries the service to retrieve specific information related to the LocalService account. It then retrieves the resources within the PE file to drop the components.",
+   "raw": "{\"entities\":[{\"id\":\"C2_A1\",\"type\":\"T1140\",\"mention\":\"decrypts several strings in memory\"},{\"id\":\"C2_A2\",\"type\":\"T1082\",\"mention\":\"gather information on the system\"},{\"id\":\"C2_A3\",\"type\":\"T1105\",\"mention\":\"drops the file key8854321.pub\"},{\"id\":\"C2_A4\",\"type\":\"T1140\",\"mention\":\"decrypts two files used later\"},{\"id\":\"C2_A5\",\"type\":\"T1569\",\"mention\":\"enables the service RemoteRegistry\"},{\"id\":\"C2_A6\",\"type\":\"T1112\",\"mention\":\"enabling the registry key LocalAccountTokenFilterPolicy\"},{\"id\":\"C2_A7\",\"type\":\"T1548\",\"mention\":\"disables remote user account control\"},{\"id\":\"C2_A8\",\"type\":\"T1135\",\"mention\":\"checks whether the following shares exist\"},{\"id\":\"C2_A9\",\"type\":\"T1570\",\"mention\":\"copy itself and spread\"},{\"id\":\"C2_A10\",\"type\":\"T1007\",\"mention\":\"queries the service to retrieve specific information related to the LocalService account\"},{\"id\":\"C2_A11\",\"type\":\"T1027\",\"mention\":\"retrieves the resources within the PE file to drop the components\"}],\"relations\":[{\"source\":\"C2_A1\",\"target\":\"C2_A2\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C2_A6\",\"target\":\"C2_A7\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C2_A8\",\"target\":\"C2_A9\",\"relation_type\":\"NEXT\"},{\"source\":\"C2_A10\",\"target\":\"C2_A11\",\"relation_type\":\"NEXT\"},{\"source\":\"C2_A5\",\"target\":\"C2_A6\",\"relation_type\":\"NEXT\"}]}",
+   "parse_error": null
+  },
+  {
+   "chunk": 3,
+   "text": "It then retrieves the resources within the PE file to drop the components. Finding the location of the resource: Shamoon creates the file and sets the time to August 2012 as an antiforensic trick. It puts this date on any file it can destroy. The modification time can be used as an antiforensic trick to bypass detection based on the timeline, for example. We also observed that in some cases the date is briefly modified on the system, faking the date of each file. The files dropped on the system are stored in C:\\\\Windows\\System32\\.",
+   "raw": "{\"entities\":[{\"id\":\"C3_A1\",\"type\":\"T1140\",\"mention\":\"retrieves the resources within the PE file to drop the components\"},{\"id\":\"C3_A2\",\"type\":\"T1070\",\"mention\":\"sets the time to August 2012 as an antiforensic trick\"},{\"id\":\"C3_A3\",\"type\":\"T1485\",\"mention\":\"any file it can destroy\"},{\"id\":\"C3_A4\",\"type\":\"T1070\",\"mention\":\"the date is briefly modified on the system, faking the date of each file\"},{\"id\":\"C3_A5\",\"type\":\"T1036\",\"mention\":\"The files dropped on the system are stored in C:\\\\\\\\Windows\\\\System32\\\\\"}],\"relations\":[{\"source\":\"C3_A1\",\"target\":\"C3_A2\",\"relation_type\":\"NEXT\"},{\"source\":\"C3_A2\",\"target\":\"C3_A3\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C3_A2\",\"target\":\"C3_A4\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C3_A1\",\"target\":\"C3_A5\",\"relation_type\":\"OVERLAP\"}]}",
+   "parse_error": null
+  },
+  {
+   "chunk": 4,
+   "text": "The files dropped on the system are stored in C:\\\\Windows\\System32\\. Before creating the malicious service, Shamoon elevates its privilege by impersonating the token. It first uses LogonUser and ImpersonateLoggedOnUser, then ImpersonateNamedPipeClient. Metasploit uses a similar technique to elevate privileges. Elevating privileges is critical for malware to perform additional system modifications, which are usually restricted. Shamoon creates the new malicious service MaintenaceSrv. It creates the service with the option Autostart (StartType: 2) and runs the service with its own process (ServiceType: 0x10): If the service is already created, it changes the configuration parameter of the service with the previous configuration.",
+   "raw": "{\"entities\":[{\"id\":\"C4_A1\",\"type\":\"T1134\",\"mention\":\"elevates its privilege by impersonating the token\"},{\"id\":\"C4_A2\",\"type\":\"T1106\",\"mention\":\"uses LogonUser and ImpersonateLoggedOnUser, then ImpersonateNamedPipeClient\"},{\"id\":\"C4_A3\",\"type\":\"T1543\",\"mention\":\"creates the new malicious service MaintenaceSrv\"},{\"id\":\"C4_A4\",\"type\":\"T1569\",\"mention\":\"runs the service with its own process\"},{\"id\":\"C4_A5\",\"type\":\"T1543\",\"mention\":\"changes the configuration parameter of the service\"}],\"relations\":[{\"source\":\"C4_A1\",\"target\":\"C4_A2\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C4_A1\",\"target\":\"C4_A3\",\"relation_type\":\"NEXT\"},{\"source\":\"C4_A3\",\"target\":\"C4_A4\",\"relation_type\":\"NEXT\"}]}",
+   "parse_error": null
+  },
+  {
+   "chunk": 5,
+   "text": "It creates the service with the option Autostart (StartType: 2) and runs the service with its own process (ServiceType: 0x10): If the service is already created, it changes the configuration parameter of the service with the previous configuration. It finally finishes creating MaintenaceSrv: The wiper dropped on the system can have any one of the following names: Next the wiper runs to destroy the data. The wiper component is dropped into the System32 folder. It takes one parameter to run. The wiper driver is embedded in its resources. We can see the encrypted resources, 101, in this screenshot: The resource decrypted is the driver ElRawDisk.sys, which wipes the disk. Extracting the resource: This preceding file is not malicious but is considered risky because it is the original driver. The wiper creates a service to run the driver with the following command: sc create hdv_725x type= kernel start= demand binpath= WINDOWS\\hdv_725x.sys 2>&1 >nul The following screenshot shows the execution of this command: The malware overwrites every file in c:\\Windows\\System32, placing the machine in a critical state. All the files on the system are overwritten. The overwriting process: Finally, it forces the reboot with the following command: Once the system is rebooted it shows a blue screen: The worm component is extracted from the resources from the dropper. Destructive malware usually uses spreading techniques to infect machines as quickly as possible. The worm component can take the following names: We noticed the capability to scan for the local network and connect to a potential control server: Although the worm component can spread the dropper and connect to a remote server, the component was not used in this version.",
+   "raw": "{\"entities\":[{\"id\":\"C5_A1\",\"type\":\"T1543\",\"mention\":\"It creates the service with the option Autostart\"},{\"id\":\"C5_A2\",\"type\":\"T1543\",\"mention\":\"it changes the configuration parameter of the service\"},{\"id\":\"C5_A3\",\"type\":\"T1105\",\"mention\":\"The wiper component is dropped into the System32 folder\"},{\"id\":\"C5_A4\",\"type\":\"T1140\",\"mention\":\"The resource decrypted is the driver ElRawDisk.sys\"},{\"id\":\"C5_A5\",\"type\":\"T1561\",\"mention\":\"wipes the disk\"},{\"id\":\"C5_A6\",\"type\":\"T1543\",\"mention\":\"The wiper creates a service to run the driver\"},{\"id\":\"C5_A7\",\"type\":\"T1485\",\"mention\":\"The malware overwrites every file in c:\\\\Windows\\\\System32\"},{\"id\":\"C5_A8\",\"type\":\"T1529\",\"mention\":\"it forces the reboot\"},{\"id\":\"C5_A9\",\"type\":\"T1018\",\"mention\":\"scan for the local network\"},{\"id\":\"C5_A10\",\"type\":\"T1071\",\"mention\":\"connect to a potential control server\"}],\"relations\":[{\"source\":\"C5_A1\",\"target\":\"C5_A3\",\"relation_type\":\"NEXT\"},{\"source\":\"C5_A3\",\"target\":\"C5_A4\",\"relation_type\":\"NEXT\"},{\"source\":\"C5_A4\",\"target\":\"C5_A6\",\"relation_type\":\"NEXT\"},{\"source\":\"C5_A6\",\"target\":\"C5_A5\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C5_A5\",\"target\":\"C5_A7\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C5_A7\",\"target\":\"C5_A8\",\"relation_type\":\"NEXT\"},{\"source\":\"C5_A9\",\"target\":\"C5_A10\",\"relation_type\":\"CONCURRENT\"}]}",
+   "parse_error": null
+  }
+ ]
+}

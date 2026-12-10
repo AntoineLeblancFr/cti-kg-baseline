@@ -1,0 +1,394 @@
+{
+ "nodes": [
+  {
+   "id": "T1566",
+   "mentions": [
+    "malicious attachments in spam emails"
+   ]
+  },
+  {
+   "id": "T1204",
+   "mentions": [
+    "user has opened the attachment"
+   ]
+  },
+  {
+   "id": "T1059",
+   "mentions": [
+    "PowerShell script downloads",
+    "Base64-encoded PowerShell script",
+    "command line",
+    "executes PsExec.exe"
+   ]
+  },
+  {
+   "id": "T1053",
+   "mentions": [
+    "Trickbot is installed as a scheduled task",
+    "adding persistence"
+   ]
+  },
+  {
+   "id": "T1036",
+   "mentions": [
+    "masquerade as legitimate-appearing processes",
+    "misleading names like “WinDefrag” or “NetSocket” to appear innocuous"
+   ]
+  },
+  {
+   "id": "T1046",
+   "mentions": [
+    "network reconnaissance"
+   ]
+  },
+  {
+   "id": "T1003",
+   "mentions": [
+    "credential theft",
+    "credential dumping tools",
+    "collecting credentials"
+   ]
+  },
+  {
+   "id": "T1543",
+   "mentions": [
+    "installed as a service with names like “ControlServiceA”"
+   ]
+  },
+  {
+   "id": "T1090",
+   "mentions": [
+    "reverse SOCKS proxy"
+   ]
+  },
+  {
+   "id": "T1105",
+   "mentions": [
+    "download and installation of the open source PowerShell Empire",
+    "fetch the full PowerShell Empire code from a remote IP",
+    "TrickBot downloads modules",
+    "copies the Microsoft SysInternals PSTools archive",
+    "remotely installing TrickBot"
+   ]
+  },
+  {
+   "id": "T1071",
+   "mentions": [
+    "requesting a .php resource"
+   ]
+  },
+  {
+   "id": "T1112",
+   "mentions": [
+    "modified the following registry value: Setting the “UseLogonCredential” value to “1”",
+    "UseLogonCredential registry value was observed having been set to “1”"
+   ]
+  },
+  {
+   "id": "T1005",
+   "mentions": [
+    "targets mail clients, web browsers, FileZilla and WinSCP",
+    "dump passwords for applications such as PuTTY, VNC and RDP"
+   ]
+  },
+  {
+   "id": "T1082",
+   "mentions": [
+    "collecting local system information"
+   ]
+  },
+  {
+   "id": "T1018",
+   "mentions": [
+    "scouting the network"
+   ]
+  },
+  {
+   "id": "T1047",
+   "mentions": [
+    "WMI"
+   ]
+  },
+  {
+   "id": "T1020",
+   "mentions": [
+    "exfiltrate the data"
+   ]
+  },
+  {
+   "id": "T1083",
+   "mentions": [
+    "searches for financial and point-of-sales indicators"
+   ]
+  },
+  {
+   "id": "T1021",
+   "mentions": [
+    "uses existing RDP"
+   ]
+  },
+  {
+   "id": "T1074",
+   "mentions": [
+    "stage the Ryuk ransomware"
+   ]
+  },
+  {
+   "id": "T1486",
+   "mentions": [
+    "deploy to targets"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "T1566",
+   "target": "T1204",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1204",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1053",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1053",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1053",
+   "target": "T1046",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1053",
+   "target": "T1003",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1046",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1090",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1543",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1071",
+   "target": "T1105",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1112",
+   "target": "T1003",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1112",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1082",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1018",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1047",
+   "target": "T1082",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1082",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1082",
+   "target": "T1020",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1021",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    3,
+    4
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1105",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1053",
+   "target": "T1059",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1074",
+   "target": "T1486",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  }
+ ],
+ "merge_stats": {
+  "invalid_technique": 0,
+  "invalid_relation": 0,
+  "self_pair": 1,
+  "dangling": 0
+ },
+ "doc": "r-85",
+ "n_chunks": 5,
+ "parse_failures": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "While the use of malicious attachments in spam emails is the most common initial access vector — determined across multiple CrowdStrike investigations — the available data from these investigations had either been removed or “aged off” the systems (i.e., dispersed due to the passage of time) before CrowdStrike Services could confirm the source. In cases where spam attachments could be verified — once a user has opened the attachment and enabled macro functionality — a PowerShell script downloads either Emotet, Bokbot or Trickbot, with the end payload being TrickBot. Within hours of TrickBot being executed, additional TrickBot modules are installed for network reconnaissance and credential theft. Trickbot is installed as a scheduled task, using names like “WinDotNet,” “GoogleTask,” or “Sysnetsf” to masquerade as legitimate-appearing processes. These point to various copies of TrickBot installed in the system, usually within the user profile under %USER_DIR%\\AppData\\Roaming\\ or a subdirectory.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C0_A1\",\n      \"type\": \"T1566\",\n      \"mention\": \"malicious attachments in spam emails\"\n    },\n    {\n      \"id\": \"C0_A2\",\n      \"type\": \"T1204\",\n      \"mention\": \"user has opened the attachment\"\n    },\n    {\n      \"id\": \"C0_A3\",\n      \"type\": \"T1059\",\n      \"mention\": \"PowerShell script downloads\"\n    },\n    {\n      \"id\": \"C0_A4\",\n      \"type\": \"T1053\",\n      \"mention\": \"Trickbot is installed as a scheduled task\"\n    },\n    {\n      \"id\": \"C0_A5\",\n      \"type\": \"T1036\",\n      \"mention\": \"masquerade as legitimate-appearing processes\"\n    },\n    {\n      \"id\": \"C0_A6\",\n      \"type\": \"T1046\",\n      \"mention\": \"network reconnaissance\"\n    },\n    {\n      \"id\": \"C0_A7\",\n      \"type\": \"T1003\",\n      \"mention\": \"credential theft\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C0_A1\",\n      \"target\": \"C0_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A2\",\n      \"target\": \"C0_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A3\",\n      \"target\": \"C0_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A4\",\n      \"target\": \"C0_A5\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C0_A4\",\n      \"target\": \"C0_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A4\",\n      \"target\": \"C0_A7\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A6\",\n      \"target\": \"C0_A7\",\n      \"relation_type\": \"CONCURRENT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 1,
+   "text": "These point to various copies of TrickBot installed in the system, usually within the user profile under %USER_DIR%\\AppData\\Roaming\\ or a subdirectory. The subdirectories also use similarly misleading names like “WinDefrag” or “NetSocket” to appear innocuous. TrickBot may also be installed as a service with names like “ControlServiceA” that points to a copy in the system drive root. WIZARD SPIDER uses a module named NewBCtestnDll64 as a reverse SOCKS proxy that allows for the download and installation of the open source PowerShell Empire post-exploitation framework. These services launch a Base64-encoded PowerShell script that will fetch the full PowerShell Empire code from a remote IP. Each instance of the Updater service connects to a single IP address, and multiple versions may be added at the same time, pointing to different IPs and requesting a .php resource.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C1_A1\",\n      \"type\": \"T1036\",\n      \"mention\": \"misleading names like “WinDefrag” or “NetSocket” to appear innocuous\"\n    },\n    {\n      \"id\": \"C1_A2\",\n      \"type\": \"T1543\",\n      \"mention\": \"installed as a service with names like “ControlServiceA”\"\n    },\n    {\n      \"id\": \"C1_A3\",\n      \"type\": \"T1090\",\n      \"mention\": \"reverse SOCKS proxy\"\n    },\n    {\n      \"id\": \"C1_A4\",\n      \"type\": \"T1105\",\n      \"mention\": \"download and installation of the open source PowerShell Empire\"\n    },\n    {\n      \"id\": \"C1_A5\",\n      \"type\": \"T1059\",\n      \"mention\": \"Base64-encoded PowerShell script\"\n    },\n    {\n      \"id\": \"C1_A6\",\n      \"type\": \"T1105\",\n      \"mention\": \"fetch the full PowerShell Empire code from a remote IP\"\n    },\n    {\n      \"id\": \"C1_A7\",\n      \"type\": \"T1071\",\n      \"mention\": \"requesting a .php resource\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C1_A3\",\n      \"target\": \"C1_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A2\",\n      \"target\": \"C1_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A5\",\n      \"target\": \"C1_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A6\",\n      \"target\": \"C1_A7\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 2,
+   "text": "Each instance of the Updater service connects to a single IP address, and multiple versions may be added at the same time, pointing to different IPs and requesting a .php resource. The TrickBot module used for credential harvesting is pwgrab64 . As with all modules launched by the TrickBot core, pwgrab64 is installed into a subfolder, usually named either “modules” or “data,” and modified the following registry value: Setting the “UseLogonCredential” value to “1” configures the Windows operating system to store credentials as cleartext in memory, where they can then be retrieved via the use of credential dumping tools. Older versions of the pwgrab module has a limited scope that targets mail clients, web browsers, FileZilla and WinSCP. Newer versions also dump passwords for applications such as PuTTY, VNC and RDP. In the investigations reviewed by CrowdStrike Services, the UseLogonCredential registry value was observed having been set to “1” on systems throughout the infrastructure, often in conjunction with TrickBot’s first deployment to the host.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C2_A1\",\n      \"type\": \"T1112\",\n      \"mention\": \"modified the following registry value: Setting the “UseLogonCredential” value to “1”\"\n    },\n    {\n      \"id\": \"C2_A2\",\n      \"type\": \"T1003\",\n      \"mention\": \"credential dumping tools\"\n    },\n    {\n      \"id\": \"C2_A3\",\n      \"type\": \"T1005\",\n      \"mention\": \"targets mail clients, web browsers, FileZilla and WinSCP\"\n    },\n    {\n      \"id\": \"C2_A4\",\n      \"type\": \"T1005\",\n      \"mention\": \"dump passwords for applications such as PuTTY, VNC and RDP\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C2_A1\",\n      \"target\": \"C2_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A3\",\n      \"target\": \"C2_A4\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 3,
+   "text": "In the investigations reviewed by CrowdStrike Services, the UseLogonCredential registry value was observed having been set to “1” on systems throughout the infrastructure, often in conjunction with TrickBot’s first deployment to the host. The TrickBot modules used for discovery include networkdll and psfin . TrickBot downloads modules for collecting local system information and scouting the network, primarily part of the networkdll module. This module has a battery of command line, WMI and LDAP queries to gather information, and then exfiltrate the data to GRIM SPIDER for review. The psfin module has a similar purpose but specifically searches for financial and point-of-sales indicators. Following initial access, GRIM SPIDER focuses on collecting credentials from the compromised hosts and uses existing RDP in an attempt to get a domain administrator account and access to the Windows Domain Controller.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C3_A1\",\n      \"type\": \"T1112\",\n      \"mention\": \"UseLogonCredential registry value was observed having been set to “1”\"\n    },\n    {\n      \"id\": \"C3_A2\",\n      \"type\": \"T1105\",\n      \"mention\": \"TrickBot downloads modules\"\n    },\n    {\n      \"id\": \"C3_A3\",\n      \"type\": \"T1082\",\n      \"mention\": \"collecting local system information\"\n    },\n    {\n      \"id\": \"C3_A4\",\n      \"type\": \"C3_A4\",\n      \"type\": \"T1018\",\n      \"mention\": \"scouting the network\"\n    },\n    {\n      \"id\": \"C3_A5\",\n      \"type\": \"T1047\",\n      \"mention\": \"WMI\"\n    },\n    {\n      \"id\": \"C3_A6\",\n      \"type\": \"T1059\",\n      \"mention\": \"command line\"\n    },\n    {\n      \"id\": \"C3_A7\",\n      \"type\": \"T1020\",\n      \"mention\": \"exfiltrate the data\"\n    },\n    {\n      \"id\": \"C3_A8\",\n      \"type\": \"T1083\",\n      \"mention\": \"searches for financial and point-of-sales indicators\"\n    },\n    {\n      \"id\": \"C3_A9\",\n      \"type\": \"T1003\",\n      \"mention\": \"collecting credentials\"\n    },\n    {\n      \"id\": \"C3_A10\",\n      \"type\": \"T1021\",\n      \"mention\": \"uses existing RDP\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C3_A1\",\n      \"target\": \"C3_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A2\",\n      \"target\": \"C3_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A2\",\n      \"target\": \"C3_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A5\",\n      \"target\": \"C3_A3\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C3_A6\",\n      \"target\": \"C3_A3\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C3_A3\",\n      \"target\": \"C3_A7\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A9\",\n      \"target\": \"C3_A10\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 4,
+   "text": "Following initial access, GRIM SPIDER focuses on collecting credentials from the compromised hosts and uses existing RDP in an attempt to get a domain administrator account and access to the Windows Domain Controller. This process can take several iterations of harvesting credentials, connecting to new systems and establishing persistence. For the incidents observed, this stage of the attack can last from a few days to a few months. GRIM SPIDER also has been observed selecting a server to be the primary staging point. Subsequently, the adversary copies the Microsoft SysInternals PSTools archive to this system, and executes PsExec.exe , a utility that allows them to move laterally and execute commands on other Windows systems within the infrastructure. Using this common administrator tool, GRIM SPIDER can traverse the network, remotely installing TrickBot and adding persistence to new targets. TrickBot also has the shareDll module for propagating to other hosts using the current, active user credentials. Once GRIM SPIDER has gained access to credentials and a Domain Controller, or other host management server, they would then stage the Ryuk ransomware on that system and deploy to targets via PsExec. Being the “noisiest” part of the operation, it is usually accomplished as quickly as possible to minimize chances of detection, as all of the necessary preliminary work has already been completed. In observed instances, the deployment and execution of Ryuk occurred in one session, typically lasting 3 to 8 hours.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C4_A1\",\n      \"type\": \"T1003\",\n      \"mention\": \"collecting credentials\"\n    },\n    {\n      \"id\": \"C4_A2\",\n      \"type\": \"T1021\",\n      \"mention\": \"uses existing RDP\"\n    },\n    {\n      \"id\": \"C4_A3\",\n      \"type\": \"T1105\",\n      \"mention\": \"copies the Microsoft SysInternals PSTools archive\"\n    },\n    {\n      \"id\": \"C4_A4\",\n      \"type\": \"T1059\",\n      \"mention\": \"executes PsExec.exe\"\n    },\n    {\n      \"id\": \"C4_A5\",\n      \"type\": \"T1105\",\n      \"mention\": \"remotely installing TrickBot\"\n    },\n    {\n      \"id\": \"C4_A6\",\n      \"type\": \"T1053\",\n      \"mention\": \"adding persistence\"\n    },\n    {\n      \"id\": \"C4_A7\",\n      \"type\": \"T1074\",\n      \"mention\": \"stage the Ryuk ransomware\"\n    },\n    {\n      \"id\": \"C4_A8\",\n      \"type\": \"T1486\",\n      \"mention\": \"deploy to targets\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C4_A1\",\n      \"target\": \"C4_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A3\",\n      \"target\": \"C4_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A4\",\n      \"target\": \"C4_A5\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C4_A4\",\n      \"target\": \"C4_A6\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C4_A7\",\n      \"target\": \"C4_A8\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  }
+ ]
+}

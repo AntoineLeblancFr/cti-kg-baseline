@@ -1,0 +1,516 @@
+{
+ "nodes": [
+  {
+   "id": "T1566",
+   "mentions": [
+    "delivered via malspam campaigns",
+    "email campaign"
+   ]
+  },
+  {
+   "id": "T1059",
+   "mentions": [
+    "Word or Excel document with macros",
+    "ran encoded PowerShell commands",
+    "load Cobalt Strike beacons into memory using PowerShell",
+    "run various reconnaissance commands",
+    "started as a child process"
+   ]
+  },
+  {
+   "id": "T1055",
+   "mentions": [
+    "Trickbot payload injected itself into the system process wermgr.exe",
+    "payload injects into the wermgr.exe process",
+    "allocated memory in the address space of the Windows system process “wermgr.exe”",
+    "injected wermgr.exe process",
+    "injected svchost.exe process"
+   ]
+  },
+  {
+   "id": "T1016",
+   "mentions": [
+    "net.exe, ipconfig.exe and nltest.exe for performing internal reconnaissance"
+   ]
+  },
+  {
+   "id": "T1112",
+   "mentions": [
+    "WDigest authentication was enabled ... in the registry",
+    "changing the value of the “UseLogonCredential” object from 0 to 1 in the Windows registry"
+   ]
+  },
+  {
+   "id": "T1003",
+   "mentions": [
+    "LSASS process was dumped to disk"
+   ]
+  },
+  {
+   "id": "T1047",
+   "mentions": [
+    "WMIC was used to deploy a fake password manager",
+    "Using the WMI class “win32_logicaldisk”",
+    "executed using WMIC"
+   ]
+  },
+  {
+   "id": "T1036",
+   "mentions": [
+    "masquerade as the 1Password windows installer",
+    "acts as a fake installer for “1Password”",
+    "used LPUB3D as a shell for this install"
+   ]
+  },
+  {
+   "id": "T1105",
+   "mentions": [
+    "drops and executes a file embedded with Cobalt Strike stager shellcode",
+    "drops a copy of itself",
+    "files were copied to the domain controller",
+    "Setup1.exe was dropped",
+    "fetch a Cobalt Strike beacon"
+   ]
+  },
+  {
+   "id": "T1071",
+   "mentions": [
+    "attempts to fetch a CS beacon",
+    "HTTPS beacon spawned by filepass.exe continues to check in"
+   ]
+  },
+  {
+   "id": "T1083",
+   "mentions": [
+    "collected information about Windows computers in the domain",
+    "creates a new folder in the user’s AppData directory",
+    "enumerate hosts"
+   ]
+  },
+  {
+   "id": "T1074",
+   "mentions": [
+    "results were dumped into a CSV file",
+    "saved into a separate memory location"
+   ]
+  },
+  {
+   "id": "T1018",
+   "mentions": [
+    "provide a list of active systems"
+   ]
+  },
+  {
+   "id": "T1518",
+   "mentions": [
+    "including its anti-virus state"
+   ]
+  },
+  {
+   "id": "T1204",
+   "mentions": [
+    "manually executed"
+   ]
+  },
+  {
+   "id": "T1053",
+   "mentions": [
+    "start via a scheduled task"
+   ]
+  },
+  {
+   "id": "T1134",
+   "mentions": [
+    "GetSystem named pipe impersonation technique"
+   ]
+  },
+  {
+   "id": "T1082",
+   "mentions": [
+    "reconnaissance commands",
+    "disk space information was gathered",
+    "save hostname, OS and last logon date information"
+   ]
+  },
+  {
+   "id": "T1046",
+   "mentions": [
+    "all of the IP-addresses in the LAN were scanned on port 445/SMB"
+   ]
+  },
+  {
+   "id": "T1560",
+   "mentions": [
+    "stores it in a zip file"
+   ]
+  },
+  {
+   "id": "T1129",
+   "mentions": [
+    "loads an unsigned DLL named theora2.dll"
+   ]
+  },
+  {
+   "id": "T1005",
+   "mentions": [
+    "reads the data from an XML-file named “cds.xml”"
+   ]
+  },
+  {
+   "id": "T1027",
+   "mentions": [
+    "data patterns which seem to be obfuscated"
+   ]
+  },
+  {
+   "id": "T1559",
+   "mentions": [
+    "sent into a Cobalt Strike named pipe"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "T1566",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1055",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1016",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1016",
+   "target": "T1112",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1112",
+   "target": "T1003",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1047",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1047",
+   "label": "OVERLAP",
+   "votes": 2,
+   "chunks": [
+    1,
+    5
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1071",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    1,
+    7
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1083",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1083",
+   "target": "T1074",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1018",
+   "target": "T1518",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1566",
+   "target": "T1204",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1204",
+   "target": "T1055",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1083",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1083",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1059",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1082",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1047",
+   "target": "T1082",
+   "label": "OVERLAP",
+   "votes": 2,
+   "chunks": [
+    4,
+    5
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1083",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1083",
+   "target": "T1560",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1047",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1047",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1129",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1129",
+   "target": "T1005",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1005",
+   "target": "T1027",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1027",
+   "target": "T1074",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    6,
+    7
+   ]
+  },
+  {
+   "source": "T1074",
+   "target": "T1559",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1559",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  }
+ ],
+ "merge_stats": {
+  "invalid_technique": 0,
+  "invalid_relation": 0,
+  "self_pair": 1,
+  "dangling": 0
+ },
+ "doc": "r-dfir-25",
+ "n_chunks": 8,
+ "parse_failures": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "We assess with medium confidence that the initial threat vector for this intrusion was a password protected archive, delivered via malspam campaigns. The zip attachment would likely contain a Word or Excel document with macros, which upon execution, would start a Trickbot infection. The Trickbot payload injected itself into the system process wermgr.exe — the Windows process responsible for error reporting. The threat actor then utilized built-in Windows utilities such as net.exe, ipconfig.exe and nltest.exe for performing internal reconnaissance. Within two minutes of the discovery activity, WDigest authentication was enabled (disabled by default in Windows 10) in the registry on the infected host.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C0_A1\",\n      \"type\": \"T1566\",\n      \"mention\": \"delivered via malspam campaigns\"\n    },\n    {\n      \"id\": \"C0_A2\",\n      \"type\": \"T1059\",\n      \"mention\": \"Word or Excel document with macros\"\n    },\n    {\n      \"id\": \"C0_A3\",\n      \"type\": \"T1055\",\n      \"mention\": \"Trickbot payload injected itself into the system process wermgr.exe\"\n    },\n    {\n      \"id\": \"C0_A4\",\n      \"type\": \"T1016\",\n      \"mention\": \"net.exe, ipconfig.exe and nltest.exe for performing internal reconnaissance\"\n    },\n    {\n      \"id\": \"C0_A5\",\n      \"type\": \"T1112\",\n      \"mention\": \"WDigest authentication was enabled ... in the registry\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C0_A1\",\n      \"target\": \"C0_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A2\",\n      \"target\": \"C0_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A3\",\n      \"target\": \"C0_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A4\",\n      \"target\": \"C0_A5\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 1,
+   "text": "Within two minutes of the discovery activity, WDigest authentication was enabled (disabled by default in Windows 10) in the registry on the infected host. This enforces credential information to be saved in cleartext in memory. Shortly after applying this registry modification, the LSASS process was dumped to disk using the Sysinternals tool ProcDump. Having obtained sensitive credentials, WMIC was used to deploy a fake password manager application across multiple systems in the network. The installed software package appears to have been trying to masquerade as the 1Password windows installer and password vault software. The fake installer drops and executes a file embedded with Cobalt Strike stager shellcode, which attempts to fetch a CS beacon.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C1_A1\",\n      \"type\": \"T1112\",\n      \"mention\": \"WDigest authentication was enabled ... in the registry\"\n    },\n    {\n      \"id\": \"C1_A2\",\n      \"type\": \"T1003\",\n      \"mention\": \"LSASS process was dumped to disk\"\n    },\n    {\n      \"id\": \"C1_A3\",\n      \"type\": \"T1047\",\n      \"mention\": \"WMIC was used to deploy a fake password manager\"\n    },\n    {\n      \"id\": \"C1_A4\",\n      \"type\": \"T1036\",\n      \"mention\": \"masquerade as the 1Password windows installer\"\n    },\n    {\n      \"id\": \"C1_A5\",\n      \"type\": \"T1105\",\n      \"mention\": \"drops and executes a file embedded with Cobalt Strike stager shellcode\"\n    },\n    {\n      \"id\": \"C1_A6\",\n      \"type\": \"T1071\",\n      \"mention\": \"attempts to fetch a CS beacon\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C1_A1\",\n      \"target\": \"C1_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A2\",\n      \"target\": \"C1_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A3\",\n      \"target\": \"C1_A4\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C1_A4\",\n      \"target\": \"C1_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A5\",\n      \"target\": \"C1_A6\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 2,
+   "text": "The fake installer drops and executes a file embedded with Cobalt Strike stager shellcode, which attempts to fetch a CS beacon. With the additional remote sessions, the attackers ran encoded PowerShell commands, one of which loaded the Active Directory module and collected information about Windows computers in the domain. The results were dumped into a CSV file. Another PowerShell script, named “Get-DataInfo.ps1”, aimed to provide a list of active systems including its anti-virus state. This behavior was also observed in one of our previous intrusion cases. No exfiltration of data or impact to the systems was observed.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C2_A1\",\n      \"type\": \"T1105\",\n      \"mention\": \"drops and executes a file embedded with Cobalt Strike stager shellcode\"\n    },\n    {\n      \"id\": \"C2_A2\",\n      \"type\": \"T1059\",\n      \"mention\": \"ran encoded PowerShell commands\"\n    },\n    {\n      \"id\": \"C2_A3\",\n      \"type\": \"T1083\",\n      \"mention\": \"collected information about Windows computers in the domain\"\n    },\n    {\n      \"id\": \"C2_A4\",\n      \"type\": \"T1074\",\n      \"mention\": \"results were dumped into a CSV file\"\n    },\n    {\n      \"id\": \"C2_A5\",\n      \"type\": \"T1018\",\n      \"mention\": \"provide a list of active systems\"\n    },\n    {\n      \"id\": \"C2_A6\",\n      \"type\": \"T1518\",\n      \"mention\": \"including its anti-virus state\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C2_A1\",\n      \"target\": \"C2_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A2\",\n      \"target\": \"C2_A3\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C2_A3\",\n      \"target\": \"C2_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A5\",\n      \"target\": \"C2_A6\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 3,
+   "text": "No exfiltration of data or impact to the systems was observed. It is unclear why the actors decided not to continue with their operation. The Trickbot payload seen during this intrusion was likely spread via a weaponized Word or Excel file from an email campaign. The Trickbot payload (1a5f3ca6597fcccd3295ead4d22ce70b.exe) was manually executed on a single endpoint. The visual representation of process tree execution pattern on beachhead can be seen below. Upon execution, the payload injects into the wermgr.exe process. The injected wermgr.exe process then creates a new folder in the user’s AppData directory. As typically seen in Trickbot infections, it drops a copy of itself into this folder along with its encrypted config (settings.ini) and a batch file (launcher.bat). Trickbot utilized the same instance of wermgr.exe to load Cobalt Strike beacons into memory using PowerShell, which remained active throughout the intrusion: The fake setup installer (Setup1.exe) which was seen during the lateral movement stage, was dropped and executed on multiple systems, including the domain controllers. The launcher.bat file, which triggers the Trickbot executable, is set to start via a scheduled task: The GetSystem named pipe impersonation technique was observed to obtain SYSTEM-level privileges on the domain controller. To prepare for code injection, the Trickbot executable allocated memory in the address space of the Windows system process “wermgr.exe” (Windows Error Reporting Module). The injected wermgr.exe process then called svchost.exe (without any command line arguments), which in turn was used to run various reconnaissance commands.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C3_A1\",\n      \"type\": \"T1566\",\n      \"mention\": \"email campaign\"\n    },\n    {\n      \"id\": \"C3_A2\",\n      \"type\": \"T1204\",\n      \"mention\": \"manually executed\"\n    },\n    {\n      \"id\": \"C3_A3\",\n      \"type\": \"T1055\",\n      \"mention\": \"payload injects into the wermgr.exe process\"\n    },\n    {\n      \"id\": \"C3_A4\",\n      \"type\": \"T1083\",\n      \"mention\": \"creates a new folder in the user’s AppData directory\"\n    },\n    {\n      \"id\": \"C3_A5\",\n      \"type\": \"T1105\",\n      \"mention\": \"drops a copy of itself\"\n    },\n    {\n      \"id\": \"C3_A6\",\n      \"type\": \"T1059\",\n      \"mention\": \"load Cobalt Strike beacons into memory using PowerShell\"\n    },\n    {\n      \"id\": \"C3_A7\",\n      \"type\": \"T1053\",\n      \"mention\": \"start via a scheduled task\"\n    },\n    {\n      \"id\": \"C3_A8\",\n      \"type\": \"T1134\",\n      \"mention\": \"GetSystem named pipe impersonation technique\"\n    },\n    {\n      \"id\": \"C3_A9\",\n      \"type\": \"T1055\",\n      \"mention\": \"allocated memory in the address space of the Windows system process “wermgr.exe”\"\n    },\n    {\n      \"id\": \"C3_A10\",\n      \"type\": \"T1059\",\n      \"mention\": \"run various reconnaissance commands\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C3_A1\",\n      \"target\": \"C3_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A2\",\n      \"target\": \"C3_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A3\",\n      \"target\": \"C3_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A4\",\n      \"target\": \"C3_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A3\",\n      \"target\": \"C3_A6\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C3_A9\",\n      \"target\": \"C3_A10\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 4,
+   "text": "The injected wermgr.exe process then called svchost.exe (without any command line arguments), which in turn was used to run various reconnaissance commands. More about that in the “Discovery” section below. The threat actor enabled WDigest authentication by changing the value of the “UseLogonCredential” object from 0 to 1 in the Windows registry. This enforces the storage of credentials in plaintext on future logins. On the initial beachhead, various discovery commands were executed from the injected svchost.exe process. A diverse set of reconnaissance commands were also observed from the Cobalt Strike beacons: Using the WMI class “win32_logicaldisk”, (free) disk space information was gathered of the attached (network) drive letters.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C4_A1\",\n      \"type\": \"T1055\",\n      \"mention\": \"injected wermgr.exe process\"\n    },\n    {\n      \"id\": \"C4_A2\",\n      \"type\": \"T1055\",\n      \"mention\": \"injected svchost.exe process\"\n    },\n    {\n      \"id\": \"C4_A3\",\n      \"type\": \"T1112\",\n      \"mention\": \"changing the value of the “UseLogonCredential” object from 0 to 1 in the Windows registry\"\n    },\n    {\n      \"id\": \"C4_A4\",\n      \"type\": \"T1082\",\n      \"mention\": \"reconnaissance commands\"\n    },\n    {\n      \"id\": \"C4_A5\",\n      \"type\": \"T1047\",\n      \"mention\": \"Using the WMI class “win32_logicaldisk”\"\n    },\n    {\n      \"id\": \"C4_A6\",\n      \"type\": \"T1082\",\n      \"mention\": \"disk space information was gathered\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C4_A1\",\n      \"target\": \"C4_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A2\",\n      \"target\": \"C4_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A5\",\n      \"target\": \"C4_A6\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 5,
+   "text": "A diverse set of reconnaissance commands were also observed from the Cobalt Strike beacons: Using the WMI class “win32_logicaldisk”, (free) disk space information was gathered of the attached (network) drive letters. The threat actor made use of the Active Directory module to save hostname, OS and last logon date information of all AD Computer objects in a CSV file. In addition, all of the IP-addresses in the LAN were scanned on port 445/SMB, potentially to identify other interesting targets. The following set of files were copied to the domain controller: Already covered in a previous case, the batch and PowerShell scripts serve as a data collector to enumerate hosts within the target environment. It collects data about active/dead hosts, disks, and installed software; and stores it in a zip file. A file named Setup1.exe was dropped on multiple systems within the environment and executed using WMIC. In an attempt to blend in, the Setup1.exe file acts as a fake installer for “1Password”, a popular online password manager. When the file is executed, it drops various files in the user’s AppData directory, including “filepass.exe”, which is started as a child process.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C5_A1\",\n      \"type\": \"T1047\",\n      \"mention\": \"Using the WMI class “win32_logicaldisk”\"\n    },\n    {\n      \"id\": \"C5_A2\",\n      \"type\": \"T1082\",\n      \"mention\": \"disk space information was gathered\"\n    },\n    {\n      \"id\": \"C5_A3\",\n      \"type\": \"T1082\",\n      \"mention\": \"save hostname, OS and last logon date information\"\n    },\n    {\n      \"id\": \"C5_A4\",\n      \"type\": \"T1046\",\n      \"mention\": \"all of the IP-addresses in the LAN were scanned on port 445/SMB\"\n    },\n    {\n      \"id\": \"C5_A5\",\n      \"type\": \"T1105\",\n      \"mention\": \"files were copied to the domain controller\"\n    },\n    {\n      \"id\": \"C5_A6\",\n      \"type\": \"T1083\",\n      \"mention\": \"enumerate hosts\"\n    },\n    {\n      \"id\": \"C5_A7\",\n      \"type\": \"T1560\",\n      \"mention\": \"stores it in a zip file\"\n    },\n    {\n      \"id\": \"C5_A8\",\n      \"type\": \"T1105\",\n      \"mention\": \"Setup1.exe was dropped\"\n    },\n    {\n      \"id\": \"C5_A9\",\n      \"type\": \"T1047\",\n      \"mention\": \"executed using WMIC\"\n    },\n    {\n      \"id\": \"C5_A10\",\n      \"type\": \"T1036\",\n      \"mention\": \"acts as a fake installer for “1Password”\"\n    },\n    {\n      \"id\": \"C5_A11\",\n      \"type\": \"T1059\",\n      \"mention\": \"started as a child process\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C5_A1\",\n      \"target\": \"C5_A2\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C5_A5\",\n      \"target\": \"C5_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A6\",\n      \"target\": \"C5_A7\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A8\",\n      \"target\": \"C5_A9\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A9\",\n      \"target\": \"C5_A10\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C5_A9\",\n      \"target\": \"C5_A11\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 6,
+   "text": "When the file is executed, it drops various files in the user’s AppData directory, including “filepass.exe”, which is started as a child process. It appears the threat actors used LPUB3D as a shell for this install, as all the folders and some of the dlls are from LPub3D, an Open Source WYSIWYG editing application for creating LEGO® style digital building instructions. Filepass.exe then loads an unsigned DLL named theora2.dll: theora2.dll reads the data from an XML-file named “cds.xml”. This file is stored in the same directory (AppData\\Roaming\\1Password). This file seems to contain the XML documentation (in Russian) of the System.IO package. If we scroll down in the XML-file, we will find data patterns which seem to be obfuscated and unreadable: A subset of the file buffer (cds.xml), which contains the obfuscated data patterns, is saved into a separate memory location.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C6_A1\",\n      \"type\": \"T1036\",\n      \"mention\": \"used LPUB3D as a shell for this install\"\n    },\n    {\n      \"id\": \"C6_A2\",\n      \"type\": \"T1129\",\n      \"mention\": \"loads an unsigned DLL named theora2.dll\"\n    },\n    {\n      \"id\": \"C6_A3\",\n      \"type\": \"T1005\",\n      \"mention\": \"reads the data from an XML-file named “cds.xml”\"\n    },\n    {\n      \"id\": \"C6_A4\",\n      \"type\": \"T1027\",\n      \"mention\": \"data patterns which seem to be obfuscated\"\n    },\n    {\n      \"id\": \"C6_A5\",\n      \"type\": \"T1074\",\n      \"mention\": \"saved into a separate memory location\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C6_A1\",\n      \"target\": \"C6_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C6_A2\",\n      \"target\": \"C6_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C6_A3\",\n      \"target\": \"C6_A4\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C6_A4\",\n      \"target\": \"C6_A5\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 7,
+   "text": "If we scroll down in the XML-file, we will find data patterns which seem to be obfuscated and unreadable: A subset of the file buffer (cds.xml), which contains the obfuscated data patterns, is saved into a separate memory location. The obfuscated/encrypted shellcode is then sent into a Cobalt Strike named pipe. In this case, the threat actor did not bother to change the default pipe naming convention of Cobalt Strike. Pipes being created with the name MSSE-*-server are a great indicator to hunt for. From here, the CS stager used the WinInet API in an attempt to fetch a Cobalt Strike beacon hosted on windowsupdatesc[.]com. In the raw shellcode we can find the URI and the User-Agent: The HTTPS beacon spawned by filepass.exe continues to check in every ~5 seconds. The initial Trickbot traffic can be seen in blue, followed by the Cobalt Strike traffic in red: https://tria.ge/210617-6hxwajevbs Example request:",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C7_A1\",\n      \"type\": \"T1027\",\n      \"mention\": \"data patterns which seem to be obfuscated\"\n    },\n    {\n      \"id\": \"C7_A2\",\n      \"type\": \"T1074\",\n      \"mention\": \"saved into a separate memory location\"\n    },\n    {\n      \"id\": \"C7_A3\",\n      \"type\": \"T1559\",\n      \"mention\": \"sent into a Cobalt Strike named pipe\"\n    },\n    {\n      \"id\": \"C7_A4\",\n      \"type\": \"T1105\",\n      \"mention\": \"fetch a Cobalt Strike beacon\"\n    },\n    {\n      \"id\": \"C7_A5\",\n      \"type\": \"T1071\",\n      \"mention\": \"HTTPS beacon spawned by filepass.exe continues to check in\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C7_A1\",\n      \"target\": \"C7_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C7_A2\",\n      \"target\": \"C7_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C7_A3\",\n      \"target\": \"C7_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C7_A4\",\n      \"target\": \"C7_A5\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  }
+ ]
+}

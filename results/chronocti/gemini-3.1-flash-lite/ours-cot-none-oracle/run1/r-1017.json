@@ -1,0 +1,117 @@
+{
+ "nodes": [
+  {
+   "id": "T1204",
+   "mentions": [
+    "victim opens the document"
+   ]
+  },
+  {
+   "id": "T1059",
+   "mentions": [
+    "launches the code hidden in the macros",
+    "Interaction.Shell method runs an executable",
+    "PowerShell command",
+    "executes the downloaded file"
+   ]
+  },
+  {
+   "id": "T1027",
+   "mentions": [
+    "obfuscated VBA codes"
+   ]
+  },
+  {
+   "id": "T1564",
+   "mentions": [
+    "three random directories are added"
+   ]
+  },
+  {
+   "id": "T1105",
+   "mentions": [
+    "download 150.exe",
+    "downloaded archivesymbol.exe"
+   ]
+  },
+  {
+   "id": "T1547",
+   "mentions": [
+    "adds its full path to the HKEY_CURRENT_USER...Run key"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "T1204",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1027",
+   "target": "T1059",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1564",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1547",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  }
+ ],
+ "merge_stats": {
+  "invalid_technique": 0,
+  "invalid_relation": 0,
+  "self_pair": 2,
+  "dangling": 0
+ },
+ "doc": "r-1017",
+ "n_chunks": 1,
+ "parse_failures": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "The specific sample analyzed below is the ChristmasCard.doc (SHA256: 1D751C9AA079CC2D42D07D7964D5FAE375127EFA6CA1AC2DFECFD481FE796FBC). When a victim opens the document, Microsoft Word asks to enable/disable macros. It reveals that a macro is embedded in the document. When a user opens the document, it claims that it was created in an earlier version of Microsoft Office and asks the victim to enable the content, which launches the code hidden in the macros. VBA (Visual Basic for Applications) codes in the embedded macro are given below: The macro includes obfuscated VBA codes to evade security controls. The most interesting part of the macro is: Interaction.Shell(CleanString(nvTFDMcQuDSt.TextBox1), 15 - 15) In this malicious macro, Interaction.Shell method runs an executable program written in TextBox1. However, TextBox1 is not seen by the victim, it is hidden in the document. We used the Debug.Print method to see the content of the Textbox1, and accessed the following code that is executed by the Interaction.Shell method: We see a heavily obfuscated code to make detection difficult, the only clear part of the code is c:\\SzCTnucwEfW\\SbuaBlErrzYpl\\RdPspAGt\\..\\..\\..\\windows\\system32\\cmd.exe. As seen on this part of the code, three random directories are added after c:\\ to bypass weak security controls, then three \\.. are added to traverse back to c:\\. Therefore, the obtained path is c:\\windows\\system32\\cmd.exe that runs the subsequent commands. However, those commands are also obfuscated: The second and third commands are interesting: Briefly, these commands print 497 characters long XhOY variable in reverse order. Let’s look at XhOY variable: And, XhOY variable in reverse order: Now, we can see it is a PowerShell command, but it is obfuscated by using variable substitution and garbage variable assignments. Even so, we can reveal the following command by removing the garbage variables, and putting the values ​​of the variables where they exist. Briefly, this command tries to download 150.exe from the following addresses in given order via the Net.WebClient.DownloadFile method. Then, if the file is downloaded successfully it executes the downloaded file by using the Invoke-Item cmdlet, and exits the loop. It differentiates a successful file download by comparing the length of the file with -ge 80000 (ge: greater or equal than). When we started to examine the 150.exe file (SHA256: 5456471B260E664E9485D2CB8321D8E3B3033F700A5BDAAFC94E4BA8046FB87D), we realized that it is the infamous Emotet trojan. As expected from an Emotet sample, it tries to download a file from the following locations: After a few failed attempts, it downloaded archivesymbol.exe (SHA256: 5DA7A92311FDA255EFAC52C6BFEBCED31BD584453F6BB4F8DE6CDD1B2505B00F) file from 201.190.150.60:443 to C:\\Users\\admin\\AppData\\Local\\archivesymbol\\ folder. Emotet artifacts usually mimic the names of known executables. In order to become persistent on the victim system, Archivesymbol.exe adds its full path to the HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Run key in the Registry.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"victim opens the document\": User interaction -> T1204.\n   - \"launches the code hidden in the macros\": Execution of macro -> T1059.\n   - \"macro includes obfuscated VBA codes\": Obfuscation -> T1027.\n   - \"Interaction.Shell method runs an executable\": Execution of cmd.exe -> T1059.\n   - \"three random directories are added... to bypass weak security controls\": Path obfuscation/hiding -> T1564.\n   - \"PowerShell command... obfuscated by using variable substitution\": PowerShell execution -> T1059.\n   - \"download 150.exe\": Ingress tool transfer -> T1105.\n   - \"executes the downloaded file\": Execution of 150.exe -> T1059.\n   - \"downloaded archivesymbol.exe\": Ingress tool transfer -> T1105.\n   - \"adds its full path to the HKEY_CURRENT_USER...Run key\": Persistence via Registry -> T1547.\n\n2. Temporal relations:\n   - T1204 (open doc) leads to T1059 (macro execution): C0_A1 NEXT C0_A2.\n   - T1027 (obfuscation) overlaps with T1059 (macro execution): C0_A3 OVERLAP C0_A2.\n   - T1059 (macro) triggers T1059 (cmd.exe): C0_A2 NEXT C0_A4.\n   - T1564 (path hiding) overlaps with T1059 (cmd.exe): C0_A5 OVERLAP C0_A4.\n   - T1059 (cmd.exe) triggers T1059 (PowerShell): C0_A4 NEXT C0_A6.\n   - T1059 (PowerShell) triggers T1105 (download 150.exe): C0_A6 NEXT C0_A7.\n   - T1105 (download 150.exe) triggers T1059 (execute 150.exe): C0_A7 NEXT C0_A8.\n   - T1059 (150.exe) triggers T1105 (download archivesymbol.exe): C0_A8 NEXT C0_A9.\n   - T1105 (download archivesymbol.exe) triggers T1547 (Registry persistence): C0_A9 NEXT C0_A10.\n\n3. Check: All techniques are in the allowed list. Relations follow the flow of the text.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    { \"id\": \"C0_A1\", \"type\": \"T1204\", \"mention\": \"victim opens the document\" },\n    { \"id\": \"C0_A2\", \"type\": \"T1059\", \"mention\": \"launches the code hidden in the macros\" },\n    { \"id\": \"C0_A3\", \"type\": \"T1027\", \"mention\": \"obfuscated VBA codes\" },\n    { \"id\": \"C0_A4\", \"type\": \"T1059\", \"mention\": \"Interaction.Shell method runs an executable\" },\n    { \"id\": \"C0_A5\", \"type\": \"T1564\", \"mention\": \"three random directories are added\" },\n    { \"id\": \"C0_A6\", \"type\": \"T1059\", \"mention\": \"PowerShell command\" },\n    { \"id\": \"C0_A7\", \"type\": \"T1105\", \"mention\": \"download 150.exe\" },\n    { \"id\": \"C0_A8\", \"type\": \"T1059\", \"mention\": \"executes the downloaded file\" },\n    { \"id\": \"C0_A9\", \"type\": \"T1105\", \"mention\": \"downloaded archivesymbol.exe\" },\n    { \"id\": \"C0_A10\", \"type\": \"T1547\", \"mention\": \"adds its full path to the HKEY_CURRENT_USER...Run key\" }\n  ],\n  \"relations\": [\n    { \"source\": \"C0_A1\", \"target\": \"C0_A2\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C0_A3\", \"target\": \"C0_A2\", \"relation_type\": \"OVERLAP\" },\n    { \"source\": \"C0_A2\", \"target\": \"C0_A4\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C0_A5\", \"target\": \"C0_A4\", \"relation_type\": \"OVERLAP\" },\n    { \"source\": \"C0_A4\", \"target\": \"C0_A6\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C0_A6\", \"target\": \"C0_A7\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C0_A7\", \"target\": \"C0_A8\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C0_A8\", \"target\": \"C0_A9\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C0_A9\", \"target\": \"C0_A10\", \"relation_type\": \"NEXT\" }\n  ]\n}\n</json>",
+   "parse_error": null
+  }
+ ]
+}

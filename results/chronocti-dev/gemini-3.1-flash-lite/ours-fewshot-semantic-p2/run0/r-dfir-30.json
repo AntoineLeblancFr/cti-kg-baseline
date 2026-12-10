@@ -1,0 +1,287 @@
+{
+ "nodes": [
+  {
+   "id": "T1190",
+   "mentions": [
+    "exploited CVE-2020-14882",
+    "sending the crafted URL request",
+    "leveraged the WebLogic vulnerability"
+   ]
+  },
+  {
+   "id": "T1059",
+   "mentions": [
+    "execute code",
+    "ran a PowerShell command",
+    "executed it",
+    "executing a file named poc.xml",
+    "spawn a command shell",
+    "run PowerShell",
+    "binary (renamed to sysvr013.exe) was then executed by the same script"
+   ]
+  },
+  {
+   "id": "T1105",
+   "mentions": [
+    "download a PowerShell script",
+    "downloaded a loader",
+    "loader downloaded XMRig",
+    "collect the final payload",
+    "get all the other components such as the payload sys.exe",
+    "sys.exe binary and ldr.ps1 PowerShell script was brought in"
+   ]
+  },
+  {
+   "id": "T1547",
+   "mentions": [
+    "enabled persistence mechanisms",
+    "created a registry run key to execute the miner binary on reboot"
+   ]
+  },
+  {
+   "id": "T1496",
+   "mentions": [
+    "persistent coin miner",
+    "started the mining process",
+    "crypto mining operation"
+   ]
+  },
+  {
+   "id": "T1595",
+   "mentions": [
+    "probing the portal page"
+   ]
+  },
+  {
+   "id": "T1036",
+   "mentions": [
+    "sets up random characters to be appended to the payload executable",
+    "name is being randomized to avoid detection",
+    "created a task called “BrowserUpdate” to masquerade the scheduled task",
+    "masquerade the scheduled task as a web browser update task"
+   ]
+  },
+  {
+   "id": "T1053",
+   "mentions": [
+    "utilizes schtasks to create a task called “BrowserUpdate”",
+    "adding npf.sys (WinPcap binary) as a scheduled task",
+    "created a task called “BrowserUpdate”"
+   ]
+  },
+  {
+   "id": "T1562",
+   "mentions": [
+    "attacker disabled firewall rules"
+   ]
+  },
+  {
+   "id": "T1057",
+   "mentions": [
+    "looking for existing mining process on the machine"
+   ]
+  },
+  {
+   "id": "T1049",
+   "mentions": [
+    "utilize netstat to find if any process is using mining related ports"
+   ]
+  },
+  {
+   "id": "T1071",
+   "mentions": [
+    "talking to crypto mining pools"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "T1190",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 3,
+   "chunks": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1105",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    0,
+    1
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1547",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    0,
+    1
+   ]
+  },
+  {
+   "source": "T1496",
+   "target": "T1547",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1547",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1496",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    1,
+    5
+   ]
+  },
+  {
+   "source": "T1595",
+   "target": "T1190",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1036",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1053",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1053",
+   "label": "OVERLAP",
+   "votes": 2,
+   "chunks": [
+    4,
+    5
+   ]
+  },
+  {
+   "source": "T1049",
+   "target": "T1057",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1071",
+   "target": "T1496",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  }
+ ],
+ "merge_stats": {
+  "invalid_technique": 0,
+  "invalid_relation": 0,
+  "self_pair": 3,
+  "dangling": 0
+ },
+ "doc": "r-dfir-30",
+ "n_chunks": 6,
+ "parse_failures": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "In the attack, the threat actor took around 2 minutes from initial access, to running a persistent coin miner. The speed and number of times the exploit was ran against the target make it likely that this was an automated attack, rather than human operated intrusion. The threat actor exploited CVE-2020-14882 by making a request to the WebLogic server, which allowed the attacker to execute code. The payload then ran a PowerShell command to download a PowerShell script from a remote server. This script downloaded a loader and executed it, then it enabled persistence mechanisms.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C0_A1\",\n      \"type\": \"T1190\",\n      \"mention\": \"exploited CVE-2020-14882\"\n    },\n    {\n      \"id\": \"C0_A2\",\n      \"type\": \"T1059\",\n      \"mention\": \"execute code\"\n    },\n    {\n      \"id\": \"C0_A3\",\n      \"type\": \"T1059\",\n      \"mention\": \"ran a PowerShell command\"\n    },\n    {\n      \"id\": \"C0_A4\",\n      \"type\": \"T1105\",\n      \"mention\": \"download a PowerShell script\"\n    },\n    {\n      \"id\": \"C0_A5\",\n      \"type\": \"T1105\",\n      \"mention\": \"downloaded a loader\"\n    },\n    {\n      \"id\": \"C0_A6\",\n      \"type\": \"T1059\",\n      \"mention\": \"executed it\"\n    },\n    {\n      \"id\": \"C0_A7\",\n      \"type\": \"T1547\",\n      \"mention\": \"enabled persistence mechanisms\"\n    },\n    {\n      \"id\": \"C0_A8\",\n      \"type\": \"T1496\",\n      \"mention\": \"persistent coin miner\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C0_A1\",\n      \"target\": \"C0_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A2\",\n      \"target\": \"C0_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A3\",\n      \"target\": \"C0_A4\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C0_A4\",\n      \"target\": \"C0_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A5\",\n      \"target\": \"C0_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A6\",\n      \"target\": \"C0_A7\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A7\",\n      \"target\": \"C0_A8\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 1,
+   "text": "This script downloaded a loader and executed it, then it enabled persistence mechanisms. Next, the loader downloaded XMRig, and started the mining process. While this attack took place around a month ago the payloads used in the intrusion continue to be hosted as of this publication, indicating that this threat is still active and finding vulnerable WebLogic hosts to continue exploiting. Analysis and reporting completed by @tas_kmanager and @TheDFIRReport Reviewed by @iiamaleks and @samaritan_o Before jumping into the details of the attack, it is pertinent to understand CVE-2020-14882. This vulnerability was discovered back in October 2020, which effects Oracle’s WebLogic product. [1] We previously reported on an intrusion that also used this exploit and ended in a coin miner. This vulnerability is easy to exploit, and leads to remote code execution (RCE) without authentication. Just by invoking URL path /console/images/%252E%252E%252Fconsole.portal and a little bit of tweaking of the packet sent to the server, the threat actor will be able to run their code on the server. In this case, we can clearly see from network logs that the attacker was probing the portal page and followed that by sending the crafted URL request. The detailed payload in the header can be observed below: Interestingly, we can see the threat actor chose the FileSystemXmlApplicationContext class to carry out this attack, executing a file named poc.xml.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C1_A1\",\n      \"type\": \"T1105\",\n      \"mention\": \"downloaded a loader\"\n    },\n    {\n      \"id\": \"C1_A2\",\n      \"type\": \"T1059\",\n      \"mention\": \"executed it\"\n    },\n    {\n      \"id\": \"C1_A3\",\n      \"type\": \"T1547\",\n      \"mention\": \"enabled persistence mechanisms\"\n    },\n    {\n      \"id\": \"C1_A4\",\n      \"type\": \"T1105\",\n      \"mention\": \"loader downloaded XMRig\"\n    },\n    {\n      \"id\": \"C1_A5\",\n      \"type\": \"T1496\",\n      \"mention\": \"started the mining process\"\n    },\n    {\n      \"id\": \"C1_A6\",\n      \"type\": \"T1595\",\n      \"mention\": \"probing the portal page\"\n    },\n    {\n      \"id\": \"C1_A7\",\n      \"type\": \"T1190\",\n      \"mention\": \"sending the crafted URL request\"\n    },\n    {\n      \"id\": \"C1_A8\",\n      \"type\": \"T1059\",\n      \"mention\": \"executing a file named poc.xml\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C1_A1\",\n      \"target\": \"C1_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A2\",\n      \"target\": \"C1_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A3\",\n      \"target\": \"C1_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A4\",\n      \"target\": \"C1_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A6\",\n      \"target\": \"C1_A7\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A7\",\n      \"target\": \"C1_A8\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 2,
+   "text": "The detailed payload in the header can be observed below: Interestingly, we can see the threat actor chose the FileSystemXmlApplicationContext class to carry out this attack, executing a file named poc.xml. This technique is listed in PoC developed by Jang. [2 ] Below we can see the payload inside of the xml file hosted in the attacker server. The payload will execute the PowerShell command on the vulnerable system. The threat actor leveraged the WebLogic vulnerability to spawn a command shell from the server running in the Java process, which then in turn, was used to run PowerShell and collect the final payload that the threat actor wished to run on the system. Next, let us investigate the content of the PowerShell script (ldr.ps1) On line one, we can see var $cc (can be pronounced as C2?)",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C2_A1\",\n      \"type\": \"T1190\",\n      \"mention\": \"leveraged the WebLogic vulnerability\"\n    },\n    {\n      \"id\": \"C2_A2\",\n      \"type\": \"T1059\",\n      \"mention\": \"spawn a command shell\"\n    },\n    {\n      \"id\": \"C2_A3\",\n      \"type\": \"T1059\",\n      \"mention\": \"run PowerShell\"\n    },\n    {\n      \"id\": \"C2_A4\",\n      \"type\": \"T1105\",\n      \"mention\": \"collect the final payload\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C2_A1\",\n      \"target\": \"C2_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A2\",\n      \"target\": \"C2_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A3\",\n      \"target\": \"C2_A4\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 3,
+   "text": "Next, let us investigate the content of the PowerShell script (ldr.ps1) On line one, we can see var $cc (can be pronounced as C2?) that indicates the server where it will get all the other components such as the payload sys.exe. The next line sets up random characters to be appended to the payload executable. This binary (renamed to sysvr013.exe) was then executed by the same script. There are several persistence mechanisms observed. The first one utilizes schtasks to create a task called “BrowserUpdate”.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C3_A1\",\n      \"type\": \"T1105\",\n      \"mention\": \"get all the other components such as the payload sys.exe\"\n    },\n    {\n      \"id\": \"C3_A2\",\n      \"type\": \"T1036\",\n      \"mention\": \"sets up random characters to be appended to the payload executable\"\n    },\n    {\n      \"id\": \"C3_A3\",\n      \"type\": \"T1059\",\n      \"mention\": \"binary (renamed to sysvr013.exe) was then executed by the same script\"\n    },\n    {\n      \"id\": \"C3_A4\",\n      \"type\": \"T1053\",\n      \"mention\": \"utilizes schtasks to create a task called “BrowserUpdate”\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C3_A1\",\n      \"target\": \"C3_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A2\",\n      \"target\": \"C3_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A3\",\n      \"target\": \"C3_A4\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 4,
+   "text": "The first one utilizes schtasks to create a task called “BrowserUpdate”. It also created a registry run key to execute the miner binary on reboot. We also observed the Loader binary adding npf.sys (WinPcap binary) as a scheduled task. No privilege escalation was observed, but note that the Java.exe process was running as a high integrity process from the start. From the PowerShell script above (ldr.ps1), we can see that name is being randomized to avoid detection by blue team. We can also see that the attacker disabled firewall rules to make sure connection to the mining pool was not blocked. As noted above, the attacker created a task called “BrowserUpdate” to masquerade the scheduled task as a web browser update task.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C4_A1\",\n      \"type\": \"T1053\",\n      \"mention\": \"utilizes schtasks to create a task called “BrowserUpdate”\"\n    },\n    {\n      \"id\": \"C4_A2\",\n      \"type\": \"T1547\",\n      \"mention\": \"created a registry run key to execute the miner binary on reboot\"\n    },\n    {\n      \"id\": \"C4_A3\",\n      \"type\": \"T1053\",\n      \"mention\": \"adding npf.sys (WinPcap binary) as a scheduled task\"\n    },\n    {\n      \"id\": \"C4_A4\",\n      \"type\": \"T1036\",\n      \"mention\": \"name is being randomized to avoid detection\"\n    },\n    {\n      \"id\": \"C4_A5\",\n      \"type\": \"T1562\",\n      \"mention\": \"attacker disabled firewall rules\"\n    },\n    {\n      \"id\": \"C4_A6\",\n      \"type\": \"T1036\",\n      \"mention\": \"created a task called “BrowserUpdate” to masquerade the scheduled task\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C4_A1\",\n      \"target\": \"C4_A6\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 5,
+   "text": "As noted above, the attacker created a task called “BrowserUpdate” to masquerade the scheduled task as a web browser update task. We can see several local discovery commands executed from the PowerShell script. They are looking for existing mining process on the machine, such as kthreaddi, sysrv, etc. They also utilize netstat to find if any process is using mining related ports, such as 3333, 4444, etc. This is likely partially to kill other rival miners but also to prevent duplicate miners on the same host as the exploit was executed against the target repeatedly in quick succession, at least 12 times. We saw that the additional sys.exe binary and ldr.ps1 PowerShell script was brought in to support the Mining operation from IP address 194[.]145[.]227[. ]21 We also observed connection from [kthreaddi].exe talking to crypto mining pools Eventually, the crypto mining operation will cause performance issue with the WebLogic server.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C5_A1\",\n      \"type\": \"T1053\",\n      \"mention\": \"created a task called “BrowserUpdate”\"\n    },\n    {\n      \"id\": \"C5_A2\",\n      \"type\": \"T1036\",\n      \"mention\": \"masquerade the scheduled task as a web browser update task\"\n    },\n    {\n      \"id\": \"C5_A3\",\n      \"type\": \"T1057\",\n      \"mention\": \"looking for existing mining process on the machine\"\n    },\n    {\n      \"id\": \"C5_A4\",\n      \"type\": \"T1049\",\n      \"mention\": \"utilize netstat to find if any process is using mining related ports\"\n    },\n    {\n      \"id\": \"C5_A5\",\n      \"type\": \"T1105\",\n      \"mention\": \"sys.exe binary and ldr.ps1 PowerShell script was brought in\"\n    },\n    {\n      \"id\": \"C5_A6\",\n      \"type\": \"T1496\",\n      \"mention\": \"crypto mining operation\"\n    },\n    {\n      \"id\": \"C5_A7\",\n      \"type\": \"T1071\",\n      \"mention\": \"talking to crypto mining pools\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C5_A1\",\n      \"target\": \"C5_A2\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C5_A3\",\n      \"target\": \"C5_A4\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C5_A5\",\n      \"target\": \"C5_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A6\",\n      \"target\": \"C5_A7\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}",
+   "parse_error": null
+  }
+ ]
+}

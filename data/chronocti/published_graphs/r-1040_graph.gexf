@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2024-06-14">
+    <creator>NetworkX 3.2.1</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="0" title="edgeType" type="string" />
+      <attribute id="1" title="src" type="string" />
+      <attribute id="2" title="dst" type="string" />
+    </attributes>
+    <nodes>
+      <node id="T1543" label="T1543" />
+      <node id="T1112" label="T1112" />
+      <node id="T1140" label="T1140" />
+      <node id="T1620" label="T1620" />
+      <node id="T1203" label="T1203" />
+      <node id="T1204" label="T1204" />
+      <node id="T1218" label="T1218" />
+      <node id="T1053" label="T1053" />
+    </nodes>
+    <edges>
+      <edge source="T1203" target="T1204" id="0">
+        <attvalues>
+          <attvalue for="0" value="NEXT" />
+          <attvalue for="1" value="T1203" />
+          <attvalue for="2" value="T1204" />
+        </attvalues>
+      </edge>
+      <edge source="T1204" target="T1203" id="1">
+        <attvalues>
+          <attvalue for="0" value="NEXT" />
+          <attvalue for="1" value="T1204" />
+          <attvalue for="2" value="T1203" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

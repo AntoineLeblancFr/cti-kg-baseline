@@ -1,0 +1,849 @@
+{
+ "nodes": [
+  {
+   "id": "G1",
+   "type": "Organization",
+   "mentions": [
+    "Kroll Cyber Threat Intelligence"
+   ]
+  },
+  {
+   "id": "G2",
+   "type": "Time",
+   "mentions": [
+    "May 2023",
+    "March 2023"
+   ]
+  },
+  {
+   "id": "G3",
+   "type": "Malware",
+   "mentions": [
+    "CACTUS"
+   ]
+  },
+  {
+   "id": "G4",
+   "type": "Organization",
+   "mentions": [
+    "large commercial entities"
+   ]
+  },
+  {
+   "id": "G5",
+   "type": "Indicator:File",
+   "mentions": [
+    "cAcTuS.readme.txt"
+   ]
+  },
+  {
+   "id": "G6",
+   "type": "Indicator:File",
+   "mentions": [
+    ".cts1"
+   ]
+  },
+  {
+   "id": "G7",
+   "type": "Malware Characteristic:Behavior",
+   "mentions": [
+    "evade antivirus detection"
+   ]
+  },
+  {
+   "id": "G8",
+   "type": "Indicator:File",
+   "mentions": [
+    "ntuser.dat"
+   ]
+  },
+  {
+   "id": "G9",
+   "type": "Tool",
+   "mentions": [
+    "scheduled task"
+   ]
+  },
+  {
+   "id": "G10",
+   "type": "Infrastructure",
+   "mentions": [
+    "scheduled task"
+   ]
+  },
+  {
+   "id": "G11",
+   "type": "Infrastructure",
+   "mentions": [
+    "Tox"
+   ]
+  },
+  {
+   "id": "G12",
+   "type": "Attacker",
+   "mentions": [
+    "CACTUS"
+   ]
+  },
+  {
+   "id": "G13",
+   "type": "Exploit Target",
+   "mentions": [
+    "VPN appliances"
+   ]
+  },
+  {
+   "id": "G14",
+   "type": "Tool",
+   "mentions": [
+    "SoftPerfect Network Scanner"
+   ]
+  },
+  {
+   "id": "G15",
+   "type": "Tool",
+   "mentions": [
+    "PowerShell"
+   ]
+  },
+  {
+   "id": "G16",
+   "type": "Account",
+   "mentions": [
+    "user accounts"
+   ]
+  },
+  {
+   "id": "G17",
+   "type": "Tool",
+   "mentions": [
+    "Splashtop"
+   ]
+  },
+  {
+   "id": "G18",
+   "type": "Tool",
+   "mentions": [
+    "AnyDesk"
+   ]
+  },
+  {
+   "id": "G19",
+   "type": "Tool",
+   "mentions": [
+    "SuperOps RMM"
+   ]
+  },
+  {
+   "id": "G20",
+   "type": "Tool",
+   "mentions": [
+    "Cobalt Strike"
+   ]
+  },
+  {
+   "id": "G21",
+   "type": "Tool",
+   "mentions": [
+    "Chisel"
+   ]
+  },
+  {
+   "id": "G22",
+   "type": "Malware",
+   "mentions": [
+    "TotalExec"
+   ]
+  },
+  {
+   "id": "G23",
+   "type": "Infrastructure",
+   "mentions": [
+    "antivirus software"
+   ]
+  },
+  {
+   "id": "G24",
+   "type": "Malware Characteristic:Behavior",
+   "mentions": [
+    "data exfiltration"
+   ]
+  },
+  {
+   "id": "G25",
+   "type": "Malware Characteristic:Behavior",
+   "mentions": [
+    "victim extortion"
+   ]
+  },
+  {
+   "id": "G26",
+   "type": "Malware Characteristic:Behavior",
+   "mentions": [
+    "internal scouting"
+   ]
+  },
+  {
+   "id": "G27",
+   "type": "Malware Characteristic:Capability",
+   "mentions": [
+    "persistence"
+   ]
+  },
+  {
+   "id": "G28",
+   "type": "Malware Characteristic:Behavior",
+   "mentions": [
+    "disable security software"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "G1",
+   "target": "G2",
+   "relation": "published discoveries in",
+   "chunk": 0,
+   "source_surface": "Kroll Cyber Threat Intelligence",
+   "target_surface": "May 2023"
+  },
+  {
+   "source": "G3",
+   "target": "G4",
+   "relation": "targeting",
+   "chunk": 0,
+   "source_surface": "CACTUS",
+   "target_surface": "large commercial entities"
+  },
+  {
+   "source": "G3",
+   "target": "G2",
+   "relation": "active since",
+   "chunk": 0,
+   "source_surface": "CACTUS",
+   "target_surface": "March 2023"
+  },
+  {
+   "source": "G3",
+   "target": "G5",
+   "relation": "derived name from",
+   "chunk": 0,
+   "source_surface": "CACTUS",
+   "target_surface": "cAcTuS.readme.txt"
+  },
+  {
+   "source": "G3",
+   "target": "G6",
+   "relation": "uses extension",
+   "chunk": 0,
+   "source_surface": "CACTUS",
+   "target_surface": ".cts1"
+  },
+  {
+   "source": "G3",
+   "target": "G7",
+   "relation": "implemented to",
+   "chunk": 0,
+   "source_surface": "CACTUS",
+   "target_surface": "evade antivirus detection"
+  },
+  {
+   "source": "G8",
+   "target": "G9",
+   "relation": "loaded through",
+   "chunk": 0,
+   "source_surface": "ntuser.dat",
+   "target_surface": "scheduled task"
+  },
+  {
+   "source": "G3",
+   "target": "G8",
+   "relation": "stores decryption key in",
+   "chunk": 0,
+   "source_surface": "CACTUS",
+   "target_surface": "ntuser.dat"
+  },
+  {
+   "source": "G8",
+   "target": "G10",
+   "relation": "loaded through",
+   "chunk": 1,
+   "source_surface": "ntuser.dat",
+   "target_surface": "scheduled task"
+  },
+  {
+   "source": "G12",
+   "target": "G24",
+   "relation": "performs",
+   "chunk": 1,
+   "source_surface": "CACTUS",
+   "target_surface": "data exfiltration"
+  },
+  {
+   "source": "G12",
+   "target": "G25",
+   "relation": "performs",
+   "chunk": 1,
+   "source_surface": "CACTUS",
+   "target_surface": "victim extortion"
+  },
+  {
+   "source": "G24",
+   "target": "G11",
+   "relation": "over",
+   "chunk": 1,
+   "source_surface": "data exfiltration",
+   "target_surface": "Tox"
+  },
+  {
+   "source": "G25",
+   "target": "G11",
+   "relation": "over",
+   "chunk": 1,
+   "source_surface": "victim extortion",
+   "target_surface": "Tox"
+  },
+  {
+   "source": "G12",
+   "target": "G13",
+   "relation": "exploits",
+   "chunk": 1,
+   "source_surface": "CACTUS",
+   "target_surface": "VPN appliances"
+  },
+  {
+   "source": "G12",
+   "target": "G26",
+   "relation": "conducts",
+   "chunk": 1,
+   "source_surface": "CACTUS",
+   "target_surface": "internal scouting"
+  },
+  {
+   "source": "G26",
+   "target": "G14",
+   "relation": "uses",
+   "chunk": 1,
+   "source_surface": "internal scouting",
+   "target_surface": "SoftPerfect Network Scanner"
+  },
+  {
+   "source": "G26",
+   "target": "G15",
+   "relation": "uses",
+   "chunk": 1,
+   "source_surface": "internal scouting",
+   "target_surface": "PowerShell"
+  },
+  {
+   "source": "G26",
+   "target": "G16",
+   "relation": "enumerates",
+   "chunk": 1,
+   "source_surface": "internal scouting",
+   "target_surface": "user accounts"
+  },
+  {
+   "source": "G12",
+   "target": "G27",
+   "relation": "maintains",
+   "chunk": 1,
+   "source_surface": "CACTUS",
+   "target_surface": "persistence"
+  },
+  {
+   "source": "G27",
+   "target": "G17",
+   "relation": "uses",
+   "chunk": 1,
+   "source_surface": "persistence",
+   "target_surface": "Splashtop"
+  },
+  {
+   "source": "G27",
+   "target": "G18",
+   "relation": "uses",
+   "chunk": 1,
+   "source_surface": "persistence",
+   "target_surface": "AnyDesk"
+  },
+  {
+   "source": "G27",
+   "target": "G19",
+   "relation": "uses",
+   "chunk": 1,
+   "source_surface": "persistence",
+   "target_surface": "SuperOps RMM"
+  },
+  {
+   "source": "G27",
+   "target": "G20",
+   "relation": "uses",
+   "chunk": 1,
+   "source_surface": "persistence",
+   "target_surface": "Cobalt Strike"
+  },
+  {
+   "source": "G27",
+   "target": "G21",
+   "relation": "uses",
+   "chunk": 1,
+   "source_surface": "persistence",
+   "target_surface": "Chisel"
+  },
+  {
+   "source": "G12",
+   "target": "G28",
+   "relation": "attempts to",
+   "chunk": 1,
+   "source_surface": "CACTUS",
+   "target_surface": "disable security software"
+  },
+  {
+   "source": "G28",
+   "target": "G22",
+   "relation": "uses",
+   "chunk": 1,
+   "source_surface": "disable security software",
+   "target_surface": "TotalExec"
+  },
+  {
+   "source": "G12",
+   "target": "G23",
+   "relation": "uninstalls",
+   "chunk": 1,
+   "source_surface": "CACTUS",
+   "target_surface": "antivirus software"
+  }
+ ],
+ "triples": [
+  {
+   "subject": "Kroll Cyber Threat Intelligence",
+   "relation": "published discoveries in",
+   "object": "May 2023",
+   "subject_surface": "Kroll Cyber Threat Intelligence",
+   "object_surface": "May 2023",
+   "subject_mentions": [
+    "Kroll Cyber Threat Intelligence"
+   ],
+   "object_mentions": [
+    "May 2023",
+    "March 2023"
+   ],
+   "subject_type": "Organization",
+   "object_type": "Time"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "targeting",
+   "object": "large commercial entities",
+   "subject_surface": "CACTUS",
+   "object_surface": "large commercial entities",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "large commercial entities"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Organization"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "active since",
+   "object": "May 2023",
+   "subject_surface": "CACTUS",
+   "object_surface": "March 2023",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "May 2023",
+    "March 2023"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Time"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "derived name from",
+   "object": "cAcTuS.readme.txt",
+   "subject_surface": "CACTUS",
+   "object_surface": "cAcTuS.readme.txt",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "cAcTuS.readme.txt"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Indicator:File"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "uses extension",
+   "object": ".cts1",
+   "subject_surface": "CACTUS",
+   "object_surface": ".cts1",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    ".cts1"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Indicator:File"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "implemented to",
+   "object": "evade antivirus detection",
+   "subject_surface": "CACTUS",
+   "object_surface": "evade antivirus detection",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "evade antivirus detection"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic:Behavior"
+  },
+  {
+   "subject": "ntuser.dat",
+   "relation": "loaded through",
+   "object": "scheduled task",
+   "subject_surface": "ntuser.dat",
+   "object_surface": "scheduled task",
+   "subject_mentions": [
+    "ntuser.dat"
+   ],
+   "object_mentions": [
+    "scheduled task"
+   ],
+   "subject_type": "Indicator:File",
+   "object_type": "Tool"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "stores decryption key in",
+   "object": "ntuser.dat",
+   "subject_surface": "CACTUS",
+   "object_surface": "ntuser.dat",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "ntuser.dat"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Indicator:File"
+  },
+  {
+   "subject": "ntuser.dat",
+   "relation": "loaded through",
+   "object": "scheduled task",
+   "subject_surface": "ntuser.dat",
+   "object_surface": "scheduled task",
+   "subject_mentions": [
+    "ntuser.dat"
+   ],
+   "object_mentions": [
+    "scheduled task"
+   ],
+   "subject_type": "Indicator:File",
+   "object_type": "Infrastructure"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "performs",
+   "object": "data exfiltration",
+   "subject_surface": "CACTUS",
+   "object_surface": "data exfiltration",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "data exfiltration"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Malware Characteristic:Behavior"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "performs",
+   "object": "victim extortion",
+   "subject_surface": "CACTUS",
+   "object_surface": "victim extortion",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "victim extortion"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Malware Characteristic:Behavior"
+  },
+  {
+   "subject": "data exfiltration",
+   "relation": "over",
+   "object": "Tox",
+   "subject_surface": "data exfiltration",
+   "object_surface": "Tox",
+   "subject_mentions": [
+    "data exfiltration"
+   ],
+   "object_mentions": [
+    "Tox"
+   ],
+   "subject_type": "Malware Characteristic:Behavior",
+   "object_type": "Infrastructure"
+  },
+  {
+   "subject": "victim extortion",
+   "relation": "over",
+   "object": "Tox",
+   "subject_surface": "victim extortion",
+   "object_surface": "Tox",
+   "subject_mentions": [
+    "victim extortion"
+   ],
+   "object_mentions": [
+    "Tox"
+   ],
+   "subject_type": "Malware Characteristic:Behavior",
+   "object_type": "Infrastructure"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "exploits",
+   "object": "VPN appliances",
+   "subject_surface": "CACTUS",
+   "object_surface": "VPN appliances",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "VPN appliances"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Exploit Target"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "conducts",
+   "object": "internal scouting",
+   "subject_surface": "CACTUS",
+   "object_surface": "internal scouting",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "internal scouting"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Malware Characteristic:Behavior"
+  },
+  {
+   "subject": "internal scouting",
+   "relation": "uses",
+   "object": "SoftPerfect Network Scanner",
+   "subject_surface": "internal scouting",
+   "object_surface": "SoftPerfect Network Scanner",
+   "subject_mentions": [
+    "internal scouting"
+   ],
+   "object_mentions": [
+    "SoftPerfect Network Scanner"
+   ],
+   "subject_type": "Malware Characteristic:Behavior",
+   "object_type": "Tool"
+  },
+  {
+   "subject": "internal scouting",
+   "relation": "uses",
+   "object": "PowerShell",
+   "subject_surface": "internal scouting",
+   "object_surface": "PowerShell",
+   "subject_mentions": [
+    "internal scouting"
+   ],
+   "object_mentions": [
+    "PowerShell"
+   ],
+   "subject_type": "Malware Characteristic:Behavior",
+   "object_type": "Tool"
+  },
+  {
+   "subject": "internal scouting",
+   "relation": "enumerates",
+   "object": "user accounts",
+   "subject_surface": "internal scouting",
+   "object_surface": "user accounts",
+   "subject_mentions": [
+    "internal scouting"
+   ],
+   "object_mentions": [
+    "user accounts"
+   ],
+   "subject_type": "Malware Characteristic:Behavior",
+   "object_type": "Account"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "maintains",
+   "object": "persistence",
+   "subject_surface": "CACTUS",
+   "object_surface": "persistence",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "persistence"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Malware Characteristic:Capability"
+  },
+  {
+   "subject": "persistence",
+   "relation": "uses",
+   "object": "Splashtop",
+   "subject_surface": "persistence",
+   "object_surface": "Splashtop",
+   "subject_mentions": [
+    "persistence"
+   ],
+   "object_mentions": [
+    "Splashtop"
+   ],
+   "subject_type": "Malware Characteristic:Capability",
+   "object_type": "Tool"
+  },
+  {
+   "subject": "persistence",
+   "relation": "uses",
+   "object": "AnyDesk",
+   "subject_surface": "persistence",
+   "object_surface": "AnyDesk",
+   "subject_mentions": [
+    "persistence"
+   ],
+   "object_mentions": [
+    "AnyDesk"
+   ],
+   "subject_type": "Malware Characteristic:Capability",
+   "object_type": "Tool"
+  },
+  {
+   "subject": "persistence",
+   "relation": "uses",
+   "object": "SuperOps RMM",
+   "subject_surface": "persistence",
+   "object_surface": "SuperOps RMM",
+   "subject_mentions": [
+    "persistence"
+   ],
+   "object_mentions": [
+    "SuperOps RMM"
+   ],
+   "subject_type": "Malware Characteristic:Capability",
+   "object_type": "Tool"
+  },
+  {
+   "subject": "persistence",
+   "relation": "uses",
+   "object": "Cobalt Strike",
+   "subject_surface": "persistence",
+   "object_surface": "Cobalt Strike",
+   "subject_mentions": [
+    "persistence"
+   ],
+   "object_mentions": [
+    "Cobalt Strike"
+   ],
+   "subject_type": "Malware Characteristic:Capability",
+   "object_type": "Tool"
+  },
+  {
+   "subject": "persistence",
+   "relation": "uses",
+   "object": "Chisel",
+   "subject_surface": "persistence",
+   "object_surface": "Chisel",
+   "subject_mentions": [
+    "persistence"
+   ],
+   "object_mentions": [
+    "Chisel"
+   ],
+   "subject_type": "Malware Characteristic:Capability",
+   "object_type": "Tool"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "attempts to",
+   "object": "disable security software",
+   "subject_surface": "CACTUS",
+   "object_surface": "disable security software",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "disable security software"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Malware Characteristic:Behavior"
+  },
+  {
+   "subject": "disable security software",
+   "relation": "uses",
+   "object": "TotalExec",
+   "subject_surface": "disable security software",
+   "object_surface": "TotalExec",
+   "subject_mentions": [
+    "disable security software"
+   ],
+   "object_mentions": [
+    "TotalExec"
+   ],
+   "subject_type": "Malware Characteristic:Behavior",
+   "object_type": "Malware"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "uninstalls",
+   "object": "antivirus software",
+   "subject_surface": "CACTUS",
+   "object_surface": "antivirus software",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "antivirus software"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Infrastructure"
+  }
+ ],
+ "merge_stats": {
+  "removed_by_cleaner": 0,
+  "similarity_backend": "basel/ATTACK-BERT"
+ },
+ "doc": "new-ransomware-strains-cactus-and-3am",
+ "n_chunks": 2,
+ "parse_failures": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "In May 2023, Kroll Cyber Threat Intelligence analysts published their discoveries of a new ransomware variant referred to as CACTUS, which has been actively targeting large commercial entities since March 2023. The name CACTUS is derived from the filename found within the ransom note, cAcTuS.readme.txt, and is also self-declared within the note. Encrypted files carry the extension .cts1, although variations in the appended number have been observed across different incidents and victims. CACTUS uses a unique tactic by requiring a key for decrypting the binary, likely implemented to evade antivirus detection. This key is embedded within a file named ntuser.dat, loaded through a scheduled task.",
+   "raw": "<thinking>\n1.  **Entities:**\n    *   \"Kroll Cyber Threat Intelligence\" (Organization)\n    *   \"May 2023\" (Time)\n    *   \"CACTUS\" (Malware)\n    *   \"large commercial entities\" (Organization)\n    *   \"March 2023\" (Time)\n    *   \"cAcTuS.readme.txt\" (Indicator:File)\n    *   \".cts1\" (Indicator:File)\n    *   \"evade antivirus detection\" (Malware Characteristic:Behavior)\n    *   \"ntuser.dat\" (Indicator:File)\n    *   \"scheduled task\" (Tool)\n\n2.  **Facts:**\n    *   Kroll published discoveries in May 2023.\n    *   CACTUS is a ransomware variant.\n    *   CACTUS targets large commercial entities.\n    *   CACTUS has been active since March 2023.\n    *   CACTUS is named after cAcTuS.readme.txt.\n    *   CACTUS uses extension .cts1.\n    *   CACTUS uses a key for decryption to evade antivirus detection.\n    *   The key is in ntuser.dat.\n    *   ntuser.dat is loaded through a scheduled task.\n\n3.  **Refinement:**\n    *   Ensure all IDs start with C0_.\n    *   Map relations accurately based on the text.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C0_E1\",\n      \"type\": \"Organization\",\n      \"mention\": \"Kroll Cyber Threat Intelligence\"\n    },\n    {\n      \"id\": \"C0_E2\",\n      \"type\": \"Time\",\n      \"mention\": \"May 2023\"\n    },\n    {\n      \"id\": \"C0_E3\",\n      \"type\": \"Malware\",\n      \"mention\": \"CACTUS\"\n    },\n    {\n      \"id\": \"C0_E4\",\n      \"type\": \"Organization\",\n      \"mention\": \"large commercial entities\"\n    },\n    {\n      \"id\": \"C0_E5\",\n      \"type\": \"Time\",\n      \"mention\": \"March 2023\"\n    },\n    {\n      \"id\": \"C0_E6\",\n      \"type\": \"Indicator:File\",\n      \"mention\": \"cAcTuS.readme.txt\"\n    },\n    {\n      \"id\": \"C0_E7\",\n      \"type\": \"Indicator:File\",\n      \"mention\": \".cts1\"\n    },\n    {\n      \"id\": \"C0_E8\",\n      \"type\": \"Malware Characteristic:Behavior\",\n      \"mention\": \"evade antivirus detection\"\n    },\n    {\n      \"id\": \"C0_E9\",\n      \"type\": \"Indicator:File\",\n      \"mention\": \"ntuser.dat\"\n    },\n    {\n      \"id\": \"C0_E10\",\n      \"type\": \"Tool\",\n      \"mention\": \"scheduled task\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C0_E1\",\n      \"target\": \"C0_E2\",\n      \"relation_type\": \"published discoveries in\"\n    },\n    {\n      \"source\": \"C0_E3\",\n      \"target\": \"C0_E4\",\n      \"relation_type\": \"targeting\"\n    },\n    {\n      \"source\": \"C0_E3\",\n      \"target\": \"C0_E5\",\n      \"relation_type\": \"active since\"\n    },\n    {\n      \"source\": \"C0_E3\",\n      \"target\": \"C0_E6\",\n      \"relation_type\": \"derived name from\"\n    },\n    {\n      \"source\": \"C0_E3\",\n      \"target\": \"C0_E7\",\n      \"relation_type\": \"uses extension\"\n    },\n    {\n      \"source\": \"C0_E3\",\n      \"target\": \"C0_E8\",\n      \"relation_type\": \"implemented to\"\n    },\n    {\n      \"source\": \"C0_E9\",\n      \"target\": \"C0_E10\",\n      \"relation_type\": \"loaded through\"\n    },\n    {\n      \"source\": \"C0_E3\",\n      \"target\": \"C0_E9\",\n      \"relation_type\": \"stores decryption key in\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 1,
+   "text": "This key is embedded within a file named ntuser.dat, loaded through a scheduled task. Kroll's research noted instances of data exfiltration and victim extortion over Tox, a peer-to-peer messaging service, but no known victim leak site was identified.In its operations, CACTUS demonstrates a consistent set of tactics, techniques, and procedures (TTPs). The initial exploit involves the exploitation of vulnerable VPN appliances, a prevalent method observed across multiple CACTUS incidents. Once inside the network, the threat actor conducts internal scouting using tools like SoftPerfect Network Scanner and PowerShell commands to enumerate endpoints, identify user accounts, and ping remote endpoints. To maintain persistence, CACTUS deploys various remote access methods, including legitimate tools like Splashtop, AnyDesk, and SuperOps RMM, along with malicious tools like Cobalt Strike and Chisel. The threat actor attempts to disable security software using custom scripts, such as TotalExec, and uninstall common antivirus software.",
+   "raw": "<thinking>\n1.  **Entities:**\n    *   `ntuser.dat` (Indicator:File)\n    *   `scheduled task` (Infrastructure)\n    *   `Tox` (Infrastructure)\n    *   `CACTUS` (Attacker)\n    *   `VPN appliances` (Exploit Target)\n    *   `SoftPerfect Network Scanner` (Tool)\n    *   `PowerShell` (Tool)\n    *   `user accounts` (Account)\n    *   `Splashtop` (Tool)\n    *   `AnyDesk` (Tool)\n    *   `SuperOps RMM` (Tool)\n    *   `Cobalt Strike` (Tool)\n    *   `Chisel` (Tool)\n    *   `TotalExec` (Malware)\n    *   `antivirus software` (Infrastructure)\n    *   `data exfiltration` (Malware Characteristic:Behavior)\n    *   `victim extortion` (Malware Characteristic:Behavior)\n    *   `internal scouting` (Malware Characteristic:Behavior)\n    *   `persistence` (Malware Characteristic:Capability)\n    *   `disable security software` (Malware Characteristic:Behavior)\n\n2.  **Facts:**\n    *   `ntuser.dat` is loaded through `scheduled task`.\n    *   `CACTUS` performs `data exfiltration` and `victim extortion` over `Tox`.\n    *   `CACTUS` exploits `VPN appliances`.\n    *   `CACTUS` uses `SoftPerfect Network Scanner` and `PowerShell` for `internal scouting`.\n    *   `CACTUS` uses `Splashtop`, `AnyDesk`, `SuperOps RMM`, `Cobalt Strike`, and `Chisel` for `persistence`.\n    *   `CACTUS` uses `TotalExec` to `disable security software`.\n    *   `CACTUS` uninstalls `antivirus software`.\n\n3.  **Refinement:** Ensure all IDs start with C1_ and relations are concise.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    { \"id\": \"C1_E1\", \"type\": \"Indicator:File\", \"mention\": \"ntuser.dat\" },\n    { \"id\": \"C1_E2\", \"type\": \"Infrastructure\", \"mention\": \"scheduled task\" },\n    { \"id\": \"C1_E3\", \"type\": \"Infrastructure\", \"mention\": \"Tox\" },\n    { \"id\": \"C1_E4\", \"type\": \"Attacker\", \"mention\": \"CACTUS\" },\n    { \"id\": \"C1_E5\", \"type\": \"Exploit Target\", \"mention\": \"VPN appliances\" },\n    { \"id\": \"C1_E6\", \"type\": \"Tool\", \"mention\": \"SoftPerfect Network Scanner\" },\n    { \"id\": \"C1_E7\", \"type\": \"Tool\", \"mention\": \"PowerShell\" },\n    { \"id\": \"C1_E8\", \"type\": \"Account\", \"mention\": \"user accounts\" },\n    { \"id\": \"C1_E9\", \"type\": \"Tool\", \"mention\": \"Splashtop\" },\n    { \"id\": \"C1_E10\", \"type\": \"Tool\", \"mention\": \"AnyDesk\" },\n    { \"id\": \"C1_E11\", \"type\": \"Tool\", \"mention\": \"SuperOps RMM\" },\n    { \"id\": \"C1_E12\", \"type\": \"Tool\", \"mention\": \"Cobalt Strike\" },\n    { \"id\": \"C1_E13\", \"type\": \"Tool\", \"mention\": \"Chisel\" },\n    { \"id\": \"C1_E14\", \"type\": \"Malware\", \"mention\": \"TotalExec\" },\n    { \"id\": \"C1_E15\", \"type\": \"Infrastructure\", \"mention\": \"antivirus software\" },\n    { \"id\": \"C1_E16\", \"type\": \"Malware Characteristic:Behavior\", \"mention\": \"data exfiltration\" },\n    { \"id\": \"C1_E17\", \"type\": \"Malware Characteristic:Behavior\", \"mention\": \"victim extortion\" },\n    { \"id\": \"C1_E18\", \"type\": \"Malware Characteristic:Behavior\", \"mention\": \"internal scouting\" },\n    { \"id\": \"C1_E19\", \"type\": \"Malware Characteristic:Capability\", \"mention\": \"persistence\" },\n    { \"id\": \"C1_E20\", \"type\": \"Malware Characteristic:Behavior\", \"mention\": \"disable security software\" }\n  ],\n  \"relations\": [\n    { \"source\": \"C1_E1\", \"target\": \"C1_E2\", \"relation_type\": \"loaded through\" },\n    { \"source\": \"C1_E4\", \"target\": \"C1_E16\", \"relation_type\": \"performs\" },\n    { \"source\": \"C1_E4\", \"target\": \"C1_E17\", \"relation_type\": \"performs\" },\n    { \"source\": \"C1_E16\", \"target\": \"C1_E3\", \"relation_type\": \"over\" },\n    { \"source\": \"C1_E17\", \"target\": \"C1_E3\", \"relation_type\": \"over\" },\n    { \"source\": \"C1_E4\", \"target\": \"C1_E5\", \"relation_type\": \"exploits\" },\n    { \"source\": \"C1_E4\", \"target\": \"C1_E18\", \"relation_type\": \"conducts\" },\n    { \"source\": \"C1_E18\", \"target\": \"C1_E6\", \"relation_type\": \"uses\" },\n    { \"source\": \"C1_E18\", \"target\": \"C1_E7\", \"relation_type\": \"uses\" },\n    { \"source\": \"C1_E18\", \"target\": \"C1_E8\", \"relation_type\": \"enumerates\" },\n    { \"source\": \"C1_E4\", \"target\": \"C1_E19\", \"relation_type\": \"maintains\" },\n    { \"source\": \"C1_E19\", \"target\": \"C1_E9\", \"relation_type\": \"uses\" },\n    { \"source\": \"C1_E19\", \"target\": \"C1_E10\", \"relation_type\": \"uses\" },\n    { \"source\": \"C1_E19\", \"target\": \"C1_E11\", \"relation_type\": \"uses\" },\n    { \"source\": \"C1_E19\", \"target\": \"C1_E12\", \"relation_type\": \"uses\" },\n    { \"source\": \"C1_E19\", \"target\": \"C1_E13\", \"relation_type\": \"uses\" },\n    { \"source\": \"C1_E4\", \"target\": \"C1_E20\", \"relation_type\": \"attempts to\" },\n    { \"source\": \"C1_E20\", \"target\": \"C1_E14\", \"relation_type\": \"uses\" },\n    { \"source\": \"C1_E4\", \"target\": \"C1_E15\", \"relation_type\": \"uninstalls\" }\n  ]\n}\n</json>",
+   "parse_error": null
+  }
+ ]
+}

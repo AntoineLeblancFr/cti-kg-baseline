@@ -1,0 +1,511 @@
+{
+ "nodes": [
+  {
+   "id": "G1",
+   "type": "Attacker",
+   "mentions": [
+    "Budworm"
+   ]
+  },
+  {
+   "id": "G2",
+   "type": "Organization",
+   "mentions": [
+    "Threat Hunter Team in Symantec"
+   ]
+  },
+  {
+   "id": "G3",
+   "type": "Organization",
+   "mentions": [
+    "Broadcom"
+   ]
+  },
+  {
+   "id": "G4",
+   "type": "Organization",
+   "mentions": [
+    "Middle Eastern telecommunications organization"
+   ]
+  },
+  {
+   "id": "G5",
+   "type": "Organization",
+   "mentions": [
+    "Asian government"
+   ]
+  },
+  {
+   "id": "G6",
+   "type": "Time",
+   "mentions": [
+    "August 2023"
+   ]
+  },
+  {
+   "id": "G7",
+   "type": "Attacker",
+   "mentions": [
+    "LuckyMouse"
+   ]
+  },
+  {
+   "id": "G8",
+   "type": "Attacker",
+   "mentions": [
+    "Emissary Panda"
+   ]
+  },
+  {
+   "id": "G9",
+   "type": "Attacker",
+   "mentions": [
+    "APT27"
+   ]
+  },
+  {
+   "id": "G10",
+   "type": "Malware",
+   "mentions": [
+    "SysUpdate"
+   ]
+  },
+  {
+   "id": "G11",
+   "type": "Indicator:File",
+   "mentions": [
+    "inicore_v2.3.30.dll"
+   ]
+  },
+  {
+   "id": "G12",
+   "type": "Tool",
+   "mentions": [
+    "living-off-the-land and publicly available tools"
+   ]
+  },
+  {
+   "id": "G13",
+   "type": "Malware Characteristic:Behavior",
+   "mentions": [
+    "credential harvesting"
+   ]
+  },
+  {
+   "id": "G14",
+   "type": "Event",
+   "mentions": [
+    "attacks"
+   ]
+  },
+  {
+   "id": "G15",
+   "type": "Location",
+   "mentions": [
+    "Middle Eastern"
+   ]
+  },
+  {
+   "id": "G16",
+   "type": "Location",
+   "mentions": [
+    "Asian"
+   ]
+  },
+  {
+   "id": "G17",
+   "type": "Malware Characteristic:Variants",
+   "mentions": [
+    "previously unseen variant"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "G2",
+   "target": "G3",
+   "relation": "part of",
+   "chunk": 0,
+   "source_surface": "Threat Hunter Team in Symantec",
+   "target_surface": "Broadcom"
+  },
+  {
+   "source": "G2",
+   "target": "G1",
+   "relation": "discovered",
+   "chunk": 0,
+   "source_surface": "Threat Hunter Team in Symantec",
+   "target_surface": "Budworm"
+  },
+  {
+   "source": "G1",
+   "target": "G4",
+   "relation": "targeted",
+   "chunk": 0,
+   "source_surface": "Budworm",
+   "target_surface": "Middle Eastern telecommunications organization"
+  },
+  {
+   "source": "G1",
+   "target": "G5",
+   "relation": "targeted",
+   "chunk": 0,
+   "source_surface": "Budworm",
+   "target_surface": "Asian government"
+  },
+  {
+   "source": "G14",
+   "target": "G6",
+   "relation": "occurred in",
+   "chunk": 0,
+   "source_surface": "attacks",
+   "target_surface": "August 2023"
+  },
+  {
+   "source": "G1",
+   "target": "G7",
+   "relation": "also known as",
+   "chunk": 0,
+   "source_surface": "Budworm",
+   "target_surface": "LuckyMouse"
+  },
+  {
+   "source": "G1",
+   "target": "G8",
+   "relation": "also known as",
+   "chunk": 0,
+   "source_surface": "Budworm",
+   "target_surface": "Emissary Panda"
+  },
+  {
+   "source": "G1",
+   "target": "G9",
+   "relation": "also known as",
+   "chunk": 0,
+   "source_surface": "Budworm",
+   "target_surface": "APT27"
+  },
+  {
+   "source": "G1",
+   "target": "G10",
+   "relation": "deployed",
+   "chunk": 0,
+   "source_surface": "Budworm",
+   "target_surface": "SysUpdate"
+  },
+  {
+   "source": "G10",
+   "target": "G17",
+   "relation": "has",
+   "chunk": 0,
+   "source_surface": "SysUpdate",
+   "target_surface": "previously unseen variant"
+  },
+  {
+   "source": "G10",
+   "target": "G11",
+   "relation": "has file",
+   "chunk": 0,
+   "source_surface": "SysUpdate",
+   "target_surface": "inicore_v2.3.30.dll"
+  },
+  {
+   "source": "G1",
+   "target": "G12",
+   "relation": "used",
+   "chunk": 0,
+   "source_surface": "Budworm",
+   "target_surface": "living-off-the-land and publicly available tools"
+  },
+  {
+   "source": "G1",
+   "target": "G13",
+   "relation": "performed",
+   "chunk": 0,
+   "source_surface": "Budworm",
+   "target_surface": "credential harvesting"
+  },
+  {
+   "source": "G1",
+   "target": "G14",
+   "relation": "conducted",
+   "chunk": 0,
+   "source_surface": "Budworm",
+   "target_surface": "attacks"
+  },
+  {
+   "source": "G4",
+   "target": "G15",
+   "relation": "is located in",
+   "chunk": 0,
+   "source_surface": "Middle Eastern telecommunications organization",
+   "target_surface": "Middle Eastern"
+  },
+  {
+   "source": "G5",
+   "target": "G16",
+   "relation": "is located in",
+   "chunk": 0,
+   "source_surface": "Asian government",
+   "target_surface": "Asian"
+  }
+ ],
+ "triples": [
+  {
+   "subject": "Threat Hunter Team in Symantec",
+   "relation": "part of",
+   "object": "Broadcom",
+   "subject_surface": "Threat Hunter Team in Symantec",
+   "object_surface": "Broadcom",
+   "subject_mentions": [
+    "Threat Hunter Team in Symantec"
+   ],
+   "object_mentions": [
+    "Broadcom"
+   ],
+   "subject_type": "Organization",
+   "object_type": "Organization"
+  },
+  {
+   "subject": "Threat Hunter Team in Symantec",
+   "relation": "discovered",
+   "object": "Budworm",
+   "subject_surface": "Threat Hunter Team in Symantec",
+   "object_surface": "Budworm",
+   "subject_mentions": [
+    "Threat Hunter Team in Symantec"
+   ],
+   "object_mentions": [
+    "Budworm"
+   ],
+   "subject_type": "Organization",
+   "object_type": "Attacker"
+  },
+  {
+   "subject": "Budworm",
+   "relation": "targeted",
+   "object": "Middle Eastern telecommunications organization",
+   "subject_surface": "Budworm",
+   "object_surface": "Middle Eastern telecommunications organization",
+   "subject_mentions": [
+    "Budworm"
+   ],
+   "object_mentions": [
+    "Middle Eastern telecommunications organization"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Organization"
+  },
+  {
+   "subject": "Budworm",
+   "relation": "targeted",
+   "object": "Asian government",
+   "subject_surface": "Budworm",
+   "object_surface": "Asian government",
+   "subject_mentions": [
+    "Budworm"
+   ],
+   "object_mentions": [
+    "Asian government"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Organization"
+  },
+  {
+   "subject": "attacks",
+   "relation": "occurred in",
+   "object": "August 2023",
+   "subject_surface": "attacks",
+   "object_surface": "August 2023",
+   "subject_mentions": [
+    "attacks"
+   ],
+   "object_mentions": [
+    "August 2023"
+   ],
+   "subject_type": "Event",
+   "object_type": "Time"
+  },
+  {
+   "subject": "Budworm",
+   "relation": "also known as",
+   "object": "LuckyMouse",
+   "subject_surface": "Budworm",
+   "object_surface": "LuckyMouse",
+   "subject_mentions": [
+    "Budworm"
+   ],
+   "object_mentions": [
+    "LuckyMouse"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Attacker"
+  },
+  {
+   "subject": "Budworm",
+   "relation": "also known as",
+   "object": "Emissary Panda",
+   "subject_surface": "Budworm",
+   "object_surface": "Emissary Panda",
+   "subject_mentions": [
+    "Budworm"
+   ],
+   "object_mentions": [
+    "Emissary Panda"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Attacker"
+  },
+  {
+   "subject": "Budworm",
+   "relation": "also known as",
+   "object": "APT27",
+   "subject_surface": "Budworm",
+   "object_surface": "APT27",
+   "subject_mentions": [
+    "Budworm"
+   ],
+   "object_mentions": [
+    "APT27"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Attacker"
+  },
+  {
+   "subject": "Budworm",
+   "relation": "deployed",
+   "object": "SysUpdate",
+   "subject_surface": "Budworm",
+   "object_surface": "SysUpdate",
+   "subject_mentions": [
+    "Budworm"
+   ],
+   "object_mentions": [
+    "SysUpdate"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Malware"
+  },
+  {
+   "subject": "SysUpdate",
+   "relation": "has",
+   "object": "previously unseen variant",
+   "subject_surface": "SysUpdate",
+   "object_surface": "previously unseen variant",
+   "subject_mentions": [
+    "SysUpdate"
+   ],
+   "object_mentions": [
+    "previously unseen variant"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic:Variants"
+  },
+  {
+   "subject": "SysUpdate",
+   "relation": "has file",
+   "object": "inicore_v2.3.30.dll",
+   "subject_surface": "SysUpdate",
+   "object_surface": "inicore_v2.3.30.dll",
+   "subject_mentions": [
+    "SysUpdate"
+   ],
+   "object_mentions": [
+    "inicore_v2.3.30.dll"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Indicator:File"
+  },
+  {
+   "subject": "Budworm",
+   "relation": "used",
+   "object": "living-off-the-land and publicly available tools",
+   "subject_surface": "Budworm",
+   "object_surface": "living-off-the-land and publicly available tools",
+   "subject_mentions": [
+    "Budworm"
+   ],
+   "object_mentions": [
+    "living-off-the-land and publicly available tools"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Tool"
+  },
+  {
+   "subject": "Budworm",
+   "relation": "performed",
+   "object": "credential harvesting",
+   "subject_surface": "Budworm",
+   "object_surface": "credential harvesting",
+   "subject_mentions": [
+    "Budworm"
+   ],
+   "object_mentions": [
+    "credential harvesting"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Malware Characteristic:Behavior"
+  },
+  {
+   "subject": "Budworm",
+   "relation": "conducted",
+   "object": "attacks",
+   "subject_surface": "Budworm",
+   "object_surface": "attacks",
+   "subject_mentions": [
+    "Budworm"
+   ],
+   "object_mentions": [
+    "attacks"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Event"
+  },
+  {
+   "subject": "Middle Eastern telecommunications organization",
+   "relation": "is located in",
+   "object": "Middle Eastern",
+   "subject_surface": "Middle Eastern telecommunications organization",
+   "object_surface": "Middle Eastern",
+   "subject_mentions": [
+    "Middle Eastern telecommunications organization"
+   ],
+   "object_mentions": [
+    "Middle Eastern"
+   ],
+   "subject_type": "Organization",
+   "object_type": "Location"
+  },
+  {
+   "subject": "Asian government",
+   "relation": "is located in",
+   "object": "Asian",
+   "subject_surface": "Asian government",
+   "object_surface": "Asian",
+   "subject_mentions": [
+    "Asian government"
+   ],
+   "object_mentions": [
+    "Asian"
+   ],
+   "subject_type": "Organization",
+   "object_type": "Location"
+  }
+ ],
+ "merge_stats": {
+  "removed_by_cleaner": 0,
+  "similarity_backend": "basel/ATTACK-BERT"
+ },
+ "doc": "budworm-tool-update-telecoms-govt",
+ "n_chunks": 1,
+ "parse_failures": 0,
+ "refusals": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "The Budworm advanced persistent threat (APT) group continues to actively develop its toolset. Most recently, the Threat Hunter Team in Symantec, part of Broadcom, discovered Budworm using an updated version of one of its key tools to target a Middle Eastern telecommunications organization and an Asian government. Both attacks occurred in August 2023. Budworm (aka LuckyMouse, Emissary Panda, APT27) deployed a previously unseen variant of its SysUpdate backdoor (SysUpdate DLL inicore_v2.3.30.dll). SysUpdate is exclusively used by Budworm. As well as its custom malware, Budworm also used a variety of living-off-the-land and publicly available tools in these attacks. It appears the activity by the group may have been stopped early in the attack chain as the only malicious activity seen on infected machines is credential harvesting.",
+   "raw": "{\"entities\":[{\"id\":\"C0_E1\",\"type\":\"Attacker\",\"mention\":\"Budworm\"},{\"id\":\"C0_E2\",\"type\":\"Organization\",\"mention\":\"Threat Hunter Team in Symantec\"},{\"id\":\"C0_E3\",\"type\":\"Organization\",\"mention\":\"Broadcom\"},{\"id\":\"C0_E4\",\"type\":\"Organization\",\"mention\":\"Middle Eastern telecommunications organization\"},{\"id\":\"C0_E5\",\"type\":\"Organization\",\"mention\":\"Asian government\"},{\"id\":\"C0_E6\",\"type\":\"Time\",\"mention\":\"August 2023\"},{\"id\":\"C0_E7\",\"type\":\"Attacker\",\"mention\":\"LuckyMouse\"},{\"id\":\"C0_E8\",\"type\":\"Attacker\",\"mention\":\"Emissary Panda\"},{\"id\":\"C0_E9\",\"type\":\"Attacker\",\"mention\":\"APT27\"},{\"id\":\"C0_E10\",\"type\":\"Malware\",\"mention\":\"SysUpdate\"},{\"id\":\"C0_E11\",\"type\":\"Indicator:File\",\"mention\":\"inicore_v2.3.30.dll\"},{\"id\":\"C0_E12\",\"type\":\"Tool\",\"mention\":\"living-off-the-land and publicly available tools\"},{\"id\":\"C0_E13\",\"type\":\"Malware Characteristic:Behavior\",\"mention\":\"credential harvesting\"},{\"id\":\"C0_E14\",\"type\":\"Event\",\"mention\":\"attacks\"},{\"id\":\"C0_E15\",\"type\":\"Location\",\"mention\":\"Middle Eastern\"},{\"id\":\"C0_E16\",\"type\":\"Location\",\"mention\":\"Asian\"},{\"id\":\"C0_E17\",\"type\":\"Malware Characteristic:Variants\",\"mention\":\"previously unseen variant\"}],\"relations\":[{\"source\":\"C0_E2\",\"target\":\"C0_E3\",\"relation_type\":\"part of\"},{\"source\":\"C0_E2\",\"target\":\"C0_E1\",\"relation_type\":\"discovered\"},{\"source\":\"C0_E1\",\"target\":\"C0_E4\",\"relation_type\":\"targeted\"},{\"source\":\"C0_E1\",\"target\":\"C0_E5\",\"relation_type\":\"targeted\"},{\"source\":\"C0_E14\",\"target\":\"C0_E6\",\"relation_type\":\"occurred in\"},{\"source\":\"C0_E1\",\"target\":\"C0_E7\",\"relation_type\":\"also known as\"},{\"source\":\"C0_E1\",\"target\":\"C0_E8\",\"relation_type\":\"also known as\"},{\"source\":\"C0_E1\",\"target\":\"C0_E9\",\"relation_type\":\"also known as\"},{\"source\":\"C0_E1\",\"target\":\"C0_E10\",\"relation_type\":\"deployed\"},{\"source\":\"C0_E10\",\"target\":\"C0_E17\",\"relation_type\":\"has\"},{\"source\":\"C0_E10\",\"target\":\"C0_E11\",\"relation_type\":\"has file\"},{\"source\":\"C0_E1\",\"target\":\"C0_E12\",\"relation_type\":\"used\"},{\"source\":\"C0_E1\",\"target\":\"C0_E13\",\"relation_type\":\"performed\"},{\"source\":\"C0_E1\",\"target\":\"C0_E14\",\"relation_type\":\"conducted\"},{\"source\":\"C0_E4\",\"target\":\"C0_E15\",\"relation_type\":\"is located in\"},{\"source\":\"C0_E5\",\"target\":\"C0_E16\",\"relation_type\":\"is located in\"}]}",
+   "parse_error": null
+  }
+ ]
+}

@@ -1,0 +1,487 @@
+{
+ "nodes": [
+  {
+   "id": "G1",
+   "type": "Organization",
+   "mentions": [
+    "Kroll Cyber Threat Intelligence analysts"
+   ]
+  },
+  {
+   "id": "G2",
+   "type": "Time",
+   "mentions": [
+    "May 2023"
+   ]
+  },
+  {
+   "id": "G3",
+   "type": "Malware",
+   "mentions": [
+    "ransomware variant"
+   ]
+  },
+  {
+   "id": "G5",
+   "type": "Organization",
+   "mentions": [
+    "large commercial entities"
+   ]
+  },
+  {
+   "id": "G6",
+   "type": "Time",
+   "mentions": [
+    "since March 2023"
+   ]
+  },
+  {
+   "id": "G7",
+   "type": "Indicator:File",
+   "mentions": [
+    "cAcTuS.readme.txt"
+   ]
+  },
+  {
+   "id": "G8",
+   "type": "Indicator:File",
+   "mentions": [
+    "ransom note"
+   ]
+  },
+  {
+   "id": "G9",
+   "type": "Indicator:File",
+   "mentions": [
+    ".cts1"
+   ]
+  },
+  {
+   "id": "G10",
+   "type": "Malware Characteristic:Behavior",
+   "mentions": [
+    "requiring a key for decrypting the binary"
+   ]
+  },
+  {
+   "id": "G11",
+   "type": "Malware Characteristic:Behavior",
+   "mentions": [
+    "evade antivirus detection"
+   ]
+  },
+  {
+   "id": "G12",
+   "type": "Indicator:File",
+   "mentions": [
+    "ntuser.dat"
+   ]
+  },
+  {
+   "id": "G13",
+   "type": "Malware Characteristic:Behavior",
+   "mentions": [
+    "loaded through a scheduled task"
+   ]
+  },
+  {
+   "id": "G14",
+   "type": "Event",
+   "mentions": [
+    "data exfiltration"
+   ]
+  },
+  {
+   "id": "G15",
+   "type": "Event",
+   "mentions": [
+    "victim extortion"
+   ]
+  },
+  {
+   "id": "G16",
+   "type": "Tool",
+   "mentions": [
+    "Tox"
+   ]
+  },
+  {
+   "id": "G17",
+   "type": "Infrastructure",
+   "mentions": [
+    "victim leak site"
+   ]
+  },
+  {
+   "id": "G18",
+   "type": "Attacker",
+   "mentions": [
+    "threat actor"
+   ]
+  },
+  {
+   "id": "G19",
+   "type": "Vulnerability",
+   "mentions": [
+    "vulnerable VPN appliances"
+   ]
+  },
+  {
+   "id": "G20",
+   "type": "Event",
+   "mentions": [
+    "exploitation of vulnerable VPN appliances"
+   ]
+  },
+  {
+   "id": "G21",
+   "type": "Tool",
+   "mentions": [
+    "SoftPerfect Network Scanner"
+   ]
+  },
+  {
+   "id": "G22",
+   "type": "Tool",
+   "mentions": [
+    "PowerShell"
+   ]
+  },
+  {
+   "id": "G23",
+   "type": "Tool",
+   "mentions": [
+    "Splashtop"
+   ]
+  },
+  {
+   "id": "G24",
+   "type": "Tool",
+   "mentions": [
+    "AnyDesk"
+   ]
+  },
+  {
+   "id": "G25",
+   "type": "Tool",
+   "mentions": [
+    "SuperOps RMM"
+   ]
+  },
+  {
+   "id": "G26",
+   "type": "Tool",
+   "mentions": [
+    "Cobalt Strike"
+   ]
+  },
+  {
+   "id": "G27",
+   "type": "Tool",
+   "mentions": [
+    "Chisel"
+   ]
+  },
+  {
+   "id": "G28",
+   "type": "Tool",
+   "mentions": [
+    "TotalExec"
+   ]
+  },
+  {
+   "id": "G29",
+   "type": "Tool",
+   "mentions": [
+    "antivirus software"
+   ]
+  },
+  {
+   "id": "G30",
+   "type": "Infrastructure",
+   "mentions": [
+    "endpoints"
+   ]
+  },
+  {
+   "id": "G31",
+   "type": "Account",
+   "mentions": [
+    "user accounts"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "G1",
+   "target": "G2",
+   "relation": "published in",
+   "chunk": 0,
+   "source_surface": "Kroll Cyber Threat Intelligence analysts",
+   "target_surface": "May 2023"
+  },
+  {
+   "source": "G8",
+   "target": "G7",
+   "relation": "contains filename",
+   "chunk": 0,
+   "source_surface": "ransom note",
+   "target_surface": "cAcTuS.readme.txt"
+  },
+  {
+   "source": "G10",
+   "target": "G11",
+   "relation": "likely implemented to",
+   "chunk": 0,
+   "source_surface": "requiring a key for decrypting the binary",
+   "target_surface": "evade antivirus detection"
+  },
+  {
+   "source": "G12",
+   "target": "G10",
+   "relation": "embeds key",
+   "chunk": 0,
+   "source_surface": "ntuser.dat",
+   "target_surface": "requiring a key for decrypting the binary"
+  },
+  {
+   "source": "G15",
+   "target": "G16",
+   "relation": "conducted over",
+   "chunk": 0,
+   "source_surface": "victim extortion",
+   "target_surface": "Tox"
+  },
+  {
+   "source": "G20",
+   "target": "G19",
+   "relation": "exploits",
+   "chunk": 0,
+   "source_surface": "exploitation of vulnerable VPN appliances",
+   "target_surface": "vulnerable VPN appliances"
+  },
+  {
+   "source": "G18",
+   "target": "G21",
+   "relation": "uses",
+   "chunk": 0,
+   "source_surface": "threat actor",
+   "target_surface": "SoftPerfect Network Scanner"
+  },
+  {
+   "source": "G18",
+   "target": "G22",
+   "relation": "uses",
+   "chunk": 0,
+   "source_surface": "threat actor",
+   "target_surface": "PowerShell"
+  },
+  {
+   "source": "G18",
+   "target": "G30",
+   "relation": "enumerates",
+   "chunk": 0,
+   "source_surface": "threat actor",
+   "target_surface": "endpoints"
+  },
+  {
+   "source": "G18",
+   "target": "G31",
+   "relation": "identifies",
+   "chunk": 0,
+   "source_surface": "threat actor",
+   "target_surface": "user accounts"
+  },
+  {
+   "source": "G28",
+   "target": "G29",
+   "relation": "disables",
+   "chunk": 0,
+   "source_surface": "TotalExec",
+   "target_surface": "antivirus software"
+  }
+ ],
+ "triples": [
+  {
+   "subject": "Kroll Cyber Threat Intelligence analysts",
+   "relation": "published in",
+   "object": "May 2023",
+   "subject_surface": "Kroll Cyber Threat Intelligence analysts",
+   "object_surface": "May 2023",
+   "subject_mentions": [
+    "Kroll Cyber Threat Intelligence analysts"
+   ],
+   "object_mentions": [
+    "May 2023"
+   ],
+   "subject_type": "Organization",
+   "object_type": "Time"
+  },
+  {
+   "subject": "ransom note",
+   "relation": "contains filename",
+   "object": "cAcTuS.readme.txt",
+   "subject_surface": "ransom note",
+   "object_surface": "cAcTuS.readme.txt",
+   "subject_mentions": [
+    "ransom note"
+   ],
+   "object_mentions": [
+    "cAcTuS.readme.txt"
+   ],
+   "subject_type": "Indicator:File",
+   "object_type": "Indicator:File"
+  },
+  {
+   "subject": "requiring a key for decrypting the binary",
+   "relation": "likely implemented to",
+   "object": "evade antivirus detection",
+   "subject_surface": "requiring a key for decrypting the binary",
+   "object_surface": "evade antivirus detection",
+   "subject_mentions": [
+    "requiring a key for decrypting the binary"
+   ],
+   "object_mentions": [
+    "evade antivirus detection"
+   ],
+   "subject_type": "Malware Characteristic:Behavior",
+   "object_type": "Malware Characteristic:Behavior"
+  },
+  {
+   "subject": "ntuser.dat",
+   "relation": "embeds key",
+   "object": "requiring a key for decrypting the binary",
+   "subject_surface": "ntuser.dat",
+   "object_surface": "requiring a key for decrypting the binary",
+   "subject_mentions": [
+    "ntuser.dat"
+   ],
+   "object_mentions": [
+    "requiring a key for decrypting the binary"
+   ],
+   "subject_type": "Indicator:File",
+   "object_type": "Malware Characteristic:Behavior"
+  },
+  {
+   "subject": "victim extortion",
+   "relation": "conducted over",
+   "object": "Tox",
+   "subject_surface": "victim extortion",
+   "object_surface": "Tox",
+   "subject_mentions": [
+    "victim extortion"
+   ],
+   "object_mentions": [
+    "Tox"
+   ],
+   "subject_type": "Event",
+   "object_type": "Tool"
+  },
+  {
+   "subject": "exploitation of vulnerable VPN appliances",
+   "relation": "exploits",
+   "object": "vulnerable VPN appliances",
+   "subject_surface": "exploitation of vulnerable VPN appliances",
+   "object_surface": "vulnerable VPN appliances",
+   "subject_mentions": [
+    "exploitation of vulnerable VPN appliances"
+   ],
+   "object_mentions": [
+    "vulnerable VPN appliances"
+   ],
+   "subject_type": "Event",
+   "object_type": "Vulnerability"
+  },
+  {
+   "subject": "threat actor",
+   "relation": "uses",
+   "object": "SoftPerfect Network Scanner",
+   "subject_surface": "threat actor",
+   "object_surface": "SoftPerfect Network Scanner",
+   "subject_mentions": [
+    "threat actor"
+   ],
+   "object_mentions": [
+    "SoftPerfect Network Scanner"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Tool"
+  },
+  {
+   "subject": "threat actor",
+   "relation": "uses",
+   "object": "PowerShell",
+   "subject_surface": "threat actor",
+   "object_surface": "PowerShell",
+   "subject_mentions": [
+    "threat actor"
+   ],
+   "object_mentions": [
+    "PowerShell"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Tool"
+  },
+  {
+   "subject": "threat actor",
+   "relation": "enumerates",
+   "object": "endpoints",
+   "subject_surface": "threat actor",
+   "object_surface": "endpoints",
+   "subject_mentions": [
+    "threat actor"
+   ],
+   "object_mentions": [
+    "endpoints"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Infrastructure"
+  },
+  {
+   "subject": "threat actor",
+   "relation": "identifies",
+   "object": "user accounts",
+   "subject_surface": "threat actor",
+   "object_surface": "user accounts",
+   "subject_mentions": [
+    "threat actor"
+   ],
+   "object_mentions": [
+    "user accounts"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Account"
+  },
+  {
+   "subject": "TotalExec",
+   "relation": "disables",
+   "object": "antivirus software",
+   "subject_surface": "TotalExec",
+   "object_surface": "antivirus software",
+   "subject_mentions": [
+    "TotalExec"
+   ],
+   "object_mentions": [
+    "antivirus software"
+   ],
+   "subject_type": "Tool",
+   "object_type": "Tool"
+  }
+ ],
+ "merge_stats": {
+  "removed_by_cleaner": 1,
+  "similarity_backend": "basel/ATTACK-BERT"
+ },
+ "doc": "new-ransomware-strains-cactus-and-3am",
+ "n_chunks": 1,
+ "parse_failures": 0,
+ "refusals": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "In May 2023, Kroll Cyber Threat Intelligence analysts published their discoveries of a new ransomware variant referred to as CACTUS, which has been actively targeting large commercial entities since March 2023. The name CACTUS is derived from the filename found within the ransom note, cAcTuS.readme.txt, and is also self-declared within the note. Encrypted files carry the extension .cts1, although variations in the appended number have been observed across different incidents and victims. CACTUS uses a unique tactic by requiring a key for decrypting the binary, likely implemented to evade antivirus detection. This key is embedded within a file named ntuser.dat, loaded through a scheduled task. Kroll's research noted instances of data exfiltration and victim extortion over Tox, a peer-to-peer messaging service, but no known victim leak site was identified.In its operations, CACTUS demonstrates a consistent set of tactics, techniques, and procedures (TTPs). The initial exploit involves the exploitation of vulnerable VPN appliances, a prevalent method observed across multiple CACTUS incidents. Once inside the network, the threat actor conducts internal scouting using tools like SoftPerfect Network Scanner and PowerShell commands to enumerate endpoints, identify user accounts, and ping remote endpoints. To maintain persistence, CACTUS deploys various remote access methods, including legitimate tools like Splashtop, AnyDesk, and SuperOps RMM, along with malicious tools like Cobalt Strike and Chisel. The threat actor attempts to disable security software using custom scripts, such as TotalExec, and uninstall common antivirus software.",
+   "raw": "{\"entities\": [{\"id\": \"C0_E1\", \"type\": \"Organization\", \"mention\": \"Kroll Cyber Threat Intelligence analysts\"}, {\"id\": \"C0_E2\", \"type\": \"Time\", \"mention\": \"May 2023\"}, {\"id\": \"C0_E3\", \"type\": \"Malware\", \"mention\": \"ransomware variant\"}, {\"id\": \"C0_E4\", \"type\": \"Malware\", \"mention\": \"CACTUS\"}, {\"id\": \"C0_E5\", \"type\": \"Organization\", \"mention\": \"large commercial entities\"}, {\"id\": \"C0_E6\", \"type\": \"Time\", \"mention\": \"since March 2023\"}, {\"id\": \"C0_E7\", \"type\": \"Indicator:File\", \"mention\": \"cAcTuS.readme.txt\"}, {\"id\": \"C0_E8\", \"type\": \"Indicator:File\", \"mention\": \"ransom note\"}, {\"id\": \"C0_E9\", \"type\": \"Indicator:File\", \"mention\": \".cts1\"}, {\"id\": \"C0_E10\", \"type\": \"Malware Characteristic:Behavior\", \"mention\": \"requiring a key for decrypting the binary\"}, {\"id\": \"C0_E11\", \"type\": \"Malware Characteristic:Behavior\", \"mention\": \"evade antivirus detection\"}, {\"id\": \"C0_E12\", \"type\": \"Indicator:File\", \"mention\": \"ntuser.dat\"}, {\"id\": \"C0_E13\", \"type\": \"Malware Characteristic:Behavior\", \"mention\": \"loaded through a scheduled task\"}, {\"id\": \"C0_E14\", \"type\": \"Event\", \"mention\": \"data exfiltration\"}, {\"id\": \"C0_E15\", \"type\": \"Event\", \"mention\": \"victim extortion\"}, {\"id\": \"C0_E16\", \"type\": \"Tool\", \"mention\": \"Tox\"}, {\"id\": \"C0_E17\", \"type\": \"Infrastructure\", \"mention\": \"victim leak site\"}, {\"id\": \"C0_E18\", \"type\": \"Attacker\", \"mention\": \"threat actor\"}, {\"id\": \"C0_E19\", \"type\": \"Vulnerability\", \"mention\": \"vulnerable VPN appliances\"}, {\"id\": \"C0_E20\", \"type\": \"Event\", \"mention\": \"exploitation of vulnerable VPN appliances\"}, {\"id\": \"C0_E21\", \"type\": \"Tool\", \"mention\": \"SoftPerfect Network Scanner\"}, {\"id\": \"C0_E22\", \"type\": \"Tool\", \"mention\": \"PowerShell\"}, {\"id\": \"C0_E23\", \"type\": \"Tool\", \"mention\": \"Splashtop\"}, {\"id\": \"C0_E24\", \"type\": \"Tool\", \"mention\": \"AnyDesk\"}, {\"id\": \"C0_E25\", \"type\": \"Tool\", \"mention\": \"SuperOps RMM\"}, {\"id\": \"C0_E26\", \"type\": \"Tool\", \"mention\": \"Cobalt Strike\"}, {\"id\": \"C0_E27\", \"type\": \"Tool\", \"mention\": \"Chisel\"}, {\"id\": \"C0_E28\", \"type\": \"Tool\", \"mention\": \"TotalExec\"}, {\"id\": \"C0_E29\", \"type\": \"Tool\", \"mention\": \"antivirus software\"}, {\"id\": \"C0_E30\", \"type\": \"Infrastructure\", \"mention\": \"endpoints\"}, {\"id\": \"C0_E31\", \"type\": \"Account\", \"mention\": \"user accounts\"}], \"relations\": [{\"source\": \"C0_E1\", \"target\": \"C0_E4\", \"relation_type\": \"published discoveries of\"}, {\"source\": \"C0_E1\", \"target\": \"C0_E2\", \"relation_type\": \"published in\"}, {\"source\": \"C0_E4\", \"target\": \"C0_E3\", \"relation_type\": \"is a\"}, {\"source\": \"C0_E4\", \"target\": \"C0_E5\", \"relation_type\": \"targeting\"}, {\"source\": \"C0_E4\", \"target\": \"C0_E6\", \"relation_type\": \"active since\"}, {\"source\": \"C0_E8\", \"target\": \"C0_E7\", \"relation_type\": \"contains filename\"}, {\"source\": \"C0_E4\", \"target\": \"C0_E9\", \"relation_type\": \"encrypted files carry extension\"}, {\"source\": \"C0_E4\", \"target\": \"C0_E10\", \"relation_type\": \"uses\"}, {\"source\": \"C0_E10\", \"target\": \"C0_E11\", \"relation_type\": \"likely implemented to\"}, {\"source\": \"C0_E12\", \"target\": \"C0_E10\", \"relation_type\": \"embeds key\"}, {\"source\": \"C0_E4\", \"target\": \"C0_E13\", \"relation_type\": \"loaded through\"}, {\"source\": \"C0_E4\", \"target\": \"C0_E14\", \"relation_type\": \"conducted\"}, {\"source\": \"C0_E4\", \"target\": \"C0_E15\", \"relation_type\": \"conducted\"}, {\"source\": \"C0_E15\", \"target\": \"C0_E16\", \"relation_type\": \"conducted over\"}, {\"source\": \"C0_E4\", \"target\": \"C0_E17\", \"relation_type\": \"no known victim leak site identified\"}, {\"source\": \"C0_E4\", \"target\": \"C0_E20\", \"relation_type\": \"initial access via\"}, {\"source\": \"C0_E20\", \"target\": \"C0_E19\", \"relation_type\": \"exploits\"}, {\"source\": \"C0_E18\", \"target\": \"C0_E21\", \"relation_type\": \"uses\"}, {\"source\": \"C0_E18\", \"target\": \"C0_E22\", \"relation_type\": \"uses\"}, {\"source\": \"C0_E18\", \"target\": \"C0_E30\", \"relation_type\": \"enumerates\"}, {\"source\": \"C0_E18\", \"target\": \"C0_E31\", \"relation_type\": \"identifies\"}, {\"source\": \"C0_E4\", \"target\": \"C0_E23\", \"relation_type\": \"deploys\"}, {\"source\": \"C0_E4\", \"target\": \"C0_E24\", \"relation_type\": \"deploys\"}, {\"source\": \"C0_E4\", \"target\": \"C0_E25\", \"relation_type\": \"deploys\"}, {\"source\": \"C0_E4\", \"target\": \"C0_E26\", \"relation_type\": \"deploys\"}, {\"source\": \"C0_E4\", \"target\": \"C0_E27\", \"relation_type\": \"deploys\"}, {\"source\": \"C0_E4\", \"target\": \"C0_E28\", \"relation_type\": \"uses custom scripts\"}, {\"source\": \"C0_E28\", \"target\": \"C0_E29\", \"relation_type\": \"disables\"}]}",
+   "parse_error": null
+  }
+ ]
+}

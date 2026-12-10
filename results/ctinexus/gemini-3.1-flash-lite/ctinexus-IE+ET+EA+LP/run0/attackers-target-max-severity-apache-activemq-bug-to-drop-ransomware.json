@@ -1,0 +1,203 @@
+{
+ "doc": "attackers-target-max-severity-apache-activemq-bug-to-drop-ransomware",
+ "triples": [
+  {
+   "subject": "Apache ActiveMQ",
+   "relation": "has",
+   "object": "CVE-2023-46604",
+   "subject_mentions": [
+    "Apache ActiveMQ",
+    "outdated versions of Apache ActiveMQ"
+   ],
+   "object_mentions": [
+    "CVE-2023-46604",
+    "critical remote code execution vulnerability"
+   ],
+   "subject_surface": "Apache ActiveMQ",
+   "object_surface": "critical remote code execution vulnerability",
+   "subject_type": "Infrastructure",
+   "object_type": "Vulnerability",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2023-46604",
+   "relation": "disclosed by",
+   "object": "Apache Software Foundation",
+   "subject_mentions": [
+    "CVE-2023-46604",
+    "critical remote code execution vulnerability"
+   ],
+   "object_mentions": [
+    "Apache Software Foundation"
+   ],
+   "subject_surface": "CVE-2023-46604",
+   "object_surface": "Apache Software Foundation",
+   "subject_type": "Vulnerability",
+   "object_type": "Organization",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2023-46604",
+   "relation": "disclosed on",
+   "object": "2020",
+   "subject_mentions": [
+    "CVE-2023-46604",
+    "critical remote code execution vulnerability"
+   ],
+   "object_mentions": [
+    "2020",
+    "Oct. 27"
+   ],
+   "subject_surface": "CVE-2023-46604",
+   "object_surface": "Oct. 27",
+   "subject_type": "Vulnerability",
+   "object_type": "Time",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2023-46604",
+   "relation": "allows",
+   "object": "execute arbitrary commands",
+   "subject_mentions": [
+    "CVE-2023-46604",
+    "critical remote code execution vulnerability"
+   ],
+   "object_mentions": [
+    "execute arbitrary commands"
+   ],
+   "subject_surface": "CVE-2023-46604",
+   "object_surface": "execute arbitrary commands",
+   "subject_type": "Vulnerability",
+   "object_type": "Malware Characteristic:Capability",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rapid7",
+   "relation": "reported",
+   "object": "exploit activity",
+   "subject_mentions": [
+    "Rapid7"
+   ],
+   "object_mentions": [
+    "exploit activity"
+   ],
+   "subject_surface": "Rapid7",
+   "object_surface": "exploit activity",
+   "subject_type": "Organization",
+   "object_type": "Event",
+   "stage": "EA"
+  },
+  {
+   "subject": "HelloKitty",
+   "relation": "is a",
+   "object": "Malware",
+   "subject_mentions": [
+    "HelloKitty"
+   ],
+   "object_mentions": [
+    "Malware"
+   ],
+   "subject_surface": "HelloKitty",
+   "object_surface": "Malware",
+   "subject_type": "Malware",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "HelloKitty",
+   "relation": "active since",
+   "object": "2020",
+   "subject_mentions": [
+    "HelloKitty"
+   ],
+   "object_mentions": [
+    "2020",
+    "Oct. 27"
+   ],
+   "subject_surface": "HelloKitty",
+   "object_surface": "2020",
+   "subject_type": "Malware",
+   "object_type": "Time",
+   "stage": "EA"
+  },
+  {
+   "subject": "HelloKitty",
+   "relation": "favors",
+   "object": "double-extortion attacks",
+   "subject_mentions": [
+    "HelloKitty"
+   ],
+   "object_mentions": [
+    "double-extortion attacks"
+   ],
+   "subject_surface": "HelloKitty",
+   "object_surface": "double-extortion attacks",
+   "subject_type": "Malware",
+   "object_type": "Event",
+   "stage": "EA"
+  },
+  {
+   "subject": "HelloKitty",
+   "relation": "targets",
+   "object": "Apache ActiveMQ",
+   "subject_mentions": [
+    "HelloKitty"
+   ],
+   "object_mentions": [
+    "Apache ActiveMQ",
+    "outdated versions of Apache ActiveMQ"
+   ],
+   "subject_surface": "HelloKitty",
+   "object_surface": "Apache ActiveMQ",
+   "subject_type": "Malware",
+   "object_type": "Infrastructure",
+   "stage": "EA"
+  },
+  {
+   "subject": "HelloKitty",
+   "relation": "uses",
+   "object": "CVE-2023-46604",
+   "subject_mentions": [
+    "HelloKitty"
+   ],
+   "object_mentions": [
+    "CVE-2023-46604",
+    "critical remote code execution vulnerability"
+   ],
+   "subject_surface": "HelloKitty",
+   "object_surface": "CVE-2023-46604",
+   "subject_type": "Malware",
+   "object_type": "Vulnerability",
+   "stage": "EA"
+  },
+  {
+   "subject": "victim organizations",
+   "relation": "running",
+   "object": "Apache ActiveMQ",
+   "subject_mentions": [
+    "victim organizations"
+   ],
+   "object_mentions": [
+    "Apache ActiveMQ",
+    "outdated versions of Apache ActiveMQ"
+   ],
+   "subject_surface": "victim organizations",
+   "object_surface": "outdated versions of Apache ActiveMQ",
+   "subject_type": "Organization",
+   "object_type": "Infrastructure",
+   "stage": "EA"
+  },
+  {
+   "subject": "exploit activity",
+   "relation": "targets",
+   "object": "CVE-2023-46604",
+   "subject_mentions": [
+    "exploit activity"
+   ],
+   "object_mentions": [
+    "CVE-2023-46604"
+   ],
+   "stage": "LP"
+  }
+ ]
+}

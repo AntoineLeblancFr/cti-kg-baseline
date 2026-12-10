@@ -1,0 +1,57 @@
+{
+ "doc": "log4j-vulnerabilities-attacks",
+ "triples": [
+  {
+   "subject": "Log4j",
+   "relation": "has vulnerability",
+   "object": "Log4Shell",
+   "subject_mentions": [
+    "Log4j"
+   ],
+   "object_mentions": [
+    "Log4Shell",
+    "remote code execution"
+   ],
+   "subject_surface": "Log4j",
+   "object_surface": "Log4Shell",
+   "subject_type": "Exploit Target",
+   "object_type": "Vulnerability",
+   "stage": "EA"
+  },
+  {
+   "subject": "Log4Shell",
+   "relation": "leads to",
+   "object": "Log4Shell",
+   "subject_mentions": [
+    "Log4Shell",
+    "remote code execution"
+   ],
+   "object_mentions": [
+    "Log4Shell",
+    "remote code execution"
+   ],
+   "subject_surface": "Log4Shell",
+   "object_surface": "remote code execution",
+   "subject_type": "Vulnerability",
+   "object_type": "Vulnerability",
+   "stage": "EA"
+  },
+  {
+   "subject": "Log4Shell",
+   "relation": "exploited to deploy",
+   "object": "ransomware",
+   "subject_mentions": [
+    "Log4Shell",
+    "remote code execution"
+   ],
+   "object_mentions": [
+    "ransomware"
+   ],
+   "subject_surface": "Log4Shell",
+   "object_surface": "ransomware",
+   "subject_type": "Vulnerability",
+   "object_type": "Malware",
+   "stage": "EA"
+  }
+ ]
+}

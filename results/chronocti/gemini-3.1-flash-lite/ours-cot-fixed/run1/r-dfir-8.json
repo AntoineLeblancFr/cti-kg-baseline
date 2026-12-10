@@ -1,0 +1,981 @@
+{
+ "nodes": [
+  {
+   "id": "T1190",
+   "mentions": [
+    "abused the CVE-2022-30190"
+   ]
+  },
+  {
+   "id": "T1204",
+   "mentions": [
+    "execution of the weaponized Word document"
+   ]
+  },
+  {
+   "id": "T1105",
+   "mentions": [
+    "HTML file was retrieved",
+    "download Qbot DLLs",
+    "downloaded a tool named Network Scanner",
+    "deliver and infect the host with Qbot malware",
+    "retrieved and loaded",
+    "download Qbot libraries",
+    "dropped on a workstation",
+    "dropped on a workstation in the C:\\ProgramData\\MSN Devices directory",
+    "setup_undefined.msi was configured to drop the installation files",
+    "Atera integrated with another remote admin tool known as “SplashTop“, which it dropped"
+   ]
+  },
+  {
+   "id": "T1059",
+   "mentions": [
+    "PowerShell payload",
+    "PowerShell command",
+    "script tag was defined and contained malicious JavaScript code",
+    "code will be interpreted and executed by msdt.exe",
+    "base64-encoded PowerShell code",
+    "PowerShell",
+    "Outlook was started",
+    "used the Windows built-in utility esentutl.exe",
+    "Internet Explorer was used to view these files",
+    "WordPad was used"
+   ]
+  },
+  {
+   "id": "T1218",
+   "mentions": [
+    "executed via regsvr32.exe",
+    "leveraged a Windows built-in utility, esentutl.exe , to extract browser data",
+    "execute the DLLs using regsvr32.exe",
+    "execute the Qbot DLL using regsvr32.exe"
+   ]
+  },
+  {
+   "id": "T1055",
+   "mentions": [
+    "injection into legitimate processes",
+    "injected Cobalt Strike process",
+    "used as a target for injection",
+    "injected a DLL into PID 3592",
+    "spawn and inject into additional instances of explorer.exe",
+    "injected explorer process",
+    "Cobalt Strike injected explore.exe process"
+   ]
+  },
+  {
+   "id": "T1033",
+   "mentions": [
+    "whoami"
+   ]
+  },
+  {
+   "id": "T1069",
+   "mentions": [
+    "net.exe",
+    "AdFind"
+   ]
+  },
+  {
+   "id": "T1046",
+   "mentions": [
+    "nslookup",
+    "ran a port scan across the network",
+    "trigger another port scan"
+   ]
+  },
+  {
+   "id": "T1071",
+   "mentions": [
+    "established connection to Qbot C2 servers",
+    "Cobalt Strike server connection",
+    "connectivity checks were made to email relay services",
+    "Cobalt Strike C2 communication"
+   ]
+  },
+  {
+   "id": "T1005",
+   "mentions": [
+    "extract browser data",
+    "accessed sensitive documents",
+    "extract sensitive information",
+    "extract the beacon configuration",
+    "Sensitive documents (.pdf, .docx) were viewed"
+   ]
+  },
+  {
+   "id": "T1053",
+   "mentions": [
+    "scheduled task creation",
+    "creating scheduled tasks"
+   ]
+  },
+  {
+   "id": "T1112",
+   "mentions": [
+    "stored as base64-encoded blob in randomly named keys under the HKCU registry hive"
+   ]
+  },
+  {
+   "id": "T1570",
+   "mentions": [
+    "remote creation of Qbot DLLs over SMB",
+    "Qbot DLLs were created remotely"
+   ]
+  },
+  {
+   "id": "T1562",
+   "mentions": [
+    "added multiple folders to the Windows Defender exclusions list",
+    "folders were added as an exclusion for Windows Defender"
+   ]
+  },
+  {
+   "id": "T1021",
+   "mentions": [
+    "Remote services were then used to execute the DLLs",
+    "lateral movement",
+    "moved laterally to the domain controller via a Remote Desktop session",
+    "connected to one of the file share servers via RDP",
+    "used RDP to pivot",
+    "RDP session"
+   ]
+  },
+  {
+   "id": "T1482",
+   "mentions": [
+    "nltest.exe"
+   ]
+  },
+  {
+   "id": "T1003",
+   "mentions": [
+    "access the LSASS system process",
+    "opened a handle with suspicious access rights to a thread in the LSASS process",
+    "LSASS interaction, with access right 0x1FFFFF",
+    "dumping one of the injected explorer.exe processes"
+   ]
+  },
+  {
+   "id": "T1219",
+   "mentions": [
+    "installed a remote management tool named NetSupport Manager",
+    "Atera Remote Management was deployed",
+    "obtain remote access to the environment"
+   ]
+  },
+  {
+   "id": "T1566",
+   "mentions": [
+    "phishing campaigns",
+    "using hijacked email threads to deliver the initial payload",
+    "hijacked email threads"
+   ]
+  },
+  {
+   "id": "T1203",
+   "mentions": [
+    "Word document, weaponized with Follina exploit code"
+   ]
+  },
+  {
+   "id": "T1221",
+   "mentions": [
+    "external reference to a remote HTML file"
+   ]
+  },
+  {
+   "id": "T1106",
+   "mentions": [
+    "called the ms-msdt scheme"
+   ]
+  },
+  {
+   "id": "T1083",
+   "mentions": [
+    "drop the files inside the user’s temp directory",
+    "XML file PCW.debugreport.xml was created",
+    "manually inspecting files"
+   ]
+  },
+  {
+   "id": "T1012",
+   "mentions": [
+    "referenced a registry key",
+    "PowerShell referenced a registry key",
+    "Atera Agent account used was retained in the host Software registry hive",
+    "retained in the host Software registry hive"
+   ]
+  },
+  {
+   "id": "T1132",
+   "mentions": [
+    "base64-encoded string"
+   ]
+  },
+  {
+   "id": "T1140",
+   "mentions": [
+    "Decoding the base64-encoded string"
+   ]
+  },
+  {
+   "id": "T1568",
+   "mentions": [
+    "cycling through a number of domains"
+   ]
+  },
+  {
+   "id": "T1543",
+   "mentions": [
+    "explorer.exe ... was started in a suspended state",
+    "local service was also registered",
+    "registered on each of the targeted systems"
+   ]
+  },
+  {
+   "id": "T1049",
+   "mentions": [
+    "match that to the network connections observed using the volatility netscan module"
+   ]
+  },
+  {
+   "id": "T1555",
+   "mentions": [
+    "steal credentials from the Credentials Manager"
+   ]
+  },
+  {
+   "id": "T1082",
+   "mentions": [
+    "discovery commands were initiated by Qbot",
+    "more discovery commands were observed"
+   ]
+  },
+  {
+   "id": "T1087",
+   "mentions": [
+    "AdFind was executed to enumerate all computer objects"
+   ]
+  },
+  {
+   "id": "T1016",
+   "mentions": [
+    "Periodic requests to api.ipify.org"
+   ]
+  },
+  {
+   "id": "T1569",
+   "mentions": [
+    "Execution of the new service",
+    "installed and enabled the Atera RMM agent",
+    "Splashtop remote admin tool was started as a background process"
+   ]
+  },
+  {
+   "id": "T1057",
+   "mentions": [
+    "creation of the rdpclip.exe process"
+   ]
+  },
+  {
+   "id": "T1114",
+   "mentions": [
+    "steal e-mail messages"
+   ]
+  },
+  {
+   "id": "T1078",
+   "mentions": [
+    "Atera Agent account used"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "T1190",
+   "target": "T1204",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1204",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    0,
+    4
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    0,
+    5
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1218",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    0,
+    5
+   ]
+  },
+  {
+   "source": "T1218",
+   "target": "T1055",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1033",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1069",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1046",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1033",
+   "target": "T1069",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1046",
+   "target": "T1069",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1071",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    0,
+    8
+   ]
+  },
+  {
+   "source": "T1033",
+   "target": "T1071",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1071",
+   "target": "T1005",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1053",
+   "target": "T1059",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1112",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1053",
+   "target": "T1570",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1570",
+   "target": "T1562",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1562",
+   "target": "T1021",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1570",
+   "target": "T1071",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1482",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1069",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1069",
+   "target": "T1482",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1055",
+   "label": "OVERLAP",
+   "votes": 2,
+   "chunks": [
+    2,
+    9
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1219",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1219",
+   "target": "T1021",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1021",
+   "target": "T1219",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1046",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    3,
+    9
+   ]
+  },
+  {
+   "source": "T1046",
+   "target": "T1021",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1021",
+   "target": "T1005",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1566",
+   "target": "T1203",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1203",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1221",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1221",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1106",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1106",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1083",
+   "target": "T1218",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1218",
+   "target": "T1083",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1053",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1012",
+   "target": "T1059",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1012",
+   "target": "T1132",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1132",
+   "target": "T1140",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1071",
+   "target": "T1568",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1543",
+   "target": "T1055",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1049",
+   "target": "T1055",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1562",
+   "target": "T1555",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1016",
+   "target": "T1570",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1016",
+   "target": "T1543",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1570",
+   "target": "T1543",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1218",
+   "target": "T1543",
+   "label": "OVERLAP",
+   "votes": 2,
+   "chunks": [
+    10,
+    11
+   ]
+  },
+  {
+   "source": "T1218",
+   "target": "T1569",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    10,
+    11
+   ]
+  },
+  {
+   "source": "T1021",
+   "target": "T1057",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1114",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1003",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    12
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1005",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    12
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1083",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    12
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1569",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    13
+   ]
+  },
+  {
+   "source": "T1569",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    13
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1569",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    13
+   ]
+  },
+  {
+   "source": "T1569",
+   "target": "T1012",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    13
+   ]
+  },
+  {
+   "source": "T1219",
+   "target": "T1569",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    13
+   ]
+  },
+  {
+   "source": "T1012",
+   "target": "T1078",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    14
+   ]
+  },
+  {
+   "source": "T1012",
+   "target": "T1021",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    14
+   ]
+  },
+  {
+   "source": "T1005",
+   "target": "T1021",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    14
+   ]
+  }
+ ],
+ "merge_stats": {
+  "invalid_technique": 0,
+  "invalid_relation": 0,
+  "self_pair": 4,
+  "dangling": 0
+ },
+ "doc": "r-dfir-8",
+ "n_chunks": 15,
+ "parse_failures": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "In this intrusion, a threat actor abused the CVE-2022-30190 (Follina) vulnerability, where exploit code was embedded inside a malicious Word document to gain initial access. We assess with medium to high confidence that the documents likely arrived by the means of thread-hijacked emails from distribution channels used by TA570. Upon execution of the weaponized Word document, a HTML file was retrieved from a remote server containing a PowerShell payload. The payload contains base64-encoded content and is used to download Qbot DLLs inside the user’s Temp directory. The Qbot DLL was executed via regsvr32.exe and the activity was immediately followed by injection into legitimate processes (explorer.exe) on the host. The injected process spawned Windows utilities such as whoami , net.exe and nslookup , to perform discovery activity and also established connection to Qbot C2 servers. Almost an hour later, the threat actors leveraged a Windows built-in utility, esentutl.exe , to extract browser data, a technique also observed in earlier cases.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"abused the CVE-2022-30190 (Follina) vulnerability\": Exploit public-facing application -> T1190.\n   - \"exploit code was embedded inside a malicious Word document\": User execution -> T1204.\n   - \"HTML file was retrieved from a remote server\": Ingress tool transfer -> T1105.\n   - \"PowerShell payload\": Command and Scripting Interpreter -> T1059.\n   - \"download Qbot DLLs\": Ingress tool transfer -> T1105.\n   - \"Qbot DLL was executed via regsvr32.exe\": System Binary Proxy Execution -> T1218.\n   - \"injection into legitimate processes (explorer.exe)\": Process Injection -> T1055.\n   - \"spawned Windows utilities such as whoami , net.exe and nslookup\": System Owner/User Discovery (whoami), Permission Groups Discovery (net.exe), Network Service Discovery (nslookup) -> T1033, T1069, T1046.\n   - \"established connection to Qbot C2 servers\": Application Layer Protocol -> T1071.\n   - \"leveraged a Windows built-in utility, esentutl.exe , to extract browser data\": Data from Local System -> T1005.\n\n2. Temporal relations:\n   - T1190 (Follina) leads to T1204 (Word doc execution): C0_A1 NEXT C0_A2.\n   - T1204 leads to T1105 (HTML retrieval): C0_A2 NEXT C0_A3.\n   - T1105 (HTML) leads to T1059 (PowerShell): C0_A3 NEXT C0_A4.\n   - T1059 leads to T1105 (Qbot DLL download): C0_A4 NEXT C0_A5.\n   - T1105 (DLL) leads to T1218 (regsvr32): C0_A5 NEXT C0_A6.\n   - T1218 leads to T1055 (Injection): C0_A6 NEXT C0_A7.\n   - T1055 (Injection) leads to discovery utilities (C0_A8, C0_A9, C0_A10): C0_A7 NEXT C0_A8, C0_A7 NEXT C0_A9, C0_A7 NEXT C0_A10.\n   - Discovery utilities are concurrent: C0_A8 CONCURRENT C0_A9, C0_A9 CONCURRENT C0_A10.\n   - T1055 leads to C2 connection: C0_A7 NEXT C0_A11.\n   - C2 connection is concurrent with discovery: C0_A11 CONCURRENT C0_A8.\n   - Browser data extraction (C0_A12) happens later: C0_A11 NEXT C0_A12.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\"id\": \"C0_A1\", \"type\": \"T1190\", \"mention\": \"abused the CVE-2022-30190\"},\n    {\"id\": \"C0_A2\", \"type\": \"T1204\", \"mention\": \"execution of the weaponized Word document\"},\n    {\"id\": \"C0_A3\", \"type\": \"T1105\", \"mention\": \"HTML file was retrieved\"},\n    {\"id\": \"C0_A4\", \"type\": \"T1059\", \"mention\": \"PowerShell payload\"},\n    {\"id\": \"C0_A5\", \"type\": \"T1105\", \"mention\": \"download Qbot DLLs\"},\n    {\"id\": \"C0_A6\", \"type\": \"T1218\", \"mention\": \"executed via regsvr32.exe\"},\n    {\"id\": \"C0_A7\", \"type\": \"T1055\", \"mention\": \"injection into legitimate processes\"},\n    {\"id\": \"C0_A8\", \"type\": \"T1033\", \"mention\": \"whoami\"},\n    {\"id\": \"C0_A9\", \"type\": \"T1069\", \"mention\": \"net.exe\"},\n    {\"id\": \"C0_A10\", \"type\": \"T1046\", \"mention\": \"nslookup\"},\n    {\"id\": \"C0_A11\", \"type\": \"T1071\", \"mention\": \"established connection to Qbot C2 servers\"},\n    {\"id\": \"C0_A12\", \"type\": \"T1005\", \"mention\": \"extract browser data\"}\n  ],\n  \"relations\": [\n    {\"source\": \"C0_A1\", \"target\": \"C0_A2\", \"relation_type\": \"NEXT\"},\n    {\"source\": \"C0_A2\", \"target\": \"C0_A3\", \"relation_type\": \"NEXT\"},\n    {\"source\": \"C0_A3\", \"target\": \"C0_A4\", \"relation_type\": \"NEXT\"},\n    {\"source\": \"C0_A4\", \"target\": \"C0_A5\", \"relation_type\": \"NEXT\"},\n    {\"source\": \"C0_A5\", \"target\": \"C0_A6\", \"relation_type\": \"NEXT\"},\n    {\"source\": \"C0_A6\", \"target\": \"C0_A7\", \"relation_type\": \"NEXT\"},\n    {\"source\": \"C0_A7\", \"target\": \"C0_A8\", \"relation_type\": \"NEXT\"},\n    {\"source\": \"C0_A7\", \"target\": \"C0_A9\", \"relation_type\": \"NEXT\"},\n    {\"source\": \"C0_A7\", \"target\": \"C0_A10\", \"relation_type\": \"NEXT\"},\n    {\"source\": \"C0_A8\", \"target\": \"C0_A9\", \"relation_type\": \"CONCURRENT\"},\n    {\"source\": \"C0_A9\", \"target\": \"C0_A10\", \"relation_type\": \"CONCURRENT\"},\n    {\"source\": \"C0_A7\", \"target\": \"C0_A11\", \"relation_type\": \"NEXT\"},\n    {\"source\": \"C0_A11\", \"target\": \"C0_A8\", \"relation_type\": \"CONCURRENT\"},\n    {\"source\": \"C0_A11\", \"target\": \"C0_A12\", \"relation_type\": \"NEXT\"}\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 1,
+   "text": "Almost an hour later, the threat actors leveraged a Windows built-in utility, esentutl.exe , to extract browser data, a technique also observed in earlier cases. [1][2] Qbot used scheduled task creation as a persistence mechanism. The scheduled task contained a PowerShell command referencing multiple C2 IP addresses stored as base64-encoded blob in randomly named keys under the HKCU registry hive. After this activity, the threat actor proceeded with the remote creation of Qbot DLLs over SMB on multiple hosts throughout the environment. They then added multiple folders to the Windows Defender exclusions list on each of the infected machines to evade defenses, as we have seen before with Qbot. Remote services were then used to execute the DLLs. A Cobalt Strike server connection was witnessed within the first hour, but it wasn’t until after lateral movement occurred that activity from that server began.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"leveraged a Windows built-in utility, esentutl.exe , to extract browser data\": T1218 (System Binary Proxy Execution).\n   - \"scheduled task creation\": T1053 (Scheduled Task/Job).\n   - \"PowerShell command\": T1059 (Command and Scripting Interpreter).\n   - \"stored as base64-encoded blob in randomly named keys under the HKCU registry hive\": T1112 (Modify Registry).\n   - \"remote creation of Qbot DLLs over SMB\": T1570 (Lateral Tool Transfer).\n   - \"added multiple folders to the Windows Defender exclusions list\": T1562 (Impair Defenses).\n   - \"Remote services were then used to execute the DLLs\": T1021 (Remote Services).\n   - \"Cobalt Strike server connection\": T1071 (Application Layer Protocol).\n\n2. Temporal relations:\n   - \"scheduled task creation\" contains the \"PowerShell command\": C1_A2 OVERLAP C1_A3.\n   - \"PowerShell command\" uses the registry keys: C1_A3 OVERLAP C1_A4.\n   - \"After this activity [scheduled task/registry], the threat actor proceeded with the remote creation of Qbot DLLs\": C1_A2 NEXT C1_A5.\n   - \"They then added multiple folders to the Windows Defender exclusions list\": C1_A5 NEXT C1_A6.\n   - \"Remote services were then used to execute the DLLs\": C1_A6 NEXT C1_A7.\n   - \"it wasn’t until after lateral movement [C1_A5] occurred that activity from that server [C1_A8] began\": C1_A5 NEXT C1_A8.\n\n3. Check:\n   - C1_A1 (T1218)\n   - C1_A2 (T1053)\n   - C1_A3 (T1059)\n   - C1_A4 (T1112)\n   - C1_A5 (T1570)\n   - C1_A6 (T1562)\n   - C1_A7 (T1021)\n   - C1_A8 (T1071)\n   - Relations: C1_A2 OVERLAP C1_A3, C1_A3 OVERLAP C1_A4, C1_A2 NEXT C1_A5, C1_A5 NEXT C1_A6, C1_A6 NEXT C1_A7, C1_A5 NEXT C1_A8.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C1_A1\",\n      \"type\": \"T1218\",\n      \"mention\": \"leveraged a Windows built-in utility, esentutl.exe , to extract browser data\"\n    },\n    {\n      \"id\": \"C1_A2\",\n      \"type\": \"T1053\",\n      \"mention\": \"scheduled task creation\"\n    },\n    {\n      \"id\": \"C1_A3\",\n      \"type\": \"T1059\",\n      \"mention\": \"PowerShell command\"\n    },\n    {\n      \"id\": \"C1_A4\",\n      \"type\": \"T1112\",\n      \"mention\": \"stored as base64-encoded blob in randomly named keys under the HKCU registry hive\"\n    },\n    {\n      \"id\": \"C1_A5\",\n      \"type\": \"T1570\",\n      \"mention\": \"remote creation of Qbot DLLs over SMB\"\n    },\n    {\n      \"id\": \"C1_A6\",\n      \"type\": \"T1562\",\n      \"mention\": \"added multiple folders to the Windows Defender exclusions list\"\n    },\n    {\n      \"id\": \"C1_A7\",\n      \"type\": \"T1021\",\n      \"mention\": \"Remote services were then used to execute the DLLs\"\n    },\n    {\n      \"id\": \"C1_A8\",\n      \"type\": \"T1071\",\n      \"mention\": \"Cobalt Strike server connection\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C1_A2\",\n      \"target\": \"C1_A3\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C1_A3\",\n      \"target\": \"C1_A4\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C1_A2\",\n      \"target\": \"C1_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A5\",\n      \"target\": \"C1_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A6\",\n      \"target\": \"C1_A7\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A5\",\n      \"target\": \"C1_A8\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 2,
+   "text": "A Cobalt Strike server connection was witnessed within the first hour, but it wasn’t until after lateral movement occurred that activity from that server began. Utilities such as nltest.exe and AdFind were executed by the injected Cobalt Strike process (explorer.exe). The injected process was also used to access the LSASS system process. Then, the threat actors installed a remote management tool named NetSupport Manager. Within 20 minutes of the installation, the threat actor moved laterally to the domain controller via a Remote Desktop session. On the domain controller, the tool Atera Remote Management was deployed, a popular tool used by attackers for controlling victim machines. This was the last adversarial activity observed for the day.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"Cobalt Strike server connection\": C2 communication -> T1071.\n   - \"lateral movement occurred\": Lateral movement (general) -> T1021 (Remote Services is the standard technique for lateral movement via RDP/remote tools).\n   - \"nltest.exe\": Domain Trust Discovery -> T1482.\n   - \"AdFind\": Permission Groups Discovery -> T1069.\n   - \"injected Cobalt Strike process (explorer.exe)\": Process Injection -> T1055.\n   - \"access the LSASS system process\": OS Credential Dumping -> T1003.\n   - \"installed a remote management tool named NetSupport Manager\": Remote Access Software -> T1219.\n   - \"moved laterally to the domain controller via a Remote Desktop session\": Remote Services -> T1021.\n   - \"Atera Remote Management was deployed\": Remote Access Software -> T1219.\n\n2. Temporal relations:\n   - \"Utilities such as nltest.exe and AdFind were executed by the injected Cobalt Strike process\": The injection (C2_A5) enables the discovery (C2_A3, C2_A4).\n   - \"The injected process was also used to access the LSASS system process\": C2_A5 OVERLAP C2_A6.\n   - \"Then, the threat actors installed a remote management tool\": C2_A5 NEXT C2_A7.\n   - \"Within 20 minutes of the installation, the threat actor moved laterally\": C2_A7 NEXT C2_A8.\n   - \"On the domain controller, the tool Atera Remote Management was deployed\": C2_A8 NEXT C2_A9.\n\n3. Refinement:\n   - C2_A3 (nltest) and C2_A4 (AdFind) are concurrent discovery tasks: C2_A3 CONCURRENT C2_A4.\n   - C2_A5 (Injection) is used to perform C2_A3, C2_A4, and C2_A6: C2_A5 OVERLAP C2_A3, C2_A5 OVERLAP C2_A4, C2_A5 OVERLAP C2_A6.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C2_A1\",\n      \"type\": \"T1071\",\n      \"mention\": \"Cobalt Strike server connection\"\n    },\n    {\n      \"id\": \"C2_A2\",\n      \"type\": \"T1021\",\n      \"mention\": \"lateral movement\"\n    },\n    {\n      \"id\": \"C2_A3\",\n      \"type\": \"T1482\",\n      \"mention\": \"nltest.exe\"\n    },\n    {\n      \"id\": \"C2_A4\",\n      \"type\": \"T1069\",\n      \"mention\": \"AdFind\"\n    },\n    {\n      \"id\": \"C2_A5\",\n      \"type\": \"T1055\",\n      \"mention\": \"injected Cobalt Strike process\"\n    },\n    {\n      \"id\": \"C2_A6\",\n      \"type\": \"T1003\",\n      \"mention\": \"access the LSASS system process\"\n    },\n    {\n      \"id\": \"C2_A7\",\n      \"type\": \"T1219\",\n      \"mention\": \"installed a remote management tool named NetSupport Manager\"\n    },\n    {\n      \"id\": \"C2_A8\",\n      \"type\": \"T1021\",\n      \"mention\": \"moved laterally to the domain controller via a Remote Desktop session\"\n    },\n    {\n      \"id\": \"C2_A9\",\n      \"type\": \"T1219\",\n      \"mention\": \"Atera Remote Management was deployed\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C2_A5\",\n      \"target\": \"C2_A3\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C2_A5\",\n      \"target\": \"C2_A4\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C2_A3\",\n      \"target\": \"C2_A4\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C2_A5\",\n      \"target\": \"C2_A6\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C2_A5\",\n      \"target\": \"C2_A7\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A7\",\n      \"target\": \"C2_A8\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A8\",\n      \"target\": \"C2_A9\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 3,
+   "text": "This was the last adversarial activity observed for the day. The threat actors checked-in early the next day and downloaded a tool named Network Scanner by SoftPerfect on a domain controller. The tool was executed, which ran a port scan across the network. Finally, the threat actors connected to one of the file share servers via RDP and accessed sensitive documents. No further attacker activity was observed before the threat actors were evicted from the environment. Ever since the disclosure of the Follina vulnerability (CVE-2022-30190) earlier this year, threat actors have been known to leverage the flaw in various phishing campaigns. Delivery of this intrusion was linked to TA570, using hijacked email threads to deliver the initial payload.",
+   "raw": "<thinking>\n1.  **Actions and their techniques:**\n    *   \"downloaded a tool named Network Scanner\": Ingress Tool Transfer -> T1105.\n    *   \"ran a port scan across the network\": Network Service Discovery -> T1046.\n    *   \"connected to one of the file share servers via RDP\": Remote Services -> T1021.\n    *   \"accessed sensitive documents\": Data from Local System -> T1005.\n    *   \"leveraging the flaw [Follina] in various phishing campaigns\": Phishing -> T1566.\n    *   \"using hijacked email threads to deliver the initial payload\": Phishing -> T1566 (second occurrence).\n\n2.  **Temporal relations:**\n    *   \"downloaded a tool... The tool was executed, which ran a port scan\": C3_A1 NEXT C3_A2.\n    *   \"Finally, the threat actors connected... and accessed\": C3_A2 NEXT C3_A3, C3_A3 NEXT C3_A4.\n    *   \"Delivery of this intrusion was linked to TA570, using hijacked email threads\": C3_A5 NEXT C3_A6 (The phishing campaign leads to the delivery).\n\n3.  **Check:**\n    *   C3_A1 (T1105) NEXT C3_A2 (T1046) - Correct.\n    *   C3_A2 (T1046) NEXT C3_A3 (T1021) - Correct.\n    *   C3_A3 (T1021) NEXT C3_A4 (T1005) - Correct.\n    *   C3_A5 (T1566) NEXT C3_A6 (T1566) - Correct.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C3_A1\",\n      \"type\": \"T1105\",\n      \"mention\": \"downloaded a tool named Network Scanner\"\n    },\n    {\n      \"id\": \"C3_A2\",\n      \"type\": \"T1046\",\n      \"mention\": \"ran a port scan across the network\"\n    },\n    {\n      \"id\": \"C3_A3\",\n      \"type\": \"T1021\",\n      \"mention\": \"connected to one of the file share servers via RDP\"\n    },\n    {\n      \"id\": \"C3_A4\",\n      \"type\": \"T1005\",\n      \"mention\": \"accessed sensitive documents\"\n    },\n    {\n      \"id\": \"C3_A5\",\n      \"type\": \"T1566\",\n      \"mention\": \"phishing campaigns\"\n    },\n    {\n      \"id\": \"C3_A6\",\n      \"type\": \"T1566\",\n      \"mention\": \"using hijacked email threads to deliver the initial payload\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C3_A1\",\n      \"target\": \"C3_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A2\",\n      \"target\": \"C3_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A3\",\n      \"target\": \"C3_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A5\",\n      \"target\": \"C3_A6\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 4,
+   "text": "Delivery of this intrusion was linked to TA570, using hijacked email threads to deliver the initial payload. This intrusion started after a Word document, weaponized with Follina exploit code, was used to deliver and infect the host with Qbot malware. When dealing with a Word document based on the OOXML format, associated files and folders are stored within a compressed ZIP archive. These items can be easily extracted by using an arbitrary zip utility like unzip . One of the embedded files that requires inspection during the analysis of a Follina maldoc, is named document.xml.rels This “relationship” (RELS) file contained an external reference to a remote HTML file, configured to be retrieved and loaded when the Word document is opened, or viewed in Preview Mode. At the bottom of the retrieved HTML page source, the script tag was defined and contained malicious JavaScript code that called the ms-msdt scheme. When a system is vulnerable to Follina (CVE-2022-30190), the code will be interpreted and executed by msdt.exe (Microsoft Support Diagnostic Tool).",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"hijacked email threads to deliver the initial payload\": Phishing -> T1566.\n   - \"Word document, weaponized with Follina exploit code\": Exploit Public-Facing Application (or Client Execution) -> T1203 (Exploitation for Client Execution).\n   - \"deliver and infect the host with Qbot malware\": Ingress Tool Transfer -> T1105.\n   - \"external reference to a remote HTML file\": Template Injection -> T1221.\n   - \"retrieved and loaded\": Ingress Tool Transfer -> T1105.\n   - \"script tag was defined and contained malicious JavaScript code\": Command and Scripting Interpreter -> T1059.\n   - \"called the ms-msdt scheme\": Native API -> T1106.\n   - \"code will be interpreted and executed by msdt.exe\": Command and Scripting Interpreter -> T1059.\n\n2. Temporal relations:\n   - \"hijacked email threads to deliver...\": T1566 leads to the document opening.\n   - \"Word document... used to deliver and infect\": T1203 leads to T1105.\n   - \"RELS file contained an external reference... configured to be retrieved\": T1221 leads to T1105.\n   - \"retrieved and loaded... At the bottom... script tag was defined\": T1105 leads to T1059.\n   - \"JavaScript code that called the ms-msdt scheme\": T1059 leads to T1106.\n   - \"called the ms-msdt scheme... code will be interpreted and executed by msdt.exe\": T1106 leads to T1059.\n\n3. Refinement:\n   - C4_A1 (T1566) NEXT C4_A2 (T1203)\n   - C4_A2 (T1203) NEXT C4_A3 (T1105)\n   - C4_A3 (T1105) OVERLAP C4_A4 (T1221) (The document contains the reference)\n   - C4_A4 (T1221) NEXT C4_A5 (T1105)\n   - C4_A5 (T1105) NEXT C4_A6 (T1059)\n   - C4_A6 (T1059) NEXT C4_A7 (T1106)\n   - C4_A7 (T1106) NEXT C4_A8 (T1059)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C4_A1\",\n      \"type\": \"T1566\",\n      \"mention\": \"hijacked email threads\"\n    },\n    {\n      \"id\": \"C4_A2\",\n      \"type\": \"T1203\",\n      \"mention\": \"Word document, weaponized with Follina exploit code\"\n    },\n    {\n      \"id\": \"C4_A3\",\n      \"type\": \"T1105\",\n      \"mention\": \"deliver and infect the host with Qbot malware\"\n    },\n    {\n      \"id\": \"C4_A4\",\n      \"type\": \"T1221\",\n      \"mention\": \"external reference to a remote HTML file\"\n    },\n    {\n      \"id\": \"C4_A5\",\n      \"type\": \"T1105\",\n      \"mention\": \"retrieved and loaded\"\n    },\n    {\n      \"id\": \"C4_A6\",\n      \"type\": \"T1059\",\n      \"mention\": \"script tag was defined and contained malicious JavaScript code\"\n    },\n    {\n      \"id\": \"C4_A7\",\n      \"type\": \"T1106\",\n      \"mention\": \"called the ms-msdt scheme\"\n    },\n    {\n      \"id\": \"C4_A8\",\n      \"type\": \"T1059\",\n      \"mention\": \"code will be interpreted and executed by msdt.exe\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C4_A1\",\n      \"target\": \"C4_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A2\",\n      \"target\": \"C4_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A3\",\n      \"target\": \"C4_A4\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C4_A4\",\n      \"target\": \"C4_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A5\",\n      \"target\": \"C4_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A6\",\n      \"target\": \"C4_A7\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A7\",\n      \"target\": \"C4_A8\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 5,
+   "text": "When a system is vulnerable to Follina (CVE-2022-30190), the code will be interpreted and executed by msdt.exe (Microsoft Support Diagnostic Tool). A good detection opportunity is to monitor for this process being spawned by a Microsoft Office application such as WINWORD.EXE In our case, the payload contained base64-encoded PowerShell code. The decoded payload is also logged in EventID 4104 (script block logging) upon execution by the PowerShell engine. The Follina payload was designed to download Qbot libraries from three different URLs, drop the files inside the user’s temp directory, and finally execute the DLLs using regsvr32.exe Upon execution of the MSDT payload, a new instance of the sdiagnhost.exe (Scripted Diagnostics Native Host) was spawned. This process was ultimately responsible for invoking the Follina payload, starting, in our case, three child instances of regsrv32.exe . After execution of the payload, the XML file PCW.debugreport.xml was created in the %localappdata%\\Diagnostics. directory.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"code will be interpreted and executed by msdt.exe\": Execution via MSDT -> T1059.\n   - \"payload contained base64-encoded PowerShell code\": PowerShell execution -> T1059.\n   - \"download Qbot libraries\": Ingress Tool Transfer -> T1105.\n   - \"drop the files inside the user’s temp directory\": File creation -> T1083 (File and Directory Discovery/Creation).\n   - \"execute the DLLs using regsvr32.exe\": System Binary Proxy Execution -> T1218.\n   - \"XML file PCW.debugreport.xml was created\": File creation -> T1083.\n\n2. Temporal relations:\n   - \"Follina payload was designed to download... and finally execute\": C5_A3 (Download) NEXT C5_A5 (Execution).\n   - \"drop the files... and finally execute\": C5_A4 (Drop) NEXT C5_A5 (Execution).\n   - \"After execution of the payload, the XML file... was created\": C5_A5 NEXT C5_A6.\n   - \"msdt.exe... spawned... invoking the Follina payload\": C5_A1 (MSDT) NEXT C5_A2 (PowerShell).\n   - \"PowerShell code... download Qbot libraries\": C5_A2 NEXT C5_A3.\n\n3. Check:\n   - C5_A1 (T1059) - MSDT execution.\n   - C5_A2 (T1059) - PowerShell execution.\n   - C5_A3 (T1105) - Download libraries.\n   - C5_A4 (T1083) - Drop files.\n   - C5_A5 (T1218) - regsvr32 execution.\n   - C5_A6 (T1083) - XML file creation.\n   - Relations: C5_A1 NEXT C5_A2, C5_A2 NEXT C5_A3, C5_A3 NEXT C5_A5, C5_A4 NEXT C5_A5, C5_A5 NEXT C5_A6.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C5_A1\",\n      \"type\": \"T1059\",\n      \"mention\": \"code will be interpreted and executed by msdt.exe\"\n    },\n    {\n      \"id\": \"C5_A2\",\n      \"type\": \"T1059\",\n      \"mention\": \"base64-encoded PowerShell code\"\n    },\n    {\n      \"id\": \"C5_A3\",\n      \"type\": \"T1105\",\n      \"mention\": \"download Qbot libraries\"\n    },\n    {\n      \"id\": \"C5_A4\",\n      \"type\": \"T1083\",\n      \"mention\": \"drop the files inside the user’s temp directory\"\n    },\n    {\n      \"id\": \"C5_A5\",\n      \"type\": \"T1218\",\n      \"mention\": \"execute the DLLs using regsvr32.exe\"\n    },\n    {\n      \"id\": \"C5_A6\",\n      \"type\": \"T1083\",\n      \"mention\": \"XML file PCW.debugreport.xml was created\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C5_A1\",\n      \"target\": \"C5_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A2\",\n      \"target\": \"C5_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A3\",\n      \"target\": \"C5_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A4\",\n      \"target\": \"C5_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A5\",\n      \"target\": \"C5_A6\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 6,
+   "text": "directory. This file can serve as a valuable artifact when analyzing Follina exploitation (attempts). The payload, preceded by its recursive path, can be found in the TargetPath element of this XML-file. The payload configured to execute on the system is embedded in this file. Qbot maintained persistence by creating scheduled tasks across multiple endpoints. An example of a command that was executed can be seen below: The scheduled task creation events were recorded in the Microsoft-Windows-TaskScheduler/Operational log. Inspection of the scheduled task showed that PowerShell referenced a registry key with a random generated value.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"creating scheduled tasks\": Persistence mechanism -> T1053.\n   - \"PowerShell referenced a registry key\": Execution of a command/script -> T1059.\n   - \"referenced a registry key\": Querying/Accessing registry -> T1012.\n\n2. Temporal relations:\n   - \"Inspection of the scheduled task showed that PowerShell referenced a registry key\": The scheduled task (C6_A1) executes the PowerShell command (C6_A2).\n   - \"PowerShell referenced a registry key\": The PowerShell command (C6_A2) is the mechanism used to perform the registry query (C6_A3). Therefore, they overlap.\n\n3. Check:\n   - C6_A1 (T1053) NEXT C6_A2 (T1059)\n   - C6_A2 (T1059) OVERLAP C6_A3 (T1012)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C6_A1\",\n      \"type\": \"T1053\",\n      \"mention\": \"creating scheduled tasks\"\n    },\n    {\n      \"id\": \"C6_A2\",\n      \"type\": \"T1059\",\n      \"mention\": \"PowerShell\"\n    },\n    {\n      \"id\": \"C6_A3\",\n      \"type\": \"T1012\",\n      \"mention\": \"referenced a registry key\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C6_A1\",\n      \"target\": \"C6_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C6_A2\",\n      \"target\": \"C6_A3\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 7,
+   "text": "Inspection of the scheduled task showed that PowerShell referenced a registry key with a random generated value. This value differed from endpoint to endpoint: The data of this registry key consisted of a base64-encoded string: Decoding the base64-encoded string revealed a significant number of QBot’s C2 IPv4 addresses and ports: C2 IPv4s are provided in the IoC section of this report. The SysWow64\\Explorer.exe process was also observed cycling through a number of domains – indicated by the DNS requests with a QueryStatus of RCODE:0 (NO ERROR). In addition, several connectivity checks were made to email relay services: As reported earlier this year, QBot is known for using process hollowing. In this case, the 32-bit version of explorer.exe (indicated by the use of C:\\Windows\\SysWOW64) was started in a suspended state, which was then used as a target for injection. Inspecting memory dumped from the host, the injected processes were easy to discover using Volatility and the malfind module. Looking for output that included explorer.exe and contains the VAD tag PAGE_EXECUTE_READWRITE and MZ headers in the memory space, common attributes observed for process injection in memory.",
+   "raw": "<thinking>\n1. **Actions and their techniques:**\n   - \"PowerShell referenced a registry key\": Accessing registry -> T1012.\n   - \"base64-encoded string\": Data encoding -> T1132.\n   - \"Decoding the base64-encoded string\": Deobfuscate/Decode -> T1140.\n   - \"cycling through a number of domains\": Dynamic Resolution -> T1568.\n   - \"connectivity checks were made to email relay services\": Application Layer Protocol (C2) -> T1071.\n   - \"explorer.exe ... was started in a suspended state\": Create or Modify System Process -> T1543.\n   - \"used as a target for injection\": Process Injection -> T1055.\n\n2. **Temporal relations:**\n   - \"PowerShell referenced a registry key ... The data ... consisted of a base64-encoded string\": T1012 NEXT T1132.\n   - \"Decoding the base64-encoded string\": T1132 NEXT T1140.\n   - \"explorer.exe ... was started in a suspended state, which was then used as a target for injection\": T1543 NEXT T1055.\n   - \"cycling through a number of domains\" and \"connectivity checks\" are concurrent discovery/C2 activities: T1568 CONCURRENT T1071.\n\n3. **Check:**\n   - All techniques are in the provided list.\n   - Relations follow the text flow.\n   - No chaining of unrelated items.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C7_A1\",\n      \"type\": \"T1012\",\n      \"mention\": \"PowerShell referenced a registry key\"\n    },\n    {\n      \"id\": \"C7_A2\",\n      \"type\": \"T1132\",\n      \"mention\": \"base64-encoded string\"\n    },\n    {\n      \"id\": \"C7_A3\",\n      \"type\": \"T1140\",\n      \"mention\": \"Decoding the base64-encoded string\"\n    },\n    {\n      \"id\": \"C7_A4\",\n      \"type\": \"T1568\",\n      \"mention\": \"cycling through a number of domains\"\n    },\n    {\n      \"id\": \"C7_A5\",\n      \"type\": \"T1071\",\n      \"mention\": \"connectivity checks were made to email relay services\"\n    },\n    {\n      \"id\": \"C7_A6\",\n      \"type\": \"T1543\",\n      \"mention\": \"explorer.exe ... was started in a suspended state\"\n    },\n    {\n      \"id\": \"C7_A7\",\n      \"type\": \"T1055\",\n      \"mention\": \"used as a target for injection\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C7_A1\",\n      \"target\": \"C7_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C7_A2\",\n      \"target\": \"C7_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C7_A4\",\n      \"target\": \"C7_A5\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C7_A6\",\n      \"target\": \"C7_A7\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 8,
+   "text": "Looking for output that included explorer.exe and contains the VAD tag PAGE_EXECUTE_READWRITE and MZ headers in the memory space, common attributes observed for process injection in memory. The injected explorer.exe process was used to spawn and inject into additional instances of explorer.exe (32-bit). An example event can be seen below. Source PID 11672 belonging to QBot, injected a DLL into PID 3592, which we discovered was part of Cobalt Strike C2 communication Using the injected process id’s, and process names, we can then match that to the network connections observed using the volatility netscan module, discovering both the injected Qbot (PID 3992) and Cobalt strike (PID 5620) explorer processes. (The data below comes from a different host than the prior log.) Various folders were added as an exclusion for Windows Defender, commonly used by QBot, as a ‘drop zone’ for both execution and persistence. Qbot attempted to steal credentials from the Credentials Manager.",
+   "raw": "<thinking>\n1.  **Actions and Techniques:**\n    *   \"injected a DLL into PID 3592\": Process Injection -> T1055.\n    *   \"spawn and inject into additional instances of explorer.exe\": Process Injection -> T1055.\n    *   \"Cobalt Strike C2 communication\": Application Layer Protocol -> T1071.\n    *   \"match that to the network connections observed using the volatility netscan module\": System Network Connections Discovery -> T1049.\n    *   \"folders were added as an exclusion for Windows Defender\": Impair Defenses -> T1562.\n    *   \"steal credentials from the Credentials Manager\": Credentials from Password Stores -> T1555.\n\n2.  **Temporal Relations:**\n    *   The text describes the injection (T1055) as the mechanism that leads to the C2 communication (T1071): C8_A1 NEXT C8_A3.\n    *   The discovery of network connections (T1049) is performed *using* the injected process IDs (T1055): C8_A1 OVERLAP C8_A4.\n    *   The exclusion of folders (T1562) is a setup step for execution/persistence, occurring before the credential theft (T1555): C8_A5 NEXT C8_A6.\n    *   The initial injection (C8_A1) and the subsequent spawning/injection (C8_A2) are sequential: C8_A1 NEXT C8_A2.\n\n3.  **Refining Relations:**\n    *   C8_A1 (Injection) NEXT C8_A2 (Injection).\n    *   C8_A1 (Injection) NEXT C8_A3 (C2).\n    *   C8_A1 (Injection) OVERLAP C8_A4 (Discovery).\n    *   C8_A5 (Impair Defenses) NEXT C8_A6 (Credential Theft).\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C8_A1\",\n      \"type\": \"T1055\",\n      \"mention\": \"injected a DLL into PID 3592\"\n    },\n    {\n      \"id\": \"C8_A2\",\n      \"type\": \"T1055\",\n      \"mention\": \"spawn and inject into additional instances of explorer.exe\"\n    },\n    {\n      \"id\": \"C8_A3\",\n      \"type\": \"T1071\",\n      \"mention\": \"Cobalt Strike C2 communication\"\n    },\n    {\n      \"id\": \"C8_A4\",\n      \"type\": \"T1049\",\n      \"mention\": \"match that to the network connections observed using the volatility netscan module\"\n    },\n    {\n      \"id\": \"C8_A5\",\n      \"type\": \"T1562\",\n      \"mention\": \"folders were added as an exclusion for Windows Defender\"\n    },\n    {\n      \"id\": \"C8_A6\",\n      \"type\": \"T1555\",\n      \"mention\": \"steal credentials from the Credentials Manager\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C8_A1\",\n      \"target\": \"C8_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C8_A1\",\n      \"target\": \"C8_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C8_A1\",\n      \"target\": \"C8_A4\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C8_A5\",\n      \"target\": \"C8_A6\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 9,
+   "text": "Qbot attempted to steal credentials from the Credentials Manager. On one of the targeted systems, the injected explorer process opened a handle with suspicious access rights to a thread in the LSASS process. Credential dumping tools like Mimikatz often request this level of access and corresponds to the following access rights: We observed the LSASS process interaction from the injected Explorer process at two different access levels, 0x1410: In addition, on one host, the average LSASS interaction, with access right 0x1FFFFF (PROCESS_ALL_ACCESS) by the explorer process was ~13K every two hours. A significant volume of events. The article “You Bet Your Lsass: Hunting LSASS Access” by Splunk details examples of LSASS credential dumping. The following discovery commands were initiated by Qbot through the injected process on the beachhead system: Later, more discovery commands were observed from the Cobalt Strike injected process on another victim system: On the same host, AdFind was executed to enumerate all computer objects in the Active Directory domain: On second day of the intrusion, threat attackers downloaded a tool named Network Scanner (netscan.exe) by SoftPerfect on the domain controller, using Internet Explorer. The tool was used to trigger another port scan, this time targeting TCP ports 445 and 3389.",
+   "raw": "<thinking>\n1. **Actions and their techniques:**\n   - \"steal credentials from the Credentials Manager\": T1555 (Credentials from Password Stores).\n   - \"injected explorer process opened a handle... to a thread in the LSASS process\": T1055 (Process Injection).\n   - \"LSASS process interaction... 0x1410\": T1003 (OS Credential Dumping).\n   - \"LSASS interaction... 0x1FFFFF\": T1003 (OS Credential Dumping).\n   - \"discovery commands were initiated by Qbot\": T1082 (System Information Discovery - generic discovery).\n   - \"AdFind was executed to enumerate all computer objects\": T1087 (Account Discovery) or T1069 (Permission Groups Discovery). AdFind is typically used for T1087/T1482. Let's use T1087.\n   - \"downloaded a tool named Network Scanner (netscan.exe)\": T1105 (Ingress Tool Transfer).\n   - \"trigger another port scan... targeting TCP ports 445 and 3389\": T1046 (Network Service Discovery).\n\n2. **Temporal relations:**\n   - \"injected explorer process opened a handle... to LSASS\": This injection is the mechanism for the dumping: C9_A2 OVERLAP C9_A3.\n   - \"discovery commands were initiated... Later, more discovery commands\": C9_A5 NEXT C9_A6.\n   - \"downloaded a tool... The tool was used to trigger...\": C9_A8 NEXT C9_A9.\n\n3. **Refining:**\n   - C9_A1: T1555 (Credentials Manager)\n   - C9_A2: T1055 (Process Injection)\n   - C9_A3: T1003 (LSASS Dumping)\n   - C9_A4: T1003 (LSASS Dumping - high volume)\n   - C9_A5: T1082 (Discovery commands)\n   - C9_A6: T1082 (Later discovery commands)\n   - C9_A7: T1087 (AdFind)\n   - C9_A8: T1105 (Download netscan)\n   - C9_A9: T1046 (Port scan)\n\n4. **Check:**\n   - C9_A2 OVERLAP C9_A3 (Injection used for dumping).\n   - C9_A5 NEXT C9_A6 (Temporal \"Later\").\n   - C9_A8 NEXT C9_A9 (Tool downloaded then used).\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C9_A1\",\n      \"type\": \"T1555\",\n      \"mention\": \"steal credentials from the Credentials Manager\"\n    },\n    {\n      \"id\": \"C9_A2\",\n      \"type\": \"T1055\",\n      \"mention\": \"injected explorer process\"\n    },\n    {\n      \"id\": \"C9_A3\",\n      \"type\": \"T1003\",\n      \"mention\": \"opened a handle with suspicious access rights to a thread in the LSASS process\"\n    },\n    {\n      \"id\": \"C9_A4\",\n      \"type\": \"T1003\",\n      \"mention\": \"LSASS interaction, with access right 0x1FFFFF\"\n    },\n    {\n      \"id\": \"C9_A5\",\n      \"type\": \"T1082\",\n      \"mention\": \"discovery commands were initiated by Qbot\"\n    },\n    {\n      \"id\": \"C9_A6\",\n      \"type\": \"T1082\",\n      \"mention\": \"more discovery commands were observed\"\n    },\n    {\n      \"id\": \"C9_A7\",\n      \"type\": \"T1087\",\n      \"mention\": \"AdFind was executed to enumerate all computer objects\"\n    },\n    {\n      \"id\": \"C9_A8\",\n      \"type\": \"T1105\",\n      \"mention\": \"downloaded a tool named Network Scanner\"\n    },\n    {\n      \"id\": \"C9_A9\",\n      \"type\": \"T1046\",\n      \"mention\": \"trigger another port scan\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C9_A2\",\n      \"target\": \"C9_A3\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C9_A5\",\n      \"target\": \"C9_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C9_A8\",\n      \"target\": \"C9_A9\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 10,
+   "text": "The tool was used to trigger another port scan, this time targeting TCP ports 445 and 3389. Periodic requests to api.ipify.org were observed throughout the intrusion by the SysWOW64\\Explorer process and by the ATERA agent. Ipify.org can be used to determine the public facing IPv4 address of the network. We’ve observed the use of ipify.org in previous cases. Qbot DLLs were created remotely from the beachhead host and saved in the administrative C$ share of other hosts within the network. This activity was also clearly visible in Zeek SMB File data in the network. A local service was also registered on each of the targeted systems, configured to execute the Qbot DLL using regsvr32.exe The following Suricata signatures identified both the remote file creation and service registration events: Execution of the new service was observed shorty after invoking the Qbot DLL.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"trigger another port scan\": T1046 (Network Service Discovery).\n   - \"Periodic requests to api.ipify.org\": T1016 (System Network Configuration Discovery - used to determine public IP).\n   - \"Qbot DLLs were created remotely... saved in the administrative C$ share\": T1570 (Lateral Tool Transfer).\n   - \"local service was also registered\": T1543 (Create or Modify System Process).\n   - \"execute the Qbot DLL using regsvr32.exe\": T1218 (System Binary Proxy Execution).\n   - \"Execution of the new service\": T1569 (System Services).\n\n2. Temporal relations:\n   - \"Qbot DLLs were created... A local service was also registered\": The file transfer happens before the service registration: C10_A3 NEXT C10_A4.\n   - \"configured to execute the Qbot DLL using regsvr32.exe\": The service registration involves the configuration of the execution: C10_A4 OVERLAP C10_A5.\n   - \"Execution of the new service was observed shorty after invoking the Qbot DLL\": C10_A5 NEXT C10_A6.\n   - \"Periodic requests... throughout the intrusion\": This is concurrent with the other activities: C10_A2 CONCURRENT C10_A3, C10_A2 CONCURRENT C10_A4.\n\n3. Check:\n   - C10_A1 (T1046)\n   - C10_A2 (T1016)\n   - C10_A3 (T1570)\n   - C10_A4 (T1543)\n   - C10_A5 (T1218)\n   - C10_A6 (T1569)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C10_A1\",\n      \"type\": \"T1046\",\n      \"mention\": \"trigger another port scan\"\n    },\n    {\n      \"id\": \"C10_A2\",\n      \"type\": \"T1016\",\n      \"mention\": \"Periodic requests to api.ipify.org\"\n    },\n    {\n      \"id\": \"C10_A3\",\n      \"type\": \"T1570\",\n      \"mention\": \"Qbot DLLs were created remotely\"\n    },\n    {\n      \"id\": \"C10_A4\",\n      \"type\": \"T1543\",\n      \"mention\": \"local service was also registered\"\n    },\n    {\n      \"id\": \"C10_A5\",\n      \"type\": \"T1218\",\n      \"mention\": \"execute the Qbot DLL using regsvr32.exe\"\n    },\n    {\n      \"id\": \"C10_A6\",\n      \"type\": \"T1569\",\n      \"mention\": \"Execution of the new service\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C10_A2\",\n      \"target\": \"C10_A3\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C10_A2\",\n      \"target\": \"C10_A4\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C10_A3\",\n      \"target\": \"C10_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C10_A4\",\n      \"target\": \"C10_A5\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C10_A5\",\n      \"target\": \"C10_A6\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 11,
+   "text": "A local service was also registered on each of the targeted systems, configured to execute the Qbot DLL using regsvr32.exe The following Suricata signatures identified both the remote file creation and service registration events: Execution of the new service was observed shorty after invoking the Qbot DLL. The threat actor also used RDP to pivot between systems on the network such as a domain controller and a file server. The creation of the rdpclip.exe process on the target host is another indication that a RDP connection was successful. The start of this process by a non-human account is another great detection opportunity. Qbot used various information stealing modules to extract sensitive information from the beachhead host. Outlook was started, possibly to steal e-mail messages. However, we could not find evidence to conclusively support this.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"registered on each of the targeted systems, configured to execute the Qbot DLL using regsvr32.exe\": Service registration -> T1543.\n   - \"execute the Qbot DLL using regsvr32.exe\": Execution via system binary proxy -> T1218.\n   - \"Execution of the new service\": Starting the service -> T1569.\n   - \"used RDP to pivot between systems\": Remote access/Lateral movement -> T1021.\n   - \"creation of the rdpclip.exe process\": Process creation related to RDP -> T1057.\n   - \"extract sensitive information\": Data collection -> T1005.\n   - \"Outlook was started\": Application execution -> T1059 (or T1057, but here it's the start of an app for collection) -> T1059.\n   - \"steal e-mail messages\": Email collection -> T1114.\n\n2. Temporal relations:\n   - \"registered... configured to execute...\": Service registration (T1543) is the setup for the execution (T1218).\n   - \"Execution of the new service was observed shorty after invoking the Qbot DLL\": T1218 NEXT T1569.\n   - \"used RDP to pivot\": T1021.\n   - \"creation of the rdpclip.exe process... indication that a RDP connection was successful\": T1021 OVERLAP T1057.\n   - \"Qbot used various information stealing modules to extract sensitive information\": T1005.\n   - \"Outlook was started... to steal e-mail\": T1059 NEXT T1114.\n\n3. Refinement:\n   - C11_A1 (T1543): \"registered... service\"\n   - C11_A2 (T1218): \"execute the Qbot DLL using regsvr32.exe\"\n   - C11_A3 (T1569): \"Execution of the new service\"\n   - C11_A4 (T1021): \"used RDP to pivot\"\n   - C11_A5 (T1057): \"creation of the rdpclip.exe process\"\n   - C11_A6 (T1005): \"extract sensitive information\"\n   - C11_A7 (T1059): \"Outlook was started\"\n   - C11_A8 (T1114): \"steal e-mail messages\"\n\n4. Relations:\n   - C11_A1 OVERLAP C11_A2 (Configuring the service to use the DLL)\n   - C11_A2 NEXT C11_A3 (Execution after invocation)\n   - C11_A4 OVERLAP C11_A5 (RDP connection causes rdpclip.exe)\n   - C11_A7 NEXT C11_A8 (Outlook start leads to email theft)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C11_A1\",\n      \"type\": \"T1543\",\n      \"mention\": \"registered on each of the targeted systems\"\n    },\n    {\n      \"id\": \"C11_A2\",\n      \"type\": \"T1218\",\n      \"mention\": \"execute the Qbot DLL using regsvr32.exe\"\n    },\n    {\n      \"id\": \"C11_A3\",\n      \"type\": \"T1569\",\n      \"mention\": \"Execution of the new service\"\n    },\n    {\n      \"id\": \"C11_A4\",\n      \"type\": \"T1021\",\n      \"mention\": \"used RDP to pivot\"\n    },\n    {\n      \"id\": \"C11_A5\",\n      \"type\": \"T1057\",\n      \"mention\": \"creation of the rdpclip.exe process\"\n    },\n    {\n      \"id\": \"C11_A6\",\n      \"type\": \"T1005\",\n      \"mention\": \"extract sensitive information\"\n    },\n    {\n      \"id\": \"C11_A7\",\n      \"type\": \"T1059\",\n      \"mention\": \"Outlook was started\"\n    },\n    {\n      \"id\": \"C11_A8\",\n      \"type\": \"T1114\",\n      \"mention\": \"steal e-mail messages\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C11_A1\",\n      \"target\": \"C11_A2\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C11_A2\",\n      \"target\": \"C11_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C11_A4\",\n      \"target\": \"C11_A5\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C11_A7\",\n      \"target\": \"C11_A8\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 12,
+   "text": "However, we could not find evidence to conclusively support this. Qbot also used the Windows built-in utility esentutl.exe to extract browser data from Internet Explorer and Microsoft Edge: On a file server, we observed the threat actor manually inspecting files using various built-in viewers. For example, for viewing PDF files, Internet Explorer was used to view these files. For DOCX files, WordPad was used. An indication that these files were viewed locally on the network, was the presence of the ‘OpenWith’ process: The following C2 IP-addresses/domains belonging to Qbot were recorded during this intrusion: The (default) named pipe postex_4c14 was observed from a Cobalt Strike injected explore.exe process. After dumping one of the injected explorer.exe processes, we were able to extract the beacon configuration using the 1768.py tool, by Didier Stevens. More details about this IP-address: Cobalt Strike config: The remote admin tool named client32.exe (NetSupport Manager) and its associated libraries were dropped on a workstation in the C:\\ProgramData\\MSN Devices directory.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"used the Windows built-in utility esentutl.exe to extract browser data\": T1059 (Command and Scripting Interpreter - using built-in utility).\n   - \"manually inspecting files using various built-in viewers\": T1083 (File and Directory Discovery).\n   - \"Internet Explorer was used to view these files\": T1059 (Command and Scripting Interpreter - using application to view files).\n   - \"WordPad was used\": T1059 (Command and Scripting Interpreter - using application to view files).\n   - \"Cobalt Strike injected explore.exe process\": T1055 (Process Injection).\n   - \"dumping one of the injected explorer.exe processes\": T1003 (OS Credential Dumping - dumping process memory).\n   - \"extract the beacon configuration\": T1005 (Data from Local System).\n   - \"client32.exe (NetSupport Manager) ... were dropped\": T1105 (Ingress Tool Transfer).\n\n2. Temporal relations:\n   - \"used ... esentutl.exe ... to extract browser data\": The utility is used to perform the extraction (OVERLAP).\n   - \"manually inspecting files ... using ... viewers\": The inspection is the discovery action (OVERLAP).\n   - \"injected explore.exe process\" -> \"dumping ... processes\": The injection must occur before the dump (NEXT).\n   - \"dumping ... processes\" -> \"extract the beacon configuration\": The dump is used to perform the extraction (NEXT).\n   - \"dropped on a workstation\": This is a distinct action (Ingress Tool Transfer).\n\n3. Refinement:\n   - C12_A1 (T1059): esentutl.exe usage.\n   - C12_A2 (T1083): Manual file inspection.\n   - C12_A3 (T1059): IE usage.\n   - C12_A4 (T1059): WordPad usage.\n   - C12_A5 (T1055): Cobalt Strike injection.\n   - C12_A6 (T1003): Dumping process.\n   - C12_A7 (T1005): Extracting config.\n   - C12_A8 (T1105): Dropping client32.exe.\n\n4. Relations:\n   - C12_A5 NEXT C12_A6.\n   - C12_A6 NEXT C12_A7.\n   - C12_A2 CONCURRENT C12_A3 (viewing files).\n   - C12_A2 CONCURRENT C12_A4 (viewing files).\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C12_A1\",\n      \"type\": \"T1059\",\n      \"mention\": \"used the Windows built-in utility esentutl.exe\"\n    },\n    {\n      \"id\": \"C12_A2\",\n      \"type\": \"T1083\",\n      \"mention\": \"manually inspecting files\"\n    },\n    {\n      \"id\": \"C12_A3\",\n      \"type\": \"T1059\",\n      \"mention\": \"Internet Explorer was used to view these files\"\n    },\n    {\n      \"id\": \"C12_A4\",\n      \"type\": \"T1059\",\n      \"mention\": \"WordPad was used\"\n    },\n    {\n      \"id\": \"C12_A5\",\n      \"type\": \"T1055\",\n      \"mention\": \"Cobalt Strike injected explore.exe process\"\n    },\n    {\n      \"id\": \"C12_A6\",\n      \"type\": \"T1003\",\n      \"mention\": \"dumping one of the injected explorer.exe processes\"\n    },\n    {\n      \"id\": \"C12_A7\",\n      \"type\": \"T1005\",\n      \"mention\": \"extract the beacon configuration\"\n    },\n    {\n      \"id\": \"C12_A8\",\n      \"type\": \"T1105\",\n      \"mention\": \"dropped on a workstation\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C12_A5\",\n      \"target\": \"C12_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C12_A6\",\n      \"target\": \"C12_A7\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C12_A2\",\n      \"target\": \"C12_A3\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C12_A2\",\n      \"target\": \"C12_A4\",\n      \"relation_type\": \"CONCURRENT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 13,
+   "text": "More details about this IP-address: Cobalt Strike config: The remote admin tool named client32.exe (NetSupport Manager) and its associated libraries were dropped on a workstation in the C:\\ProgramData\\MSN Devices directory. The exchanged network traffic was unencrypted and contained the custom user-agent NetSupport Manager/1.3 The threat actor installed and enabled the Atera RMM agent on the domain controller. The MSI installer, named setup_undefined.msi was configured to drop the installation files in the C:\\Program Files\\ATERA Networks\\AteraAgent directory. Atera integrated with another remote admin tool known as “SplashTop“, which it dropped on the file system. Periodic ‘heartbeat’ process events of Atera were observed: The “Splashtop” remote admin tool was started as a background process. Both remote admin tools allowed the threat actors to persist and obtain remote access to the environment, without relying on RDP. The Atera Agent account used was retained in the host Software registry hive: No exfiltration observed.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"dropped on a workstation... client32.exe\": Ingress Tool Transfer -> T1105.\n   - \"installed and enabled the Atera RMM agent\": System Services (installing/enabling service) -> T1569.\n   - \"setup_undefined.msi was configured to drop the installation files\": Ingress Tool Transfer -> T1105.\n   - \"Atera integrated with another remote admin tool known as “SplashTop“, which it dropped\": Ingress Tool Transfer -> T1105.\n   - \"Splashtop... was started as a background process\": System Services -> T1569.\n   - \"Atera Agent account used was retained in the host Software registry hive\": Query Registry (or Modify Registry, but \"retained in\" implies persistence/storage) -> T1012.\n   - \"remote access to the environment\": Remote Access Software -> T1219.\n\n2. Temporal relations:\n   - \"client32.exe... were dropped\": C13_A1.\n   - \"installed and enabled the Atera RMM agent\": C13_A2.\n   - \"setup_undefined.msi... drop the installation files\": C13_A3.\n   - \"Atera integrated with... SplashTop, which it dropped\": C13_A4.\n   - \"Splashtop... was started\": C13_A5.\n   - \"Atera Agent account... retained in the host Software registry hive\": C13_A6.\n   - \"remote access\": C13_A7.\n\n   - C13_A3 (MSI) is the mechanism for C13_A2 (Atera installation): C13_A3 OVERLAP C13_A2.\n   - C13_A2 (Atera) drops C13_A4 (Splashtop): C13_A2 NEXT C13_A4.\n   - C13_A4 (Splashtop) is started: C13_A4 NEXT C13_A5.\n   - C13_A2 and C13_A5 provide C13_A7: C13_A2 OVERLAP C13_A7, C13_A5 OVERLAP C13_A7.\n   - C13_A2 leads to C13_A6: C13_A2 NEXT C13_A6.\n\n3. Check: All techniques are in the list. Relations follow the text logic.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C13_A1\",\n      \"type\": \"T1105\",\n      \"mention\": \"dropped on a workstation in the C:\\\\ProgramData\\\\MSN Devices directory\"\n    },\n    {\n      \"id\": \"C13_A2\",\n      \"type\": \"T1569\",\n      \"mention\": \"installed and enabled the Atera RMM agent\"\n    },\n    {\n      \"id\": \"C13_A3\",\n      \"type\": \"T1105\",\n      \"mention\": \"setup_undefined.msi was configured to drop the installation files\"\n    },\n    {\n      \"id\": \"C13_A4\",\n      \"type\": \"T1105\",\n      \"mention\": \"Atera integrated with another remote admin tool known as “SplashTop“, which it dropped\"\n    },\n    {\n      \"id\": \"C13_A5\",\n      \"type\": \"T1569\",\n      \"mention\": \"Splashtop remote admin tool was started as a background process\"\n    },\n    {\n      \"id\": \"C13_A6\",\n      \"type\": \"T1012\",\n      \"mention\": \"Atera Agent account used was retained in the host Software registry hive\"\n    },\n    {\n      \"id\": \"C13_A7\",\n      \"type\": \"T1219\",\n      \"mention\": \"obtain remote access to the environment\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C13_A3\",\n      \"target\": \"C13_A2\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C13_A2\",\n      \"target\": \"C13_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C13_A4\",\n      \"target\": \"C13_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C13_A2\",\n      \"target\": \"C13_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C13_A2\",\n      \"target\": \"C13_A7\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C13_A5\",\n      \"target\": \"C13_A7\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 14,
+   "text": "The Atera Agent account used was retained in the host Software registry hive: No exfiltration observed. Sensitive documents (.pdf, .docx) were viewed in a RDP session on the file server using Notepad++ and Wordpad. After this, no further activity from the threat actor was observed.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"Atera Agent account used\": The actor is using a legitimate account/remote access software -> T1078 (Valid Accounts) or T1219 (Remote Access Software). Given the context of \"Atera Agent\", T1219 is the most specific fit for the tool, but the text focuses on the account usage. Let's use T1078 for the account usage.\n   - \"retained in the host Software registry hive\": The actor is querying the registry to find information -> T1012 (Query Registry).\n   - \"Sensitive documents (.pdf, .docx) were viewed\": The actor is accessing files on the local system -> T1005 (Data from Local System).\n   - \"in a RDP session\": The actor is using remote services -> T1021 (Remote Services).\n\n2. Temporal relations:\n   - \"Atera Agent account used was retained in the host Software registry hive\": The account usage and registry query are linked by the actor's presence. The registry query happens while the account is in use.\n   - \"Sensitive documents ... were viewed in a RDP session\": The RDP session (T1021) is the environment in which the file access (T1005) occurs.\n   - \"After this, no further activity\": The document viewing happens after the initial discovery/access phase.\n\n3. Refinement:\n   - C14_A1: T1078 (Atera Agent account used)\n   - C14_A2: T1012 (retained in the host Software registry hive)\n   - C14_A3: T1021 (RDP session)\n   - C14_A4: T1005 (Sensitive documents were viewed)\n   - Relation: C14_A1 OVERLAP C14_A2 (Registry query happens during account usage).\n   - Relation: C14_A2 NEXT C14_A3 (Discovery leads to RDP session).\n   - Relation: C14_A3 OVERLAP C14_A4 (Viewing documents happens within the RDP session).\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C14_A1\",\n      \"type\": \"T1078\",\n      \"mention\": \"Atera Agent account used\"\n    },\n    {\n      \"id\": \"C14_A2\",\n      \"type\": \"T1012\",\n      \"mention\": \"retained in the host Software registry hive\"\n    },\n    {\n      \"id\": \"C14_A3\",\n      \"type\": \"T1021\",\n      \"mention\": \"RDP session\"\n    },\n    {\n      \"id\": \"C14_A4\",\n      \"type\": \"T1005\",\n      \"mention\": \"Sensitive documents (.pdf, .docx) were viewed\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C14_A1\",\n      \"target\": \"C14_A2\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C14_A2\",\n      \"target\": \"C14_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C14_A3\",\n      \"target\": \"C14_A4\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  }
+ ]
+}

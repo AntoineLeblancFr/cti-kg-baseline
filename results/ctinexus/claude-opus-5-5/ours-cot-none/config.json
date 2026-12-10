@@ -1,0 +1,25 @@
+{
+  "benchmark": "ctinexus",
+  "strategy": "cot",
+  "chunking": "none",
+  "oracle": false,
+  "clean": true,
+  "provider": "claude",
+  "model": "claude-opus-5-5",
+  "gen_config": {
+    "temperature": 0.0,
+    "top_k": 1,
+    "top_p": 0.0
+  },
+  "model_settings": {
+    "effort": "low"
+  },
+  "theta": 0.35,
+  "m": 5,
+  "o": 1,
+  "fixed_size": 7,
+  "vocabulary": "CTINexus (entity classes of the CTINexus annotation; open relations)",
+  "example_source": "CTINexus demo split (agonizing-serpens-targets-israeli-tech-higher-ed-sectors.json); gold triplets and gold entity types",
+  "prompt_version": 1,
+  "split": "eval"
+}

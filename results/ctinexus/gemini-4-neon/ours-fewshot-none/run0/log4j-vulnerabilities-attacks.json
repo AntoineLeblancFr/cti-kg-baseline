@@ -1,0 +1,121 @@
+{
+ "nodes": [
+  {
+   "id": "G1",
+   "type": "Exploit Target",
+   "mentions": [
+    "Log4j"
+   ]
+  },
+  {
+   "id": "G2",
+   "type": "Vulnerability",
+   "mentions": [
+    "Log4Shell"
+   ]
+  },
+  {
+   "id": "G3",
+   "type": "Time",
+   "mentions": [
+    "December 9"
+   ]
+  },
+  {
+   "id": "G4",
+   "type": "Malware",
+   "mentions": [
+    "payloads"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "G2",
+   "target": "G1",
+   "relation": "affects",
+   "chunk": 0,
+   "source_surface": "Log4Shell",
+   "target_surface": "Log4j"
+  },
+  {
+   "source": "G2",
+   "target": "G3",
+   "relation": "was publicly disclosed on",
+   "chunk": 0,
+   "source_surface": "Log4Shell",
+   "target_surface": "December 9"
+  },
+  {
+   "source": "G2",
+   "target": "G4",
+   "relation": "exploited to deploy",
+   "chunk": 0,
+   "source_surface": "Log4Shell",
+   "target_surface": "payloads"
+  }
+ ],
+ "triples": [
+  {
+   "subject": "Log4Shell",
+   "relation": "affects",
+   "object": "Log4j",
+   "subject_surface": "Log4Shell",
+   "object_surface": "Log4j",
+   "subject_mentions": [
+    "Log4Shell"
+   ],
+   "object_mentions": [
+    "Log4j"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Exploit Target"
+  },
+  {
+   "subject": "Log4Shell",
+   "relation": "was publicly disclosed on",
+   "object": "December 9",
+   "subject_surface": "Log4Shell",
+   "object_surface": "December 9",
+   "subject_mentions": [
+    "Log4Shell"
+   ],
+   "object_mentions": [
+    "December 9"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Time"
+  },
+  {
+   "subject": "Log4Shell",
+   "relation": "exploited to deploy",
+   "object": "payloads",
+   "subject_surface": "Log4Shell",
+   "object_surface": "payloads",
+   "subject_mentions": [
+    "Log4Shell"
+   ],
+   "object_mentions": [
+    "payloads"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Malware"
+  }
+ ],
+ "merge_stats": {
+  "removed_by_cleaner": 0,
+  "similarity_backend": "basel/ATTACK-BERT"
+ },
+ "doc": "log4j-vulnerabilities-attacks",
+ "n_chunks": 1,
+ "parse_failures": 0,
+ "refusals": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "Log4j has been making headlines recently after the public disclosure of three critical vulnerabilities in the utility which can lead to remote code execution (CVE-2021-44228 and CVE-2021-45046) and denial of service (CVE-2021-45105). The initial remote code execution vulnerability (CVE-2021-44228) has been dubbed Log4Shell and has dominated cyber-security news ever since it was publicly disclosed on December 9. The vulnerability has been exploited to deploy a plethora of payloads like coin miners, Dridex malware, and even ransomware such as Conti.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C0_E1\",\n      \"type\": \"Exploit Target\",\n      \"mention\": \"Log4j\"\n    },\n    {\n      \"id\": \"C0_E2\",\n      \"type\": \"Vulnerability\",\n      \"mention\": \"Log4Shell\"\n    },\n    {\n      \"id\": \"C0_E3\",\n      \"type\": \"Time\",\n      \"mention\": \"December 9\"\n    },\n    {\n      \"id\": \"C0_E4\",\n      \"type\": \"Malware\",\n      \"mention\": \"payloads\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C0_E2\",\n      \"target\": \"C0_E1\",\n      \"relation_type\": \"affects\"\n    },\n    {\n      \"source\": \"C0_E2\",\n      \"target\": \"C0_E3\",\n      \"relation_type\": \"was publicly disclosed on\"\n    },\n    {\n      \"source\": \"C0_E2\",\n      \"target\": \"C0_E4\",\n      \"relation_type\": \"exploited to deploy\"\n    }\n  ]\n}",
+   "parse_error": null
+  }
+ ]
+}

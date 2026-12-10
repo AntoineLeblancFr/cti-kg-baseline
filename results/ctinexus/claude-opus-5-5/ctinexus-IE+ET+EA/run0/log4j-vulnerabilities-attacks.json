@@ -1,0 +1,251 @@
+{
+ "doc": "log4j-vulnerabilities-attacks",
+ "triples": [
+  {
+   "subject": "Log4j",
+   "relation": "has vulnerability",
+   "object": "CVE-2021-44228",
+   "subject_mentions": [
+    "Log4j"
+   ],
+   "object_mentions": [
+    "CVE-2021-44228",
+    "CVE-2021-45046",
+    "CVE-2021-45105",
+    "Log4Shell"
+   ],
+   "subject_surface": "Log4j",
+   "object_surface": "CVE-2021-44228",
+   "subject_type": "Exploit Target",
+   "object_type": "Vulnerability",
+   "stage": "EA"
+  },
+  {
+   "subject": "Log4j",
+   "relation": "has vulnerability",
+   "object": "CVE-2021-44228",
+   "subject_mentions": [
+    "Log4j"
+   ],
+   "object_mentions": [
+    "CVE-2021-44228",
+    "CVE-2021-45046",
+    "CVE-2021-45105",
+    "Log4Shell"
+   ],
+   "subject_surface": "Log4j",
+   "object_surface": "CVE-2021-45046",
+   "subject_type": "Exploit Target",
+   "object_type": "Vulnerability",
+   "stage": "EA"
+  },
+  {
+   "subject": "Log4j",
+   "relation": "has vulnerability",
+   "object": "CVE-2021-44228",
+   "subject_mentions": [
+    "Log4j"
+   ],
+   "object_mentions": [
+    "CVE-2021-44228",
+    "CVE-2021-45105",
+    "CVE-2021-45046",
+    "Log4Shell"
+   ],
+   "subject_surface": "Log4j",
+   "object_surface": "CVE-2021-45105",
+   "subject_type": "Exploit Target",
+   "object_type": "Vulnerability",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2021-44228",
+   "relation": "can lead to",
+   "object": "remote code execution",
+   "subject_mentions": [
+    "CVE-2021-44228",
+    "CVE-2021-45046",
+    "CVE-2021-45105",
+    "Log4Shell"
+   ],
+   "object_mentions": [
+    "remote code execution",
+    "denial of service"
+   ],
+   "subject_surface": "CVE-2021-44228",
+   "object_surface": "remote code execution",
+   "subject_type": "Vulnerability",
+   "object_type": "Malware Characteristic:Capability",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2021-44228",
+   "relation": "can lead to",
+   "object": "remote code execution",
+   "subject_mentions": [
+    "CVE-2021-44228",
+    "CVE-2021-45046",
+    "CVE-2021-45105",
+    "Log4Shell"
+   ],
+   "object_mentions": [
+    "remote code execution",
+    "denial of service"
+   ],
+   "subject_surface": "CVE-2021-45046",
+   "object_surface": "remote code execution",
+   "subject_type": "Vulnerability",
+   "object_type": "Malware Characteristic:Capability",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2021-44228",
+   "relation": "can lead to",
+   "object": "remote code execution",
+   "subject_mentions": [
+    "CVE-2021-44228",
+    "CVE-2021-45105",
+    "CVE-2021-45046",
+    "Log4Shell"
+   ],
+   "object_mentions": [
+    "remote code execution",
+    "denial of service"
+   ],
+   "subject_surface": "CVE-2021-45105",
+   "object_surface": "denial of service",
+   "subject_type": "Vulnerability",
+   "object_type": "Malware Characteristic:Capability",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2021-44228",
+   "relation": "dubbed",
+   "object": "CVE-2021-44228",
+   "subject_mentions": [
+    "CVE-2021-44228",
+    "CVE-2021-45046",
+    "CVE-2021-45105",
+    "Log4Shell"
+   ],
+   "object_mentions": [
+    "CVE-2021-44228",
+    "Log4Shell",
+    "CVE-2021-45046",
+    "CVE-2021-45105"
+   ],
+   "subject_surface": "CVE-2021-44228",
+   "object_surface": "Log4Shell",
+   "subject_type": "Vulnerability",
+   "object_type": "Vulnerability",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2021-44228",
+   "relation": "publicly disclosed on",
+   "object": "December 9",
+   "subject_mentions": [
+    "CVE-2021-44228",
+    "CVE-2021-45046",
+    "CVE-2021-45105",
+    "Log4Shell"
+   ],
+   "object_mentions": [
+    "December 9"
+   ],
+   "subject_surface": "CVE-2021-44228",
+   "object_surface": "December 9",
+   "subject_type": "Vulnerability",
+   "object_type": "Time",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2021-44228",
+   "relation": "exploited to deploy",
+   "object": "Conti",
+   "subject_mentions": [
+    "CVE-2021-44228",
+    "CVE-2021-45046",
+    "CVE-2021-45105",
+    "Log4Shell"
+   ],
+   "object_mentions": [
+    "Conti",
+    "coin miners",
+    "Dridex",
+    "ransomware"
+   ],
+   "subject_surface": "CVE-2021-44228",
+   "object_surface": "coin miners",
+   "subject_type": "Vulnerability",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2021-44228",
+   "relation": "exploited to deploy",
+   "object": "Conti",
+   "subject_mentions": [
+    "CVE-2021-44228",
+    "CVE-2021-45046",
+    "CVE-2021-45105",
+    "Log4Shell"
+   ],
+   "object_mentions": [
+    "Conti",
+    "Dridex",
+    "coin miners",
+    "ransomware"
+   ],
+   "subject_surface": "CVE-2021-44228",
+   "object_surface": "Dridex",
+   "subject_type": "Vulnerability",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2021-44228",
+   "relation": "exploited to deploy",
+   "object": "Conti",
+   "subject_mentions": [
+    "CVE-2021-44228",
+    "CVE-2021-45046",
+    "CVE-2021-45105",
+    "Log4Shell"
+   ],
+   "object_mentions": [
+    "Conti",
+    "coin miners",
+    "Dridex",
+    "ransomware"
+   ],
+   "subject_surface": "CVE-2021-44228",
+   "object_surface": "Conti",
+   "subject_type": "Vulnerability",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "Conti",
+   "relation": "is a",
+   "object": "Conti",
+   "subject_mentions": [
+    "Conti",
+    "coin miners",
+    "Dridex",
+    "ransomware"
+   ],
+   "object_mentions": [
+    "Conti",
+    "ransomware",
+    "coin miners",
+    "Dridex"
+   ],
+   "subject_surface": "Conti",
+   "object_surface": "ransomware",
+   "subject_type": "Malware",
+   "object_type": "Malware",
+   "stage": "EA"
+  }
+ ]
+}

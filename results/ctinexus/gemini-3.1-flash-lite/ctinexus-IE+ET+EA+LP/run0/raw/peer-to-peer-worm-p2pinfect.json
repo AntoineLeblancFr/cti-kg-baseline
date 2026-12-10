@@ -1,0 +1,545 @@
+{
+ "text": "On July 11, 2023, Unit 42 cloud researchers discovered a new peer-to-peer (P2P) worm we call P2PInfect. Written in Rust, a highly scalable and cloud-friendly programming language, this worm is capable of cross-platform infections and targets Redis, a popular open-source database application that is heavily used within cloud environments. Redis instances can be run on both Linux and Windows operating systems. Unit 42 researchers have identified over 307,000 unique Redis systems communicating publicly over the last two weeks, of which 934 may be vulnerable to this P2P worm variant. While not all of the 307,000 Redis instances will be vulnerable, the worm will still target these systems and attempt the compromise. The P2PInfect worm infects vulnerable Redis instances by exploiting the Lua sandbox escape vulnerability, CVE-2022-0543. While the vulnerability was disclosed in 2022, its scope is not fully known at this point. However, it is rated in the NIST National Vulnerability Database with a Critical CVSS score of 10.0. Additionally, the fact that P2PInfect exploits Redis servers running on both Linux and Windows operating systems makes it more scalable and potent than other worms. The P2P worm observed by Unit 42 researchers serves as an example of a serious attack threat actors could conduct using this vulnerability.",
+ "IE": {
+  "triplets": [
+   {
+    "subject": "July 11, 2023",
+    "relation": "discovered",
+    "object": "P2PInfect"
+   },
+   {
+    "subject": "Unit 42",
+    "relation": "discovered",
+    "object": "P2PInfect"
+   },
+   {
+    "subject": "P2PInfect",
+    "relation": "is a",
+    "object": "Malware"
+   },
+   {
+    "subject": "P2PInfect",
+    "relation": "is written in",
+    "object": "Rust"
+   },
+   {
+    "subject": "P2PInfect",
+    "relation": "targets",
+    "object": "Redis"
+   },
+   {
+    "subject": "Redis",
+    "relation": "runs on",
+    "object": "Linux"
+   },
+   {
+    "subject": "Redis",
+    "relation": "runs on",
+    "object": "Windows"
+   },
+   {
+    "subject": "P2PInfect",
+    "relation": "exploits",
+    "object": "CVE-2022-0543"
+   },
+   {
+    "subject": "CVE-2022-0543",
+    "relation": "is a",
+    "object": "Lua sandbox escape vulnerability"
+   },
+   {
+    "subject": "CVE-2022-0543",
+    "relation": "has",
+    "object": "Critical CVSS score of 10.0"
+   },
+   {
+    "subject": "P2PInfect",
+    "relation": "is observed by",
+    "object": "Unit 42"
+   }
+  ],
+  "triples_count": 11,
+  "model_usage": {
+   "model": "gemini-3.1-flash-lite",
+   "input": {
+    "tokens": 2020,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 328,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 2348,
+    "cost": 0
+   }
+  },
+  "response_time": 1.7647769451141357,
+  "Prompt": {
+   "prompt_template": "ie.jinja",
+   "demo_retriever": "kNN",
+   "demos": [
+    [
+     "public-exploits-atlassian-confluence-flaw.json",
+     0.0988768343968623
+    ],
+    [
+     "equation-cyberespionage-group_1.json",
+     0.12093975329811985
+    ],
+    [
+     "defending-new-vectors-threat-actors-attempt-sql-server-to-cloud-lateral-movement.json",
+     0.1332838260566854
+    ]
+   ],
+   "demo_number": 3,
+   "permutation": "asc"
+  }
+ },
+ "ET": {
+  "typed_triplets": [
+   {
+    "subject": {
+     "text": "July 11, 2023",
+     "class": "Time"
+    },
+    "relation": "discovered",
+    "object": {
+     "text": "P2PInfect",
+     "class": "Malware"
+    }
+   },
+   {
+    "subject": {
+     "text": "Unit 42",
+     "class": "Organization"
+    },
+    "relation": "discovered",
+    "object": {
+     "text": "P2PInfect",
+     "class": "Malware"
+    }
+   },
+   {
+    "subject": {
+     "text": "P2PInfect",
+     "class": "Malware"
+    },
+    "relation": "is a",
+    "object": {
+     "text": "Malware",
+     "class": "Malware"
+    }
+   },
+   {
+    "subject": {
+     "text": "P2PInfect",
+     "class": "Malware"
+    },
+    "relation": "is written in",
+    "object": {
+     "text": "Rust",
+     "class": "This entity cannot be classified into any of the existing types"
+    }
+   },
+   {
+    "subject": {
+     "text": "P2PInfect",
+     "class": "Malware"
+    },
+    "relation": "targets",
+    "object": {
+     "text": "Redis",
+     "class": "Infrastructure"
+    }
+   },
+   {
+    "subject": {
+     "text": "Redis",
+     "class": "Infrastructure"
+    },
+    "relation": "runs on",
+    "object": {
+     "text": "Linux",
+     "class": "Infrastructure"
+    }
+   },
+   {
+    "subject": {
+     "text": "Redis",
+     "class": "Infrastructure"
+    },
+    "relation": "runs on",
+    "object": {
+     "text": "Windows",
+     "class": "Infrastructure"
+    }
+   },
+   {
+    "subject": {
+     "text": "P2PInfect",
+     "class": "Malware"
+    },
+    "relation": "exploits",
+    "object": {
+     "text": "CVE-2022-0543",
+     "class": "Vulnerability"
+    }
+   },
+   {
+    "subject": {
+     "text": "CVE-2022-0543",
+     "class": "Vulnerability"
+    },
+    "relation": "is a",
+    "object": {
+     "text": "Lua sandbox escape vulnerability",
+     "class": "Vulnerability"
+    }
+   },
+   {
+    "subject": {
+     "text": "CVE-2022-0543",
+     "class": "Vulnerability"
+    },
+    "relation": "has",
+    "object": {
+     "text": "Critical CVSS score of 10.0",
+     "class": "Information"
+    }
+   },
+   {
+    "subject": {
+     "text": "P2PInfect",
+     "class": "Malware"
+    },
+    "relation": "is observed by",
+    "object": {
+     "text": "Unit 42",
+     "class": "Organization"
+    }
+   }
+  ],
+  "response_time": 2.111527919769287,
+  "model_usage": {
+   "model": "gemini-3.1-flash-lite",
+   "input": {
+    "tokens": 1501,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 660,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 2161,
+    "cost": 0
+   }
+  }
+ },
+ "EA": {
+  "aligned_triplets": [
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "July 11, 2023",
+     "mention_class": "Time",
+     "entity_id": 0,
+     "mention_merged": [],
+     "entity_text": "July 11, 2023"
+    },
+    "relation": "discovered",
+    "object": {
+     "mention_id": 1,
+     "mention_text": "P2PInfect",
+     "mention_class": "Malware",
+     "entity_id": 1,
+     "mention_merged": [
+      "Malware"
+     ],
+     "entity_text": "P2PInfect"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 2,
+     "mention_text": "Unit 42",
+     "mention_class": "Organization",
+     "entity_id": 2,
+     "mention_merged": [],
+     "entity_text": "Unit 42"
+    },
+    "relation": "discovered",
+    "object": {
+     "mention_id": 1,
+     "mention_text": "P2PInfect",
+     "mention_class": "Malware",
+     "entity_id": 1,
+     "mention_merged": [
+      "Malware"
+     ],
+     "entity_text": "P2PInfect"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 1,
+     "mention_text": "P2PInfect",
+     "mention_class": "Malware",
+     "entity_id": 1,
+     "mention_merged": [
+      "Malware"
+     ],
+     "entity_text": "P2PInfect"
+    },
+    "relation": "is a",
+    "object": {
+     "mention_id": 3,
+     "mention_text": "Malware",
+     "mention_class": "Malware",
+     "entity_id": 1,
+     "mention_merged": [
+      "P2PInfect"
+     ],
+     "entity_text": "P2PInfect"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 1,
+     "mention_text": "P2PInfect",
+     "mention_class": "Malware",
+     "entity_id": 1,
+     "mention_merged": [
+      "Malware"
+     ],
+     "entity_text": "P2PInfect"
+    },
+    "relation": "is written in",
+    "object": {
+     "mention_id": 4,
+     "mention_text": "Rust",
+     "mention_class": "This entity cannot be classified into any of the existing types",
+     "entity_id": 3,
+     "mention_merged": [],
+     "entity_text": "Rust"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 1,
+     "mention_text": "P2PInfect",
+     "mention_class": "Malware",
+     "entity_id": 1,
+     "mention_merged": [
+      "Malware"
+     ],
+     "entity_text": "P2PInfect"
+    },
+    "relation": "targets",
+    "object": {
+     "mention_id": 5,
+     "mention_text": "Redis",
+     "mention_class": "Infrastructure",
+     "entity_id": 4,
+     "mention_merged": [
+      "Linux",
+      "Windows"
+     ],
+     "entity_text": "Redis"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 5,
+     "mention_text": "Redis",
+     "mention_class": "Infrastructure",
+     "entity_id": 4,
+     "mention_merged": [
+      "Linux",
+      "Windows"
+     ],
+     "entity_text": "Redis"
+    },
+    "relation": "runs on",
+    "object": {
+     "mention_id": 6,
+     "mention_text": "Linux",
+     "mention_class": "Infrastructure",
+     "entity_id": 4,
+     "mention_merged": [
+      "Redis",
+      "Windows"
+     ],
+     "entity_text": "Redis"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 5,
+     "mention_text": "Redis",
+     "mention_class": "Infrastructure",
+     "entity_id": 4,
+     "mention_merged": [
+      "Linux",
+      "Windows"
+     ],
+     "entity_text": "Redis"
+    },
+    "relation": "runs on",
+    "object": {
+     "mention_id": 7,
+     "mention_text": "Windows",
+     "mention_class": "Infrastructure",
+     "entity_id": 4,
+     "mention_merged": [
+      "Redis",
+      "Linux"
+     ],
+     "entity_text": "Redis"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 1,
+     "mention_text": "P2PInfect",
+     "mention_class": "Malware",
+     "entity_id": 1,
+     "mention_merged": [
+      "Malware"
+     ],
+     "entity_text": "P2PInfect"
+    },
+    "relation": "exploits",
+    "object": {
+     "mention_id": 8,
+     "mention_text": "CVE-2022-0543",
+     "mention_class": "Vulnerability",
+     "entity_id": 5,
+     "mention_merged": [],
+     "entity_text": "CVE-2022-0543"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 8,
+     "mention_text": "CVE-2022-0543",
+     "mention_class": "Vulnerability",
+     "entity_id": 5,
+     "mention_merged": [],
+     "entity_text": "CVE-2022-0543"
+    },
+    "relation": "is a",
+    "object": {
+     "mention_id": 9,
+     "mention_text": "Lua sandbox escape vulnerability",
+     "mention_class": "Vulnerability",
+     "entity_id": 6,
+     "mention_merged": [],
+     "entity_text": "Lua sandbox escape vulnerability"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 8,
+     "mention_text": "CVE-2022-0543",
+     "mention_class": "Vulnerability",
+     "entity_id": 5,
+     "mention_merged": [],
+     "entity_text": "CVE-2022-0543"
+    },
+    "relation": "has",
+    "object": {
+     "mention_id": 10,
+     "mention_text": "Critical CVSS score of 10.0",
+     "mention_class": "Information",
+     "entity_id": 7,
+     "mention_merged": [],
+     "entity_text": "Critical CVSS score of 10.0"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 1,
+     "mention_text": "P2PInfect",
+     "mention_class": "Malware",
+     "entity_id": 1,
+     "mention_merged": [
+      "Malware"
+     ],
+     "entity_text": "P2PInfect"
+    },
+    "relation": "is observed by",
+    "object": {
+     "mention_id": 2,
+     "mention_text": "Unit 42",
+     "mention_class": "Organization",
+     "entity_id": 2,
+     "mention_merged": [],
+     "entity_text": "Unit 42"
+    }
+   }
+  ],
+  "mentions_num": 11,
+  "entity_num": 8,
+  "model_usage": {
+   "model": "gpt-4.1",
+   "input": {
+    "tokens": 42,
+    "cost": 8.4e-05
+   },
+   "output": {
+    "tokens": 0,
+    "cost": 0.0
+   },
+   "total": {
+    "tokens": 42,
+    "cost": 8.4e-05
+   }
+  },
+  "response_time": 0.42833995819091797
+ },
+ "LP": {
+  "predicted_links": [],
+  "response_time": 0,
+  "model_usage": {
+   "model": "gemini-3.1-flash-lite",
+   "input": {
+    "tokens": 0,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 0,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 0,
+    "cost": 0
+   }
+  },
+  "topic_node": {
+   "mention_id": 1,
+   "mention_text": "P2PInfect",
+   "mention_class": "Malware",
+   "entity_id": 1,
+   "mention_merged": [
+    "Malware"
+   ],
+   "entity_text": "P2PInfect"
+  },
+  "main_nodes": [],
+  "subgraphs": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "subgraph_num": 1
+ }
+}

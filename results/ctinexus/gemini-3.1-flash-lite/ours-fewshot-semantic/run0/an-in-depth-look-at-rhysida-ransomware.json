@@ -1,0 +1,637 @@
+{
+ "nodes": [
+  {
+   "id": "G1",
+   "type": "Malware",
+   "mentions": [
+    "Rhysida ransomware"
+   ]
+  },
+  {
+   "id": "G2",
+   "type": "Time",
+   "mentions": [
+    "May 2023"
+   ]
+  },
+  {
+   "id": "G3",
+   "type": "Attacker",
+   "mentions": [
+    "Rhysida"
+   ]
+  },
+  {
+   "id": "G4",
+   "type": "Organization",
+   "mentions": [
+    "Chilean Army"
+   ]
+  },
+  {
+   "id": "G5",
+   "type": "Information",
+   "mentions": [
+    "stolen documents"
+   ]
+  },
+  {
+   "id": "G6",
+   "type": "Infrastructure",
+   "mentions": [
+    "data leak site"
+   ]
+  },
+  {
+   "id": "G7",
+   "type": "Organization",
+   "mentions": [
+    "Prospect Medical Holdings"
+   ]
+  },
+  {
+   "id": "G8",
+   "type": "Organization",
+   "mentions": [
+    "U.S. Department of Health and Human Services (HC3)"
+   ]
+  },
+  {
+   "id": "G9",
+   "type": "Organization",
+   "mentions": [
+    "healthcare sector"
+   ]
+  },
+  {
+   "id": "G10",
+   "type": "Malware Characteristic:Behavior",
+   "mentions": [
+    "phishing tactics"
+   ]
+  },
+  {
+   "id": "G11",
+   "type": "Tool",
+   "mentions": [
+    "Cobalt Strike"
+   ]
+  },
+  {
+   "id": "G12",
+   "type": "Tool",
+   "mentions": [
+    "PsExec"
+   ]
+  },
+  {
+   "id": "G13",
+   "type": "Malware",
+   "mentions": [
+    "PowerShell scripts"
+   ]
+  },
+  {
+   "id": "G14",
+   "type": "Indicator:File",
+   "mentions": [
+    "g.ps1"
+   ]
+  },
+  {
+   "id": "G15",
+   "type": "Malware",
+   "mentions": [
+    "Trojan.PS1.SILENTKILL.A"
+   ]
+  },
+  {
+   "id": "G16",
+   "type": "Malware Characteristic:Behavior",
+   "mentions": [
+    "terminating antivirus processes and services"
+   ]
+  },
+  {
+   "id": "G17",
+   "type": "Malware Characteristic:Behavior",
+   "mentions": [
+    "erasing shadow copies"
+   ]
+  },
+  {
+   "id": "G18",
+   "type": "Malware Characteristic:Behavior",
+   "mentions": [
+    "altering remote desktop protocol (RDP) configurations"
+   ]
+  },
+  {
+   "id": "G19",
+   "type": "Malware Characteristic:Behavior",
+   "mentions": [
+    "modifying the active directory (AD) password"
+   ]
+  },
+  {
+   "id": "G20",
+   "type": "Credential",
+   "mentions": [
+    "4096-bit RSA key"
+   ]
+  },
+  {
+   "id": "G21",
+   "type": "Malware Characteristic:Feature",
+   "mentions": [
+    "AES-CTR"
+   ]
+  },
+  {
+   "id": "G22",
+   "type": "Indicator:File",
+   "mentions": [
+    "CriticalBreachDetected.pdf"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "G1",
+   "target": "G2",
+   "relation": "came to public attention in",
+   "chunk": 0,
+   "source_surface": "Rhysida ransomware",
+   "target_surface": "May 2023"
+  },
+  {
+   "source": "G3",
+   "target": "G4",
+   "relation": "attacked",
+   "chunk": 0,
+   "source_surface": "Rhysida",
+   "target_surface": "Chilean Army"
+  },
+  {
+   "source": "G3",
+   "target": "G5",
+   "relation": "leaked",
+   "chunk": 0,
+   "source_surface": "Rhysida",
+   "target_surface": "stolen documents"
+  },
+  {
+   "source": "G5",
+   "target": "G6",
+   "relation": "posted on",
+   "chunk": 0,
+   "source_surface": "stolen documents",
+   "target_surface": "data leak site"
+  },
+  {
+   "source": "G3",
+   "target": "G7",
+   "relation": "attacked",
+   "chunk": 0,
+   "source_surface": "Rhysida",
+   "target_surface": "Prospect Medical Holdings"
+  },
+  {
+   "source": "G8",
+   "target": "G3",
+   "relation": "classified as threat to",
+   "chunk": 0,
+   "source_surface": "U.S. Department of Health and Human Services (HC3)",
+   "target_surface": "Rhysida"
+  },
+  {
+   "source": "G3",
+   "target": "G9",
+   "relation": "threat to",
+   "chunk": 0,
+   "source_surface": "Rhysida",
+   "target_surface": "healthcare sector"
+  },
+  {
+   "source": "G3",
+   "target": "G10",
+   "relation": "uses",
+   "chunk": 0,
+   "source_surface": "Rhysida",
+   "target_surface": "phishing tactics"
+  },
+  {
+   "source": "G3",
+   "target": "G11",
+   "relation": "uses",
+   "chunk": 0,
+   "source_surface": "Rhysida",
+   "target_surface": "Cobalt Strike"
+  },
+  {
+   "source": "G3",
+   "target": "G12",
+   "relation": "uses",
+   "chunk": 0,
+   "source_surface": "Rhysida",
+   "target_surface": "PsExec"
+  },
+  {
+   "source": "G12",
+   "target": "G13",
+   "relation": "deploys",
+   "chunk": 0,
+   "source_surface": "PsExec",
+   "target_surface": "PowerShell scripts"
+  },
+  {
+   "source": "G12",
+   "target": "G1",
+   "relation": "deploys",
+   "chunk": 0,
+   "source_surface": "PsExec",
+   "target_surface": "Rhysida ransomware"
+  },
+  {
+   "source": "G14",
+   "target": "G15",
+   "relation": "identified as",
+   "chunk": 0,
+   "source_surface": "g.ps1",
+   "target_surface": "Trojan.PS1.SILENTKILL.A"
+  },
+  {
+   "source": "G14",
+   "target": "G16",
+   "relation": "serves purpose of",
+   "chunk": 0,
+   "source_surface": "g.ps1",
+   "target_surface": "terminating antivirus processes and services"
+  },
+  {
+   "source": "G14",
+   "target": "G17",
+   "relation": "serves purpose of",
+   "chunk": 0,
+   "source_surface": "g.ps1",
+   "target_surface": "erasing shadow copies"
+  },
+  {
+   "source": "G14",
+   "target": "G18",
+   "relation": "serves purpose of",
+   "chunk": 0,
+   "source_surface": "g.ps1",
+   "target_surface": "altering remote desktop protocol (RDP) configurations"
+  },
+  {
+   "source": "G14",
+   "target": "G19",
+   "relation": "serves purpose of",
+   "chunk": 0,
+   "source_surface": "g.ps1",
+   "target_surface": "modifying the active directory (AD) password"
+  },
+  {
+   "source": "G1",
+   "target": "G20",
+   "relation": "uses",
+   "chunk": 0,
+   "source_surface": "Rhysida ransomware",
+   "target_surface": "4096-bit RSA key"
+  },
+  {
+   "source": "G1",
+   "target": "G21",
+   "relation": "uses",
+   "chunk": 0,
+   "source_surface": "Rhysida ransomware",
+   "target_surface": "AES-CTR"
+  },
+  {
+   "source": "G1",
+   "target": "G22",
+   "relation": "deposits",
+   "chunk": 0,
+   "source_surface": "Rhysida ransomware",
+   "target_surface": "CriticalBreachDetected.pdf"
+  }
+ ],
+ "triples": [
+  {
+   "subject": "Rhysida ransomware",
+   "relation": "came to public attention in",
+   "object": "May 2023",
+   "subject_surface": "Rhysida ransomware",
+   "object_surface": "May 2023",
+   "subject_mentions": [
+    "Rhysida ransomware"
+   ],
+   "object_mentions": [
+    "May 2023"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Time"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "attacked",
+   "object": "Chilean Army",
+   "subject_surface": "Rhysida",
+   "object_surface": "Chilean Army",
+   "subject_mentions": [
+    "Rhysida"
+   ],
+   "object_mentions": [
+    "Chilean Army"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Organization"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "leaked",
+   "object": "stolen documents",
+   "subject_surface": "Rhysida",
+   "object_surface": "stolen documents",
+   "subject_mentions": [
+    "Rhysida"
+   ],
+   "object_mentions": [
+    "stolen documents"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Information"
+  },
+  {
+   "subject": "stolen documents",
+   "relation": "posted on",
+   "object": "data leak site",
+   "subject_surface": "stolen documents",
+   "object_surface": "data leak site",
+   "subject_mentions": [
+    "stolen documents"
+   ],
+   "object_mentions": [
+    "data leak site"
+   ],
+   "subject_type": "Information",
+   "object_type": "Infrastructure"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "attacked",
+   "object": "Prospect Medical Holdings",
+   "subject_surface": "Rhysida",
+   "object_surface": "Prospect Medical Holdings",
+   "subject_mentions": [
+    "Rhysida"
+   ],
+   "object_mentions": [
+    "Prospect Medical Holdings"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Organization"
+  },
+  {
+   "subject": "U.S. Department of Health and Human Services (HC3)",
+   "relation": "classified as threat to",
+   "object": "Rhysida",
+   "subject_surface": "U.S. Department of Health and Human Services (HC3)",
+   "object_surface": "Rhysida",
+   "subject_mentions": [
+    "U.S. Department of Health and Human Services (HC3)"
+   ],
+   "object_mentions": [
+    "Rhysida"
+   ],
+   "subject_type": "Organization",
+   "object_type": "Attacker"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "threat to",
+   "object": "healthcare sector",
+   "subject_surface": "Rhysida",
+   "object_surface": "healthcare sector",
+   "subject_mentions": [
+    "Rhysida"
+   ],
+   "object_mentions": [
+    "healthcare sector"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Organization"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "uses",
+   "object": "phishing tactics",
+   "subject_surface": "Rhysida",
+   "object_surface": "phishing tactics",
+   "subject_mentions": [
+    "Rhysida"
+   ],
+   "object_mentions": [
+    "phishing tactics"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Malware Characteristic:Behavior"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "uses",
+   "object": "Cobalt Strike",
+   "subject_surface": "Rhysida",
+   "object_surface": "Cobalt Strike",
+   "subject_mentions": [
+    "Rhysida"
+   ],
+   "object_mentions": [
+    "Cobalt Strike"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Tool"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "uses",
+   "object": "PsExec",
+   "subject_surface": "Rhysida",
+   "object_surface": "PsExec",
+   "subject_mentions": [
+    "Rhysida"
+   ],
+   "object_mentions": [
+    "PsExec"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Tool"
+  },
+  {
+   "subject": "PsExec",
+   "relation": "deploys",
+   "object": "PowerShell scripts",
+   "subject_surface": "PsExec",
+   "object_surface": "PowerShell scripts",
+   "subject_mentions": [
+    "PsExec"
+   ],
+   "object_mentions": [
+    "PowerShell scripts"
+   ],
+   "subject_type": "Tool",
+   "object_type": "Malware"
+  },
+  {
+   "subject": "PsExec",
+   "relation": "deploys",
+   "object": "Rhysida ransomware",
+   "subject_surface": "PsExec",
+   "object_surface": "Rhysida ransomware",
+   "subject_mentions": [
+    "PsExec"
+   ],
+   "object_mentions": [
+    "Rhysida ransomware"
+   ],
+   "subject_type": "Tool",
+   "object_type": "Malware"
+  },
+  {
+   "subject": "g.ps1",
+   "relation": "identified as",
+   "object": "Trojan.PS1.SILENTKILL.A",
+   "subject_surface": "g.ps1",
+   "object_surface": "Trojan.PS1.SILENTKILL.A",
+   "subject_mentions": [
+    "g.ps1"
+   ],
+   "object_mentions": [
+    "Trojan.PS1.SILENTKILL.A"
+   ],
+   "subject_type": "Indicator:File",
+   "object_type": "Malware"
+  },
+  {
+   "subject": "g.ps1",
+   "relation": "serves purpose of",
+   "object": "terminating antivirus processes and services",
+   "subject_surface": "g.ps1",
+   "object_surface": "terminating antivirus processes and services",
+   "subject_mentions": [
+    "g.ps1"
+   ],
+   "object_mentions": [
+    "terminating antivirus processes and services"
+   ],
+   "subject_type": "Indicator:File",
+   "object_type": "Malware Characteristic:Behavior"
+  },
+  {
+   "subject": "g.ps1",
+   "relation": "serves purpose of",
+   "object": "erasing shadow copies",
+   "subject_surface": "g.ps1",
+   "object_surface": "erasing shadow copies",
+   "subject_mentions": [
+    "g.ps1"
+   ],
+   "object_mentions": [
+    "erasing shadow copies"
+   ],
+   "subject_type": "Indicator:File",
+   "object_type": "Malware Characteristic:Behavior"
+  },
+  {
+   "subject": "g.ps1",
+   "relation": "serves purpose of",
+   "object": "altering remote desktop protocol (RDP) configurations",
+   "subject_surface": "g.ps1",
+   "object_surface": "altering remote desktop protocol (RDP) configurations",
+   "subject_mentions": [
+    "g.ps1"
+   ],
+   "object_mentions": [
+    "altering remote desktop protocol (RDP) configurations"
+   ],
+   "subject_type": "Indicator:File",
+   "object_type": "Malware Characteristic:Behavior"
+  },
+  {
+   "subject": "g.ps1",
+   "relation": "serves purpose of",
+   "object": "modifying the active directory (AD) password",
+   "subject_surface": "g.ps1",
+   "object_surface": "modifying the active directory (AD) password",
+   "subject_mentions": [
+    "g.ps1"
+   ],
+   "object_mentions": [
+    "modifying the active directory (AD) password"
+   ],
+   "subject_type": "Indicator:File",
+   "object_type": "Malware Characteristic:Behavior"
+  },
+  {
+   "subject": "Rhysida ransomware",
+   "relation": "uses",
+   "object": "4096-bit RSA key",
+   "subject_surface": "Rhysida ransomware",
+   "object_surface": "4096-bit RSA key",
+   "subject_mentions": [
+    "Rhysida ransomware"
+   ],
+   "object_mentions": [
+    "4096-bit RSA key"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Credential"
+  },
+  {
+   "subject": "Rhysida ransomware",
+   "relation": "uses",
+   "object": "AES-CTR",
+   "subject_surface": "Rhysida ransomware",
+   "object_surface": "AES-CTR",
+   "subject_mentions": [
+    "Rhysida ransomware"
+   ],
+   "object_mentions": [
+    "AES-CTR"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic:Feature"
+  },
+  {
+   "subject": "Rhysida ransomware",
+   "relation": "deposits",
+   "object": "CriticalBreachDetected.pdf",
+   "subject_surface": "Rhysida ransomware",
+   "object_surface": "CriticalBreachDetected.pdf",
+   "subject_mentions": [
+    "Rhysida ransomware"
+   ],
+   "object_mentions": [
+    "CriticalBreachDetected.pdf"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Indicator:File"
+  }
+ ],
+ "merge_stats": {
+  "removed_by_cleaner": 0,
+  "similarity_backend": "basel/ATTACK-BERT"
+ },
+ "doc": "an-in-depth-look-at-rhysida-ransomware",
+ "n_chunks": 1,
+ "parse_failures": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "Rhysida ransomware came to public attention in May 2023. The group has been associated with several significant breaches, including an attack on the Chilean Army where they leaked stolen documents on their data leak site. The threat actor was also linked to an attack on Prospect Medical Holdings, impacting 17 hospitals and 166 clinics across the U.S. Following this attack, the U.S. Department of Health and Human Services (HC3) classified Rhysida as a substantial threat to the healthcare sector. Rhysida typically gains access to a victim's system through phishing tactics, followed by the use of Cobalt Strike for lateral movement within the system. Additionally, the threat actors use PsExec to deploy both PowerShell scripts and the Rhysida ransomware payload. The PowerShell script, known as g.ps1 and identified as Trojan.PS1.SILENTKILL.A, serves various purposes for the threat actors, including terminating antivirus processes and services, erasing shadow copies, altering remote desktop protocol (RDP) configurations, and modifying the active directory (AD) password. Notably, during the execution of the script (g.ps1), it appears that the threat actors updated it, ultimately leading to a PowerShell version of Rhysida ransomware. Rhysida uses a 4096-bit RSA key and AES-CTR for file encryption. After successfully encrypting files, it appends the .rhysida extension to them and deposits a ransom note named CriticalBreachDetected.pdf.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C0_E1\",\n      \"type\": \"Malware\",\n      \"mention\": \"Rhysida ransomware\"\n    },\n    {\n      \"id\": \"C0_E2\",\n      \"type\": \"Time\",\n      \"mention\": \"May 2023\"\n    },\n    {\n      \"id\": \"C0_E3\",\n      \"type\": \"Attacker\",\n      \"mention\": \"Rhysida\"\n    },\n    {\n      \"id\": \"C0_E4\",\n      \"type\": \"Organization\",\n      \"mention\": \"Chilean Army\"\n    },\n    {\n      \"id\": \"C0_E5\",\n      \"type\": \"Information\",\n      \"mention\": \"stolen documents\"\n    },\n    {\n      \"id\": \"C0_E6\",\n      \"type\": \"Infrastructure\",\n      \"mention\": \"data leak site\"\n    },\n    {\n      \"id\": \"C0_E7\",\n      \"type\": \"Organization\",\n      \"mention\": \"Prospect Medical Holdings\"\n    },\n    {\n      \"id\": \"C0_E8\",\n      \"type\": \"Organization\",\n      \"mention\": \"U.S. Department of Health and Human Services (HC3)\"\n    },\n    {\n      \"id\": \"C0_E9\",\n      \"type\": \"Organization\",\n      \"mention\": \"healthcare sector\"\n    },\n    {\n      \"id\": \"C0_E10\",\n      \"type\": \"Malware Characteristic:Behavior\",\n      \"mention\": \"phishing tactics\"\n    },\n    {\n      \"id\": \"C0_E11\",\n      \"type\": \"Tool\",\n      \"mention\": \"Cobalt Strike\"\n    },\n    {\n      \"id\": \"C0_E12\",\n      \"type\": \"Tool\",\n      \"mention\": \"PsExec\"\n    },\n    {\n      \"id\": \"C0_E13\",\n      \"type\": \"Malware\",\n      \"mention\": \"PowerShell scripts\"\n    },\n    {\n      \"id\": \"C0_E14\",\n      \"type\": \"Indicator:File\",\n      \"mention\": \"g.ps1\"\n    },\n    {\n      \"id\": \"C0_E15\",\n      \"type\": \"Malware\",\n      \"mention\": \"Trojan.PS1.SILENTKILL.A\"\n    },\n    {\n      \"id\": \"C0_E16\",\n      \"type\": \"Malware Characteristic:Behavior\",\n      \"mention\": \"terminating antivirus processes and services\"\n    },\n    {\n      \"id\": \"C0_E17\",\n      \"type\": \"Malware Characteristic:Behavior\",\n      \"mention\": \"erasing shadow copies\"\n    },\n    {\n      \"id\": \"C0_E18\",\n      \"type\": \"Malware Characteristic:Behavior\",\n      \"mention\": \"altering remote desktop protocol (RDP) configurations\"\n    },\n    {\n      \"id\": \"C0_E19\",\n      \"type\": \"Malware Characteristic:Behavior\",\n      \"mention\": \"modifying the active directory (AD) password\"\n    },\n    {\n      \"id\": \"C0_E20\",\n      \"type\": \"Credential\",\n      \"mention\": \"4096-bit RSA key\"\n    },\n    {\n      \"id\": \"C0_E21\",\n      \"type\": \"Malware Characteristic:Feature\",\n      \"mention\": \"AES-CTR\"\n    },\n    {\n      \"id\": \"C0_E22\",\n      \"type\": \"Indicator:File\",\n      \"mention\": \"CriticalBreachDetected.pdf\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C0_E1\",\n      \"target\": \"C0_E2\",\n      \"relation_type\": \"came to public attention in\"\n    },\n    {\n      \"source\": \"C0_E3\",\n      \"target\": \"C0_E4\",\n      \"relation_type\": \"attacked\"\n    },\n    {\n      \"source\": \"C0_E3\",\n      \"target\": \"C0_E5\",\n      \"relation_type\": \"leaked\"\n    },\n    {\n      \"source\": \"C0_E5\",\n      \"target\": \"C0_E6\",\n      \"relation_type\": \"posted on\"\n    },\n    {\n      \"source\": \"C0_E3\",\n      \"target\": \"C0_E7\",\n      \"relation_type\": \"attacked\"\n    },\n    {\n      \"source\": \"C0_E8\",\n      \"target\": \"C0_E3\",\n      \"relation_type\": \"classified as threat to\"\n    },\n    {\n      \"source\": \"C0_E3\",\n      \"target\": \"C0_E9\",\n      \"relation_type\": \"threat to\"\n    },\n    {\n      \"source\": \"C0_E3\",\n      \"target\": \"C0_E10\",\n      \"relation_type\": \"uses\"\n    },\n    {\n      \"source\": \"C0_E3\",\n      \"target\": \"C0_E11\",\n      \"relation_type\": \"uses\"\n    },\n    {\n      \"source\": \"C0_E3\",\n      \"target\": \"C0_E12\",\n      \"relation_type\": \"uses\"\n    },\n    {\n      \"source\": \"C0_E12\",\n      \"target\": \"C0_E13\",\n      \"relation_type\": \"deploys\"\n    },\n    {\n      \"source\": \"C0_E12\",\n      \"target\": \"C0_E1\",\n      \"relation_type\": \"deploys\"\n    },\n    {\n      \"source\": \"C0_E14\",\n      \"target\": \"C0_E15\",\n      \"relation_type\": \"identified as\"\n    },\n    {\n      \"source\": \"C0_E14\",\n      \"target\": \"C0_E16\",\n      \"relation_type\": \"serves purpose of\"\n    },\n    {\n      \"source\": \"C0_E14\",\n      \"target\": \"C0_E17\",\n      \"relation_type\": \"serves purpose of\"\n    },\n    {\n      \"source\": \"C0_E14\",\n      \"target\": \"C0_E18\",\n      \"relation_type\": \"serves purpose of\"\n    },\n    {\n      \"source\": \"C0_E14\",\n      \"target\": \"C0_E19\",\n      \"relation_type\": \"serves purpose of\"\n    },\n    {\n      \"source\": \"C0_E1\",\n      \"target\": \"C0_E20\",\n      \"relation_type\": \"uses\"\n    },\n    {\n      \"source\": \"C0_E1\",\n      \"target\": \"C0_E21\",\n      \"relation_type\": \"uses\"\n    },\n    {\n      \"source\": \"C0_E1\",\n      \"target\": \"C0_E22\",\n      \"relation_type\": \"deposits\"\n    }\n  ]\n}",
+   "parse_error": null
+  }
+ ]
+}

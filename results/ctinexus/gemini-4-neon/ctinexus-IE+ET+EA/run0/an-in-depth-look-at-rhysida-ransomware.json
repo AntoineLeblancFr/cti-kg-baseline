@@ -1,0 +1,139 @@
+{
+ "doc": "an-in-depth-look-at-rhysida-ransomware",
+ "triples": [
+  {
+   "subject": "Rhysida",
+   "relation": "is a",
+   "object": "Rhysida",
+   "subject_mentions": [
+    "Rhysida",
+    "ransomware"
+   ],
+   "object_mentions": [
+    "Rhysida",
+    "ransomware"
+   ],
+   "subject_surface": "Rhysida",
+   "object_surface": "ransomware",
+   "subject_type": "Malware",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "came to public attention in",
+   "object": "May 2023",
+   "subject_mentions": [
+    "Rhysida",
+    "ransomware"
+   ],
+   "object_mentions": [
+    "May 2023"
+   ],
+   "subject_surface": "Rhysida",
+   "object_surface": "May 2023",
+   "subject_type": "Malware",
+   "object_type": "Time",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "attacked",
+   "object": "Chilean Army",
+   "subject_mentions": [
+    "Rhysida"
+   ],
+   "object_mentions": [
+    "Chilean Army"
+   ],
+   "subject_surface": "Rhysida",
+   "object_surface": "Chilean Army",
+   "subject_type": "Attacker",
+   "object_type": "Organization",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "attacked",
+   "object": "Prospect Medical Holdings",
+   "subject_mentions": [
+    "Rhysida"
+   ],
+   "object_mentions": [
+    "Prospect Medical Holdings",
+    "U.S. Department of Health and Human Services"
+   ],
+   "subject_surface": "Rhysida",
+   "object_surface": "Prospect Medical Holdings",
+   "subject_type": "Attacker",
+   "object_type": "Organization",
+   "stage": "EA"
+  },
+  {
+   "subject": "Prospect Medical Holdings",
+   "relation": "classified as a threat",
+   "object": "Rhysida",
+   "subject_mentions": [
+    "Prospect Medical Holdings",
+    "U.S. Department of Health and Human Services"
+   ],
+   "object_mentions": [
+    "Rhysida"
+   ],
+   "subject_surface": "U.S. Department of Health and Human Services",
+   "object_surface": "Rhysida",
+   "subject_type": "Organization",
+   "object_type": "Attacker",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "gains access via",
+   "object": "phishing",
+   "subject_mentions": [
+    "Rhysida"
+   ],
+   "object_mentions": [
+    "phishing"
+   ],
+   "subject_surface": "Rhysida",
+   "object_surface": "phishing",
+   "subject_type": "Attacker",
+   "object_type": "This entity cannot be classified into any of the existing types",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "uses for lateral movement",
+   "object": "Cobalt Strike",
+   "subject_mentions": [
+    "Rhysida"
+   ],
+   "object_mentions": [
+    "Cobalt Strike"
+   ],
+   "subject_surface": "Rhysida",
+   "object_surface": "Cobalt Strike",
+   "subject_type": "Attacker",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "performs",
+   "object": "file encryption",
+   "subject_mentions": [
+    "Rhysida",
+    "ransomware"
+   ],
+   "object_mentions": [
+    "file encryption"
+   ],
+   "subject_surface": "Rhysida",
+   "object_surface": "file encryption",
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic:Behavior",
+   "stage": "EA"
+  }
+ ]
+}

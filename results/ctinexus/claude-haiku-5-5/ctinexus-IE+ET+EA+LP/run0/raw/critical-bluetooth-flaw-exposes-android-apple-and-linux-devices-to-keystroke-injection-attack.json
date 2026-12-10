@@ -1,0 +1,890 @@
+{
+ "text": "Attackers can exploit a critical Bluetooth security vulnerability that's been lurking largely unnoticed for years on macOS, iOS, Android, and Linux device platforms. The keystroke injection vulnerability allows an attacker to control the targeted device as if they were attached by a Bluetooth keyboard, performing various functions remotely depending on the endpoint. Tracked as CVE-2023-45866, the flaw exists in how in the Bluetooth protocol is implemented on various platforms. It works by tricking the Bluetooth host state-machine into pairing with a fake keyboard without user confirmation. The vulnerability enables an attacker to pair an emulated Bluetooth keyboard with a victim's phone or computer, implementing the keyboard as a Python script that runs on a Linux computer. The attacker can then inject keystrokes, typing on the target device as if they were a Bluetooth keyboard legitimately attached to the target.",
+ "IE": {
+  "triplets": [
+   {
+    "subject": "keystroke injection (Vulnerability Type)",
+    "relation": "is exploited via",
+    "object": "Bluetooth (Application)"
+   },
+   {
+    "subject": "CVE-2023-45866 (Vulnerability)",
+    "relation": "is a",
+    "object": "keystroke injection (Vulnerability Type)"
+   },
+   {
+    "subject": "CVE-2023-45866 (Vulnerability)",
+    "relation": "affects",
+    "object": "macOS (System)"
+   },
+   {
+    "subject": "CVE-2023-45866 (Vulnerability)",
+    "relation": "affects",
+    "object": "iOS (System)"
+   },
+   {
+    "subject": "CVE-2023-45866 (Vulnerability)",
+    "relation": "affects",
+    "object": "Android (System)"
+   },
+   {
+    "subject": "CVE-2023-45866 (Vulnerability)",
+    "relation": "affects",
+    "object": "Linux (System)"
+   },
+   {
+    "subject": "attacker (Threat Actor)",
+    "relation": "exploits",
+    "object": "CVE-2023-45866 (Vulnerability)"
+   },
+   {
+    "subject": "attacker (Threat Actor)",
+    "relation": "controls",
+    "object": "targeted device (System)"
+   },
+   {
+    "subject": "CVE-2023-45866 (Vulnerability)",
+    "relation": "exists in",
+    "object": "Bluetooth protocol implementation (System Feature)"
+   },
+   {
+    "subject": "attacker (Threat Actor)",
+    "relation": "tricks",
+    "object": "Bluetooth host state-machine (System Feature)"
+   },
+   {
+    "subject": "Bluetooth host state-machine (System Feature)",
+    "relation": "is tricked into pairing with",
+    "object": "fake keyboard (System)"
+   },
+   {
+    "subject": "fake keyboard (System)",
+    "relation": "pairs without",
+    "object": "user confirmation (System Feature)"
+   },
+   {
+    "subject": "attacker (Threat Actor)",
+    "relation": "pairs emulated Bluetooth keyboard with",
+    "object": "victim's phone (System)"
+   },
+   {
+    "subject": "attacker (Threat Actor)",
+    "relation": "pairs emulated Bluetooth keyboard with",
+    "object": "victim's computer (System)"
+   },
+   {
+    "subject": "emulated Bluetooth keyboard (System)",
+    "relation": "is implemented as",
+    "object": "Python script (Application)"
+   },
+   {
+    "subject": "Python script (Application)",
+    "relation": "runs on",
+    "object": "Linux computer (System)"
+   },
+   {
+    "subject": "attacker (Threat Actor)",
+    "relation": "injects",
+    "object": "keystrokes (Attack Pattern)"
+   },
+   {
+    "subject": "keystrokes (Attack Pattern)",
+    "relation": "types on",
+    "object": "targeted device (System)"
+   }
+  ],
+  "triples_count": 18,
+  "model_usage": {
+   "model": "anthropic/claude-haiku-5-5",
+   "input": {
+    "tokens": 2694,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 896,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 3590,
+    "cost": 0
+   }
+  },
+  "response_time": 3.0626559257507324,
+  "Prompt": {
+   "prompt_template": "ie.jinja",
+   "demo_retriever": "kNN",
+   "demos": [
+    [
+     "pegasus-forcedentry-protection.json",
+     0.08101787335171523
+    ],
+    [
+     "new-macos-vulnerability-migraine-could-bypass-system-integrity-protection.json",
+     0.09150244339452478
+    ],
+    [
+     "microsoft-zeroday-exploit.json",
+     0.1060543509383292
+    ]
+   ],
+   "demo_number": 3,
+   "permutation": "asc"
+  }
+ },
+ "ET": {
+  "typed_triplets": [
+   {
+    "subject": {
+     "text": "keystroke injection (Vulnerability Type)",
+     "class": "Vulnerability"
+    },
+    "relation": "is exploited via",
+    "object": {
+     "text": "Bluetooth (Application)",
+     "class": "Exploit Target"
+    }
+   },
+   {
+    "subject": {
+     "text": "CVE-2023-45866 (Vulnerability)",
+     "class": "Vulnerability"
+    },
+    "relation": "is a",
+    "object": {
+     "text": "keystroke injection (Vulnerability Type)",
+     "class": "Vulnerability"
+    }
+   },
+   {
+    "subject": {
+     "text": "CVE-2023-45866 (Vulnerability)",
+     "class": "Vulnerability"
+    },
+    "relation": "affects",
+    "object": {
+     "text": "macOS (System)",
+     "class": "Exploit Target"
+    }
+   },
+   {
+    "subject": {
+     "text": "CVE-2023-45866 (Vulnerability)",
+     "class": "Vulnerability"
+    },
+    "relation": "affects",
+    "object": {
+     "text": "iOS (System)",
+     "class": "Exploit Target"
+    }
+   },
+   {
+    "subject": {
+     "text": "CVE-2023-45866 (Vulnerability)",
+     "class": "Vulnerability"
+    },
+    "relation": "affects",
+    "object": {
+     "text": "Android (System)",
+     "class": "Exploit Target"
+    }
+   },
+   {
+    "subject": {
+     "text": "CVE-2023-45866 (Vulnerability)",
+     "class": "Vulnerability"
+    },
+    "relation": "affects",
+    "object": {
+     "text": "Linux (System)",
+     "class": "Exploit Target"
+    }
+   },
+   {
+    "subject": {
+     "text": "attacker (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "exploits",
+    "object": {
+     "text": "CVE-2023-45866 (Vulnerability)",
+     "class": "Vulnerability"
+    }
+   },
+   {
+    "subject": {
+     "text": "attacker (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "controls",
+    "object": {
+     "text": "targeted device (System)",
+     "class": "Exploit Target"
+    }
+   },
+   {
+    "subject": {
+     "text": "CVE-2023-45866 (Vulnerability)",
+     "class": "Vulnerability"
+    },
+    "relation": "exists in",
+    "object": {
+     "text": "Bluetooth protocol implementation (System Feature)",
+     "class": "Exploit Target"
+    }
+   },
+   {
+    "subject": {
+     "text": "attacker (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "tricks",
+    "object": {
+     "text": "Bluetooth host state-machine (System Feature)",
+     "class": "Exploit Target"
+    }
+   },
+   {
+    "subject": {
+     "text": "Bluetooth host state-machine (System Feature)",
+     "class": "Exploit Target"
+    },
+    "relation": "is tricked into pairing with",
+    "object": {
+     "text": "fake keyboard (System)",
+     "class": "Tool"
+    }
+   },
+   {
+    "subject": {
+     "text": "fake keyboard (System)",
+     "class": "Tool"
+    },
+    "relation": "pairs without",
+    "object": {
+     "text": "user confirmation (System Feature)",
+     "class": "Exploit Target"
+    }
+   },
+   {
+    "subject": {
+     "text": "attacker (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "pairs emulated Bluetooth keyboard with",
+    "object": {
+     "text": "victim's phone (System)",
+     "class": "Exploit Target"
+    }
+   },
+   {
+    "subject": {
+     "text": "attacker (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "pairs emulated Bluetooth keyboard with",
+    "object": {
+     "text": "victim's computer (System)",
+     "class": "Exploit Target"
+    }
+   },
+   {
+    "subject": {
+     "text": "emulated Bluetooth keyboard (System)",
+     "class": "Tool"
+    },
+    "relation": "is implemented as",
+    "object": {
+     "text": "Python script (Application)",
+     "class": "Tool"
+    }
+   },
+   {
+    "subject": {
+     "text": "Python script (Application)",
+     "class": "Tool"
+    },
+    "relation": "runs on",
+    "object": {
+     "text": "Linux computer (System)",
+     "class": "Exploit Target"
+    }
+   },
+   {
+    "subject": {
+     "text": "attacker (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "injects",
+    "object": {
+     "text": "keystrokes (Attack Pattern)",
+     "class": "Malware Characteristic:Behavior"
+    }
+   },
+   {
+    "subject": {
+     "text": "keystrokes (Attack Pattern)",
+     "class": "Malware Characteristic:Behavior"
+    },
+    "relation": "types on",
+    "object": {
+     "text": "targeted device (System)",
+     "class": "Exploit Target"
+    }
+   }
+  ],
+  "response_time": 8.819331169128418,
+  "model_usage": {
+   "model": "anthropic/claude-haiku-5-5",
+   "input": {
+    "tokens": 2918,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 2756,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 5674,
+    "cost": 0
+   }
+  }
+ },
+ "EA": {
+  "aligned_triplets": [
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "keystroke injection (Vulnerability Type)",
+     "mention_class": "Vulnerability",
+     "entity_id": 0,
+     "mention_merged": [],
+     "entity_text": "keystroke injection (Vulnerability Type)"
+    },
+    "relation": "is exploited via",
+    "object": {
+     "mention_id": 1,
+     "mention_text": "Bluetooth (Application)",
+     "mention_class": "Exploit Target",
+     "entity_id": 11,
+     "mention_merged": [
+      "macOS (System)",
+      "iOS (System)",
+      "Android (System)",
+      "Linux (System)",
+      "targeted device (System)",
+      "victim's phone (System)",
+      "victim's computer (System)",
+      "Linux computer (System)"
+     ],
+     "entity_text": "targeted device (System)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 2,
+     "mention_text": "CVE-2023-45866 (Vulnerability)",
+     "mention_class": "Vulnerability",
+     "entity_id": 1,
+     "mention_merged": [],
+     "entity_text": "CVE-2023-45866 (Vulnerability)"
+    },
+    "relation": "is a",
+    "object": {
+     "mention_id": 0,
+     "mention_text": "keystroke injection (Vulnerability Type)",
+     "mention_class": "Vulnerability",
+     "entity_id": 0,
+     "mention_merged": [],
+     "entity_text": "keystroke injection (Vulnerability Type)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 2,
+     "mention_text": "CVE-2023-45866 (Vulnerability)",
+     "mention_class": "Vulnerability",
+     "entity_id": 1,
+     "mention_merged": [],
+     "entity_text": "CVE-2023-45866 (Vulnerability)"
+    },
+    "relation": "affects",
+    "object": {
+     "mention_id": 3,
+     "mention_text": "macOS (System)",
+     "mention_class": "Exploit Target",
+     "entity_id": 11,
+     "mention_merged": [
+      "Bluetooth (Application)",
+      "iOS (System)",
+      "Android (System)",
+      "Linux (System)",
+      "targeted device (System)",
+      "victim's phone (System)",
+      "victim's computer (System)",
+      "Linux computer (System)"
+     ],
+     "entity_text": "targeted device (System)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 2,
+     "mention_text": "CVE-2023-45866 (Vulnerability)",
+     "mention_class": "Vulnerability",
+     "entity_id": 1,
+     "mention_merged": [],
+     "entity_text": "CVE-2023-45866 (Vulnerability)"
+    },
+    "relation": "affects",
+    "object": {
+     "mention_id": 4,
+     "mention_text": "iOS (System)",
+     "mention_class": "Exploit Target",
+     "entity_id": 11,
+     "mention_merged": [
+      "Bluetooth (Application)",
+      "macOS (System)",
+      "Android (System)",
+      "Linux (System)",
+      "targeted device (System)",
+      "victim's phone (System)",
+      "victim's computer (System)",
+      "Linux computer (System)"
+     ],
+     "entity_text": "targeted device (System)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 2,
+     "mention_text": "CVE-2023-45866 (Vulnerability)",
+     "mention_class": "Vulnerability",
+     "entity_id": 1,
+     "mention_merged": [],
+     "entity_text": "CVE-2023-45866 (Vulnerability)"
+    },
+    "relation": "affects",
+    "object": {
+     "mention_id": 5,
+     "mention_text": "Android (System)",
+     "mention_class": "Exploit Target",
+     "entity_id": 11,
+     "mention_merged": [
+      "Bluetooth (Application)",
+      "macOS (System)",
+      "iOS (System)",
+      "Linux (System)",
+      "targeted device (System)",
+      "victim's phone (System)",
+      "victim's computer (System)",
+      "Linux computer (System)"
+     ],
+     "entity_text": "targeted device (System)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 2,
+     "mention_text": "CVE-2023-45866 (Vulnerability)",
+     "mention_class": "Vulnerability",
+     "entity_id": 1,
+     "mention_merged": [],
+     "entity_text": "CVE-2023-45866 (Vulnerability)"
+    },
+    "relation": "affects",
+    "object": {
+     "mention_id": 6,
+     "mention_text": "Linux (System)",
+     "mention_class": "Exploit Target",
+     "entity_id": 11,
+     "mention_merged": [
+      "Bluetooth (Application)",
+      "macOS (System)",
+      "iOS (System)",
+      "Android (System)",
+      "targeted device (System)",
+      "victim's phone (System)",
+      "victim's computer (System)",
+      "Linux computer (System)"
+     ],
+     "entity_text": "targeted device (System)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 7,
+     "mention_text": "attacker (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 12,
+     "mention_merged": [],
+     "entity_text": "attacker (Threat Actor)"
+    },
+    "relation": "exploits",
+    "object": {
+     "mention_id": 2,
+     "mention_text": "CVE-2023-45866 (Vulnerability)",
+     "mention_class": "Vulnerability",
+     "entity_id": 1,
+     "mention_merged": [],
+     "entity_text": "CVE-2023-45866 (Vulnerability)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 7,
+     "mention_text": "attacker (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 12,
+     "mention_merged": [],
+     "entity_text": "attacker (Threat Actor)"
+    },
+    "relation": "controls",
+    "object": {
+     "mention_id": 8,
+     "mention_text": "targeted device (System)",
+     "mention_class": "Exploit Target",
+     "entity_id": 11,
+     "mention_merged": [
+      "Bluetooth (Application)",
+      "macOS (System)",
+      "iOS (System)",
+      "Android (System)",
+      "Linux (System)",
+      "victim's phone (System)",
+      "victim's computer (System)",
+      "Linux computer (System)"
+     ],
+     "entity_text": "targeted device (System)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 2,
+     "mention_text": "CVE-2023-45866 (Vulnerability)",
+     "mention_class": "Vulnerability",
+     "entity_id": 1,
+     "mention_merged": [],
+     "entity_text": "CVE-2023-45866 (Vulnerability)"
+    },
+    "relation": "exists in",
+    "object": {
+     "mention_id": 9,
+     "mention_text": "Bluetooth protocol implementation (System Feature)",
+     "mention_class": "Exploit Target",
+     "entity_id": 8,
+     "mention_merged": [
+      "targeted device (System)",
+      "Bluetooth host state-machine (System Feature)",
+      "user confirmation (System Feature)",
+      "victim's phone (System)",
+      "victim's computer (System)"
+     ],
+     "entity_text": "targeted device (System)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 7,
+     "mention_text": "attacker (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 12,
+     "mention_merged": [],
+     "entity_text": "attacker (Threat Actor)"
+    },
+    "relation": "tricks",
+    "object": {
+     "mention_id": 10,
+     "mention_text": "Bluetooth host state-machine (System Feature)",
+     "mention_class": "Exploit Target",
+     "entity_id": 8,
+     "mention_merged": [
+      "targeted device (System)",
+      "Bluetooth protocol implementation (System Feature)",
+      "user confirmation (System Feature)",
+      "victim's phone (System)",
+      "victim's computer (System)"
+     ],
+     "entity_text": "targeted device (System)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 10,
+     "mention_text": "Bluetooth host state-machine (System Feature)",
+     "mention_class": "Exploit Target",
+     "entity_id": 8,
+     "mention_merged": [
+      "targeted device (System)",
+      "Bluetooth protocol implementation (System Feature)",
+      "user confirmation (System Feature)",
+      "victim's phone (System)",
+      "victim's computer (System)"
+     ],
+     "entity_text": "targeted device (System)"
+    },
+    "relation": "is tricked into pairing with",
+    "object": {
+     "mention_id": 11,
+     "mention_text": "fake keyboard (System)",
+     "mention_class": "Tool",
+     "entity_id": 14,
+     "mention_merged": [
+      "emulated Bluetooth keyboard (System)"
+     ],
+     "entity_text": "fake keyboard (System)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 11,
+     "mention_text": "fake keyboard (System)",
+     "mention_class": "Tool",
+     "entity_id": 14,
+     "mention_merged": [
+      "emulated Bluetooth keyboard (System)"
+     ],
+     "entity_text": "fake keyboard (System)"
+    },
+    "relation": "pairs without",
+    "object": {
+     "mention_id": 12,
+     "mention_text": "user confirmation (System Feature)",
+     "mention_class": "Exploit Target",
+     "entity_id": 10,
+     "mention_merged": [
+      "macOS (System)",
+      "iOS (System)",
+      "Android (System)",
+      "Linux (System)",
+      "targeted device (System)",
+      "victim's phone (System)",
+      "victim's computer (System)",
+      "Linux computer (System)"
+     ],
+     "entity_text": "targeted device (System)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 7,
+     "mention_text": "attacker (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 12,
+     "mention_merged": [],
+     "entity_text": "attacker (Threat Actor)"
+    },
+    "relation": "pairs emulated Bluetooth keyboard with",
+    "object": {
+     "mention_id": 13,
+     "mention_text": "victim's phone (System)",
+     "mention_class": "Exploit Target",
+     "entity_id": 11,
+     "mention_merged": [
+      "Bluetooth (Application)",
+      "macOS (System)",
+      "iOS (System)",
+      "Android (System)",
+      "Linux (System)",
+      "targeted device (System)",
+      "victim's computer (System)",
+      "Linux computer (System)"
+     ],
+     "entity_text": "targeted device (System)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 7,
+     "mention_text": "attacker (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 12,
+     "mention_merged": [],
+     "entity_text": "attacker (Threat Actor)"
+    },
+    "relation": "pairs emulated Bluetooth keyboard with",
+    "object": {
+     "mention_id": 14,
+     "mention_text": "victim's computer (System)",
+     "mention_class": "Exploit Target",
+     "entity_id": 11,
+     "mention_merged": [
+      "Bluetooth (Application)",
+      "macOS (System)",
+      "iOS (System)",
+      "Android (System)",
+      "Linux (System)",
+      "targeted device (System)",
+      "victim's phone (System)",
+      "Linux computer (System)"
+     ],
+     "entity_text": "targeted device (System)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 15,
+     "mention_text": "emulated Bluetooth keyboard (System)",
+     "mention_class": "Tool",
+     "entity_id": 14,
+     "mention_merged": [
+      "fake keyboard (System)"
+     ],
+     "entity_text": "fake keyboard (System)"
+    },
+    "relation": "is implemented as",
+    "object": {
+     "mention_id": 16,
+     "mention_text": "Python script (Application)",
+     "mention_class": "Tool",
+     "entity_id": 13,
+     "mention_merged": [],
+     "entity_text": "Python script (Application)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 16,
+     "mention_text": "Python script (Application)",
+     "mention_class": "Tool",
+     "entity_id": 13,
+     "mention_merged": [],
+     "entity_text": "Python script (Application)"
+    },
+    "relation": "runs on",
+    "object": {
+     "mention_id": 17,
+     "mention_text": "Linux computer (System)",
+     "mention_class": "Exploit Target",
+     "entity_id": 11,
+     "mention_merged": [
+      "Bluetooth (Application)",
+      "macOS (System)",
+      "iOS (System)",
+      "Android (System)",
+      "Linux (System)",
+      "targeted device (System)",
+      "victim's phone (System)",
+      "victim's computer (System)"
+     ],
+     "entity_text": "targeted device (System)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 7,
+     "mention_text": "attacker (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 12,
+     "mention_merged": [],
+     "entity_text": "attacker (Threat Actor)"
+    },
+    "relation": "injects",
+    "object": {
+     "mention_id": 18,
+     "mention_text": "keystrokes (Attack Pattern)",
+     "mention_class": "Malware Characteristic:Behavior",
+     "entity_id": 15,
+     "mention_merged": [],
+     "entity_text": "keystrokes (Attack Pattern)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 18,
+     "mention_text": "keystrokes (Attack Pattern)",
+     "mention_class": "Malware Characteristic:Behavior",
+     "entity_id": 15,
+     "mention_merged": [],
+     "entity_text": "keystrokes (Attack Pattern)"
+    },
+    "relation": "types on",
+    "object": {
+     "mention_id": 8,
+     "mention_text": "targeted device (System)",
+     "mention_class": "Exploit Target",
+     "entity_id": 11,
+     "mention_merged": [
+      "Bluetooth (Application)",
+      "macOS (System)",
+      "iOS (System)",
+      "Android (System)",
+      "Linux (System)",
+      "victim's phone (System)",
+      "victim's computer (System)",
+      "Linux computer (System)"
+     ],
+     "entity_text": "targeted device (System)"
+    }
+   }
+  ],
+  "mentions_num": 19,
+  "entity_num": 16,
+  "model_usage": {
+   "model": "gpt-4.1",
+   "input": {
+    "tokens": 118,
+    "cost": 0.000236
+   },
+   "output": {
+    "tokens": 0,
+    "cost": 0.0
+   },
+   "total": {
+    "tokens": 118,
+    "cost": 0.000236
+   }
+  },
+  "response_time": 0.7093360424041748
+ },
+ "LP": {
+  "predicted_links": [],
+  "response_time": 0,
+  "model_usage": {
+   "model": "anthropic/claude-haiku-5-5",
+   "input": {
+    "tokens": 0,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 0,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 0,
+    "cost": 0
+   }
+  },
+  "topic_node": {
+   "mention_id": 1,
+   "mention_text": "Bluetooth (Application)",
+   "mention_class": "Exploit Target",
+   "entity_id": 11,
+   "mention_merged": [
+    "macOS (System)",
+    "iOS (System)",
+    "Android (System)",
+    "Linux (System)",
+    "targeted device (System)",
+    "victim's phone (System)",
+    "victim's computer (System)",
+    "Linux computer (System)"
+   ],
+   "entity_text": "targeted device (System)"
+  },
+  "main_nodes": [],
+  "subgraphs": [
+   [
+    0,
+    1,
+    8,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ]
+  ],
+  "subgraph_num": 1
+ }
+}

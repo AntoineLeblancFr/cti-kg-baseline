@@ -1,0 +1,440 @@
+{
+ "nodes": [
+  {
+   "id": "G1",
+   "type": "Organization",
+   "mentions": [
+    "Unit 42"
+   ]
+  },
+  {
+   "id": "G2",
+   "type": "Time",
+   "mentions": [
+    "July 11, 2023",
+    "2022"
+   ]
+  },
+  {
+   "id": "G3",
+   "type": "Malware",
+   "mentions": [
+    "P2PInfect"
+   ]
+  },
+  {
+   "id": "G4",
+   "type": "Tool",
+   "mentions": [
+    "Rust"
+   ]
+  },
+  {
+   "id": "G5",
+   "type": "Malware Characteristic:Capability",
+   "mentions": [
+    "cross-platform infections"
+   ]
+  },
+  {
+   "id": "G6",
+   "type": "Infrastructure",
+   "mentions": [
+    "Redis"
+   ]
+  },
+  {
+   "id": "G7",
+   "type": "Infrastructure",
+   "mentions": [
+    "cloud environments"
+   ]
+  },
+  {
+   "id": "G8",
+   "type": "Infrastructure",
+   "mentions": [
+    "Linux"
+   ]
+  },
+  {
+   "id": "G9",
+   "type": "Infrastructure",
+   "mentions": [
+    "Windows"
+   ]
+  },
+  {
+   "id": "G10",
+   "type": "Vulnerability",
+   "mentions": [
+    "CVE-2022-0543"
+   ]
+  },
+  {
+   "id": "G11",
+   "type": "Organization",
+   "mentions": [
+    "NIST National Vulnerability Database"
+   ]
+  },
+  {
+   "id": "G12",
+   "type": "Attacker",
+   "mentions": [
+    "threat actors"
+   ]
+  },
+  {
+   "id": "G13",
+   "type": "Time",
+   "mentions": [
+    "last two weeks"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "G1",
+   "target": "G3",
+   "relation": "discovered",
+   "chunk": 0,
+   "source_surface": "Unit 42",
+   "target_surface": "P2PInfect"
+  },
+  {
+   "source": "G3",
+   "target": "G2",
+   "relation": "discovered on",
+   "chunk": 0,
+   "source_surface": "P2PInfect",
+   "target_surface": "July 11, 2023"
+  },
+  {
+   "source": "G3",
+   "target": "G4",
+   "relation": "written in",
+   "chunk": 0,
+   "source_surface": "P2PInfect",
+   "target_surface": "Rust"
+  },
+  {
+   "source": "G3",
+   "target": "G5",
+   "relation": "capable of",
+   "chunk": 0,
+   "source_surface": "P2PInfect",
+   "target_surface": "cross-platform infections"
+  },
+  {
+   "source": "G3",
+   "target": "G6",
+   "relation": "targets",
+   "chunk": 0,
+   "source_surface": "P2PInfect",
+   "target_surface": "Redis"
+  },
+  {
+   "source": "G6",
+   "target": "G7",
+   "relation": "used within",
+   "chunk": 0,
+   "source_surface": "Redis",
+   "target_surface": "cloud environments"
+  },
+  {
+   "source": "G6",
+   "target": "G8",
+   "relation": "run on",
+   "chunk": 0,
+   "source_surface": "Redis",
+   "target_surface": "Linux"
+  },
+  {
+   "source": "G6",
+   "target": "G9",
+   "relation": "run on",
+   "chunk": 0,
+   "source_surface": "Redis",
+   "target_surface": "Windows"
+  },
+  {
+   "source": "G3",
+   "target": "G10",
+   "relation": "exploits",
+   "chunk": 0,
+   "source_surface": "P2PInfect",
+   "target_surface": "CVE-2022-0543"
+  },
+  {
+   "source": "G10",
+   "target": "G2",
+   "relation": "disclosed in",
+   "chunk": 0,
+   "source_surface": "CVE-2022-0543",
+   "target_surface": "2022"
+  },
+  {
+   "source": "G10",
+   "target": "G11",
+   "relation": "rated in",
+   "chunk": 0,
+   "source_surface": "CVE-2022-0543",
+   "target_surface": "NIST National Vulnerability Database"
+  },
+  {
+   "source": "G12",
+   "target": "G10",
+   "relation": "could conduct attack using",
+   "chunk": 0,
+   "source_surface": "threat actors",
+   "target_surface": "CVE-2022-0543"
+  },
+  {
+   "source": "G1",
+   "target": "G6",
+   "relation": "identified",
+   "chunk": 0,
+   "source_surface": "Unit 42",
+   "target_surface": "Redis"
+  },
+  {
+   "source": "G1",
+   "target": "G13",
+   "relation": "identified over",
+   "chunk": 0,
+   "source_surface": "Unit 42",
+   "target_surface": "last two weeks"
+  }
+ ],
+ "triples": [
+  {
+   "subject": "Unit 42",
+   "relation": "discovered",
+   "object": "P2PInfect",
+   "subject_surface": "Unit 42",
+   "object_surface": "P2PInfect",
+   "subject_mentions": [
+    "Unit 42"
+   ],
+   "object_mentions": [
+    "P2PInfect"
+   ],
+   "subject_type": "Organization",
+   "object_type": "Malware"
+  },
+  {
+   "subject": "P2PInfect",
+   "relation": "discovered on",
+   "object": "July 11, 2023",
+   "subject_surface": "P2PInfect",
+   "object_surface": "July 11, 2023",
+   "subject_mentions": [
+    "P2PInfect"
+   ],
+   "object_mentions": [
+    "July 11, 2023",
+    "2022"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Time"
+  },
+  {
+   "subject": "P2PInfect",
+   "relation": "written in",
+   "object": "Rust",
+   "subject_surface": "P2PInfect",
+   "object_surface": "Rust",
+   "subject_mentions": [
+    "P2PInfect"
+   ],
+   "object_mentions": [
+    "Rust"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Tool"
+  },
+  {
+   "subject": "P2PInfect",
+   "relation": "capable of",
+   "object": "cross-platform infections",
+   "subject_surface": "P2PInfect",
+   "object_surface": "cross-platform infections",
+   "subject_mentions": [
+    "P2PInfect"
+   ],
+   "object_mentions": [
+    "cross-platform infections"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic:Capability"
+  },
+  {
+   "subject": "P2PInfect",
+   "relation": "targets",
+   "object": "Redis",
+   "subject_surface": "P2PInfect",
+   "object_surface": "Redis",
+   "subject_mentions": [
+    "P2PInfect"
+   ],
+   "object_mentions": [
+    "Redis"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Infrastructure"
+  },
+  {
+   "subject": "Redis",
+   "relation": "used within",
+   "object": "cloud environments",
+   "subject_surface": "Redis",
+   "object_surface": "cloud environments",
+   "subject_mentions": [
+    "Redis"
+   ],
+   "object_mentions": [
+    "cloud environments"
+   ],
+   "subject_type": "Infrastructure",
+   "object_type": "Infrastructure"
+  },
+  {
+   "subject": "Redis",
+   "relation": "run on",
+   "object": "Linux",
+   "subject_surface": "Redis",
+   "object_surface": "Linux",
+   "subject_mentions": [
+    "Redis"
+   ],
+   "object_mentions": [
+    "Linux"
+   ],
+   "subject_type": "Infrastructure",
+   "object_type": "Infrastructure"
+  },
+  {
+   "subject": "Redis",
+   "relation": "run on",
+   "object": "Windows",
+   "subject_surface": "Redis",
+   "object_surface": "Windows",
+   "subject_mentions": [
+    "Redis"
+   ],
+   "object_mentions": [
+    "Windows"
+   ],
+   "subject_type": "Infrastructure",
+   "object_type": "Infrastructure"
+  },
+  {
+   "subject": "P2PInfect",
+   "relation": "exploits",
+   "object": "CVE-2022-0543",
+   "subject_surface": "P2PInfect",
+   "object_surface": "CVE-2022-0543",
+   "subject_mentions": [
+    "P2PInfect"
+   ],
+   "object_mentions": [
+    "CVE-2022-0543"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Vulnerability"
+  },
+  {
+   "subject": "CVE-2022-0543",
+   "relation": "disclosed in",
+   "object": "July 11, 2023",
+   "subject_surface": "CVE-2022-0543",
+   "object_surface": "2022",
+   "subject_mentions": [
+    "CVE-2022-0543"
+   ],
+   "object_mentions": [
+    "July 11, 2023",
+    "2022"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Time"
+  },
+  {
+   "subject": "CVE-2022-0543",
+   "relation": "rated in",
+   "object": "NIST National Vulnerability Database",
+   "subject_surface": "CVE-2022-0543",
+   "object_surface": "NIST National Vulnerability Database",
+   "subject_mentions": [
+    "CVE-2022-0543"
+   ],
+   "object_mentions": [
+    "NIST National Vulnerability Database"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Organization"
+  },
+  {
+   "subject": "threat actors",
+   "relation": "could conduct attack using",
+   "object": "CVE-2022-0543",
+   "subject_surface": "threat actors",
+   "object_surface": "CVE-2022-0543",
+   "subject_mentions": [
+    "threat actors"
+   ],
+   "object_mentions": [
+    "CVE-2022-0543"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Vulnerability"
+  },
+  {
+   "subject": "Unit 42",
+   "relation": "identified",
+   "object": "Redis",
+   "subject_surface": "Unit 42",
+   "object_surface": "Redis",
+   "subject_mentions": [
+    "Unit 42"
+   ],
+   "object_mentions": [
+    "Redis"
+   ],
+   "subject_type": "Organization",
+   "object_type": "Infrastructure"
+  },
+  {
+   "subject": "Unit 42",
+   "relation": "identified over",
+   "object": "last two weeks",
+   "subject_surface": "Unit 42",
+   "object_surface": "last two weeks",
+   "subject_mentions": [
+    "Unit 42"
+   ],
+   "object_mentions": [
+    "last two weeks"
+   ],
+   "subject_type": "Organization",
+   "object_type": "Time"
+  }
+ ],
+ "merge_stats": {
+  "removed_by_cleaner": 0,
+  "similarity_backend": "basel/ATTACK-BERT"
+ },
+ "doc": "peer-to-peer-worm-p2pinfect",
+ "n_chunks": 1,
+ "parse_failures": 0,
+ "refusals": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "On July 11, 2023, Unit 42 cloud researchers discovered a new peer-to-peer (P2P) worm we call P2PInfect. Written in Rust, a highly scalable and cloud-friendly programming language, this worm is capable of cross-platform infections and targets Redis, a popular open-source database application that is heavily used within cloud environments. Redis instances can be run on both Linux and Windows operating systems. Unit 42 researchers have identified over 307,000 unique Redis systems communicating publicly over the last two weeks, of which 934 may be vulnerable to this P2P worm variant. While not all of the 307,000 Redis instances will be vulnerable, the worm will still target these systems and attempt the compromise. The P2PInfect worm infects vulnerable Redis instances by exploiting the Lua sandbox escape vulnerability, CVE-2022-0543. While the vulnerability was disclosed in 2022, its scope is not fully known at this point. However, it is rated in the NIST National Vulnerability Database with a Critical CVSS score of 10.0. Additionally, the fact that P2PInfect exploits Redis servers running on both Linux and Windows operating systems makes it more scalable and potent than other worms. The P2P worm observed by Unit 42 researchers serves as an example of a serious attack threat actors could conduct using this vulnerability.",
+   "raw": "<thinking>\n1. Entities and types:\n   - Time: \"July 11, 2023\", \"last two weeks\", \"2022\".\n   - Organization: \"Unit 42\" (security vendor), \"NIST National Vulnerability Database\".\n   - Malware: \"P2PInfect\". The mentions \"peer-to-peer (P2P) worm\", \"P2PInfect worm\" and \"P2P worm\" refer to the same worm, so they reuse the P2PInfect entity.\n   - Tool: \"Rust\" (the programming language the worm is written in).\n   - Malware Characteristic:Capability: \"cross-platform infections\".\n   - Infrastructure: \"Redis\", \"cloud environments\", \"Linux\", \"Windows\".\n   - Vulnerability: \"CVE-2022-0543\", also called the \"Lua sandbox escape vulnerability\", so both mentions reuse one entity.\n   - Attacker: \"threat actors\".\n\n2. Facts stated by the text:\n   - Unit 42 discovered P2PInfect on July 11, 2023.\n   - P2PInfect is written in Rust, is capable of cross-platform infections, and targets Redis.\n   - Redis is used within cloud environments and runs on Linux and Windows.\n   - P2PInfect exploits CVE-2022-0543, which was disclosed in 2022.\n   - CVE-2022-0543 is rated in the NIST National Vulnerability Database.\n   - Threat actors could conduct attacks using CVE-2022-0543.\n   - Unit 42 identified Redis systems over the last two weeks.\n\n3. Check: every relation is a short predicate taken from the text and runs from subject to object. No fact is invented.\n</thinking>\n<json>\n{\"entities\":[{\"id\":\"C0_E1\",\"type\":\"Organization\",\"mention\":\"Unit 42\"},{\"id\":\"C0_E2\",\"type\":\"Time\",\"mention\":\"July 11, 2023\"},{\"id\":\"C0_E3\",\"type\":\"Malware\",\"mention\":\"P2PInfect\"},{\"id\":\"C0_E4\",\"type\":\"Tool\",\"mention\":\"Rust\"},{\"id\":\"C0_E5\",\"type\":\"Malware Characteristic:Capability\",\"mention\":\"cross-platform infections\"},{\"id\":\"C0_E6\",\"type\":\"Infrastructure\",\"mention\":\"Redis\"},{\"id\":\"C0_E7\",\"type\":\"Infrastructure\",\"mention\":\"cloud environments\"},{\"id\":\"C0_E8\",\"type\":\"Infrastructure\",\"mention\":\"Linux\"},{\"id\":\"C0_E9\",\"type\":\"Infrastructure\",\"mention\":\"Windows\"},{\"id\":\"C0_E10\",\"type\":\"Vulnerability\",\"mention\":\"CVE-2022-0543\"},{\"id\":\"C0_E11\",\"type\":\"Time\",\"mention\":\"2022\"},{\"id\":\"C0_E12\",\"type\":\"Organization\",\"mention\":\"NIST National Vulnerability Database\"},{\"id\":\"C0_E13\",\"type\":\"Attacker\",\"mention\":\"threat actors\"},{\"id\":\"C0_E14\",\"type\":\"Time\",\"mention\":\"last two weeks\"}],\n\"relations\":[{\"source\":\"C0_E1\",\"target\":\"C0_E3\",\"relation_type\":\"discovered\"},{\"source\":\"C0_E3\",\"target\":\"C0_E2\",\"relation_type\":\"discovered on\"},{\"source\":\"C0_E3\",\"target\":\"C0_E4\",\"relation_type\":\"written in\"},{\"source\":\"C0_E3\",\"target\":\"C0_E5\",\"relation_type\":\"capable of\"},{\"source\":\"C0_E3\",\"target\":\"C0_E6\",\"relation_type\":\"targets\"},{\"source\":\"C0_E6\",\"target\":\"C0_E7\",\"relation_type\":\"used within\"},{\"source\":\"C0_E6\",\"target\":\"C0_E8\",\"relation_type\":\"run on\"},{\"source\":\"C0_E6\",\"target\":\"C0_E9\",\"relation_type\":\"run on\"},{\"source\":\"C0_E3\",\"target\":\"C0_E10\",\"relation_type\":\"exploits\"},{\"source\":\"C0_E10\",\"target\":\"C0_E11\",\"relation_type\":\"disclosed in\"},{\"source\":\"C0_E10\",\"target\":\"C0_E12\",\"relation_type\":\"rated in\"},{\"source\":\"C0_E13\",\"target\":\"C0_E10\",\"relation_type\":\"could conduct attack using\"},{\"source\":\"C0_E1\",\"target\":\"C0_E6\",\"relation_type\":\"identified\"},{\"source\":\"C0_E1\",\"target\":\"C0_E14\",\"relation_type\":\"identified over\"}]}\n</json>",
+   "parse_error": null
+  }
+ ]
+}

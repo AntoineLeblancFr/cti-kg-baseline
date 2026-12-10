@@ -1,0 +1,343 @@
+{
+ "doc": "cadet-blizzard-emerges-as-a-novel-and-distinct-russian-threat-actor",
+ "triples": [
+  {
+   "subject": "Microsoft Threat Intelligence",
+   "relation": "shares details about",
+   "object": "techniques",
+   "subject_mentions": [
+    "Microsoft Threat Intelligence"
+   ],
+   "object_mentions": [
+    "techniques"
+   ],
+   "subject_surface": "Microsoft Threat Intelligence",
+   "object_surface": "techniques",
+   "subject_type": "Organization",
+   "object_type": "Malware Characteristic:Behavior",
+   "stage": "EA"
+  },
+  {
+   "subject": "Cadet Blizzard",
+   "relation": "was formerly tracked as",
+   "object": "DEV-0586",
+   "subject_mentions": [
+    "Cadet Blizzard",
+    "Forest Blizzard",
+    "Seashell Blizzard"
+   ],
+   "object_mentions": [
+    "DEV-0586"
+   ],
+   "subject_surface": "Cadet Blizzard",
+   "object_surface": "DEV-0586",
+   "subject_type": "Attacker",
+   "object_type": "Attacker",
+   "stage": "EA"
+  },
+  {
+   "subject": "Cadet Blizzard",
+   "relation": "is a",
+   "object": "Russian state-sponsored threat actor",
+   "subject_mentions": [
+    "Cadet Blizzard",
+    "Forest Blizzard",
+    "Seashell Blizzard"
+   ],
+   "object_mentions": [
+    "Russian state-sponsored threat actor"
+   ],
+   "subject_surface": "Cadet Blizzard",
+   "object_surface": "Russian state-sponsored threat actor",
+   "subject_type": "Attacker",
+   "object_type": "Attacker",
+   "stage": "EA"
+  },
+  {
+   "subject": "Cadet Blizzard",
+   "relation": "is associated with",
+   "object": "Russian General Staff Main Intelligence Directorate",
+   "subject_mentions": [
+    "Cadet Blizzard",
+    "Forest Blizzard",
+    "Seashell Blizzard"
+   ],
+   "object_mentions": [
+    "Russian General Staff Main Intelligence Directorate"
+   ],
+   "subject_surface": "Cadet Blizzard",
+   "object_surface": "Russian General Staff Main Intelligence Directorate",
+   "subject_type": "Attacker",
+   "object_type": "Organization",
+   "stage": "EA"
+  },
+  {
+   "subject": "Cadet Blizzard",
+   "relation": "is separate from",
+   "object": "Cadet Blizzard",
+   "subject_mentions": [
+    "Cadet Blizzard",
+    "Forest Blizzard",
+    "Seashell Blizzard"
+   ],
+   "object_mentions": [
+    "Cadet Blizzard",
+    "Forest Blizzard",
+    "Seashell Blizzard"
+   ],
+   "subject_surface": "Cadet Blizzard",
+   "object_surface": "Forest Blizzard",
+   "subject_type": "Attacker",
+   "object_type": "Attacker",
+   "stage": "EA"
+  },
+  {
+   "subject": "Cadet Blizzard",
+   "relation": "is separate from",
+   "object": "Cadet Blizzard",
+   "subject_mentions": [
+    "Cadet Blizzard",
+    "Forest Blizzard",
+    "Seashell Blizzard"
+   ],
+   "object_mentions": [
+    "Cadet Blizzard",
+    "Seashell Blizzard",
+    "Forest Blizzard"
+   ],
+   "subject_surface": "Cadet Blizzard",
+   "object_surface": "Seashell Blizzard",
+   "subject_type": "Attacker",
+   "object_type": "Attacker",
+   "stage": "EA"
+  },
+  {
+   "subject": "Cadet Blizzard",
+   "relation": "is also known as",
+   "object": "STRONTIUM",
+   "subject_mentions": [
+    "Cadet Blizzard",
+    "Forest Blizzard",
+    "Seashell Blizzard"
+   ],
+   "object_mentions": [
+    "STRONTIUM",
+    "IRIDIUM"
+   ],
+   "subject_surface": "Forest Blizzard",
+   "object_surface": "STRONTIUM",
+   "subject_type": "Attacker",
+   "object_type": "Attacker",
+   "stage": "EA"
+  },
+  {
+   "subject": "Cadet Blizzard",
+   "relation": "is also known as",
+   "object": "STRONTIUM",
+   "subject_mentions": [
+    "Cadet Blizzard",
+    "Seashell Blizzard",
+    "Forest Blizzard"
+   ],
+   "object_mentions": [
+    "STRONTIUM",
+    "IRIDIUM"
+   ],
+   "subject_surface": "Seashell Blizzard",
+   "object_surface": "IRIDIUM",
+   "subject_type": "Attacker",
+   "object_type": "Attacker",
+   "stage": "EA"
+  },
+  {
+   "subject": "Cadet Blizzard",
+   "relation": "conducted",
+   "object": "destructive cyber operations",
+   "subject_mentions": [
+    "Cadet Blizzard",
+    "Forest Blizzard",
+    "Seashell Blizzard"
+   ],
+   "object_mentions": [
+    "destructive cyber operations",
+    "defacements of Ukrainian organization websites",
+    "military objectives in Ukraine"
+   ],
+   "subject_surface": "Cadet Blizzard",
+   "object_surface": "destructive cyber operations",
+   "subject_type": "Attacker",
+   "object_type": "Event",
+   "stage": "EA"
+  },
+  {
+   "subject": "destructive cyber operations",
+   "relation": "support",
+   "object": "destructive cyber operations",
+   "subject_mentions": [
+    "destructive cyber operations",
+    "defacements of Ukrainian organization websites",
+    "military objectives in Ukraine"
+   ],
+   "object_mentions": [
+    "destructive cyber operations",
+    "military objectives in Ukraine",
+    "defacements of Ukrainian organization websites"
+   ],
+   "subject_surface": "destructive cyber operations",
+   "object_surface": "military objectives in Ukraine",
+   "subject_type": "Event",
+   "object_type": "Event",
+   "stage": "EA"
+  },
+  {
+   "subject": "Cadet Blizzard",
+   "relation": "created and deployed",
+   "object": "WhisperGate",
+   "subject_mentions": [
+    "Cadet Blizzard",
+    "Forest Blizzard",
+    "Seashell Blizzard"
+   ],
+   "object_mentions": [
+    "WhisperGate"
+   ],
+   "subject_surface": "Cadet Blizzard",
+   "object_surface": "WhisperGate",
+   "subject_type": "Attacker",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "WhisperGate",
+   "relation": "is a",
+   "object": "destructive capability",
+   "subject_mentions": [
+    "WhisperGate"
+   ],
+   "object_mentions": [
+    "destructive capability"
+   ],
+   "subject_surface": "WhisperGate",
+   "object_surface": "destructive capability",
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic:Capability",
+   "stage": "EA"
+  },
+  {
+   "subject": "WhisperGate",
+   "relation": "wipes",
+   "object": "Master Boot Records",
+   "subject_mentions": [
+    "WhisperGate"
+   ],
+   "object_mentions": [
+    "Master Boot Records"
+   ],
+   "subject_surface": "WhisperGate",
+   "object_surface": "Master Boot Records",
+   "subject_type": "Malware",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "WhisperGate",
+   "relation": "targeted",
+   "object": "Ukrainian government organizations",
+   "subject_mentions": [
+    "WhisperGate"
+   ],
+   "object_mentions": [
+    "Ukrainian government organizations"
+   ],
+   "subject_surface": "WhisperGate",
+   "object_surface": "Ukrainian government organizations",
+   "subject_type": "Malware",
+   "object_type": "Organization",
+   "stage": "EA"
+  },
+  {
+   "subject": "Cadet Blizzard",
+   "relation": "is linked to",
+   "object": "destructive cyber operations",
+   "subject_mentions": [
+    "Cadet Blizzard",
+    "Forest Blizzard",
+    "Seashell Blizzard"
+   ],
+   "object_mentions": [
+    "destructive cyber operations",
+    "defacements of Ukrainian organization websites",
+    "military objectives in Ukraine"
+   ],
+   "subject_surface": "Cadet Blizzard",
+   "object_surface": "defacements of Ukrainian organization websites",
+   "subject_type": "Attacker",
+   "object_type": "Event",
+   "stage": "EA"
+  },
+  {
+   "subject": "Cadet Blizzard",
+   "relation": "is linked to",
+   "object": "Free Civilian",
+   "subject_mentions": [
+    "Cadet Blizzard",
+    "Forest Blizzard",
+    "Seashell Blizzard"
+   ],
+   "object_mentions": [
+    "Free Civilian"
+   ],
+   "subject_surface": "Cadet Blizzard",
+   "object_surface": "Free Civilian",
+   "subject_type": "Attacker",
+   "object_type": "Infrastructure",
+   "stage": "EA"
+  },
+  {
+   "subject": "Free Civilian",
+   "relation": "is a",
+   "object": "hack-and-leak forum",
+   "subject_mentions": [
+    "Free Civilian"
+   ],
+   "object_mentions": [
+    "hack-and-leak forum"
+   ],
+   "subject_surface": "Free Civilian",
+   "object_surface": "hack-and-leak forum",
+   "subject_type": "Infrastructure",
+   "object_type": "Infrastructure",
+   "stage": "EA"
+  },
+  {
+   "subject": "WhisperGate",
+   "relation": "was deployed before",
+   "object": "defacements of Ukrainian organization websites",
+   "subject_mentions": [
+    "WhisperGate"
+   ],
+   "object_mentions": [
+    "defacements of Ukrainian organization websites",
+    "Russian invasion of Ukraine",
+    "military objectives in Ukraine"
+   ],
+   "subject_surface": "WhisperGate",
+   "object_surface": "Russian invasion of Ukraine",
+   "subject_type": "Malware",
+   "object_type": "Event",
+   "stage": "EA"
+  },
+  {
+   "subject": "Microsoft Threat Intelligence",
+   "relation": "tracks",
+   "object": "Cadet Blizzard",
+   "subject_mentions": [
+    "Microsoft Threat Intelligence"
+   ],
+   "object_mentions": [
+    "Cadet Blizzard"
+   ],
+   "stage": "LP"
+  }
+ ]
+}

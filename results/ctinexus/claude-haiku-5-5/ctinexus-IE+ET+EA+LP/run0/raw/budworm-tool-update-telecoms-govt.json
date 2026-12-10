@@ -1,0 +1,178 @@
+{
+ "text": "The Budworm advanced persistent threat (APT) group continues to actively develop its toolset. Most recently, the Threat Hunter Team in Symantec, part of Broadcom, discovered Budworm using an updated version of one of its key tools to target a Middle Eastern telecommunications organization and an Asian government. Both attacks occurred in August 2023. Budworm (aka LuckyMouse, Emissary Panda, APT27) deployed a previously unseen variant of its SysUpdate backdoor (SysUpdate DLL inicore_v2.3.30.dll). SysUpdate is exclusively used by Budworm. As well as its custom malware, Budworm also used a variety of living-off-the-land and publicly available tools in these attacks. It appears the activity by the group may have been stopped early in the attack chain as the only malicious activity seen on infected machines is credential harvesting.",
+ "IE": {
+  "triplets": [
+   {
+    "subject": "Budworm (Threat Actor)",
+    "relation": "is also known as",
+    "object": "LuckyMouse (Threat Actor)"
+   },
+   {
+    "subject": "Budworm (Threat Actor)",
+    "relation": "is also known as",
+    "object": "Emissary Panda (Threat Actor)"
+   },
+   {
+    "subject": "Budworm (Threat Actor)",
+    "relation": "is also known as",
+    "object": "APT27 (Threat Actor)"
+   },
+   {
+    "subject": "Symantec (Organization)",
+    "relation": "discovered",
+    "object": "Budworm (Threat Actor)"
+   },
+   {
+    "subject": "Budworm (Threat Actor)",
+    "relation": "targeted",
+    "object": "Middle Eastern telecommunications organization (Organization)"
+   },
+   {
+    "subject": "Budworm (Threat Actor)",
+    "relation": "targeted",
+    "object": "Asian government (Organization)"
+   },
+   {
+    "subject": "Budworm (Threat Actor)",
+    "relation": "attacks occurred in",
+    "object": "August 2023 (Time)"
+   },
+   {
+    "subject": "Budworm (Threat Actor)",
+    "relation": "deployed",
+    "object": "SysUpdate (Malware)"
+   },
+   {
+    "subject": "SysUpdate (Malware)",
+    "relation": "has DLL file",
+    "object": "inicore_v2.3.30.dll (Indicator)"
+   },
+   {
+    "subject": "SysUpdate (Malware)",
+    "relation": "is exclusively used by",
+    "object": "Budworm (Threat Actor)"
+   },
+   {
+    "subject": "Budworm (Threat Actor)",
+    "relation": "uses",
+    "object": "living-off-the-land (Attack Pattern)"
+   },
+   {
+    "subject": "Budworm (Threat Actor)",
+    "relation": "uses",
+    "object": "publicly available tools (Malware Type)"
+   },
+   {
+    "subject": "Budworm (Threat Actor)",
+    "relation": "performs",
+    "object": "credential harvesting (Attack Pattern)"
+   }
+  ],
+  "triples_count": 13,
+  "model_usage": {
+   "model": "anthropic/claude-haiku-5-5",
+   "input": {
+    "tokens": 3693,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 1663,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 5356,
+    "cost": 0
+   }
+  },
+  "response_time": 6.485717058181763,
+  "Prompt": {
+   "prompt_template": "ie.jinja",
+   "demo_retriever": "kNN",
+   "demos": [
+    [
+     "in-depth-look-at-apt35-aka-charming-kitten.json",
+     0.11644207857731467
+    ],
+    [
+     "grayfly-china-sidewalk-malware.json",
+     0.12454229048861669
+    ],
+    [
+     "iran-apt-seedworm-africa-telecoms.json",
+     0.2105402753091587
+    ]
+   ],
+   "demo_number": 3,
+   "permutation": "asc"
+  }
+ },
+ "ET": {
+  "typed_triplets": [],
+  "response_time": 6.570840835571289,
+  "model_usage": {
+   "model": "anthropic/claude-haiku-5-5",
+   "input": {
+    "tokens": 2513,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 2069,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 4582,
+    "cost": 0
+   }
+  }
+ },
+ "EA": {
+  "aligned_triplets": [],
+  "mentions_num": 0,
+  "entity_num": 0,
+  "model_usage": {
+   "model": "gemini-embedding-001",
+   "input": {
+    "tokens": 0,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 0,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 0,
+    "cost": 0
+   }
+  },
+  "response_time": 0
+ },
+ "LP": {
+  "predicted_links": [],
+  "response_time": 0,
+  "model_usage": {
+   "model": "anthropic/claude-haiku-5-5",
+   "input": {
+    "tokens": 0,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 0,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 0,
+    "cost": 0
+   }
+  },
+  "topic_node": {
+   "entity_id": -1,
+   "entity_text": "",
+   "mention_text": "",
+   "mention_class": "default",
+   "mention_merged": []
+  },
+  "main_nodes": [],
+  "subgraphs": [],
+  "subgraph_num": 0
+ }
+}

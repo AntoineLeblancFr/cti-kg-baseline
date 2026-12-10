@@ -1,0 +1,270 @@
+{
+ "nodes": [
+  {
+   "id": "G2",
+   "type": "Attacker",
+   "mentions": [
+    "Cadet Blizzard"
+   ]
+  },
+  {
+   "id": "G4",
+   "type": "Organization",
+   "mentions": [
+    "Russian General Staff Main Intelligence Directorate (GRU)"
+   ]
+  },
+  {
+   "id": "G5",
+   "type": "Attacker",
+   "mentions": [
+    "Forest Blizzard (STRONTIUM)"
+   ]
+  },
+  {
+   "id": "G6",
+   "type": "Attacker",
+   "mentions": [
+    "Seashell Blizzard (IRIDIUM)"
+   ]
+  },
+  {
+   "id": "G8",
+   "type": "Malware",
+   "mentions": [
+    "WhisperGate"
+   ]
+  },
+  {
+   "id": "G9",
+   "type": "Malware Characteristic:Capability",
+   "mentions": [
+    "wipes Master Boot Records (MBRs)"
+   ]
+  },
+  {
+   "id": "G10",
+   "type": "Organization",
+   "mentions": [
+    "Ukrainian government organizations"
+   ]
+  },
+  {
+   "id": "G11",
+   "type": "Event",
+   "mentions": [
+    "defacements of several Ukrainian organization websites"
+   ]
+  },
+  {
+   "id": "G12",
+   "type": "Event",
+   "mentions": [
+    "hack-and-leak forum known as “Free Civilian”"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "G2",
+   "target": "G4",
+   "relation": "associated with",
+   "chunk": 0,
+   "source_surface": "Cadet Blizzard",
+   "target_surface": "Russian General Staff Main Intelligence Directorate (GRU)"
+  },
+  {
+   "source": "G2",
+   "target": "G5",
+   "relation": "separate from",
+   "chunk": 0,
+   "source_surface": "Cadet Blizzard",
+   "target_surface": "Forest Blizzard (STRONTIUM)"
+  },
+  {
+   "source": "G2",
+   "target": "G6",
+   "relation": "separate from",
+   "chunk": 0,
+   "source_surface": "Cadet Blizzard",
+   "target_surface": "Seashell Blizzard (IRIDIUM)"
+  },
+  {
+   "source": "G2",
+   "target": "G8",
+   "relation": "deployed",
+   "chunk": 0,
+   "source_surface": "Cadet Blizzard",
+   "target_surface": "WhisperGate"
+  },
+  {
+   "source": "G8",
+   "target": "G9",
+   "relation": "has",
+   "chunk": 0,
+   "source_surface": "WhisperGate",
+   "target_surface": "wipes Master Boot Records (MBRs)"
+  },
+  {
+   "source": "G8",
+   "target": "G10",
+   "relation": "targeted",
+   "chunk": 0,
+   "source_surface": "WhisperGate",
+   "target_surface": "Ukrainian government organizations"
+  },
+  {
+   "source": "G2",
+   "target": "G11",
+   "relation": "linked to",
+   "chunk": 0,
+   "source_surface": "Cadet Blizzard",
+   "target_surface": "defacements of several Ukrainian organization websites"
+  },
+  {
+   "source": "G2",
+   "target": "G12",
+   "relation": "linked to",
+   "chunk": 0,
+   "source_surface": "Cadet Blizzard",
+   "target_surface": "hack-and-leak forum known as “Free Civilian”"
+  }
+ ],
+ "triples": [
+  {
+   "subject": "Cadet Blizzard",
+   "relation": "associated with",
+   "object": "Russian General Staff Main Intelligence Directorate (GRU)",
+   "subject_surface": "Cadet Blizzard",
+   "object_surface": "Russian General Staff Main Intelligence Directorate (GRU)",
+   "subject_mentions": [
+    "Cadet Blizzard"
+   ],
+   "object_mentions": [
+    "Russian General Staff Main Intelligence Directorate (GRU)"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Organization"
+  },
+  {
+   "subject": "Cadet Blizzard",
+   "relation": "separate from",
+   "object": "Forest Blizzard (STRONTIUM)",
+   "subject_surface": "Cadet Blizzard",
+   "object_surface": "Forest Blizzard (STRONTIUM)",
+   "subject_mentions": [
+    "Cadet Blizzard"
+   ],
+   "object_mentions": [
+    "Forest Blizzard (STRONTIUM)"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Attacker"
+  },
+  {
+   "subject": "Cadet Blizzard",
+   "relation": "separate from",
+   "object": "Seashell Blizzard (IRIDIUM)",
+   "subject_surface": "Cadet Blizzard",
+   "object_surface": "Seashell Blizzard (IRIDIUM)",
+   "subject_mentions": [
+    "Cadet Blizzard"
+   ],
+   "object_mentions": [
+    "Seashell Blizzard (IRIDIUM)"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Attacker"
+  },
+  {
+   "subject": "Cadet Blizzard",
+   "relation": "deployed",
+   "object": "WhisperGate",
+   "subject_surface": "Cadet Blizzard",
+   "object_surface": "WhisperGate",
+   "subject_mentions": [
+    "Cadet Blizzard"
+   ],
+   "object_mentions": [
+    "WhisperGate"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Malware"
+  },
+  {
+   "subject": "WhisperGate",
+   "relation": "has",
+   "object": "wipes Master Boot Records (MBRs)",
+   "subject_surface": "WhisperGate",
+   "object_surface": "wipes Master Boot Records (MBRs)",
+   "subject_mentions": [
+    "WhisperGate"
+   ],
+   "object_mentions": [
+    "wipes Master Boot Records (MBRs)"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic:Capability"
+  },
+  {
+   "subject": "WhisperGate",
+   "relation": "targeted",
+   "object": "Ukrainian government organizations",
+   "subject_surface": "WhisperGate",
+   "object_surface": "Ukrainian government organizations",
+   "subject_mentions": [
+    "WhisperGate"
+   ],
+   "object_mentions": [
+    "Ukrainian government organizations"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Organization"
+  },
+  {
+   "subject": "Cadet Blizzard",
+   "relation": "linked to",
+   "object": "defacements of several Ukrainian organization websites",
+   "subject_surface": "Cadet Blizzard",
+   "object_surface": "defacements of several Ukrainian organization websites",
+   "subject_mentions": [
+    "Cadet Blizzard"
+   ],
+   "object_mentions": [
+    "defacements of several Ukrainian organization websites"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Event"
+  },
+  {
+   "subject": "Cadet Blizzard",
+   "relation": "linked to",
+   "object": "hack-and-leak forum known as “Free Civilian”",
+   "subject_surface": "Cadet Blizzard",
+   "object_surface": "hack-and-leak forum known as “Free Civilian”",
+   "subject_mentions": [
+    "Cadet Blizzard"
+   ],
+   "object_mentions": [
+    "hack-and-leak forum known as “Free Civilian”"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Event"
+  }
+ ],
+ "merge_stats": {
+  "removed_by_cleaner": 3,
+  "similarity_backend": "basel/ATTACK-BERT"
+ },
+ "doc": "cadet-blizzard-emerges-as-a-novel-and-distinct-russian-threat-actor",
+ "n_chunks": 1,
+ "parse_failures": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "Today, Microsoft Threat Intelligence is sharing updated details about techniques of a threat actor formerly tracked as DEV-0586—a distinct Russian state-sponsored threat actor that has now been elevated to the name Cadet Blizzard. Microsoft assesses that Cadet Blizzard operations are associated with the Russian General Staff Main Intelligence Directorate (GRU) but are separate from other known and more established GRU-affiliated groups such as Forest Blizzard (STRONTIUM) and Seashell Blizzard (IRIDIUM). While Microsoft constantly tracks a number of activity groups with varying degrees of Russian government affiliation, the emergence of a novel GRU affiliated actor, particularly one which has conducted destructive cyber operations likely supporting broader military objectives in Ukraine, is a notable development in the Russian cyber threat landscape. A month before Russia invaded Ukraine, Cadet Blizzard foreshadowed future destructive activity when it created and deployed WhisperGate, a destructive capability that wipes Master Boot Records (MBRs), against Ukrainian government organizations. Cadet Blizzard is also linked to the defacements of several Ukrainian organization websites, as well as multiple operations, including the hack-and-leak forum known as “Free Civilian”.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C0_E1\",\n      \"type\": \"Organization\",\n      \"mention\": \"Microsoft Threat Intelligence\"\n    },\n    {\n      \"id\": \"C0_E2\",\n      \"type\": \"Attacker\",\n      \"mention\": \"Cadet Blizzard\"\n    },\n    {\n      \"id\": \"C0_E3\",\n      \"type\": \"Location\",\n      \"mention\": \"Russian\"\n    },\n    {\n      \"id\": \"C0_E4\",\n      \"type\": \"Organization\",\n      \"mention\": \"Russian General Staff Main Intelligence Directorate (GRU)\"\n    },\n    {\n      \"id\": \"C0_E5\",\n      \"type\": \"Attacker\",\n      \"mention\": \"Forest Blizzard (STRONTIUM)\"\n    },\n    {\n      \"id\": \"C0_E6\",\n      \"type\": \"Attacker\",\n      \"mention\": \"Seashell Blizzard (IRIDIUM)\"\n    },\n    {\n      \"id\": \"C0_E7\",\n      \"type\": \"Location\",\n      \"mention\": \"Ukraine\"\n    },\n    {\n      \"id\": \"C0_E8\",\n      \"type\": \"Malware\",\n      \"mention\": \"WhisperGate\"\n    },\n    {\n      \"id\": \"C0_E9\",\n      \"type\": \"Malware Characteristic:Capability\",\n      \"mention\": \"wipes Master Boot Records (MBRs)\"\n    },\n    {\n      \"id\": \"C0_E10\",\n      \"type\": \"Organization\",\n      \"mention\": \"Ukrainian government organizations\"\n    },\n    {\n      \"id\": \"C0_E11\",\n      \"type\": \"Event\",\n      \"mention\": \"defacements of several Ukrainian organization websites\"\n    },\n    {\n      \"id\": \"C0_E12\",\n      \"type\": \"Event\",\n      \"mention\": \"hack-and-leak forum known as “Free Civilian”\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C0_E2\",\n      \"target\": \"C0_E4\",\n      \"relation_type\": \"associated with\"\n    },\n    {\n      \"source\": \"C0_E2\",\n      \"target\": \"C0_E5\",\n      \"relation_type\": \"separate from\"\n    },\n    {\n      \"source\": \"C0_E2\",\n      \"target\": \"C0_E6\",\n      \"relation_type\": \"separate from\"\n    },\n    {\n      \"source\": \"C0_E2\",\n      \"target\": \"C0_E8\",\n      \"relation_type\": \"deployed\"\n    },\n    {\n      \"source\": \"C0_E8\",\n      \"target\": \"C0_E9\",\n      \"relation_type\": \"has\"\n    },\n    {\n      \"source\": \"C0_E8\",\n      \"target\": \"C0_E10\",\n      \"relation_type\": \"targeted\"\n    },\n    {\n      \"source\": \"C0_E2\",\n      \"target\": \"C0_E11\",\n      \"relation_type\": \"linked to\"\n    },\n    {\n      \"source\": \"C0_E2\",\n      \"target\": \"C0_E12\",\n      \"relation_type\": \"linked to\"\n    }\n  ]\n}",
+   "parse_error": null
+  }
+ ]
+}

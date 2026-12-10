@@ -1,0 +1,481 @@
+{
+ "nodes": [
+  {
+   "id": "G1",
+   "type": "Organization",
+   "mentions": [
+    "Microsoft Threat Intelligence"
+   ]
+  },
+  {
+   "id": "G2",
+   "type": "Attacker",
+   "mentions": [
+    "Cadet Blizzard"
+   ]
+  },
+  {
+   "id": "G3",
+   "type": "Attacker",
+   "mentions": [
+    "DEV-0586"
+   ]
+  },
+  {
+   "id": "G4",
+   "type": "Organization",
+   "mentions": [
+    "Russian General Staff Main Intelligence Directorate (GRU)"
+   ]
+  },
+  {
+   "id": "G5",
+   "type": "Attacker",
+   "mentions": [
+    "Forest Blizzard (STRONTIUM)"
+   ]
+  },
+  {
+   "id": "G6",
+   "type": "Attacker",
+   "mentions": [
+    "Seashell Blizzard (IRIDIUM)"
+   ]
+  },
+  {
+   "id": "G7",
+   "type": "Event",
+   "mentions": [
+    "destructive cyber operations"
+   ]
+  },
+  {
+   "id": "G8",
+   "type": "Location",
+   "mentions": [
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "G9",
+   "type": "Location",
+   "mentions": [
+    "Russia"
+   ]
+  },
+  {
+   "id": "G10",
+   "type": "Time",
+   "mentions": [
+    "A month before Russia invaded Ukraine"
+   ]
+  },
+  {
+   "id": "G11",
+   "type": "Malware",
+   "mentions": [
+    "WhisperGate"
+   ]
+  },
+  {
+   "id": "G12",
+   "type": "Malware Characteristic:Capability",
+   "mentions": [
+    "wipes Master Boot Records (MBRs)"
+   ]
+  },
+  {
+   "id": "G13",
+   "type": "Organization",
+   "mentions": [
+    "Ukrainian government organizations"
+   ]
+  },
+  {
+   "id": "G14",
+   "type": "Event",
+   "mentions": [
+    "defacements of several Ukrainian organization websites"
+   ]
+  },
+  {
+   "id": "G15",
+   "type": "Infrastructure",
+   "mentions": [
+    "Ukrainian organization websites"
+   ]
+  },
+  {
+   "id": "G16",
+   "type": "Infrastructure",
+   "mentions": [
+    "Free Civilian"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "G1",
+   "target": "G2",
+   "relation": "tracks",
+   "chunk": 0,
+   "source_surface": "Microsoft Threat Intelligence",
+   "target_surface": "Cadet Blizzard"
+  },
+  {
+   "source": "G2",
+   "target": "G3",
+   "relation": "formerly tracked as",
+   "chunk": 0,
+   "source_surface": "Cadet Blizzard",
+   "target_surface": "DEV-0586"
+  },
+  {
+   "source": "G2",
+   "target": "G9",
+   "relation": "state-sponsored by",
+   "chunk": 0,
+   "source_surface": "Cadet Blizzard",
+   "target_surface": "Russia"
+  },
+  {
+   "source": "G2",
+   "target": "G4",
+   "relation": "is associated with",
+   "chunk": 0,
+   "source_surface": "Cadet Blizzard",
+   "target_surface": "Russian General Staff Main Intelligence Directorate (GRU)"
+  },
+  {
+   "source": "G5",
+   "target": "G4",
+   "relation": "is affiliated with",
+   "chunk": 0,
+   "source_surface": "Forest Blizzard (STRONTIUM)",
+   "target_surface": "Russian General Staff Main Intelligence Directorate (GRU)"
+  },
+  {
+   "source": "G6",
+   "target": "G4",
+   "relation": "is affiliated with",
+   "chunk": 0,
+   "source_surface": "Seashell Blizzard (IRIDIUM)",
+   "target_surface": "Russian General Staff Main Intelligence Directorate (GRU)"
+  },
+  {
+   "source": "G2",
+   "target": "G7",
+   "relation": "conducted",
+   "chunk": 0,
+   "source_surface": "Cadet Blizzard",
+   "target_surface": "destructive cyber operations"
+  },
+  {
+   "source": "G7",
+   "target": "G8",
+   "relation": "supporting military objectives in",
+   "chunk": 0,
+   "source_surface": "destructive cyber operations",
+   "target_surface": "Ukraine"
+  },
+  {
+   "source": "G2",
+   "target": "G11",
+   "relation": "created and deployed",
+   "chunk": 0,
+   "source_surface": "Cadet Blizzard",
+   "target_surface": "WhisperGate"
+  },
+  {
+   "source": "G11",
+   "target": "G12",
+   "relation": "has capability",
+   "chunk": 0,
+   "source_surface": "WhisperGate",
+   "target_surface": "wipes Master Boot Records (MBRs)"
+  },
+  {
+   "source": "G11",
+   "target": "G13",
+   "relation": "deployed against",
+   "chunk": 0,
+   "source_surface": "WhisperGate",
+   "target_surface": "Ukrainian government organizations"
+  },
+  {
+   "source": "G11",
+   "target": "G10",
+   "relation": "deployed",
+   "chunk": 0,
+   "source_surface": "WhisperGate",
+   "target_surface": "A month before Russia invaded Ukraine"
+  },
+  {
+   "source": "G2",
+   "target": "G14",
+   "relation": "is linked to",
+   "chunk": 0,
+   "source_surface": "Cadet Blizzard",
+   "target_surface": "defacements of several Ukrainian organization websites"
+  },
+  {
+   "source": "G14",
+   "target": "G15",
+   "relation": "targeted",
+   "chunk": 0,
+   "source_surface": "defacements of several Ukrainian organization websites",
+   "target_surface": "Ukrainian organization websites"
+  },
+  {
+   "source": "G2",
+   "target": "G16",
+   "relation": "is linked to",
+   "chunk": 0,
+   "source_surface": "Cadet Blizzard",
+   "target_surface": "Free Civilian"
+  }
+ ],
+ "triples": [
+  {
+   "subject": "Microsoft Threat Intelligence",
+   "relation": "tracks",
+   "object": "Cadet Blizzard",
+   "subject_surface": "Microsoft Threat Intelligence",
+   "object_surface": "Cadet Blizzard",
+   "subject_mentions": [
+    "Microsoft Threat Intelligence"
+   ],
+   "object_mentions": [
+    "Cadet Blizzard"
+   ],
+   "subject_type": "Organization",
+   "object_type": "Attacker"
+  },
+  {
+   "subject": "Cadet Blizzard",
+   "relation": "formerly tracked as",
+   "object": "DEV-0586",
+   "subject_surface": "Cadet Blizzard",
+   "object_surface": "DEV-0586",
+   "subject_mentions": [
+    "Cadet Blizzard"
+   ],
+   "object_mentions": [
+    "DEV-0586"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Attacker"
+  },
+  {
+   "subject": "Cadet Blizzard",
+   "relation": "state-sponsored by",
+   "object": "Russia",
+   "subject_surface": "Cadet Blizzard",
+   "object_surface": "Russia",
+   "subject_mentions": [
+    "Cadet Blizzard"
+   ],
+   "object_mentions": [
+    "Russia"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Location"
+  },
+  {
+   "subject": "Cadet Blizzard",
+   "relation": "is associated with",
+   "object": "Russian General Staff Main Intelligence Directorate (GRU)",
+   "subject_surface": "Cadet Blizzard",
+   "object_surface": "Russian General Staff Main Intelligence Directorate (GRU)",
+   "subject_mentions": [
+    "Cadet Blizzard"
+   ],
+   "object_mentions": [
+    "Russian General Staff Main Intelligence Directorate (GRU)"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Organization"
+  },
+  {
+   "subject": "Forest Blizzard (STRONTIUM)",
+   "relation": "is affiliated with",
+   "object": "Russian General Staff Main Intelligence Directorate (GRU)",
+   "subject_surface": "Forest Blizzard (STRONTIUM)",
+   "object_surface": "Russian General Staff Main Intelligence Directorate (GRU)",
+   "subject_mentions": [
+    "Forest Blizzard (STRONTIUM)"
+   ],
+   "object_mentions": [
+    "Russian General Staff Main Intelligence Directorate (GRU)"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Organization"
+  },
+  {
+   "subject": "Seashell Blizzard (IRIDIUM)",
+   "relation": "is affiliated with",
+   "object": "Russian General Staff Main Intelligence Directorate (GRU)",
+   "subject_surface": "Seashell Blizzard (IRIDIUM)",
+   "object_surface": "Russian General Staff Main Intelligence Directorate (GRU)",
+   "subject_mentions": [
+    "Seashell Blizzard (IRIDIUM)"
+   ],
+   "object_mentions": [
+    "Russian General Staff Main Intelligence Directorate (GRU)"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Organization"
+  },
+  {
+   "subject": "Cadet Blizzard",
+   "relation": "conducted",
+   "object": "destructive cyber operations",
+   "subject_surface": "Cadet Blizzard",
+   "object_surface": "destructive cyber operations",
+   "subject_mentions": [
+    "Cadet Blizzard"
+   ],
+   "object_mentions": [
+    "destructive cyber operations"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Event"
+  },
+  {
+   "subject": "destructive cyber operations",
+   "relation": "supporting military objectives in",
+   "object": "Ukraine",
+   "subject_surface": "destructive cyber operations",
+   "object_surface": "Ukraine",
+   "subject_mentions": [
+    "destructive cyber operations"
+   ],
+   "object_mentions": [
+    "Ukraine"
+   ],
+   "subject_type": "Event",
+   "object_type": "Location"
+  },
+  {
+   "subject": "Cadet Blizzard",
+   "relation": "created and deployed",
+   "object": "WhisperGate",
+   "subject_surface": "Cadet Blizzard",
+   "object_surface": "WhisperGate",
+   "subject_mentions": [
+    "Cadet Blizzard"
+   ],
+   "object_mentions": [
+    "WhisperGate"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Malware"
+  },
+  {
+   "subject": "WhisperGate",
+   "relation": "has capability",
+   "object": "wipes Master Boot Records (MBRs)",
+   "subject_surface": "WhisperGate",
+   "object_surface": "wipes Master Boot Records (MBRs)",
+   "subject_mentions": [
+    "WhisperGate"
+   ],
+   "object_mentions": [
+    "wipes Master Boot Records (MBRs)"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic:Capability"
+  },
+  {
+   "subject": "WhisperGate",
+   "relation": "deployed against",
+   "object": "Ukrainian government organizations",
+   "subject_surface": "WhisperGate",
+   "object_surface": "Ukrainian government organizations",
+   "subject_mentions": [
+    "WhisperGate"
+   ],
+   "object_mentions": [
+    "Ukrainian government organizations"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Organization"
+  },
+  {
+   "subject": "WhisperGate",
+   "relation": "deployed",
+   "object": "A month before Russia invaded Ukraine",
+   "subject_surface": "WhisperGate",
+   "object_surface": "A month before Russia invaded Ukraine",
+   "subject_mentions": [
+    "WhisperGate"
+   ],
+   "object_mentions": [
+    "A month before Russia invaded Ukraine"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Time"
+  },
+  {
+   "subject": "Cadet Blizzard",
+   "relation": "is linked to",
+   "object": "defacements of several Ukrainian organization websites",
+   "subject_surface": "Cadet Blizzard",
+   "object_surface": "defacements of several Ukrainian organization websites",
+   "subject_mentions": [
+    "Cadet Blizzard"
+   ],
+   "object_mentions": [
+    "defacements of several Ukrainian organization websites"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Event"
+  },
+  {
+   "subject": "defacements of several Ukrainian organization websites",
+   "relation": "targeted",
+   "object": "Ukrainian organization websites",
+   "subject_surface": "defacements of several Ukrainian organization websites",
+   "object_surface": "Ukrainian organization websites",
+   "subject_mentions": [
+    "defacements of several Ukrainian organization websites"
+   ],
+   "object_mentions": [
+    "Ukrainian organization websites"
+   ],
+   "subject_type": "Event",
+   "object_type": "Infrastructure"
+  },
+  {
+   "subject": "Cadet Blizzard",
+   "relation": "is linked to",
+   "object": "Free Civilian",
+   "subject_surface": "Cadet Blizzard",
+   "object_surface": "Free Civilian",
+   "subject_mentions": [
+    "Cadet Blizzard"
+   ],
+   "object_mentions": [
+    "Free Civilian"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Infrastructure"
+  }
+ ],
+ "merge_stats": {
+  "removed_by_cleaner": 0,
+  "similarity_backend": "basel/ATTACK-BERT"
+ },
+ "doc": "cadet-blizzard-emerges-as-a-novel-and-distinct-russian-threat-actor",
+ "n_chunks": 1,
+ "parse_failures": 0,
+ "refusals": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "Today, Microsoft Threat Intelligence is sharing updated details about techniques of a threat actor formerly tracked as DEV-0586—a distinct Russian state-sponsored threat actor that has now been elevated to the name Cadet Blizzard. Microsoft assesses that Cadet Blizzard operations are associated with the Russian General Staff Main Intelligence Directorate (GRU) but are separate from other known and more established GRU-affiliated groups such as Forest Blizzard (STRONTIUM) and Seashell Blizzard (IRIDIUM). While Microsoft constantly tracks a number of activity groups with varying degrees of Russian government affiliation, the emergence of a novel GRU affiliated actor, particularly one which has conducted destructive cyber operations likely supporting broader military objectives in Ukraine, is a notable development in the Russian cyber threat landscape. A month before Russia invaded Ukraine, Cadet Blizzard foreshadowed future destructive activity when it created and deployed WhisperGate, a destructive capability that wipes Master Boot Records (MBRs), against Ukrainian government organizations. Cadet Blizzard is also linked to the defacements of several Ukrainian organization websites, as well as multiple operations, including the hack-and-leak forum known as “Free Civilian”.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C0_E1\",\n      \"type\": \"Organization\",\n      \"mention\": \"Microsoft Threat Intelligence\"\n    },\n    {\n      \"id\": \"C0_E2\",\n      \"type\": \"Attacker\",\n      \"mention\": \"Cadet Blizzard\"\n    },\n    {\n      \"id\": \"C0_E3\",\n      \"type\": \"Attacker\",\n      \"mention\": \"DEV-0586\"\n    },\n    {\n      \"id\": \"C0_E4\",\n      \"type\": \"Organization\",\n      \"mention\": \"Russian General Staff Main Intelligence Directorate (GRU)\"\n    },\n    {\n      \"id\": \"C0_E5\",\n      \"type\": \"Attacker\",\n      \"mention\": \"Forest Blizzard (STRONTIUM)\"\n    },\n    {\n      \"id\": \"C0_E6\",\n      \"type\": \"Attacker\",\n      \"mention\": \"Seashell Blizzard (IRIDIUM)\"\n    },\n    {\n      \"id\": \"C0_E7\",\n      \"type\": \"Event\",\n      \"mention\": \"destructive cyber operations\"\n    },\n    {\n      \"id\": \"C0_E8\",\n      \"type\": \"Location\",\n      \"mention\": \"Ukraine\"\n    },\n    {\n      \"id\": \"C0_E9\",\n      \"type\": \"Location\",\n      \"mention\": \"Russia\"\n    },\n    {\n      \"id\": \"C0_E10\",\n      \"type\": \"Time\",\n      \"mention\": \"A month before Russia invaded Ukraine\"\n    },\n    {\n      \"id\": \"C0_E11\",\n      \"type\": \"Malware\",\n      \"mention\": \"WhisperGate\"\n    },\n    {\n      \"id\": \"C0_E12\",\n      \"type\": \"Malware Characteristic:Capability\",\n      \"mention\": \"wipes Master Boot Records (MBRs)\"\n    },\n    {\n      \"id\": \"C0_E13\",\n      \"type\": \"Organization\",\n      \"mention\": \"Ukrainian government organizations\"\n    },\n    {\n      \"id\": \"C0_E14\",\n      \"type\": \"Event\",\n      \"mention\": \"defacements of several Ukrainian organization websites\"\n    },\n    {\n      \"id\": \"C0_E15\",\n      \"type\": \"Infrastructure\",\n      \"mention\": \"Ukrainian organization websites\"\n    },\n    {\n      \"id\": \"C0_E16\",\n      \"type\": \"Infrastructure\",\n      \"mention\": \"Free Civilian\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C0_E1\",\n      \"target\": \"C0_E2\",\n      \"relation_type\": \"tracks\"\n    },\n    {\n      \"source\": \"C0_E2\",\n      \"target\": \"C0_E3\",\n      \"relation_type\": \"formerly tracked as\"\n    },\n    {\n      \"source\": \"C0_E2\",\n      \"target\": \"C0_E9\",\n      \"relation_type\": \"state-sponsored by\"\n    },\n    {\n      \"source\": \"C0_E2\",\n      \"target\": \"C0_E4\",\n      \"relation_type\": \"is associated with\"\n    },\n    {\n      \"source\": \"C0_E5\",\n      \"target\": \"C0_E4\",\n      \"relation_type\": \"is affiliated with\"\n    },\n    {\n      \"source\": \"C0_E6\",\n      \"target\": \"C0_E4\",\n      \"relation_type\": \"is affiliated with\"\n    },\n    {\n      \"source\": \"C0_E2\",\n      \"target\": \"C0_E7\",\n      \"relation_type\": \"conducted\"\n    },\n    {\n      \"source\": \"C0_E7\",\n      \"target\": \"C0_E8\",\n      \"relation_type\": \"supporting military objectives in\"\n    },\n    {\n      \"source\": \"C0_E2\",\n      \"target\": \"C0_E11\",\n      \"relation_type\": \"created and deployed\"\n    },\n    {\n      \"source\": \"C0_E11\",\n      \"target\": \"C0_E12\",\n      \"relation_type\": \"has capability\"\n    },\n    {\n      \"source\": \"C0_E11\",\n      \"target\": \"C0_E13\",\n      \"relation_type\": \"deployed against\"\n    },\n    {\n      \"source\": \"C0_E11\",\n      \"target\": \"C0_E10\",\n      \"relation_type\": \"deployed\"\n    },\n    {\n      \"source\": \"C0_E2\",\n      \"target\": \"C0_E14\",\n      \"relation_type\": \"is linked to\"\n    },\n    {\n      \"source\": \"C0_E14\",\n      \"target\": \"C0_E15\",\n      \"relation_type\": \"targeted\"\n    },\n    {\n      \"source\": \"C0_E2\",\n      \"target\": \"C0_E16\",\n      \"relation_type\": \"is linked to\"\n    }\n  ]\n}",
+   "parse_error": null
+  }
+ ]
+}

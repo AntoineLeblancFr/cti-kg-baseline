@@ -1,0 +1,399 @@
+{
+ "doc": "critical-bluetooth-flaw-exposes-android-apple-and-linux-devices-to-keystroke-injection-attack",
+ "triples": [
+  {
+   "subject": "keystroke injection",
+   "relation": "is exploited via",
+   "object": "targeted device",
+   "subject_mentions": [
+    "keystroke injection"
+   ],
+   "object_mentions": [
+    "targeted device",
+    "Bluetooth",
+    "macOS",
+    "iOS",
+    "Android",
+    "Linux",
+    "victim's phone",
+    "victim's computer",
+    "Linux computer"
+   ],
+   "subject_surface": "keystroke injection",
+   "object_surface": "Bluetooth",
+   "subject_type": "Vulnerability",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2023-45866",
+   "relation": "is a",
+   "object": "keystroke injection",
+   "subject_mentions": [
+    "CVE-2023-45866"
+   ],
+   "object_mentions": [
+    "keystroke injection"
+   ],
+   "subject_surface": "CVE-2023-45866",
+   "object_surface": "keystroke injection",
+   "subject_type": "Vulnerability",
+   "object_type": "Vulnerability",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2023-45866",
+   "relation": "affects",
+   "object": "targeted device",
+   "subject_mentions": [
+    "CVE-2023-45866"
+   ],
+   "object_mentions": [
+    "targeted device",
+    "macOS",
+    "Bluetooth",
+    "iOS",
+    "Android",
+    "Linux",
+    "victim's phone",
+    "victim's computer",
+    "Linux computer"
+   ],
+   "subject_surface": "CVE-2023-45866",
+   "object_surface": "macOS",
+   "subject_type": "Vulnerability",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2023-45866",
+   "relation": "affects",
+   "object": "targeted device",
+   "subject_mentions": [
+    "CVE-2023-45866"
+   ],
+   "object_mentions": [
+    "targeted device",
+    "iOS",
+    "Bluetooth",
+    "macOS",
+    "Android",
+    "Linux",
+    "victim's phone",
+    "victim's computer",
+    "Linux computer"
+   ],
+   "subject_surface": "CVE-2023-45866",
+   "object_surface": "iOS",
+   "subject_type": "Vulnerability",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2023-45866",
+   "relation": "affects",
+   "object": "targeted device",
+   "subject_mentions": [
+    "CVE-2023-45866"
+   ],
+   "object_mentions": [
+    "targeted device",
+    "Android",
+    "Bluetooth",
+    "macOS",
+    "iOS",
+    "Linux",
+    "victim's phone",
+    "victim's computer",
+    "Linux computer"
+   ],
+   "subject_surface": "CVE-2023-45866",
+   "object_surface": "Android",
+   "subject_type": "Vulnerability",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2023-45866",
+   "relation": "affects",
+   "object": "targeted device",
+   "subject_mentions": [
+    "CVE-2023-45866"
+   ],
+   "object_mentions": [
+    "targeted device",
+    "Linux",
+    "Bluetooth",
+    "macOS",
+    "iOS",
+    "Android",
+    "victim's phone",
+    "victim's computer",
+    "Linux computer"
+   ],
+   "subject_surface": "CVE-2023-45866",
+   "object_surface": "Linux",
+   "subject_type": "Vulnerability",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "attacker",
+   "relation": "exploits",
+   "object": "CVE-2023-45866",
+   "subject_mentions": [
+    "attacker"
+   ],
+   "object_mentions": [
+    "CVE-2023-45866"
+   ],
+   "subject_surface": "attacker",
+   "object_surface": "CVE-2023-45866",
+   "subject_type": "Attacker",
+   "object_type": "Vulnerability",
+   "stage": "EA"
+  },
+  {
+   "subject": "attacker",
+   "relation": "controls",
+   "object": "targeted device",
+   "subject_mentions": [
+    "attacker"
+   ],
+   "object_mentions": [
+    "targeted device",
+    "Bluetooth",
+    "macOS",
+    "iOS",
+    "Android",
+    "Linux",
+    "victim's phone",
+    "victim's computer",
+    "Linux computer"
+   ],
+   "subject_surface": "attacker",
+   "object_surface": "targeted device",
+   "subject_type": "Attacker",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2023-45866",
+   "relation": "exists in",
+   "object": "targeted device",
+   "subject_mentions": [
+    "CVE-2023-45866"
+   ],
+   "object_mentions": [
+    "targeted device",
+    "Bluetooth protocol implementation",
+    "Bluetooth host state-machine",
+    "user confirmation",
+    "victim's phone",
+    "victim's computer"
+   ],
+   "subject_surface": "CVE-2023-45866",
+   "object_surface": "Bluetooth protocol implementation",
+   "subject_type": "Vulnerability",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "attacker",
+   "relation": "tricks",
+   "object": "targeted device",
+   "subject_mentions": [
+    "attacker"
+   ],
+   "object_mentions": [
+    "targeted device",
+    "Bluetooth host state-machine",
+    "Bluetooth protocol implementation",
+    "user confirmation",
+    "victim's phone",
+    "victim's computer"
+   ],
+   "subject_surface": "attacker",
+   "object_surface": "Bluetooth host state-machine",
+   "subject_type": "Attacker",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "targeted device",
+   "relation": "is tricked into pairing with",
+   "object": "fake keyboard",
+   "subject_mentions": [
+    "targeted device",
+    "Bluetooth host state-machine",
+    "Bluetooth protocol implementation",
+    "user confirmation",
+    "victim's phone",
+    "victim's computer"
+   ],
+   "object_mentions": [
+    "fake keyboard",
+    "emulated Bluetooth keyboard"
+   ],
+   "subject_surface": "Bluetooth host state-machine",
+   "object_surface": "fake keyboard",
+   "subject_type": "Exploit Target",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "fake keyboard",
+   "relation": "pairs without",
+   "object": "targeted device",
+   "subject_mentions": [
+    "fake keyboard",
+    "emulated Bluetooth keyboard"
+   ],
+   "object_mentions": [
+    "targeted device",
+    "user confirmation",
+    "macOS",
+    "iOS",
+    "Android",
+    "Linux",
+    "victim's phone",
+    "victim's computer",
+    "Linux computer"
+   ],
+   "subject_surface": "fake keyboard",
+   "object_surface": "user confirmation",
+   "subject_type": "Tool",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "attacker",
+   "relation": "pairs emulated Bluetooth keyboard with",
+   "object": "targeted device",
+   "subject_mentions": [
+    "attacker"
+   ],
+   "object_mentions": [
+    "targeted device",
+    "victim's phone",
+    "Bluetooth",
+    "macOS",
+    "iOS",
+    "Android",
+    "Linux",
+    "victim's computer",
+    "Linux computer"
+   ],
+   "subject_surface": "attacker",
+   "object_surface": "victim's phone",
+   "subject_type": "Attacker",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "attacker",
+   "relation": "pairs emulated Bluetooth keyboard with",
+   "object": "targeted device",
+   "subject_mentions": [
+    "attacker"
+   ],
+   "object_mentions": [
+    "targeted device",
+    "victim's computer",
+    "Bluetooth",
+    "macOS",
+    "iOS",
+    "Android",
+    "Linux",
+    "victim's phone",
+    "Linux computer"
+   ],
+   "subject_surface": "attacker",
+   "object_surface": "victim's computer",
+   "subject_type": "Attacker",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "fake keyboard",
+   "relation": "is implemented as",
+   "object": "Python script",
+   "subject_mentions": [
+    "fake keyboard",
+    "emulated Bluetooth keyboard"
+   ],
+   "object_mentions": [
+    "Python script"
+   ],
+   "subject_surface": "emulated Bluetooth keyboard",
+   "object_surface": "Python script",
+   "subject_type": "Tool",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "Python script",
+   "relation": "runs on",
+   "object": "targeted device",
+   "subject_mentions": [
+    "Python script"
+   ],
+   "object_mentions": [
+    "targeted device",
+    "Linux computer",
+    "Bluetooth",
+    "macOS",
+    "iOS",
+    "Android",
+    "Linux",
+    "victim's phone",
+    "victim's computer"
+   ],
+   "subject_surface": "Python script",
+   "object_surface": "Linux computer",
+   "subject_type": "Tool",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "attacker",
+   "relation": "injects",
+   "object": "keystrokes",
+   "subject_mentions": [
+    "attacker"
+   ],
+   "object_mentions": [
+    "keystrokes"
+   ],
+   "subject_surface": "attacker",
+   "object_surface": "keystrokes",
+   "subject_type": "Attacker",
+   "object_type": "Malware Characteristic:Behavior",
+   "stage": "EA"
+  },
+  {
+   "subject": "keystrokes",
+   "relation": "types on",
+   "object": "targeted device",
+   "subject_mentions": [
+    "keystrokes"
+   ],
+   "object_mentions": [
+    "targeted device",
+    "Bluetooth",
+    "macOS",
+    "iOS",
+    "Android",
+    "Linux",
+    "victim's phone",
+    "victim's computer",
+    "Linux computer"
+   ],
+   "subject_surface": "keystrokes",
+   "object_surface": "targeted device",
+   "subject_type": "Malware Characteristic:Behavior",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  }
+ ]
+}

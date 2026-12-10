@@ -1,0 +1,407 @@
+{
+ "nodes": [
+  {
+   "id": "G1",
+   "type": "Exploit Target",
+   "mentions": [
+    "Log4j"
+   ]
+  },
+  {
+   "id": "G2",
+   "type": "Vulnerability",
+   "mentions": [
+    "CVE-2021-44228"
+   ]
+  },
+  {
+   "id": "G3",
+   "type": "Vulnerability",
+   "mentions": [
+    "CVE-2021-45046"
+   ]
+  },
+  {
+   "id": "G4",
+   "type": "Vulnerability",
+   "mentions": [
+    "CVE-2021-45105"
+   ]
+  },
+  {
+   "id": "G5",
+   "type": "Malware Characteristic:Capability",
+   "mentions": [
+    "remote code execution"
+   ]
+  },
+  {
+   "id": "G6",
+   "type": "Malware Characteristic:Capability",
+   "mentions": [
+    "denial of service"
+   ]
+  },
+  {
+   "id": "G7",
+   "type": "Vulnerability",
+   "mentions": [
+    "Log4Shell"
+   ]
+  },
+  {
+   "id": "G8",
+   "type": "Time",
+   "mentions": [
+    "December 9"
+   ]
+  },
+  {
+   "id": "G9",
+   "type": "Malware",
+   "mentions": [
+    "coin miners"
+   ]
+  },
+  {
+   "id": "G10",
+   "type": "Malware",
+   "mentions": [
+    "Dridex"
+   ]
+  },
+  {
+   "id": "G11",
+   "type": "Malware",
+   "mentions": [
+    "Conti"
+   ]
+  },
+  {
+   "id": "G12",
+   "type": "Malware",
+   "mentions": [
+    "ransomware"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "G2",
+   "target": "G1",
+   "relation": "affects",
+   "chunk": 0,
+   "source_surface": "CVE-2021-44228",
+   "target_surface": "Log4j"
+  },
+  {
+   "source": "G3",
+   "target": "G1",
+   "relation": "affects",
+   "chunk": 0,
+   "source_surface": "CVE-2021-45046",
+   "target_surface": "Log4j"
+  },
+  {
+   "source": "G4",
+   "target": "G1",
+   "relation": "affects",
+   "chunk": 0,
+   "source_surface": "CVE-2021-45105",
+   "target_surface": "Log4j"
+  },
+  {
+   "source": "G2",
+   "target": "G5",
+   "relation": "can lead to",
+   "chunk": 0,
+   "source_surface": "CVE-2021-44228",
+   "target_surface": "remote code execution"
+  },
+  {
+   "source": "G3",
+   "target": "G5",
+   "relation": "can lead to",
+   "chunk": 0,
+   "source_surface": "CVE-2021-45046",
+   "target_surface": "remote code execution"
+  },
+  {
+   "source": "G4",
+   "target": "G6",
+   "relation": "can lead to",
+   "chunk": 0,
+   "source_surface": "CVE-2021-45105",
+   "target_surface": "denial of service"
+  },
+  {
+   "source": "G2",
+   "target": "G7",
+   "relation": "dubbed",
+   "chunk": 0,
+   "source_surface": "CVE-2021-44228",
+   "target_surface": "Log4Shell"
+  },
+  {
+   "source": "G2",
+   "target": "G8",
+   "relation": "publicly disclosed on",
+   "chunk": 0,
+   "source_surface": "CVE-2021-44228",
+   "target_surface": "December 9"
+  },
+  {
+   "source": "G2",
+   "target": "G9",
+   "relation": "exploited to deploy",
+   "chunk": 0,
+   "source_surface": "CVE-2021-44228",
+   "target_surface": "coin miners"
+  },
+  {
+   "source": "G2",
+   "target": "G10",
+   "relation": "exploited to deploy",
+   "chunk": 0,
+   "source_surface": "CVE-2021-44228",
+   "target_surface": "Dridex"
+  },
+  {
+   "source": "G2",
+   "target": "G12",
+   "relation": "exploited to deploy",
+   "chunk": 0,
+   "source_surface": "CVE-2021-44228",
+   "target_surface": "ransomware"
+  },
+  {
+   "source": "G2",
+   "target": "G11",
+   "relation": "exploited to deploy",
+   "chunk": 0,
+   "source_surface": "CVE-2021-44228",
+   "target_surface": "Conti"
+  },
+  {
+   "source": "G11",
+   "target": "G12",
+   "relation": "is a",
+   "chunk": 0,
+   "source_surface": "Conti",
+   "target_surface": "ransomware"
+  }
+ ],
+ "triples": [
+  {
+   "subject": "CVE-2021-44228",
+   "relation": "affects",
+   "object": "Log4j",
+   "subject_surface": "CVE-2021-44228",
+   "object_surface": "Log4j",
+   "subject_mentions": [
+    "CVE-2021-44228"
+   ],
+   "object_mentions": [
+    "Log4j"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Exploit Target"
+  },
+  {
+   "subject": "CVE-2021-45046",
+   "relation": "affects",
+   "object": "Log4j",
+   "subject_surface": "CVE-2021-45046",
+   "object_surface": "Log4j",
+   "subject_mentions": [
+    "CVE-2021-45046"
+   ],
+   "object_mentions": [
+    "Log4j"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Exploit Target"
+  },
+  {
+   "subject": "CVE-2021-45105",
+   "relation": "affects",
+   "object": "Log4j",
+   "subject_surface": "CVE-2021-45105",
+   "object_surface": "Log4j",
+   "subject_mentions": [
+    "CVE-2021-45105"
+   ],
+   "object_mentions": [
+    "Log4j"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Exploit Target"
+  },
+  {
+   "subject": "CVE-2021-44228",
+   "relation": "can lead to",
+   "object": "remote code execution",
+   "subject_surface": "CVE-2021-44228",
+   "object_surface": "remote code execution",
+   "subject_mentions": [
+    "CVE-2021-44228"
+   ],
+   "object_mentions": [
+    "remote code execution"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Malware Characteristic:Capability"
+  },
+  {
+   "subject": "CVE-2021-45046",
+   "relation": "can lead to",
+   "object": "remote code execution",
+   "subject_surface": "CVE-2021-45046",
+   "object_surface": "remote code execution",
+   "subject_mentions": [
+    "CVE-2021-45046"
+   ],
+   "object_mentions": [
+    "remote code execution"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Malware Characteristic:Capability"
+  },
+  {
+   "subject": "CVE-2021-45105",
+   "relation": "can lead to",
+   "object": "denial of service",
+   "subject_surface": "CVE-2021-45105",
+   "object_surface": "denial of service",
+   "subject_mentions": [
+    "CVE-2021-45105"
+   ],
+   "object_mentions": [
+    "denial of service"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Malware Characteristic:Capability"
+  },
+  {
+   "subject": "CVE-2021-44228",
+   "relation": "dubbed",
+   "object": "Log4Shell",
+   "subject_surface": "CVE-2021-44228",
+   "object_surface": "Log4Shell",
+   "subject_mentions": [
+    "CVE-2021-44228"
+   ],
+   "object_mentions": [
+    "Log4Shell"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Vulnerability"
+  },
+  {
+   "subject": "CVE-2021-44228",
+   "relation": "publicly disclosed on",
+   "object": "December 9",
+   "subject_surface": "CVE-2021-44228",
+   "object_surface": "December 9",
+   "subject_mentions": [
+    "CVE-2021-44228"
+   ],
+   "object_mentions": [
+    "December 9"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Time"
+  },
+  {
+   "subject": "CVE-2021-44228",
+   "relation": "exploited to deploy",
+   "object": "coin miners",
+   "subject_surface": "CVE-2021-44228",
+   "object_surface": "coin miners",
+   "subject_mentions": [
+    "CVE-2021-44228"
+   ],
+   "object_mentions": [
+    "coin miners"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Malware"
+  },
+  {
+   "subject": "CVE-2021-44228",
+   "relation": "exploited to deploy",
+   "object": "Dridex",
+   "subject_surface": "CVE-2021-44228",
+   "object_surface": "Dridex",
+   "subject_mentions": [
+    "CVE-2021-44228"
+   ],
+   "object_mentions": [
+    "Dridex"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Malware"
+  },
+  {
+   "subject": "CVE-2021-44228",
+   "relation": "exploited to deploy",
+   "object": "ransomware",
+   "subject_surface": "CVE-2021-44228",
+   "object_surface": "ransomware",
+   "subject_mentions": [
+    "CVE-2021-44228"
+   ],
+   "object_mentions": [
+    "ransomware"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Malware"
+  },
+  {
+   "subject": "CVE-2021-44228",
+   "relation": "exploited to deploy",
+   "object": "Conti",
+   "subject_surface": "CVE-2021-44228",
+   "object_surface": "Conti",
+   "subject_mentions": [
+    "CVE-2021-44228"
+   ],
+   "object_mentions": [
+    "Conti"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Malware"
+  },
+  {
+   "subject": "Conti",
+   "relation": "is a",
+   "object": "ransomware",
+   "subject_surface": "Conti",
+   "object_surface": "ransomware",
+   "subject_mentions": [
+    "Conti"
+   ],
+   "object_mentions": [
+    "ransomware"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Malware"
+  }
+ ],
+ "merge_stats": {
+  "removed_by_cleaner": 0,
+  "similarity_backend": "basel/ATTACK-BERT"
+ },
+ "doc": "log4j-vulnerabilities-attacks",
+ "n_chunks": 1,
+ "parse_failures": 0,
+ "refusals": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "Log4j has been making headlines recently after the public disclosure of three critical vulnerabilities in the utility which can lead to remote code execution (CVE-2021-44228 and CVE-2021-45046) and denial of service (CVE-2021-45105). The initial remote code execution vulnerability (CVE-2021-44228) has been dubbed Log4Shell and has dominated cyber-security news ever since it was publicly disclosed on December 9. The vulnerability has been exploited to deploy a plethora of payloads like coin miners, Dridex malware, and even ransomware such as Conti.",
+   "raw": "{\"entities\":[{\"id\":\"C0_E1\",\"type\":\"Exploit Target\",\"mention\":\"Log4j\"},{\"id\":\"C0_E2\",\"type\":\"Vulnerability\",\"mention\":\"CVE-2021-44228\"},{\"id\":\"C0_E3\",\"type\":\"Vulnerability\",\"mention\":\"CVE-2021-45046\"},{\"id\":\"C0_E4\",\"type\":\"Vulnerability\",\"mention\":\"CVE-2021-45105\"},{\"id\":\"C0_E5\",\"type\":\"Malware Characteristic:Capability\",\"mention\":\"remote code execution\"},{\"id\":\"C0_E6\",\"type\":\"Malware Characteristic:Capability\",\"mention\":\"denial of service\"},{\"id\":\"C0_E7\",\"type\":\"Vulnerability\",\"mention\":\"Log4Shell\"},{\"id\":\"C0_E8\",\"type\":\"Time\",\"mention\":\"December 9\"},{\"id\":\"C0_E9\",\"type\":\"Malware\",\"mention\":\"coin miners\"},{\"id\":\"C0_E10\",\"type\":\"Malware\",\"mention\":\"Dridex\"},{\"id\":\"C0_E11\",\"type\":\"Malware\",\"mention\":\"Conti\"},{\"id\":\"C0_E12\",\"type\":\"Malware\",\"mention\":\"ransomware\"}],\"relations\":[{\"source\":\"C0_E2\",\"target\":\"C0_E1\",\"relation_type\":\"affects\"},{\"source\":\"C0_E3\",\"target\":\"C0_E1\",\"relation_type\":\"affects\"},{\"source\":\"C0_E4\",\"target\":\"C0_E1\",\"relation_type\":\"affects\"},{\"source\":\"C0_E2\",\"target\":\"C0_E5\",\"relation_type\":\"can lead to\"},{\"source\":\"C0_E3\",\"target\":\"C0_E5\",\"relation_type\":\"can lead to\"},{\"source\":\"C0_E4\",\"target\":\"C0_E6\",\"relation_type\":\"can lead to\"},{\"source\":\"C0_E2\",\"target\":\"C0_E7\",\"relation_type\":\"dubbed\"},{\"source\":\"C0_E2\",\"target\":\"C0_E8\",\"relation_type\":\"publicly disclosed on\"},{\"source\":\"C0_E2\",\"target\":\"C0_E9\",\"relation_type\":\"exploited to deploy\"},{\"source\":\"C0_E2\",\"target\":\"C0_E10\",\"relation_type\":\"exploited to deploy\"},{\"source\":\"C0_E2\",\"target\":\"C0_E12\",\"relation_type\":\"exploited to deploy\"},{\"source\":\"C0_E2\",\"target\":\"C0_E11\",\"relation_type\":\"exploited to deploy\"},{\"source\":\"C0_E11\",\"target\":\"C0_E12\",\"relation_type\":\"is a\"}]}",
+   "parse_error": null
+  }
+ ]
+}

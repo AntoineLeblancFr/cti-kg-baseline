@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2024-06-14">
+    <creator>NetworkX 3.2.1</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="0" title="edgeType" type="string" />
+      <attribute id="1" title="src" type="string" />
+      <attribute id="2" title="dst" type="string" />
+    </attributes>
+    <nodes>
+      <node id="T1041" label="T1041" />
+      <node id="T1059" label="T1059" />
+      <node id="T1056" label="T1056" />
+      <node id="T1033" label="T1033" />
+      <node id="T1016" label="T1016" />
+      <node id="T1053" label="T1053" />
+      <node id="T1204" label="T1204" />
+      <node id="T1082" label="T1082" />
+      <node id="T1087" label="T1087" />
+      <node id="T1124" label="T1124" />
+      <node id="T1070" label="T1070" />
+      <node id="T1027" label="T1027" />
+      <node id="T1566" label="T1566" />
+      <node id="T1036" label="T1036" />
+      <node id="T1001" label="T1001" />
+      <node id="T1482" label="T1482" />
+      <node id="T1560" label="T1560" />
+      <node id="T1071" label="T1071" />
+      <node id="T1113" label="T1113" />
+      <node id="T1074" label="T1074" />
+    </nodes>
+    <edges>
+      <edge source="T1041" target="T1071" id="0">
+        <attvalues>
+          <attvalue for="0" value="CONCURRENT" />
+          <attvalue for="1" value="T1041" />
+          <attvalue for="2" value="T1071" />
+        </attvalues>
+      </edge>
+      <edge source="T1059" target="T1056" id="1">
+        <attvalues>
+          <attvalue for="0" value="OVERLAP" />
+          <attvalue for="1" value="T1059" />
+          <attvalue for="2" value="T1056" />
+        </attvalues>
+      </edge>
+      <edge source="T1059" target="T1087" id="2">
+        <attvalues>
+          <attvalue for="0" value="NEXT" />
+          <attvalue for="1" value="T1059" />
+          <attvalue for="2" value="T1087" />
+        </attvalues>
+      </edge>
+      <edge source="T1087" target="T1482" id="3">
+        <attvalues>
+          <attvalue for="0" value="CONCURRENT" />
+          <attvalue for="1" value="T1087" />
+          <attvalue for="2" value="T1482" />
+        </attvalues>
+      </edge>
+      <edge source="T1566" target="T1204" id="4">
+        <attvalues>
+          <attvalue for="0" value="NEXT" />
+          <attvalue for="1" value="T1566" />
+          <attvalue for="2" value="T1204" />
+        </attvalues>
+      </edge>
+      <edge source="T1001" target="T1041" id="5">
+        <attvalues>
+          <attvalue for="0" value="NEXT" />
+          <attvalue for="1" value="T1001" />
+          <attvalue for="2" value="T1041" />
+        </attvalues>
+      </edge>
+      <edge source="T1482" target="T1087" id="6">
+        <attvalues>
+          <attvalue for="0" value="CONCURRENT" />
+          <attvalue for="1" value="T1482" />
+          <attvalue for="2" value="T1087" />
+        </attvalues>
+      </edge>
+      <edge source="T1560" target="T1041" id="7">
+        <attvalues>
+          <attvalue for="0" value="NEXT" />
+          <attvalue for="1" value="T1560" />
+          <attvalue for="2" value="T1041" />
+        </attvalues>
+      </edge>
+      <edge source="T1071" target="T1041" id="8">
+        <attvalues>
+          <attvalue for="0" value="CONCURRENT" />
+          <attvalue for="1" value="T1071" />
+          <attvalue for="2" value="T1041" />
+        </attvalues>
+      </edge>
+      <edge source="T1113" target="T1074" id="9">
+        <attvalues>
+          <attvalue for="0" value="NEXT" />
+          <attvalue for="1" value="T1113" />
+          <attvalue for="2" value="T1074" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

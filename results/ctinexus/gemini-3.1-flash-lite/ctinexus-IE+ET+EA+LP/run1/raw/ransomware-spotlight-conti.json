@@ -1,0 +1,601 @@
+{
+ "text": "Conti can arrive in the system through BazarLoader, which is delivered via phishing emails containing a Google Drive link that downloads the malware.Alternatively, the ransomware can arrive via exploiting the the FortiGate firewall vulnerabilities CVE-2018-13379 and CVE-2018-13374. After successfully exploiting the application, the ransomware deploys Cobalt Strike to gain a foothold on the system. Conti can also arrive as a result of the exploitation of the ProxyShell Microsoft Exchange vulnerabilities. The Conti group uses tools such as Whoami, Nltest, and Net. These tools give the operators information about where they are in the system, and what rights and permissions they have. Since the operators employ double extortion tactics, they actively look for files to exfiltrate in the discovery stage. The threat actors use tools such as ShareFinder to identify the shares needed for exfiltration and ransomware deployment. Although the group mostly relies on finding the domain admin credentials to gain full access to the domain, they may also use a couple of exploits like Zerologon (CVE-2020-1472) and PrintNightmare (CVE-2021-1675), to elevate their privilege and further strengthen their foothold in the network.",
+ "IE": {
+  "triplets": [
+   {
+    "subject": "Conti",
+    "relation": "arrives via",
+    "object": "BazarLoader"
+   },
+   {
+    "subject": "BazarLoader",
+    "relation": "delivered via",
+    "object": "phishing emails"
+   },
+   {
+    "subject": "Conti",
+    "relation": "exploits",
+    "object": "CVE-2018-13379"
+   },
+   {
+    "subject": "Conti",
+    "relation": "exploits",
+    "object": "CVE-2018-13374"
+   },
+   {
+    "subject": "Conti",
+    "relation": "deploys",
+    "object": "Cobalt Strike"
+   },
+   {
+    "subject": "Conti",
+    "relation": "exploits",
+    "object": "ProxyShell"
+   },
+   {
+    "subject": "Conti",
+    "relation": "uses",
+    "object": "Whoami"
+   },
+   {
+    "subject": "Conti",
+    "relation": "uses",
+    "object": "Nltest"
+   },
+   {
+    "subject": "Conti",
+    "relation": "uses",
+    "object": "Net"
+   },
+   {
+    "subject": "Conti",
+    "relation": "uses",
+    "object": "double extortion tactics"
+   },
+   {
+    "subject": "Conti",
+    "relation": "uses",
+    "object": "ShareFinder"
+   },
+   {
+    "subject": "Conti",
+    "relation": "exploits",
+    "object": "Zerologon (CVE-2020-1472)"
+   },
+   {
+    "subject": "Conti",
+    "relation": "exploits",
+    "object": "PrintNightmare (CVE-2021-1675)"
+   }
+  ],
+  "triples_count": 13,
+  "model_usage": {
+   "model": "gemini-3.1-flash-lite",
+   "input": {
+    "tokens": 3061,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 356,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 3417,
+    "cost": 0
+   }
+  },
+  "response_time": 2.015346050262451,
+  "Prompt": {
+   "prompt_template": "ie.jinja",
+   "demo_retriever": "kNN",
+   "demos": [
+    [
+     "in-depth-look-at-yanluowang-ransomware.json",
+     0.1194595057943008
+    ],
+    [
+     "new-ransomware-strains-cryptnet-mallox-and-xollam.json",
+     0.14254591748673315
+    ],
+    [
+     "black-basta-bl00dy-ransomware-exploiting-recent-screenconnect-flaws.json",
+     0.14347920312156057
+    ]
+   ],
+   "demo_number": 3,
+   "permutation": "asc"
+  }
+ },
+ "ET": {
+  "typed_triplets": [
+   {
+    "subject": {
+     "text": "Conti",
+     "class": "Attacker"
+    },
+    "relation": "arrives via",
+    "object": {
+     "text": "BazarLoader",
+     "class": "Malware"
+    }
+   },
+   {
+    "subject": {
+     "text": "BazarLoader",
+     "class": "Malware"
+    },
+    "relation": "delivered via",
+    "object": {
+     "text": "phishing emails",
+     "class": "Event"
+    }
+   },
+   {
+    "subject": {
+     "text": "Conti",
+     "class": "Attacker"
+    },
+    "relation": "exploits",
+    "object": {
+     "text": "CVE-2018-13379",
+     "class": "Vulnerability"
+    }
+   },
+   {
+    "subject": {
+     "text": "Conti",
+     "class": "Attacker"
+    },
+    "relation": "exploits",
+    "object": {
+     "text": "CVE-2018-13374",
+     "class": "Vulnerability"
+    }
+   },
+   {
+    "subject": {
+     "text": "Conti",
+     "class": "Attacker"
+    },
+    "relation": "deploys",
+    "object": {
+     "text": "Cobalt Strike",
+     "class": "Tool"
+    }
+   },
+   {
+    "subject": {
+     "text": "Conti",
+     "class": "Attacker"
+    },
+    "relation": "exploits",
+    "object": {
+     "text": "ProxyShell",
+     "class": "Vulnerability"
+    }
+   },
+   {
+    "subject": {
+     "text": "Conti",
+     "class": "Attacker"
+    },
+    "relation": "uses",
+    "object": {
+     "text": "Whoami",
+     "class": "Tool"
+    }
+   },
+   {
+    "subject": {
+     "text": "Conti",
+     "class": "Attacker"
+    },
+    "relation": "uses",
+    "object": {
+     "text": "Nltest",
+     "class": "Tool"
+    }
+   },
+   {
+    "subject": {
+     "text": "Conti",
+     "class": "Attacker"
+    },
+    "relation": "uses",
+    "object": {
+     "text": "Net",
+     "class": "Tool"
+    }
+   },
+   {
+    "subject": {
+     "text": "Conti",
+     "class": "Attacker"
+    },
+    "relation": "uses",
+    "object": {
+     "text": "double extortion tactics",
+     "class": "Malware Characteristic:Behavior"
+    }
+   },
+   {
+    "subject": {
+     "text": "Conti",
+     "class": "Attacker"
+    },
+    "relation": "uses",
+    "object": {
+     "text": "ShareFinder",
+     "class": "Tool"
+    }
+   },
+   {
+    "subject": {
+     "text": "Conti",
+     "class": "Attacker"
+    },
+    "relation": "exploits",
+    "object": {
+     "text": "Zerologon (CVE-2020-1472)",
+     "class": "Vulnerability"
+    }
+   },
+   {
+    "subject": {
+     "text": "Conti",
+     "class": "Attacker"
+    },
+    "relation": "exploits",
+    "object": {
+     "text": "PrintNightmare (CVE-2021-1675)",
+     "class": "Vulnerability"
+    }
+   }
+  ],
+  "response_time": 1.8819127082824707,
+  "model_usage": {
+   "model": "gemini-3.1-flash-lite",
+   "input": {
+    "tokens": 1571,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 749,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 2320,
+    "cost": 0
+   }
+  }
+ },
+ "EA": {
+  "aligned_triplets": [
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Conti",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [],
+     "entity_text": "Conti"
+    },
+    "relation": "arrives via",
+    "object": {
+     "mention_id": 1,
+     "mention_text": "BazarLoader",
+     "mention_class": "Malware",
+     "entity_id": 1,
+     "mention_merged": [],
+     "entity_text": "BazarLoader"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 1,
+     "mention_text": "BazarLoader",
+     "mention_class": "Malware",
+     "entity_id": 1,
+     "mention_merged": [],
+     "entity_text": "BazarLoader"
+    },
+    "relation": "delivered via",
+    "object": {
+     "mention_id": 2,
+     "mention_text": "phishing emails",
+     "mention_class": "Event",
+     "entity_id": 2,
+     "mention_merged": [],
+     "entity_text": "phishing emails"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Conti",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [],
+     "entity_text": "Conti"
+    },
+    "relation": "exploits",
+    "object": {
+     "mention_id": 3,
+     "mention_text": "CVE-2018-13379",
+     "mention_class": "Vulnerability",
+     "entity_id": 4,
+     "mention_merged": [],
+     "entity_text": "CVE-2018-13379"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Conti",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [],
+     "entity_text": "Conti"
+    },
+    "relation": "exploits",
+    "object": {
+     "mention_id": 4,
+     "mention_text": "CVE-2018-13374",
+     "mention_class": "Vulnerability",
+     "entity_id": 12,
+     "mention_merged": [],
+     "entity_text": "CVE-2018-13374"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Conti",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [],
+     "entity_text": "Conti"
+    },
+    "relation": "deploys",
+    "object": {
+     "mention_id": 5,
+     "mention_text": "Cobalt Strike",
+     "mention_class": "Tool",
+     "entity_id": 7,
+     "mention_merged": [],
+     "entity_text": "Cobalt Strike"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Conti",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [],
+     "entity_text": "Conti"
+    },
+    "relation": "exploits",
+    "object": {
+     "mention_id": 6,
+     "mention_text": "ProxyShell",
+     "mention_class": "Vulnerability",
+     "entity_id": 6,
+     "mention_merged": [
+      "Zerologon (CVE-2020-1472)",
+      "CVE-2018-13374",
+      "PrintNightmare (CVE-2021-1675)"
+     ],
+     "entity_text": "Zerologon (CVE-2020-1472)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Conti",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [],
+     "entity_text": "Conti"
+    },
+    "relation": "uses",
+    "object": {
+     "mention_id": 7,
+     "mention_text": "Whoami",
+     "mention_class": "Tool",
+     "entity_id": 8,
+     "mention_merged": [],
+     "entity_text": "Whoami"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Conti",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [],
+     "entity_text": "Conti"
+    },
+    "relation": "uses",
+    "object": {
+     "mention_id": 8,
+     "mention_text": "Nltest",
+     "mention_class": "Tool",
+     "entity_id": 9,
+     "mention_merged": [
+      "Net"
+     ],
+     "entity_text": "Nltest"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Conti",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [],
+     "entity_text": "Conti"
+    },
+    "relation": "uses",
+    "object": {
+     "mention_id": 9,
+     "mention_text": "Net",
+     "mention_class": "Tool",
+     "entity_id": 9,
+     "mention_merged": [
+      "Nltest"
+     ],
+     "entity_text": "Nltest"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Conti",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [],
+     "entity_text": "Conti"
+    },
+    "relation": "uses",
+    "object": {
+     "mention_id": 10,
+     "mention_text": "double extortion tactics",
+     "mention_class": "Malware Characteristic:Behavior",
+     "entity_id": 11,
+     "mention_merged": [],
+     "entity_text": "double extortion tactics"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Conti",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [],
+     "entity_text": "Conti"
+    },
+    "relation": "uses",
+    "object": {
+     "mention_id": 11,
+     "mention_text": "ShareFinder",
+     "mention_class": "Tool",
+     "entity_id": 10,
+     "mention_merged": [],
+     "entity_text": "ShareFinder"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Conti",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [],
+     "entity_text": "Conti"
+    },
+    "relation": "exploits",
+    "object": {
+     "mention_id": 12,
+     "mention_text": "Zerologon (CVE-2020-1472)",
+     "mention_class": "Vulnerability",
+     "entity_id": 6,
+     "mention_merged": [
+      "CVE-2018-13374",
+      "PrintNightmare (CVE-2021-1675)",
+      "ProxyShell"
+     ],
+     "entity_text": "Zerologon (CVE-2020-1472)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Conti",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [],
+     "entity_text": "Conti"
+    },
+    "relation": "exploits",
+    "object": {
+     "mention_id": 13,
+     "mention_text": "PrintNightmare (CVE-2021-1675)",
+     "mention_class": "Vulnerability",
+     "entity_id": 6,
+     "mention_merged": [
+      "Zerologon (CVE-2020-1472)",
+      "CVE-2018-13374",
+      "ProxyShell"
+     ],
+     "entity_text": "Zerologon (CVE-2020-1472)"
+    }
+   }
+  ],
+  "mentions_num": 14,
+  "entity_num": 13,
+  "model_usage": {
+   "model": "gpt-4.1",
+   "input": {
+    "tokens": 64,
+    "cost": 0.000128
+   },
+   "output": {
+    "tokens": 0,
+    "cost": 0.0
+   },
+   "total": {
+    "tokens": 64,
+    "cost": 0.000128
+   }
+  },
+  "response_time": 0.6542320251464844
+ },
+ "LP": {
+  "predicted_links": [],
+  "response_time": 0,
+  "model_usage": {
+   "model": "gemini-3.1-flash-lite",
+   "input": {
+    "tokens": 0,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 0,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 0,
+    "cost": 0
+   }
+  },
+  "topic_node": {
+   "mention_id": 0,
+   "mention_text": "Conti",
+   "mention_class": "Attacker",
+   "entity_id": 0,
+   "mention_merged": [],
+   "entity_text": "Conti"
+  },
+  "main_nodes": [],
+  "subgraphs": [
+   [
+    0,
+    1,
+    2,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  ],
+  "subgraph_num": 1
+ }
+}

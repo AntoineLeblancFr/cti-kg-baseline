@@ -1,0 +1,419 @@
+{
+ "nodes": [
+  {
+   "id": "T1566",
+   "mentions": [
+    "spear phishing email"
+   ]
+  },
+  {
+   "id": "T1204",
+   "mentions": [
+    "User extracts the archive and mounts the resulting ISO image",
+    "user interaction"
+   ]
+  },
+  {
+   "id": "T1218",
+   "mentions": [
+    "odbcconf.exe",
+    "fodhelper.exe"
+   ]
+  },
+  {
+   "id": "T1055",
+   "mentions": [
+    "injects code into multiple processes",
+    "Bumblebee injects code into multiple processes",
+    "wabmig.exe (Microsoft contacts import tool) with injected Meterpreter agent code",
+    "wab.exe (Microsoft address book application) with an injected Cobalt Strike beacon"
+   ]
+  },
+  {
+   "id": "T1047",
+   "mentions": [
+    "odbcconf.exe creates local Windows Management Instrumentation (WMI) calls",
+    "accesses the remote Active Directory machines using Windows Management Instrumentation command-line utility (WMIC)",
+    "Windows Management Instrumentation command-line utility (WMIC)"
+   ]
+  },
+  {
+   "id": "T1068",
+   "mentions": [
+    "loading an exploit for CVE-2020-1472 (Zerologon)"
+   ]
+  },
+  {
+   "id": "T1548",
+   "mentions": [
+    "Bumblebee uses a User Account Control (UAC) bypass technique",
+    "net localgroup Administrators"
+   ]
+  },
+  {
+   "id": "T1059",
+   "mentions": [
+    "run \"cmd.exe\"",
+    "creates a shadow copy using vssadmin command"
+   ]
+  },
+  {
+   "id": "T1003",
+   "mentions": [
+    "LSASS process memory dump",
+    "registry hive extraction",
+    "Obtain registry dumps",
+    "process retrieved credentials offline, attempting to extract cleartext passwords",
+    "creates a shadow copy using vssadmin",
+    "steals the ntds.dit file"
+   ]
+  },
+  {
+   "id": "T1560",
+   "mentions": [
+    "Compress the data",
+    "Compress the output directory"
+   ]
+  },
+  {
+   "id": "T1567",
+   "mentions": [
+    "Exfiltrate it over their network tunnel"
+   ]
+  },
+  {
+   "id": "T1041",
+   "mentions": [
+    "Exfiltrate it over their network tunnel",
+    "exfiltrate data using Rclone"
+   ]
+  },
+  {
+   "id": "T1087",
+   "mentions": [
+    "collect information such as the domain names, users",
+    "querying Active Directory"
+   ]
+  },
+  {
+   "id": "T1082",
+   "mentions": [
+    "collect information such as ... hosts"
+   ]
+  },
+  {
+   "id": "T1482",
+   "mentions": [
+    "collect information such as ... domain controllers"
+   ]
+  },
+  {
+   "id": "T1057",
+   "mentions": [
+    "tasklist"
+   ]
+  },
+  {
+   "id": "T1033",
+   "mentions": [
+    "nltest"
+   ]
+  },
+  {
+   "id": "T1595",
+   "mentions": [
+    "contacted more than 200 IP addresses and domain names"
+   ]
+  },
+  {
+   "id": "T1046",
+   "mentions": [
+    "contacted more than 200 IP addresses and domain names"
+   ]
+  },
+  {
+   "id": "T1021",
+   "mentions": [
+    "connections from the process to internal addresses on Remote Desktop Protocol (RDP)",
+    "move laterally on multiple systems"
+   ]
+  },
+  {
+   "id": "T1219",
+   "mentions": [
+    "remote management software “any desk”"
+   ]
+  },
+  {
+   "id": "T1078",
+   "mentions": [
+    "obtains a highly privileged user and its password",
+    "uses a domain administrator account"
+   ]
+  },
+  {
+   "id": "T1136",
+   "mentions": [
+    "create a local user"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "T1566",
+   "target": "T1204",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1204",
+   "target": "T1218",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1218",
+   "target": "T1055",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1047",
+   "target": "T1055",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1218",
+   "target": "T1548",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1218",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1560",
+   "label": "NEXT",
+   "votes": 3,
+   "chunks": [
+    2,
+    3,
+    5
+   ]
+  },
+  {
+   "source": "T1560",
+   "target": "T1567",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1560",
+   "target": "T1041",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1041",
+   "target": "T1003",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1082",
+   "target": "T1087",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1082",
+   "target": "T1482",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1033",
+   "target": "T1057",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1087",
+   "target": "T1046",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1046",
+   "target": "T1021",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1021",
+   "target": "T1219",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1078",
+   "target": "T1047",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1047",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1047",
+   "target": "T1003",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1078",
+   "target": "T1021",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1021",
+   "target": "T1136",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1136",
+   "target": "T1548",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1548",
+   "target": "T1041",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  }
+ ],
+ "merge_stats": {
+  "invalid_technique": 0,
+  "invalid_relation": 0,
+  "self_pair": 3,
+  "dangling": 0
+ },
+ "doc": "r-1177",
+ "n_chunks": 6,
+ "parse_failures": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "Cybereason GSOC team observed the following distribution method to deliver the Bumblebee malware: - A spear phishing email is received containing an archive or a link to an external source to download the archive. - User extracts the archive and mounts the resulting ISO image. - The content of the mounted ISO image is a LNK file executing the Bumblebee payload upon user interaction: Bumblebee operators host malicious websites that implement a drive-by download. To infect the system, an end-user has to first manually decompress the archive containing the ISO file, mount the file and then execute the Windows shortcut (LNK). The LNK file has an embedded command to run Bumblebee Dynamic-link library (DLL) using odbcconf.exe Living Off the Land Binary (LOLBin) and response (.rsp) file. The file [Bumblebee specific name].rsp has the reference to the Bumblebee DLL: Odbcconf.exe loadsBumblebee DLL with the internal name LdrAddx64.dll . The figure below illustrates the ISO image content (DLL, RSP and LNK files) for Bumblebee: Bumblebee DLL is executed using odbcconf.exe -f [Bumblebee specific name].rsp in the LNK file target property. [Bumblebee specific name].rsp has a reference to [Bumblebee specific name].dll which is the Bumblebee payload After the initial infection, Bumblebee injects code into multiple processes in order to establish a strong foothold on infected endpoints.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C0_A1\",\n      \"type\": \"T1566\",\n      \"mention\": \"spear phishing email\"\n    },\n    {\n      \"id\": \"C0_A2\",\n      \"type\": \"T1204\",\n      \"mention\": \"User extracts the archive and mounts the resulting ISO image\"\n    },\n    {\n      \"id\": \"C0_A3\",\n      \"type\": \"T1204\",\n      \"mention\": \"user interaction\"\n    },\n    {\n      \"id\": \"C0_A4\",\n      \"type\": \"T1218\",\n      \"mention\": \"odbcconf.exe\"\n    },\n    {\n      \"id\": \"C0_A5\",\n      \"type\": \"T1055\",\n      \"mention\": \"injects code into multiple processes\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C0_A1\",\n      \"target\": \"C0_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A2\",\n      \"target\": \"C0_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A3\",\n      \"target\": \"C0_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A4\",\n      \"target\": \"C0_A5\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 1,
+   "text": "[Bumblebee specific name].rsp has a reference to [Bumblebee specific name].dll which is the Bumblebee payload After the initial infection, Bumblebee injects code into multiple processes in order to establish a strong foothold on infected endpoints. The process odbcconf.exe creates local Windows Management Instrumentation (WMI) calls to spawn new processes. As a result, the following two processes are spawned from wmiprivse.exe (Windows Management Instrumentation Provider Service) : - wabmig.exe (Microsoft contacts import tool) with injected Meterpreter agent code (Meterpreter agent is a security product used for penetration testing and provides remote control capabilities). - wab.exe (Microsoft address book application) with an injected Cobalt Strike beacon: Bumblebee performs privilege escalation by loading an exploit for CVE-2020-1472 (Zerologon) into rundll32.exe: Bumblebee uses a User Account Control (UAC) bypass technique to deploy post exploitation tools with elevated privileges on infected machines. The method uses fodhelper.exe which is a trusted binary, meaning Windows 10 won't show a UAC window when launched into execution: Fodhelper.exe is used to run \"cmd.exe\" /c rundll32.exe C:\\ProgramData\\Cisco\\[Cobalt strike].dll”,MainProc where [Cobalt strike].dll is a Cobalt Strike framework beacon and MainProc is the exported function to run. Cobalt Strike is an adversary simulation framework with the primary use case of assisting red team operations. However, Cobalt Strike is also actively used by malicious actors for conducting post-intrusion malicious activities. Cobalt Strike is a modular framework with an extensive set of features that are useful to malicious actors, such as command execution, process injection, and credential theft.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C1_A1\",\n      \"type\": \"T1055\",\n      \"mention\": \"Bumblebee injects code into multiple processes\"\n    },\n    {\n      \"id\": \"C1_A2\",\n      \"type\": \"T1047\",\n      \"mention\": \"odbcconf.exe creates local Windows Management Instrumentation (WMI) calls\"\n    },\n    {\n      \"id\": \"C1_A3\",\n      \"type\": \"T1055\",\n      \"mention\": \"wabmig.exe (Microsoft contacts import tool) with injected Meterpreter agent code\"\n    },\n    {\n      \"id\": \"C1_A4\",\n      \"type\": \"T1055\",\n      \"mention\": \"wab.exe (Microsoft address book application) with an injected Cobalt Strike beacon\"\n    },\n    {\n      \"id\": \"C1_A5\",\n      \"type\": \"T1068\",\n      \"mention\": \"loading an exploit for CVE-2020-1472 (Zerologon)\"\n    },\n    {\n      \"id\": \"C1_A6\",\n      \"type\": \"T1548\",\n      \"mention\": \"Bumblebee uses a User Account Control (UAC) bypass technique\"\n    },\n    {\n      \"id\": \"C1_A7\",\n      \"type\": \"T1218\",\n      \"mention\": \"fodhelper.exe\"\n    },\n    {\n      \"id\": \"C1_A8\",\n      \"type\": \"T1059\",\n      \"mention\": \"run \\\"cmd.exe\\\"\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C1_A2\",\n      \"target\": \"C1_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A2\",\n      \"target\": \"C1_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A3\",\n      \"target\": \"C1_A4\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C1_A6\",\n      \"target\": \"C1_A7\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C1_A7\",\n      \"target\": \"C1_A8\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 2,
+   "text": "Cobalt Strike is a modular framework with an extensive set of features that are useful to malicious actors, such as command execution, process injection, and credential theft. After obtaining system privileges on the infected machine, Bumblebee performs credential theft using two methods detailed below. First method used is Local Security Authority Subsystem Service (LSASS) process memory dump. On Windows systems domain, local usernames and passwords are stored in the memory space of the LSASS process. Bumblebee dumps the memory of this process using procdump64.exe to access the sensitive information: The second method of credential theft that Bumblebee operators use is registry hive extraction using reg.exe: - HKLM SAM: The Security Account Manager (SAM) database is where Windows stores information about user accounts. - HKLM Security: Local Security Authority (LSA) stores user logins and their LSA secrets. - HKLM System: Contains keys that could be used to decrypt/encrypt the LSA secret and SAM database: Bumblebee operators : - Obtain registry dumps - Compress the data - Exfiltrate it over their network tunnel: Bumblebee operators process retrieved credentials offline, attempting to extract cleartext passwords.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C2_A1\",\n      \"type\": \"T1003\",\n      \"mention\": \"LSASS process memory dump\"\n    },\n    {\n      \"id\": \"C2_A2\",\n      \"type\": \"T1003\",\n      \"mention\": \"registry hive extraction\"\n    },\n    {\n      \"id\": \"C2_A3\",\n      \"type\": \"T1560\",\n      \"mention\": \"Compress the data\"\n    },\n    {\n      \"id\": \"C2_A4\",\n      \"type\": \"T1567\",\n      \"mention\": \"Exfiltrate it over their network tunnel\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C2_A2\",\n      \"target\": \"C2_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A3\",\n      \"target\": \"C2_A4\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 3,
+   "text": "- HKLM System: Contains keys that could be used to decrypt/encrypt the LSA secret and SAM database: Bumblebee operators : - Obtain registry dumps - Compress the data - Exfiltrate it over their network tunnel: Bumblebee operators process retrieved credentials offline, attempting to extract cleartext passwords. The time between credentials theft and the next activity is approximately 3 hours. After the attackers gain a foothold in the organization network, they gather information in various ways. We have observed attackers using tools such as nltest, ping, netview, tasklist and Adfind to collect wide information related to the organization. The attackers collect information such as the domain names, users, hosts and domain controllers. AdFind (named “af.exe”) is a publicly available tool for querying Active Directory and has been used by multiple threat actors: During the reconnaissance phase, Bumblebee operators contacted more than 200 IP addresses and domain names within the organization.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C3_A1\",\n      \"type\": \"T1003\",\n      \"mention\": \"Obtain registry dumps\"\n    },\n    {\n      \"id\": \"C3_A2\",\n      \"type\": \"T1560\",\n      \"mention\": \"Compress the data\"\n    },\n    {\n      \"id\": \"C3_A3\",\n      \"type\": \"T1041\",\n      \"mention\": \"Exfiltrate it over their network tunnel\"\n    },\n    {\n      \"id\": \"C3_A4\",\n      \"type\": \"T1003\",\n      \"mention\": \"process retrieved credentials offline, attempting to extract cleartext passwords\"\n    },\n    {\n      \"id\": \"C3_A5\",\n      \"type\": \"T1087\",\n      \"mention\": \"collect information such as the domain names, users\"\n    },\n    {\n      \"id\": \"C3_A6\",\n      \"type\": \"T1082\",\n      \"mention\": \"collect information such as ... hosts\"\n    },\n    {\n      \"id\": \"C3_A7\",\n      \"type\": \"T1482\",\n      \"mention\": \"collect information such as ... domain controllers\"\n    },\n    {\n      \"id\": \"C3_A8\",\n      \"type\": \"T1057\",\n      \"mention\": \"tasklist\"\n    },\n    {\n      \"id\": \"C3_A9\",\n      \"type\": \"T1033\",\n      \"mention\": \"nltest\"\n    },\n    {\n      \"id\": \"C3_A10\",\n      \"type\": \"T1595\",\n      \"mention\": \"contacted more than 200 IP addresses and domain names\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C3_A1\",\n      \"target\": \"C3_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A2\",\n      \"target\": \"C3_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A3\",\n      \"target\": \"C3_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A5\",\n      \"target\": \"C3_A6\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C3_A6\",\n      \"target\": \"C3_A7\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C3_A8\",\n      \"target\": \"C3_A9\",\n      \"relation_type\": \"CONCURRENT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 4,
+   "text": "AdFind (named “af.exe”) is a publicly available tool for querying Active Directory and has been used by multiple threat actors: During the reconnaissance phase, Bumblebee operators contacted more than 200 IP addresses and domain names within the organization. The most notable ones are Microsoft Exchange, Windows Server Update Services (WSUS) servers. The following table summarizes the reconnaissance commands observed by Cybereason GSOC analysts: Bumblebee uses a Cobalt Strike agent for lateral movement. We can see multiple connections from the process to internal addresses on Remote Desktop Protocol (RDP), on TCP port 3389: Following the lateral movement, the attacker persists on the organization network using the remote management software “any desk”: Bumblebee operators using Anydesk for lateral movement as seen in the Cybereason Defense Platform After the attacker obtains a highly privileged user and its password, the attacker accesses the shadow copy. Shadow Copy is a technology included in Microsoft Windows that can create backup copies or snapshots of computer files or volumes. Bumblebee accesses the remote Active Directory machines using Windows Management Instrumentation command-line utility (WMIC) and creates a shadow copy using vssadmin command.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C4_A1\",\n      \"type\": \"T1087\",\n      \"mention\": \"querying Active Directory\"\n    },\n    {\n      \"id\": \"C4_A2\",\n      \"type\": \"T1046\",\n      \"mention\": \"contacted more than 200 IP addresses and domain names\"\n    },\n    {\n      \"id\": \"C4_A3\",\n      \"type\": \"T1021\",\n      \"mention\": \"connections from the process to internal addresses on Remote Desktop Protocol (RDP)\"\n    },\n    {\n      \"id\": \"C4_A4\",\n      \"type\": \"T1219\",\n      \"mention\": \"remote management software “any desk”\"\n    },\n    {\n      \"id\": \"C4_A5\",\n      \"type\": \"T1078\",\n      \"mention\": \"obtains a highly privileged user and its password\"\n    },\n    {\n      \"id\": \"C4_A6\",\n      \"type\": \"T1047\",\n      \"mention\": \"accesses the remote Active Directory machines using Windows Management Instrumentation command-line utility (WMIC)\"\n    },\n    {\n      \"id\": \"C4_A7\",\n      \"type\": \"T1059\",\n      \"mention\": \"creates a shadow copy using vssadmin command\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C4_A1\",\n      \"target\": \"C4_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A2\",\n      \"target\": \"C4_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A3\",\n      \"target\": \"C4_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A5\",\n      \"target\": \"C4_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A6\",\n      \"target\": \"C4_A7\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 5,
+   "text": "Bumblebee accesses the remote Active Directory machines using Windows Management Instrumentation command-line utility (WMIC) and creates a shadow copy using vssadmin command. In addition, the attacker steals the ntds.dit file from the domain controller. The ntds.dit file is a database that stores Active Directory data, including information about user objects, groups and group membership. The file also stores the password hashes for all users in the domain: The following are the commands related to credential theft used to escalate privileges on the Active Directory: In order to obtain maximum privileges on the Active Directory domain, the threat actor: - Creates a shadow copy of the machine file’s volume - Lists all available shadow copies and stored the result in a file. - Copies the Active Directory database (ntds.dit) as well as registry hives containing credentials and sensitive data from the shadow copy. - Compress the output directory for exfiltration. The threat actor uses a domain administrator account obtained previously to move laterally on multiple systems. After initial connection, they create a local user and exfiltrate data using Rclone software. User creation commands are as follows : - net user [Attacker created username] P@ssw0rd!1 /add - net localgroup Administrators [Attacker created username] /add The rclone.exe process transfers approximately 50 GB of data to an endpoint with an IP address over TCP port 22 (SSH), which is located in the United States.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C5_A1\",\n      \"type\": \"T1047\",\n      \"mention\": \"Windows Management Instrumentation command-line utility (WMIC)\"\n    },\n    {\n      \"id\": \"C5_A2\",\n      \"type\": \"T1003\",\n      \"mention\": \"creates a shadow copy using vssadmin\"\n    },\n    {\n      \"id\": \"C5_A3\",\n      \"type\": \"T1003\",\n      \"mention\": \"steals the ntds.dit file\"\n    },\n    {\n      \"id\": \"C5_A4\",\n      \"type\": \"T1560\",\n      \"mention\": \"Compress the output directory\"\n    },\n    {\n      \"id\": \"C5_A5\",\n      \"type\": \"T1078\",\n      \"mention\": \"uses a domain administrator account\"\n    },\n    {\n      \"id\": \"C5_A6\",\n      \"type\": \"T1021\",\n      \"mention\": \"move laterally on multiple systems\"\n    },\n    {\n      \"id\": \"C5_A7\",\n      \"type\": \"T1136\",\n      \"mention\": \"create a local user\"\n    },\n    {\n      \"id\": \"C5_A8\",\n      \"type\": \"T1548\",\n      \"mention\": \"net localgroup Administrators\"\n    },\n    {\n      \"id\": \"C5_A9\",\n      \"type\": \"T1041\",\n      \"mention\": \"exfiltrate data using Rclone\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C5_A1\",\n      \"target\": \"C5_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A2\",\n      \"target\": \"C5_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A3\",\n      \"target\": \"C5_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A5\",\n      \"target\": \"C5_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A6\",\n      \"target\": \"C5_A7\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A7\",\n      \"target\": \"C5_A8\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A8\",\n      \"target\": \"C5_A9\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  }
+ ]
+}

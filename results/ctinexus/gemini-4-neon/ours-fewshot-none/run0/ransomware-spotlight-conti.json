@@ -1,0 +1,278 @@
+{
+ "nodes": [
+  {
+   "id": "G1",
+   "type": "Malware",
+   "mentions": [
+    "Conti"
+   ]
+  },
+  {
+   "id": "G2",
+   "type": "Malware",
+   "mentions": [
+    "BazarLoader"
+   ]
+  },
+  {
+   "id": "G3",
+   "type": "Indicator:Email",
+   "mentions": [
+    "phishing emails"
+   ]
+  },
+  {
+   "id": "G4",
+   "type": "Exploit Target",
+   "mentions": [
+    "FortiGate firewall"
+   ]
+  },
+  {
+   "id": "G5",
+   "type": "Tool",
+   "mentions": [
+    "Cobalt Strike"
+   ]
+  },
+  {
+   "id": "G6",
+   "type": "Vulnerability",
+   "mentions": [
+    "ProxyShell Microsoft Exchange vulnerabilities"
+   ]
+  },
+  {
+   "id": "G7",
+   "type": "Attacker",
+   "mentions": [
+    "Conti group"
+   ]
+  },
+  {
+   "id": "G8",
+   "type": "Tool",
+   "mentions": [
+    "ShareFinder"
+   ]
+  },
+  {
+   "id": "G9",
+   "type": "Credential",
+   "mentions": [
+    "domain admin credentials"
+   ]
+  },
+  {
+   "id": "G10",
+   "type": "Vulnerability",
+   "mentions": [
+    "Zerologon"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "G1",
+   "target": "G2",
+   "relation": "arrives through",
+   "chunk": 0,
+   "source_surface": "Conti",
+   "target_surface": "BazarLoader"
+  },
+  {
+   "source": "G2",
+   "target": "G3",
+   "relation": "is delivered via",
+   "chunk": 0,
+   "source_surface": "BazarLoader",
+   "target_surface": "phishing emails"
+  },
+  {
+   "source": "G1",
+   "target": "G4",
+   "relation": "exploits",
+   "chunk": 0,
+   "source_surface": "Conti",
+   "target_surface": "FortiGate firewall"
+  },
+  {
+   "source": "G1",
+   "target": "G5",
+   "relation": "deploys",
+   "chunk": 0,
+   "source_surface": "Conti",
+   "target_surface": "Cobalt Strike"
+  },
+  {
+   "source": "G1",
+   "target": "G6",
+   "relation": "exploits",
+   "chunk": 0,
+   "source_surface": "Conti",
+   "target_surface": "ProxyShell Microsoft Exchange vulnerabilities"
+  },
+  {
+   "source": "G7",
+   "target": "G8",
+   "relation": "uses",
+   "chunk": 0,
+   "source_surface": "Conti group",
+   "target_surface": "ShareFinder"
+  },
+  {
+   "source": "G7",
+   "target": "G9",
+   "relation": "relies on finding",
+   "chunk": 0,
+   "source_surface": "Conti group",
+   "target_surface": "domain admin credentials"
+  },
+  {
+   "source": "G7",
+   "target": "G10",
+   "relation": "uses",
+   "chunk": 0,
+   "source_surface": "Conti group",
+   "target_surface": "Zerologon"
+  }
+ ],
+ "triples": [
+  {
+   "subject": "Conti",
+   "relation": "arrives through",
+   "object": "BazarLoader",
+   "subject_surface": "Conti",
+   "object_surface": "BazarLoader",
+   "subject_mentions": [
+    "Conti"
+   ],
+   "object_mentions": [
+    "BazarLoader"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Malware"
+  },
+  {
+   "subject": "BazarLoader",
+   "relation": "is delivered via",
+   "object": "phishing emails",
+   "subject_surface": "BazarLoader",
+   "object_surface": "phishing emails",
+   "subject_mentions": [
+    "BazarLoader"
+   ],
+   "object_mentions": [
+    "phishing emails"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Indicator:Email"
+  },
+  {
+   "subject": "Conti",
+   "relation": "exploits",
+   "object": "FortiGate firewall",
+   "subject_surface": "Conti",
+   "object_surface": "FortiGate firewall",
+   "subject_mentions": [
+    "Conti"
+   ],
+   "object_mentions": [
+    "FortiGate firewall"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Exploit Target"
+  },
+  {
+   "subject": "Conti",
+   "relation": "deploys",
+   "object": "Cobalt Strike",
+   "subject_surface": "Conti",
+   "object_surface": "Cobalt Strike",
+   "subject_mentions": [
+    "Conti"
+   ],
+   "object_mentions": [
+    "Cobalt Strike"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Tool"
+  },
+  {
+   "subject": "Conti",
+   "relation": "exploits",
+   "object": "ProxyShell Microsoft Exchange vulnerabilities",
+   "subject_surface": "Conti",
+   "object_surface": "ProxyShell Microsoft Exchange vulnerabilities",
+   "subject_mentions": [
+    "Conti"
+   ],
+   "object_mentions": [
+    "ProxyShell Microsoft Exchange vulnerabilities"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Vulnerability"
+  },
+  {
+   "subject": "Conti group",
+   "relation": "uses",
+   "object": "ShareFinder",
+   "subject_surface": "Conti group",
+   "object_surface": "ShareFinder",
+   "subject_mentions": [
+    "Conti group"
+   ],
+   "object_mentions": [
+    "ShareFinder"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Tool"
+  },
+  {
+   "subject": "Conti group",
+   "relation": "relies on finding",
+   "object": "domain admin credentials",
+   "subject_surface": "Conti group",
+   "object_surface": "domain admin credentials",
+   "subject_mentions": [
+    "Conti group"
+   ],
+   "object_mentions": [
+    "domain admin credentials"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Credential"
+  },
+  {
+   "subject": "Conti group",
+   "relation": "uses",
+   "object": "Zerologon",
+   "subject_surface": "Conti group",
+   "object_surface": "Zerologon",
+   "subject_mentions": [
+    "Conti group"
+   ],
+   "object_mentions": [
+    "Zerologon"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Vulnerability"
+  }
+ ],
+ "merge_stats": {
+  "removed_by_cleaner": 0,
+  "similarity_backend": "basel/ATTACK-BERT"
+ },
+ "doc": "ransomware-spotlight-conti",
+ "n_chunks": 1,
+ "parse_failures": 0,
+ "refusals": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "Conti can arrive in the system through BazarLoader, which is delivered via phishing emails containing a Google Drive link that downloads the malware.Alternatively, the ransomware can arrive via exploiting the the FortiGate firewall vulnerabilities CVE-2018-13379 and CVE-2018-13374. After successfully exploiting the application, the ransomware deploys Cobalt Strike to gain a foothold on the system. Conti can also arrive as a result of the exploitation of the ProxyShell Microsoft Exchange vulnerabilities. The Conti group uses tools such as Whoami, Nltest, and Net. These tools give the operators information about where they are in the system, and what rights and permissions they have. Since the operators employ double extortion tactics, they actively look for files to exfiltrate in the discovery stage. The threat actors use tools such as ShareFinder to identify the shares needed for exfiltration and ransomware deployment. Although the group mostly relies on finding the domain admin credentials to gain full access to the domain, they may also use a couple of exploits like Zerologon (CVE-2020-1472) and PrintNightmare (CVE-2021-1675), to elevate their privilege and further strengthen their foothold in the network.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C0_E1\",\n      \"type\": \"Malware\",\n      \"mention\": \"Conti\"\n    },\n    {\n      \"id\": \"C0_E2\",\n      \"type\": \"Malware\",\n      \"mention\": \"BazarLoader\"\n    },\n    {\n      \"id\": \"C0_E3\",\n      \"type\": \"Indicator:Email\",\n      \"mention\": \"phishing emails\"\n    },\n    {\n      \"id\": \"C0_E4\",\n      \"type\": \"Exploit Target\",\n      \"mention\": \"FortiGate firewall\"\n    },\n    {\n      \"id\": \"C0_E5\",\n      \"type\": \"Tool\",\n      \"mention\": \"Cobalt Strike\"\n    },\n    {\n      \"id\": \"C0_E6\",\n      \"type\": \"Vulnerability\",\n      \"mention\": \"ProxyShell Microsoft Exchange vulnerabilities\"\n    },\n    {\n      \"id\": \"C0_E7\",\n      \"type\": \"Attacker\",\n      \"mention\": \"Conti group\"\n    },\n    {\n      \"id\": \"C0_E8\",\n      \"type\": \"Tool\",\n      \"mention\": \"ShareFinder\"\n    },\n    {\n      \"id\": \"C0_E9\",\n      \"type\": \"Credential\",\n      \"mention\": \"domain admin credentials\"\n    },\n    {\n      \"id\": \"C0_E10\",\n      \"type\": \"Vulnerability\",\n      \"mention\": \"Zerologon\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C0_E1\",\n      \"target\": \"C0_E2\",\n      \"relation_type\": \"arrives through\"\n    },\n    {\n      \"source\": \"C0_E2\",\n      \"target\": \"C0_E3\",\n      \"relation_type\": \"is delivered via\"\n    },\n    {\n      \"source\": \"C0_E1\",\n      \"target\": \"C0_E4\",\n      \"relation_type\": \"exploits\"\n    },\n    {\n      \"source\": \"C0_E1\",\n      \"target\": \"C0_E5\",\n      \"relation_type\": \"deploys\"\n    },\n    {\n      \"source\": \"C0_E1\",\n      \"target\": \"C0_E6\",\n      \"relation_type\": \"exploits\"\n    },\n    {\n      \"source\": \"C0_E7\",\n      \"target\": \"C0_E8\",\n      \"relation_type\": \"uses\"\n    },\n    {\n      \"source\": \"C0_E7\",\n      \"target\": \"C0_E9\",\n      \"relation_type\": \"relies on finding\"\n    },\n    {\n      \"source\": \"C0_E7\",\n      \"target\": \"C0_E10\",\n      \"relation_type\": \"uses\"\n    }\n  ]\n}",
+   "parse_error": null
+  }
+ ]
+}

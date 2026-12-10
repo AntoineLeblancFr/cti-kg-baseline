@@ -1,0 +1,109 @@
+{
+ "doc": "cadet-blizzard-emerges-as-a-novel-and-distinct-russian-threat-actor",
+ "triples": [
+  {
+   "subject": "Cadet Blizzard",
+   "relation": "formerly tracked as",
+   "object": "Cadet Blizzard",
+   "subject_mentions": [
+    "Cadet Blizzard",
+    "DEV-0586"
+   ],
+   "object_mentions": [
+    "Cadet Blizzard",
+    "DEV-0586"
+   ],
+   "subject_surface": "Cadet Blizzard",
+   "object_surface": "DEV-0586",
+   "subject_type": "Attacker",
+   "object_type": "Attacker",
+   "stage": "EA"
+  },
+  {
+   "subject": "Cadet Blizzard",
+   "relation": "associated with",
+   "object": "Russian General Staff Main Intelligence Directorate (GRU)",
+   "subject_mentions": [
+    "Cadet Blizzard",
+    "DEV-0586"
+   ],
+   "object_mentions": [
+    "Russian General Staff Main Intelligence Directorate (GRU)",
+    "Ukrainian government"
+   ],
+   "subject_surface": "Cadet Blizzard",
+   "object_surface": "Russian General Staff Main Intelligence Directorate (GRU)",
+   "subject_type": "Attacker",
+   "object_type": "Organization",
+   "stage": "EA"
+  },
+  {
+   "subject": "Cadet Blizzard",
+   "relation": "conducts",
+   "object": "destructive cyber operations",
+   "subject_mentions": [
+    "Cadet Blizzard",
+    "DEV-0586"
+   ],
+   "object_mentions": [
+    "destructive cyber operations"
+   ],
+   "subject_surface": "Cadet Blizzard",
+   "object_surface": "destructive cyber operations",
+   "subject_type": "Attacker",
+   "object_type": "Event",
+   "stage": "EA"
+  },
+  {
+   "subject": "Cadet Blizzard",
+   "relation": "deployed",
+   "object": "WhisperGate",
+   "subject_mentions": [
+    "Cadet Blizzard",
+    "DEV-0586"
+   ],
+   "object_mentions": [
+    "WhisperGate"
+   ],
+   "subject_surface": "Cadet Blizzard",
+   "object_surface": "WhisperGate",
+   "subject_type": "Attacker",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "WhisperGate",
+   "relation": "targets",
+   "object": "Russian General Staff Main Intelligence Directorate (GRU)",
+   "subject_mentions": [
+    "WhisperGate"
+   ],
+   "object_mentions": [
+    "Russian General Staff Main Intelligence Directorate (GRU)",
+    "Ukrainian government"
+   ],
+   "subject_surface": "WhisperGate",
+   "object_surface": "Ukrainian government",
+   "subject_type": "Malware",
+   "object_type": "Organization",
+   "stage": "EA"
+  },
+  {
+   "subject": "Cadet Blizzard",
+   "relation": "linked to",
+   "object": "Free Civilian",
+   "subject_mentions": [
+    "Cadet Blizzard",
+    "DEV-0586"
+   ],
+   "object_mentions": [
+    "Free Civilian"
+   ],
+   "subject_surface": "Cadet Blizzard",
+   "object_surface": "Free Civilian",
+   "subject_type": "Attacker",
+   "object_type": "Event",
+   "stage": "EA"
+  }
+ ]
+}

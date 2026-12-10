@@ -1,0 +1,629 @@
+{
+ "nodes": [
+  {
+   "id": "T1566",
+   "mentions": [
+    "we observed a spearphishing email allegedly from a government agency",
+    "we were able to discover multiple .ZIP files used to distribute the RemoteUtilities remote administration software",
+    "They were targeted via a malicious .ZIP file",
+    "targeted via a malicious .ZIP file"
+   ]
+  },
+  {
+   "id": "T1204",
+   "mentions": [
+    "convince recipients to click the URL and download a malicious file",
+    "convince the victim to click on another malicious URL and download a .ZIP file",
+    "The .ZIP file contains a copy of a legitimate remote administration software",
+    "that contained a ScreenConnect executable",
+    "the file C:\\users\\public\\Browser64.exe is run"
+   ]
+  },
+  {
+   "id": "T1105",
+   "mentions": [
+    "one of two files may be downloaded, one being a .PDF file and the other an .RTF file",
+    "The .ZIP file contains a copy of a legitimate remote administration software developed by RemoteUtilities",
+    "Downloading and uploading files",
+    "downloads a file called SharpChisel.exe",
+    "downloads procdump64.exe, and saves the file in the C:\\programdata directory",
+    "the threat actors downloaded a remote access tool (RAT)",
+    "downloaded a remote access tool (RAT)",
+    "The command downloads out1.exe and saves the file in the C:\\users\\public\\ directory",
+    "We were able to get a copy of newsblog.js",
+    "Download and install Skype"
+   ]
+  },
+  {
+   "id": "T1219",
+   "mentions": [
+    "provides remote administration capabilities",
+    "provides remote administration capabilities, including",
+    "This allows the threat actor to connect to the Internet-ID server, which then connects to the actual RemoteUtilities host",
+    "interact with the compromised host using the ScreenConnect software",
+    "attempted to configure it"
+   ]
+  },
+  {
+   "id": "T1113",
+   "mentions": [
+    "Grabbing screenshots"
+   ]
+  },
+  {
+   "id": "T1083",
+   "mentions": [
+    "Browsing files and directories"
+   ]
+  },
+  {
+   "id": "T1057",
+   "mentions": [
+    "Executing and terminating processes"
+   ]
+  },
+  {
+   "id": "T1218",
+   "mentions": [
+    "its process launches msiexec.exe with the following command"
+   ]
+  },
+  {
+   "id": "T1543",
+   "mentions": [
+    "The MSI installer installs a service on the victim machine called Remote Utilities – Host"
+   ]
+  },
+  {
+   "id": "T1071",
+   "mentions": [
+    "The service then communicates with the domain id.remoteutilities.com",
+    "the ScreenConnect executable connects to the Internet-ID server",
+    "a simple VBS downloader that communicates with the following URL",
+    "executes an HTTP GET request to the C&C URL"
+   ]
+  },
+  {
+   "id": "T1090",
+   "mentions": [
+    "This feature allows an intermediary Internet server to broker the connection, similar to a proxy server",
+    "the ScreenConnect executable connects to the Internet-ID server"
+   ]
+  },
+  {
+   "id": "T1059",
+   "mentions": [
+    "executing the following commands",
+    "This is a command to execute a PowerShell script of some kind",
+    "The following command then configures SharpChisel",
+    "this time using PowerShell using the following command line",
+    "It is then configured with the following command line PowerShell command",
+    "the attacker instead used PowerShell to download and run the legitimate procdump64.exe utility",
+    "we observed the following command being executed",
+    "which is executed in memory",
+    "Execute commands sent from the C2 server"
+   ]
+  },
+  {
+   "id": "T1087",
+   "mentions": [
+    "get all the users from the domain controller"
+   ]
+  },
+  {
+   "id": "T1572",
+   "mentions": [
+    "This directs all traffic to the localhost at port 9999 to the same remote server",
+    "traffic will be forwarded to the server over port 443",
+    "attempting to use SharpChisel several times",
+    "configure a tunnel connection to their C&C server",
+    "attempted to use SharpChisel with no success"
+   ]
+  },
+  {
+   "id": "T1140",
+   "mentions": [
+    "Using a UPX unpacker, we were able to extract the contents",
+    "Decoding this script reveals that it contains a backdoor"
+   ]
+  },
+  {
+   "id": "T1555",
+   "mentions": [
+    "extracts credentials from the following applications",
+    "Browser64 is a tool that extracts credentials from the following applications"
+   ]
+  },
+  {
+   "id": "T1547",
+   "mentions": [
+    "a persistence mechanism being set"
+   ]
+  },
+  {
+   "id": "T1001",
+   "mentions": [
+    "tries to disable the system's local proxy settings"
+   ]
+  },
+  {
+   "id": "T1573",
+   "mentions": [
+    "Encoded communication with its C2"
+   ]
+  },
+  {
+   "id": "T1082",
+   "mentions": [
+    "Get the currently logged on user and OS version"
+   ]
+  },
+  {
+   "id": "T1016",
+   "mentions": [
+    "Check for Skype connectivity"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "T1566",
+   "target": "T1204",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    0,
+    1
+   ]
+  },
+  {
+   "source": "T1204",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1204",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1219",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1219",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1113",
+   "target": "T1219",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1083",
+   "target": "T1219",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1057",
+   "target": "T1219",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1113",
+   "label": "CONCURRENT",
+   "votes": 2,
+   "chunks": [
+    0,
+    1
+   ]
+  },
+  {
+   "source": "T1083",
+   "target": "T1105",
+   "label": "CONCURRENT",
+   "votes": 2,
+   "chunks": [
+    0,
+    1
+   ]
+  },
+  {
+   "source": "T1057",
+   "target": "T1105",
+   "label": "CONCURRENT",
+   "votes": 2,
+   "chunks": [
+    0,
+    1
+   ]
+  },
+  {
+   "source": "T1083",
+   "target": "T1113",
+   "label": "CONCURRENT",
+   "votes": 2,
+   "chunks": [
+    0,
+    1
+   ]
+  },
+  {
+   "source": "T1057",
+   "target": "T1113",
+   "label": "CONCURRENT",
+   "votes": 2,
+   "chunks": [
+    0,
+    1
+   ]
+  },
+  {
+   "source": "T1057",
+   "target": "T1083",
+   "label": "CONCURRENT",
+   "votes": 2,
+   "chunks": [
+    0,
+    1
+   ]
+  },
+  {
+   "source": "T1204",
+   "target": "T1218",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1218",
+   "target": "T1543",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1543",
+   "target": "T1071",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1071",
+   "target": "T1090",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1090",
+   "target": "T1219",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1204",
+   "target": "T1090",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1566",
+   "target": "T1071",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1071",
+   "target": "T1219",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1219",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1087",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1087",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1572",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1572",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1105",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1572",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    4,
+    5
+   ]
+  },
+  {
+   "source": "T1572",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    4,
+    5
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1219",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1140",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1140",
+   "target": "T1204",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1204",
+   "target": "T1555",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1555",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    5,
+    6
+   ]
+  },
+  {
+   "source": "T1572",
+   "target": "T1547",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1547",
+   "target": "T1071",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1001",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1001",
+   "target": "T1071",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1071",
+   "target": "T1140",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1140",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1573",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1016",
+   "target": "T1082",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  }
+ ],
+ "merge_stats": {
+  "invalid_technique": 0,
+  "invalid_relation": 0,
+  "self_pair": 1,
+  "dangling": 0
+ },
+ "doc": "r-992",
+ "n_chunks": 7,
+ "parse_failures": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "During our research, we observed a spearphishing email allegedly from a government agency. The email attempts to convince recipients to click the URL and download a malicious file. We have seen that one of two files may be downloaded, one being a .PDF file and the other an .RTF file. As with the spearphishing email, the lure documents' content attempts to convince the victim to click on another malicious URL and download a .ZIP file. The .ZIP file contains a copy of a legitimate remote administration software developed by RemoteUtilities and provides remote administration capabilities, including: - Downloading and uploading files - Grabbing screenshots - Browsing files and directories - Executing and terminating processes During our research, we were able to discover multiple .ZIP files used to distribute the RemoteUtilities remote administration software in the manner above, with all of these distributing the same RemoteUtilities sample.",
+   "raw": "{\"entities\": [{\"id\": \"C0_A1\", \"type\": \"T1566\", \"mention\": \"we observed a spearphishing email allegedly from a government agency\"}, {\"id\": \"C0_A2\", \"type\": \"T1204\", \"mention\": \"convince recipients to click the URL and download a malicious file\"}, {\"id\": \"C0_A3\", \"type\": \"T1105\", \"mention\": \"one of two files may be downloaded, one being a .PDF file and the other an .RTF file\"}, {\"id\": \"C0_A4\", \"type\": \"T1204\", \"mention\": \"convince the victim to click on another malicious URL and download a .ZIP file\"}, {\"id\": \"C0_A5\", \"type\": \"T1105\", \"mention\": \"The .ZIP file contains a copy of a legitimate remote administration software developed by RemoteUtilities\"}, {\"id\": \"C0_A6\", \"type\": \"T1219\", \"mention\": \"provides remote administration capabilities\"}, {\"id\": \"C0_A7\", \"type\": \"T1105\", \"mention\": \"Downloading and uploading files\"}, {\"id\": \"C0_A8\", \"type\": \"T1113\", \"mention\": \"Grabbing screenshots\"}, {\"id\": \"C0_A9\", \"type\": \"T1083\", \"mention\": \"Browsing files and directories\"}, {\"id\": \"C0_A10\", \"type\": \"T1057\", \"mention\": \"Executing and terminating processes\"}, {\"id\": \"C0_A11\", \"type\": \"T1566\", \"mention\": \"we were able to discover multiple .ZIP files used to distribute the RemoteUtilities remote administration software\"}], \"relations\": [{\"source\": \"C0_A1\", \"target\": \"C0_A2\", \"relation_type\": \"NEXT\"}, {\"source\": \"C0_A2\", \"target\": \"C0_A3\", \"relation_type\": \"NEXT\"}, {\"source\": \"C0_A3\", \"target\": \"C0_A4\", \"relation_type\": \"NEXT\"}, {\"source\": \"C0_A4\", \"target\": \"C0_A5\", \"relation_type\": \"NEXT\"}, {\"source\": \"C0_A5\", \"target\": \"C0_A6\", \"relation_type\": \"OVERLAP\"}, {\"source\": \"C0_A6\", \"target\": \"C0_A7\", \"relation_type\": \"CONCURRENT\"}, {\"source\": \"C0_A6\", \"target\": \"C0_A8\", \"relation_type\": \"CONCURRENT\"}, {\"source\": \"C0_A6\", \"target\": \"C0_A9\", \"relation_type\": \"CONCURRENT\"}, {\"source\": \"C0_A6\", \"target\": \"C0_A10\", \"relation_type\": \"CONCURRENT\"}, {\"source\": \"C0_A7\", \"target\": \"C0_A8\", \"relation_type\": \"CONCURRENT\"}, {\"source\": \"C0_A7\", \"target\": \"C0_A9\", \"relation_type\": \"CONCURRENT\"}, {\"source\": \"C0_A7\", \"target\": \"C0_A10\", \"relation_type\": \"CONCURRENT\"}, {\"source\": \"C0_A8\", \"target\": \"C0_A9\", \"relation_type\": \"CONCURRENT\"}, {\"source\": \"C0_A8\", \"target\": \"C0_A10\", \"relation_type\": \"CONCURRENT\"}, {\"source\": \"C0_A9\", \"target\": \"C0_A10\", \"relation_type\": \"CONCURRENT\"}]}",
+   "parse_error": null
+  },
+  {
+   "chunk": 1,
+   "text": "The .ZIP file contains a copy of a legitimate remote administration software developed by RemoteUtilities and provides remote administration capabilities, including: - Downloading and uploading files - Grabbing screenshots - Browsing files and directories - Executing and terminating processes During our research, we were able to discover multiple .ZIP files used to distribute the RemoteUtilities remote administration software in the manner above, with all of these distributing the same RemoteUtilities sample. The use of this tool differentiates this particular campaign from earlier research, as in previous attacks ScreenConnect was used. Otherwise, the TTPs in use remain broadly similar. When the RemoteUtilities software is executed, its process launches msiexec.exe with the following command: The MSI installer installs a service on the victim machine called Remote Utilities – Host: The service then communicates with the domain id.remoteutilities.com, which belongs to RemoteUtilities. This connection is related to one of its features called Internet-ID Connection. This feature allows an intermediary Internet server to broker the connection, similar to a proxy server. This allows the threat actor to connect to the Internet-ID server, which then connects to the actual RemoteUtilities host. During our research, we discovered a compromised host in Saudi Arabia that used ScreenConnect remote administration software. They were targeted via a malicious .ZIP file (SHA256 hash: b2f429efdb1801892ec8a2bcdd00a44d6ee31df04721482a1927fc6df554cdcf) that contained a ScreenConnect executable (SHA256 hash: 2f429efdb1801892ec8a2bcdd00a44d6ee31df04721482a1927fc6df554cdcf) As noted above, the ScreenConnect executable connects to the Internet-ID server, which is located at instance-sy9at2-relay.screenconnect.com and resolves to 51.68.244.39.",
+   "raw": "{\"entities\": [{\"id\": \"C1_A1\", \"type\": \"T1566\", \"mention\": \"They were targeted via a malicious .ZIP file\"}, {\"id\": \"C1_A2\", \"type\": \"T1204\", \"mention\": \"The .ZIP file contains a copy of a legitimate remote administration software\"}, {\"id\": \"C1_A3\", \"type\": \"T1219\", \"mention\": \"provides remote administration capabilities, including\"}, {\"id\": \"C1_A4\", \"type\": \"T1105\", \"mention\": \"Downloading and uploading files\"}, {\"id\": \"C1_A5\", \"type\": \"T1113\", \"mention\": \"Grabbing screenshots\"}, {\"id\": \"C1_A6\", \"type\": \"T1083\", \"mention\": \"Browsing files and directories\"}, {\"id\": \"C1_A7\", \"type\": \"T1057\", \"mention\": \"Executing and terminating processes\"}, {\"id\": \"C1_A8\", \"type\": \"T1218\", \"mention\": \"its process launches msiexec.exe with the following command\"}, {\"id\": \"C1_A9\", \"type\": \"T1543\", \"mention\": \"The MSI installer installs a service on the victim machine called Remote Utilities – Host\"}, {\"id\": \"C1_A10\", \"type\": \"T1071\", \"mention\": \"The service then communicates with the domain id.remoteutilities.com\"}, {\"id\": \"C1_A11\", \"type\": \"T1090\", \"mention\": \"This feature allows an intermediary Internet server to broker the connection, similar to a proxy server\"}, {\"id\": \"C1_A12\", \"type\": \"T1219\", \"mention\": \"This allows the threat actor to connect to the Internet-ID server, which then connects to the actual RemoteUtilities host\"}, {\"id\": \"C1_A13\", \"type\": \"T1204\", \"mention\": \"that contained a ScreenConnect executable\"}, {\"id\": \"C1_A14\", \"type\": \"T1090\", \"mention\": \"the ScreenConnect executable connects to the Internet-ID server\"}], \"relations\": [{\"source\": \"C1_A1\", \"target\": \"C1_A2\", \"relation_type\": \"NEXT\"}, {\"source\": \"C1_A2\", \"target\": \"C1_A8\", \"relation_type\": \"NEXT\"}, {\"source\": \"C1_A8\", \"target\": \"C1_A9\", \"relation_type\": \"NEXT\"}, {\"source\": \"C1_A9\", \"target\": \"C1_A10\", \"relation_type\": \"NEXT\"}, {\"source\": \"C1_A10\", \"target\": \"C1_A11\", \"relation_type\": \"NEXT\"}, {\"source\": \"C1_A11\", \"target\": \"C1_A12\", \"relation_type\": \"NEXT\"}, {\"source\": \"C1_A4\", \"target\": \"C1_A5\", \"relation_type\": \"CONCURRENT\"}, {\"source\": \"C1_A4\", \"target\": \"C1_A6\", \"relation_type\": \"CONCURRENT\"}, {\"source\": \"C1_A4\", \"target\": \"C1_A7\", \"relation_type\": \"CONCURRENT\"}, {\"source\": \"C1_A5\", \"target\": \"C1_A6\", \"relation_type\": \"CONCURRENT\"}, {\"source\": \"C1_A5\", \"target\": \"C1_A7\", \"relation_type\": \"CONCURRENT\"}, {\"source\": \"C1_A6\", \"target\": \"C1_A7\", \"relation_type\": \"CONCURRENT\"}, {\"source\": \"C1_A13\", \"target\": \"C1_A14\", \"relation_type\": \"NEXT\"}]}",
+   "parse_error": null
+  },
+  {
+   "chunk": 2,
+   "text": "They were targeted via a malicious .ZIP file (SHA256 hash: b2f429efdb1801892ec8a2bcdd00a44d6ee31df04721482a1927fc6df554cdcf) that contained a ScreenConnect executable (SHA256 hash: 2f429efdb1801892ec8a2bcdd00a44d6ee31df04721482a1927fc6df554cdcf) As noted above, the ScreenConnect executable connects to the Internet-ID server, which is located at instance-sy9at2-relay.screenconnect.com and resolves to 51.68.244.39. The same domain was mentioned in the previous research. We then observed the threat actors interact with the compromised host using the ScreenConnect software, executing the following commands. The command above allows the attacker to get all the users from the domain controller. The next command executed is the following: This is a command to execute a PowerShell script of some kind. However, we did not have access to the a.ps1 file.",
+   "raw": "{\"entities\": [{\"id\": \"C2_A1\", \"type\": \"T1566\", \"mention\": \"targeted via a malicious .ZIP file\"}, {\"id\": \"C2_A2\", \"type\": \"T1071\", \"mention\": \"the ScreenConnect executable connects to the Internet-ID server\"}, {\"id\": \"C2_A3\", \"type\": \"T1219\", \"mention\": \"interact with the compromised host using the ScreenConnect software\"}, {\"id\": \"C2_A4\", \"type\": \"T1059\", \"mention\": \"executing the following commands\"}, {\"id\": \"C2_A5\", \"type\": \"T1087\", \"mention\": \"get all the users from the domain controller\"}, {\"id\": \"C2_A6\", \"type\": \"T1059\", \"mention\": \"This is a command to execute a PowerShell script of some kind\"}], \"relations\": [{\"source\": \"C2_A1\", \"target\": \"C2_A2\", \"relation_type\": \"NEXT\"}, {\"source\": \"C2_A2\", \"target\": \"C2_A3\", \"relation_type\": \"NEXT\"}, {\"source\": \"C2_A3\", \"target\": \"C2_A4\", \"relation_type\": \"OVERLAP\"}, {\"source\": \"C2_A4\", \"target\": \"C2_A5\", \"relation_type\": \"NEXT\"}, {\"source\": \"C2_A5\", \"target\": \"C2_A6\", \"relation_type\": \"NEXT\"}]}",
+   "parse_error": null
+  },
+  {
+   "chunk": 3,
+   "text": "However, we did not have access to the a.ps1 file. We are not sure what functionality is provided here. The next command issued is the following: The command is connected to 187.236.212[. ]184 and downloads a file called SharpChisel.exe (SHA256: 61f83466b512eb12fc82441259a5205f076254546a7726a2e3e983011898e4e2) and saves the file to the C:\\programdata directory. The name SharpChisel may be related to the purpose of this file, which is a C# wrapper for a tunneling tool called chisel. The above IP address is geolocated to a server in Iran.",
+   "raw": "{\"entities\": [{\"id\": \"C3_A1\", \"type\": \"T1105\", \"mention\": \"downloads a file called SharpChisel.exe\"}], \"relations\": []}",
+   "parse_error": null
+  },
+  {
+   "chunk": 4,
+   "text": "The above IP address is geolocated to a server in Iran. The following command then configures SharpChisel: This directs all traffic to the localhost at port 9999 to the same remote server. Another instance of SharpChisel with different settings is executed, this time using PowerShell using the following command line: This time, traffic will be forwarded to the server over port 443. A third SharpChisel instance that connects to a different C&C server at 23.95.215.100:8080 is started via the following command: It is then configured with the following command line PowerShell command: We believe that the threat actor was unable to configure SharpChisel to work correctly. The use of the following command provides additional evidence to support our assumption: The command connects to the C&C server, downloads procdump64.exe, and saves the file in the C:\\programdata directory. That supports our assumption that SharpChisel could not be configured correctly, and the attacker instead used PowerShell to download and run the legitimate procdump64.exe utility. This was done using two separate commands: We then see the threat actor again attempting to use SharpChisel several times using the following command: We conclude that a tunneling connection to the C&C server could not be established, even after attempts to do so with two different tools. Following the unsuccessful attempt to configure a tunnel connection to their C&C server, the threat actors downloaded a remote access tool (RAT) and attempted to configure it.",
+   "raw": "{\"entities\": [{\"id\": \"C4_A1\", \"type\": \"T1059\", \"mention\": \"The following command then configures SharpChisel\"}, {\"id\": \"C4_A2\", \"type\": \"T1572\", \"mention\": \"This directs all traffic to the localhost at port 9999 to the same remote server\"}, {\"id\": \"C4_A3\", \"type\": \"T1059\", \"mention\": \"this time using PowerShell using the following command line\"}, {\"id\": \"C4_A4\", \"type\": \"T1572\", \"mention\": \"traffic will be forwarded to the server over port 443\"}, {\"id\": \"C4_A5\", \"type\": \"T1059\", \"mention\": \"It is then configured with the following command line PowerShell command\"}, {\"id\": \"C4_A6\", \"type\": \"T1105\", \"mention\": \"downloads procdump64.exe, and saves the file in the C:\\\\programdata directory\"}, {\"id\": \"C4_A7\", \"type\": \"T1059\", \"mention\": \"the attacker instead used PowerShell to download and run the legitimate procdump64.exe utility\"}, {\"id\": \"C4_A8\", \"type\": \"T1572\", \"mention\": \"attempting to use SharpChisel several times\"}, {\"id\": \"C4_A9\", \"type\": \"T1105\", \"mention\": \"the threat actors downloaded a remote access tool (RAT)\"}, {\"id\": \"C4_A10\", \"type\": \"T1219\", \"mention\": \"attempted to configure it\"}], \"relations\": [{\"source\": \"C4_A1\", \"target\": \"C4_A2\", \"relation_type\": \"OVERLAP\"}, {\"source\": \"C4_A2\", \"target\": \"C4_A3\", \"relation_type\": \"NEXT\"}, {\"source\": \"C4_A3\", \"target\": \"C4_A4\", \"relation_type\": \"OVERLAP\"}, {\"source\": \"C4_A4\", \"target\": \"C4_A5\", \"relation_type\": \"NEXT\"}, {\"source\": \"C4_A5\", \"target\": \"C4_A6\", \"relation_type\": \"NEXT\"}, {\"source\": \"C4_A6\", \"target\": \"C4_A7\", \"relation_type\": \"OVERLAP\"}, {\"source\": \"C4_A7\", \"target\": \"C4_A8\", \"relation_type\": \"NEXT\"}, {\"source\": \"C4_A8\", \"target\": \"C4_A9\", \"relation_type\": \"NEXT\"}, {\"source\": \"C4_A9\", \"target\": \"C4_A10\", \"relation_type\": \"NEXT\"}]}",
+   "parse_error": null
+  },
+  {
+   "chunk": 5,
+   "text": "Following the unsuccessful attempt to configure a tunnel connection to their C&C server, the threat actors downloaded a remote access tool (RAT) and attempted to configure it. The following PowerShell command was used for this: The command downloads out1.exe and saves the file in the C:\\users\\public\\ directory. Using a UPX unpacker, we were able to extract the contents, which consists of a Python executable. We then decompiled the python executable using pyinstxtractor.py to get all of the Python bytecode files. These are then decompiled to get the original python code using easypythondecompiler. The out1.exe RAT has the following capabilities: - Data encoding - Email parsing - File and registry copy - HTTP/S connection support - Native command line - Process and file execution After this, the file C:\\users\\public\\Browser64.exe is run. Browser64 is a tool that extracts credentials from the following applications: Chrome, Chromium, Firefox, Opera, Internet Explorer, Outlook Following the use of browser64.exe, we observed the following command being executed: They again attempted to use SharpChisel with no success: Finally, we observed a persistence mechanism being set using the following commands: We were able to get a copy of newsblog.js, which is a simple VBS downloader that communicates with the following URL: hxxp://23[.]95[.]215[.",
+   "raw": "{\"entities\": [{\"id\": \"C5_A1\", \"type\": \"T1572\", \"mention\": \"configure a tunnel connection to their C&C server\"}, {\"id\": \"C5_A2\", \"type\": \"T1105\", \"mention\": \"downloaded a remote access tool (RAT)\"}, {\"id\": \"C5_A3\", \"type\": \"T1105\", \"mention\": \"The command downloads out1.exe and saves the file in the C:\\\\users\\\\public\\\\ directory\"}, {\"id\": \"C5_A4\", \"type\": \"T1140\", \"mention\": \"Using a UPX unpacker, we were able to extract the contents\"}, {\"id\": \"C5_A5\", \"type\": \"T1204\", \"mention\": \"the file C:\\\\users\\\\public\\\\Browser64.exe is run\"}, {\"id\": \"C5_A6\", \"type\": \"T1555\", \"mention\": \"extracts credentials from the following applications\"}, {\"id\": \"C5_A7\", \"type\": \"T1059\", \"mention\": \"we observed the following command being executed\"}, {\"id\": \"C5_A8\", \"type\": \"T1572\", \"mention\": \"attempted to use SharpChisel with no success\"}, {\"id\": \"C5_A9\", \"type\": \"T1547\", \"mention\": \"a persistence mechanism being set\"}, {\"id\": \"C5_A10\", \"type\": \"T1071\", \"mention\": \"a simple VBS downloader that communicates with the following URL\"}], \"relations\": [{\"source\": \"C5_A1\", \"target\": \"C5_A2\", \"relation_type\": \"NEXT\"}, {\"source\": \"C5_A2\", \"target\": \"C5_A3\", \"relation_type\": \"NEXT\"}, {\"source\": \"C5_A3\", \"target\": \"C5_A4\", \"relation_type\": \"NEXT\"}, {\"source\": \"C5_A4\", \"target\": \"C5_A5\", \"relation_type\": \"NEXT\"}, {\"source\": \"C5_A5\", \"target\": \"C5_A6\", \"relation_type\": \"NEXT\"}, {\"source\": \"C5_A6\", \"target\": \"C5_A7\", \"relation_type\": \"NEXT\"}, {\"source\": \"C5_A7\", \"target\": \"C5_A8\", \"relation_type\": \"NEXT\"}, {\"source\": \"C5_A8\", \"target\": \"C5_A9\", \"relation_type\": \"NEXT\"}, {\"source\": \"C5_A9\", \"target\": \"C5_A10\", \"relation_type\": \"NEXT\"}]}",
+   "parse_error": null
+  },
+  {
+   "chunk": 6,
+   "text": "Browser64 is a tool that extracts credentials from the following applications: Chrome, Chromium, Firefox, Opera, Internet Explorer, Outlook Following the use of browser64.exe, we observed the following command being executed: They again attempted to use SharpChisel with no success: Finally, we observed a persistence mechanism being set using the following commands: We were able to get a copy of newsblog.js, which is a simple VBS downloader that communicates with the following URL: hxxp://23[.]95[.]215[. ]100:8008/index.jsp/7e95a3d753cc4a17793ef9513e030b49/4t2Fg7k6wWRnKgd9 The script sets up a new HTTP object and then tries to disable the system's local proxy settings. The script then executes an HTTP GET request to the C&C URL, grabs the server's response, and sleeps for 10 seconds. At the time of our analysis, this server was still available. The response from the server contains an encoded PowerShell script, which is executed in memory. Decoding this script reveals that it contains a backdoor: The screenshot above shows an abbreviated view of the in-memory PowerShell backdoor. The PowerShell backdoor has the following capabilities. - Check for Skype connectivity - Download and install Skype - Encoded communication with its C2 - Execute commands sent from the C2 server - Get multifactor authentication settings - Get the currently logged on user and OS version",
+   "raw": "{\"entities\": [{\"id\": \"C6_A1\", \"type\": \"T1555\", \"mention\": \"Browser64 is a tool that extracts credentials from the following applications\"}, {\"id\": \"C6_A2\", \"type\": \"T1059\", \"mention\": \"we observed the following command being executed\"}, {\"id\": \"C6_A3\", \"type\": \"T1105\", \"mention\": \"We were able to get a copy of newsblog.js\"}, {\"id\": \"C6_A4\", \"type\": \"T1001\", \"mention\": \"tries to disable the system's local proxy settings\"}, {\"id\": \"C6_A5\", \"type\": \"T1071\", \"mention\": \"executes an HTTP GET request to the C&C URL\"}, {\"id\": \"C6_A6\", \"type\": \"T1140\", \"mention\": \"Decoding this script reveals that it contains a backdoor\"}, {\"id\": \"C6_A7\", \"type\": \"T1059\", \"mention\": \"which is executed in memory\"}, {\"id\": \"C6_A8\", \"type\": \"T1105\", \"mention\": \"Download and install Skype\"}, {\"id\": \"C6_A9\", \"type\": \"T1573\", \"mention\": \"Encoded communication with its C2\"}, {\"id\": \"C6_A10\", \"type\": \"T1059\", \"mention\": \"Execute commands sent from the C2 server\"}, {\"id\": \"C6_A11\", \"type\": \"T1082\", \"mention\": \"Get the currently logged on user and OS version\"}, {\"id\": \"C6_A12\", \"type\": \"T1016\", \"mention\": \"Check for Skype connectivity\"}], \"relations\": [{\"source\": \"C6_A1\", \"target\": \"C6_A2\", \"relation_type\": \"NEXT\"}, {\"source\": \"C6_A3\", \"target\": \"C6_A4\", \"relation_type\": \"NEXT\"}, {\"source\": \"C6_A4\", \"target\": \"C6_A5\", \"relation_type\": \"NEXT\"}, {\"source\": \"C6_A5\", \"target\": \"C6_A6\", \"relation_type\": \"NEXT\"}, {\"source\": \"C6_A6\", \"target\": \"C6_A7\", \"relation_type\": \"NEXT\"}, {\"source\": \"C6_A7\", \"target\": \"C6_A9\", \"relation_type\": \"OVERLAP\"}, {\"source\": \"C6_A9\", \"target\": \"C6_A10\", \"relation_type\": \"OVERLAP\"}, {\"source\": \"C6_A11\", \"target\": \"C6_A12\", \"relation_type\": \"CONCURRENT\"}]}",
+   "parse_error": null
+  }
+ ]
+}

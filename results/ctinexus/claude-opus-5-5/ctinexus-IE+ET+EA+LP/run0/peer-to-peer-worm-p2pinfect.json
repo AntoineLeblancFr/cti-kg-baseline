@@ -1,0 +1,333 @@
+{
+ "doc": "peer-to-peer-worm-p2pinfect",
+ "triples": [
+  {
+   "subject": "Unit 42 cloud researchers",
+   "relation": "discovered",
+   "object": "P2PInfect",
+   "subject_mentions": [
+    "Unit 42 cloud researchers",
+    "Unit 42 researchers"
+   ],
+   "object_mentions": [
+    "P2PInfect",
+    "peer-to-peer (P2P) worm"
+   ],
+   "subject_surface": "Unit 42 cloud researchers",
+   "object_surface": "P2PInfect",
+   "subject_type": "Organization",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "Unit 42 cloud researchers",
+   "relation": "discovered P2PInfect on",
+   "object": "2022",
+   "subject_mentions": [
+    "Unit 42 cloud researchers",
+    "Unit 42 researchers"
+   ],
+   "object_mentions": [
+    "2022",
+    "July 11, 2023"
+   ],
+   "subject_surface": "Unit 42 cloud researchers",
+   "object_surface": "July 11, 2023",
+   "subject_type": "Organization",
+   "object_type": "Time",
+   "stage": "EA"
+  },
+  {
+   "subject": "P2PInfect",
+   "relation": "is a",
+   "object": "P2PInfect",
+   "subject_mentions": [
+    "P2PInfect",
+    "peer-to-peer (P2P) worm"
+   ],
+   "object_mentions": [
+    "P2PInfect",
+    "peer-to-peer (P2P) worm"
+   ],
+   "subject_surface": "P2PInfect",
+   "object_surface": "peer-to-peer (P2P) worm",
+   "subject_type": "Malware",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "P2PInfect",
+   "relation": "written in",
+   "object": "Rust",
+   "subject_mentions": [
+    "P2PInfect",
+    "peer-to-peer (P2P) worm"
+   ],
+   "object_mentions": [
+    "Rust"
+   ],
+   "subject_surface": "P2PInfect",
+   "object_surface": "Rust",
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic:Feature",
+   "stage": "EA"
+  },
+  {
+   "subject": "P2PInfect",
+   "relation": "is capable of",
+   "object": "cross-platform infections",
+   "subject_mentions": [
+    "P2PInfect",
+    "peer-to-peer (P2P) worm"
+   ],
+   "object_mentions": [
+    "cross-platform infections"
+   ],
+   "subject_surface": "P2PInfect",
+   "object_surface": "cross-platform infections",
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic:Capability",
+   "stage": "EA"
+  },
+  {
+   "subject": "P2PInfect",
+   "relation": "targets",
+   "object": "Redis",
+   "subject_mentions": [
+    "P2PInfect",
+    "peer-to-peer (P2P) worm"
+   ],
+   "object_mentions": [
+    "Redis",
+    "Redis servers",
+    "934 Redis systems",
+    "vulnerable Redis instances"
+   ],
+   "subject_surface": "P2PInfect",
+   "object_surface": "Redis",
+   "subject_type": "Malware",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "Redis",
+   "relation": "is heavily used within",
+   "object": "cloud environments",
+   "subject_mentions": [
+    "Redis",
+    "Redis servers",
+    "934 Redis systems",
+    "vulnerable Redis instances"
+   ],
+   "object_mentions": [
+    "cloud environments"
+   ],
+   "subject_surface": "Redis",
+   "object_surface": "cloud environments",
+   "subject_type": "Exploit Target",
+   "object_type": "Infrastructure",
+   "stage": "EA"
+  },
+  {
+   "subject": "Redis",
+   "relation": "runs on",
+   "object": "Linux",
+   "subject_mentions": [
+    "Redis",
+    "Redis servers",
+    "934 Redis systems",
+    "vulnerable Redis instances"
+   ],
+   "object_mentions": [
+    "Linux",
+    "Windows"
+   ],
+   "subject_surface": "Redis",
+   "object_surface": "Linux",
+   "subject_type": "Exploit Target",
+   "object_type": "Infrastructure",
+   "stage": "EA"
+  },
+  {
+   "subject": "Redis",
+   "relation": "runs on",
+   "object": "Linux",
+   "subject_mentions": [
+    "Redis",
+    "Redis servers",
+    "934 Redis systems",
+    "vulnerable Redis instances"
+   ],
+   "object_mentions": [
+    "Linux",
+    "Windows"
+   ],
+   "subject_surface": "Redis",
+   "object_surface": "Windows",
+   "subject_type": "Exploit Target",
+   "object_type": "Infrastructure",
+   "stage": "EA"
+  },
+  {
+   "subject": "Unit 42 cloud researchers",
+   "relation": "identified",
+   "object": "307,000 unique Redis systems",
+   "subject_mentions": [
+    "Unit 42 cloud researchers",
+    "Unit 42 researchers"
+   ],
+   "object_mentions": [
+    "307,000 unique Redis systems"
+   ],
+   "subject_surface": "Unit 42 researchers",
+   "object_surface": "307,000 unique Redis systems",
+   "subject_type": "Organization",
+   "object_type": "Infrastructure",
+   "stage": "EA"
+  },
+  {
+   "subject": "Redis",
+   "relation": "may be vulnerable to",
+   "object": "P2PInfect",
+   "subject_mentions": [
+    "Redis",
+    "934 Redis systems",
+    "Redis servers",
+    "vulnerable Redis instances"
+   ],
+   "object_mentions": [
+    "P2PInfect",
+    "peer-to-peer (P2P) worm"
+   ],
+   "subject_surface": "934 Redis systems",
+   "object_surface": "P2PInfect",
+   "subject_type": "Exploit Target",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "P2PInfect",
+   "relation": "infects",
+   "object": "Redis",
+   "subject_mentions": [
+    "P2PInfect",
+    "peer-to-peer (P2P) worm"
+   ],
+   "object_mentions": [
+    "Redis",
+    "vulnerable Redis instances",
+    "Redis servers",
+    "934 Redis systems"
+   ],
+   "subject_surface": "P2PInfect",
+   "object_surface": "vulnerable Redis instances",
+   "subject_type": "Malware",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "P2PInfect",
+   "relation": "exploits",
+   "object": "CVE-2022-0543",
+   "subject_mentions": [
+    "P2PInfect",
+    "peer-to-peer (P2P) worm"
+   ],
+   "object_mentions": [
+    "CVE-2022-0543"
+   ],
+   "subject_surface": "P2PInfect",
+   "object_surface": "CVE-2022-0543",
+   "subject_type": "Malware",
+   "object_type": "Vulnerability",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2022-0543",
+   "relation": "is a",
+   "object": "Lua sandbox escape",
+   "subject_mentions": [
+    "CVE-2022-0543"
+   ],
+   "object_mentions": [
+    "Lua sandbox escape"
+   ],
+   "subject_surface": "CVE-2022-0543",
+   "object_surface": "Lua sandbox escape",
+   "subject_type": "Vulnerability",
+   "object_type": "Vulnerability",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2022-0543",
+   "relation": "was disclosed in",
+   "object": "2022",
+   "subject_mentions": [
+    "CVE-2022-0543"
+   ],
+   "object_mentions": [
+    "2022",
+    "July 11, 2023"
+   ],
+   "subject_surface": "CVE-2022-0543",
+   "object_surface": "2022",
+   "subject_type": "Vulnerability",
+   "object_type": "Time",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2022-0543",
+   "relation": "rated in",
+   "object": "NIST National Vulnerability Database",
+   "subject_mentions": [
+    "CVE-2022-0543"
+   ],
+   "object_mentions": [
+    "NIST National Vulnerability Database",
+    "Critical CVSS score of 10.0"
+   ],
+   "subject_surface": "CVE-2022-0543",
+   "object_surface": "NIST National Vulnerability Database",
+   "subject_type": "Vulnerability",
+   "object_type": "Information",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2022-0543",
+   "relation": "has",
+   "object": "NIST National Vulnerability Database",
+   "subject_mentions": [
+    "CVE-2022-0543"
+   ],
+   "object_mentions": [
+    "NIST National Vulnerability Database",
+    "Critical CVSS score of 10.0"
+   ],
+   "subject_surface": "CVE-2022-0543",
+   "object_surface": "Critical CVSS score of 10.0",
+   "subject_type": "Vulnerability",
+   "object_type": "Information",
+   "stage": "EA"
+  },
+  {
+   "subject": "P2PInfect",
+   "relation": "exploits",
+   "object": "Redis",
+   "subject_mentions": [
+    "P2PInfect",
+    "peer-to-peer (P2P) worm"
+   ],
+   "object_mentions": [
+    "Redis",
+    "Redis servers",
+    "934 Redis systems",
+    "vulnerable Redis instances"
+   ],
+   "subject_surface": "P2PInfect",
+   "object_surface": "Redis servers",
+   "subject_type": "Malware",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  }
+ ]
+}

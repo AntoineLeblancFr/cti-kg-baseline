@@ -1,0 +1,564 @@
+{
+ "nodes": [
+  {
+   "id": "G1",
+   "type": "Attacker",
+   "mentions": [
+    "Budworm advanced persistent threat (APT) group"
+   ]
+  },
+  {
+   "id": "G2",
+   "type": "Organization",
+   "mentions": [
+    "Threat Hunter Team in Symantec"
+   ]
+  },
+  {
+   "id": "G3",
+   "type": "Organization",
+   "mentions": [
+    "Broadcom"
+   ]
+  },
+  {
+   "id": "G4",
+   "type": "Malware",
+   "mentions": [
+    "updated version of one of its key tools"
+   ]
+  },
+  {
+   "id": "G5",
+   "type": "Organization",
+   "mentions": [
+    "Middle Eastern telecommunications organization"
+   ]
+  },
+  {
+   "id": "G6",
+   "type": "Organization",
+   "mentions": [
+    "Asian government"
+   ]
+  },
+  {
+   "id": "G7",
+   "type": "Event",
+   "mentions": [
+    "attacks"
+   ]
+  },
+  {
+   "id": "G8",
+   "type": "Time",
+   "mentions": [
+    "August 2023"
+   ]
+  },
+  {
+   "id": "G9",
+   "type": "Attacker",
+   "mentions": [
+    "LuckyMouse"
+   ]
+  },
+  {
+   "id": "G10",
+   "type": "Attacker",
+   "mentions": [
+    "Emissary Panda"
+   ]
+  },
+  {
+   "id": "G11",
+   "type": "Attacker",
+   "mentions": [
+    "APT27"
+   ]
+  },
+  {
+   "id": "G12",
+   "type": "Malware",
+   "mentions": [
+    "previously unseen variant of its SysUpdate backdoor"
+   ]
+  },
+  {
+   "id": "G13",
+   "type": "Malware",
+   "mentions": [
+    "SysUpdate"
+   ]
+  },
+  {
+   "id": "G14",
+   "type": "Indicator:File",
+   "mentions": [
+    "inicore_v2.3.30.dll"
+   ]
+  },
+  {
+   "id": "G15",
+   "type": "Tool",
+   "mentions": [
+    "living-off-the-land and publicly available tools"
+   ]
+  },
+  {
+   "id": "G16",
+   "type": "Malware Characteristic:Behavior",
+   "mentions": [
+    "credential harvesting"
+   ]
+  },
+  {
+   "id": "G17",
+   "type": "Infrastructure",
+   "mentions": [
+    "infected machines"
+   ]
+  },
+  {
+   "id": "G18",
+   "type": "Malware Characteristic:Behavior",
+   "mentions": [
+    "activity by the group may have been stopped early in the attack chain"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "G1",
+   "target": "G2",
+   "relation": "was discovered by",
+   "chunk": 0,
+   "source_surface": "Budworm advanced persistent threat (APT) group",
+   "target_surface": "Threat Hunter Team in Symantec"
+  },
+  {
+   "source": "G2",
+   "target": "G3",
+   "relation": "is part of",
+   "chunk": 0,
+   "source_surface": "Threat Hunter Team in Symantec",
+   "target_surface": "Broadcom"
+  },
+  {
+   "source": "G1",
+   "target": "G4",
+   "relation": "used",
+   "chunk": 0,
+   "source_surface": "Budworm advanced persistent threat (APT) group",
+   "target_surface": "updated version of one of its key tools"
+  },
+  {
+   "source": "G4",
+   "target": "G5",
+   "relation": "targeted",
+   "chunk": 0,
+   "source_surface": "updated version of one of its key tools",
+   "target_surface": "Middle Eastern telecommunications organization"
+  },
+  {
+   "source": "G1",
+   "target": "G6",
+   "relation": "targeted",
+   "chunk": 0,
+   "source_surface": "Budworm advanced persistent threat (APT) group",
+   "target_surface": "Asian government"
+  },
+  {
+   "source": "G7",
+   "target": "G8",
+   "relation": "occurred in",
+   "chunk": 0,
+   "source_surface": "attacks",
+   "target_surface": "August 2023"
+  },
+  {
+   "source": "G9",
+   "target": "G1",
+   "relation": "is alias of",
+   "chunk": 0,
+   "source_surface": "LuckyMouse",
+   "target_surface": "Budworm advanced persistent threat (APT) group"
+  },
+  {
+   "source": "G10",
+   "target": "G1",
+   "relation": "is alias of",
+   "chunk": 0,
+   "source_surface": "Emissary Panda",
+   "target_surface": "Budworm advanced persistent threat (APT) group"
+  },
+  {
+   "source": "G11",
+   "target": "G1",
+   "relation": "is alias of",
+   "chunk": 0,
+   "source_surface": "APT27",
+   "target_surface": "Budworm advanced persistent threat (APT) group"
+  },
+  {
+   "source": "G1",
+   "target": "G12",
+   "relation": "deployed",
+   "chunk": 0,
+   "source_surface": "Budworm advanced persistent threat (APT) group",
+   "target_surface": "previously unseen variant of its SysUpdate backdoor"
+  },
+  {
+   "source": "G12",
+   "target": "G13",
+   "relation": "is variant of",
+   "chunk": 0,
+   "source_surface": "previously unseen variant of its SysUpdate backdoor",
+   "target_surface": "SysUpdate"
+  },
+  {
+   "source": "G12",
+   "target": "G14",
+   "relation": "has file",
+   "chunk": 0,
+   "source_surface": "previously unseen variant of its SysUpdate backdoor",
+   "target_surface": "inicore_v2.3.30.dll"
+  },
+  {
+   "source": "G13",
+   "target": "G1",
+   "relation": "is exclusively used by",
+   "chunk": 0,
+   "source_surface": "SysUpdate",
+   "target_surface": "Budworm advanced persistent threat (APT) group"
+  },
+  {
+   "source": "G1",
+   "target": "G15",
+   "relation": "used",
+   "chunk": 0,
+   "source_surface": "Budworm advanced persistent threat (APT) group",
+   "target_surface": "living-off-the-land and publicly available tools"
+  },
+  {
+   "source": "G1",
+   "target": "G7",
+   "relation": "conducted",
+   "chunk": 0,
+   "source_surface": "Budworm advanced persistent threat (APT) group",
+   "target_surface": "attacks"
+  },
+  {
+   "source": "G12",
+   "target": "G17",
+   "relation": "infected",
+   "chunk": 0,
+   "source_surface": "previously unseen variant of its SysUpdate backdoor",
+   "target_surface": "infected machines"
+  },
+  {
+   "source": "G17",
+   "target": "G16",
+   "relation": "exhibits",
+   "chunk": 0,
+   "source_surface": "infected machines",
+   "target_surface": "credential harvesting"
+  },
+  {
+   "source": "G1",
+   "target": "G18",
+   "relation": "may have been stopped early",
+   "chunk": 0,
+   "source_surface": "Budworm advanced persistent threat (APT) group",
+   "target_surface": "activity by the group may have been stopped early in the attack chain"
+  }
+ ],
+ "triples": [
+  {
+   "subject": "Budworm advanced persistent threat (APT) group",
+   "relation": "was discovered by",
+   "object": "Threat Hunter Team in Symantec",
+   "subject_surface": "Budworm advanced persistent threat (APT) group",
+   "object_surface": "Threat Hunter Team in Symantec",
+   "subject_mentions": [
+    "Budworm advanced persistent threat (APT) group"
+   ],
+   "object_mentions": [
+    "Threat Hunter Team in Symantec"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Organization"
+  },
+  {
+   "subject": "Threat Hunter Team in Symantec",
+   "relation": "is part of",
+   "object": "Broadcom",
+   "subject_surface": "Threat Hunter Team in Symantec",
+   "object_surface": "Broadcom",
+   "subject_mentions": [
+    "Threat Hunter Team in Symantec"
+   ],
+   "object_mentions": [
+    "Broadcom"
+   ],
+   "subject_type": "Organization",
+   "object_type": "Organization"
+  },
+  {
+   "subject": "Budworm advanced persistent threat (APT) group",
+   "relation": "used",
+   "object": "updated version of one of its key tools",
+   "subject_surface": "Budworm advanced persistent threat (APT) group",
+   "object_surface": "updated version of one of its key tools",
+   "subject_mentions": [
+    "Budworm advanced persistent threat (APT) group"
+   ],
+   "object_mentions": [
+    "updated version of one of its key tools"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Malware"
+  },
+  {
+   "subject": "updated version of one of its key tools",
+   "relation": "targeted",
+   "object": "Middle Eastern telecommunications organization",
+   "subject_surface": "updated version of one of its key tools",
+   "object_surface": "Middle Eastern telecommunications organization",
+   "subject_mentions": [
+    "updated version of one of its key tools"
+   ],
+   "object_mentions": [
+    "Middle Eastern telecommunications organization"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Organization"
+  },
+  {
+   "subject": "Budworm advanced persistent threat (APT) group",
+   "relation": "targeted",
+   "object": "Asian government",
+   "subject_surface": "Budworm advanced persistent threat (APT) group",
+   "object_surface": "Asian government",
+   "subject_mentions": [
+    "Budworm advanced persistent threat (APT) group"
+   ],
+   "object_mentions": [
+    "Asian government"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Organization"
+  },
+  {
+   "subject": "attacks",
+   "relation": "occurred in",
+   "object": "August 2023",
+   "subject_surface": "attacks",
+   "object_surface": "August 2023",
+   "subject_mentions": [
+    "attacks"
+   ],
+   "object_mentions": [
+    "August 2023"
+   ],
+   "subject_type": "Event",
+   "object_type": "Time"
+  },
+  {
+   "subject": "LuckyMouse",
+   "relation": "is alias of",
+   "object": "Budworm advanced persistent threat (APT) group",
+   "subject_surface": "LuckyMouse",
+   "object_surface": "Budworm advanced persistent threat (APT) group",
+   "subject_mentions": [
+    "LuckyMouse"
+   ],
+   "object_mentions": [
+    "Budworm advanced persistent threat (APT) group"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Attacker"
+  },
+  {
+   "subject": "Emissary Panda",
+   "relation": "is alias of",
+   "object": "Budworm advanced persistent threat (APT) group",
+   "subject_surface": "Emissary Panda",
+   "object_surface": "Budworm advanced persistent threat (APT) group",
+   "subject_mentions": [
+    "Emissary Panda"
+   ],
+   "object_mentions": [
+    "Budworm advanced persistent threat (APT) group"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Attacker"
+  },
+  {
+   "subject": "APT27",
+   "relation": "is alias of",
+   "object": "Budworm advanced persistent threat (APT) group",
+   "subject_surface": "APT27",
+   "object_surface": "Budworm advanced persistent threat (APT) group",
+   "subject_mentions": [
+    "APT27"
+   ],
+   "object_mentions": [
+    "Budworm advanced persistent threat (APT) group"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Attacker"
+  },
+  {
+   "subject": "Budworm advanced persistent threat (APT) group",
+   "relation": "deployed",
+   "object": "previously unseen variant of its SysUpdate backdoor",
+   "subject_surface": "Budworm advanced persistent threat (APT) group",
+   "object_surface": "previously unseen variant of its SysUpdate backdoor",
+   "subject_mentions": [
+    "Budworm advanced persistent threat (APT) group"
+   ],
+   "object_mentions": [
+    "previously unseen variant of its SysUpdate backdoor"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Malware"
+  },
+  {
+   "subject": "previously unseen variant of its SysUpdate backdoor",
+   "relation": "is variant of",
+   "object": "SysUpdate",
+   "subject_surface": "previously unseen variant of its SysUpdate backdoor",
+   "object_surface": "SysUpdate",
+   "subject_mentions": [
+    "previously unseen variant of its SysUpdate backdoor"
+   ],
+   "object_mentions": [
+    "SysUpdate"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Malware"
+  },
+  {
+   "subject": "previously unseen variant of its SysUpdate backdoor",
+   "relation": "has file",
+   "object": "inicore_v2.3.30.dll",
+   "subject_surface": "previously unseen variant of its SysUpdate backdoor",
+   "object_surface": "inicore_v2.3.30.dll",
+   "subject_mentions": [
+    "previously unseen variant of its SysUpdate backdoor"
+   ],
+   "object_mentions": [
+    "inicore_v2.3.30.dll"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Indicator:File"
+  },
+  {
+   "subject": "SysUpdate",
+   "relation": "is exclusively used by",
+   "object": "Budworm advanced persistent threat (APT) group",
+   "subject_surface": "SysUpdate",
+   "object_surface": "Budworm advanced persistent threat (APT) group",
+   "subject_mentions": [
+    "SysUpdate"
+   ],
+   "object_mentions": [
+    "Budworm advanced persistent threat (APT) group"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Attacker"
+  },
+  {
+   "subject": "Budworm advanced persistent threat (APT) group",
+   "relation": "used",
+   "object": "living-off-the-land and publicly available tools",
+   "subject_surface": "Budworm advanced persistent threat (APT) group",
+   "object_surface": "living-off-the-land and publicly available tools",
+   "subject_mentions": [
+    "Budworm advanced persistent threat (APT) group"
+   ],
+   "object_mentions": [
+    "living-off-the-land and publicly available tools"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Tool"
+  },
+  {
+   "subject": "Budworm advanced persistent threat (APT) group",
+   "relation": "conducted",
+   "object": "attacks",
+   "subject_surface": "Budworm advanced persistent threat (APT) group",
+   "object_surface": "attacks",
+   "subject_mentions": [
+    "Budworm advanced persistent threat (APT) group"
+   ],
+   "object_mentions": [
+    "attacks"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Event"
+  },
+  {
+   "subject": "previously unseen variant of its SysUpdate backdoor",
+   "relation": "infected",
+   "object": "infected machines",
+   "subject_surface": "previously unseen variant of its SysUpdate backdoor",
+   "object_surface": "infected machines",
+   "subject_mentions": [
+    "previously unseen variant of its SysUpdate backdoor"
+   ],
+   "object_mentions": [
+    "infected machines"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Infrastructure"
+  },
+  {
+   "subject": "infected machines",
+   "relation": "exhibits",
+   "object": "credential harvesting",
+   "subject_surface": "infected machines",
+   "object_surface": "credential harvesting",
+   "subject_mentions": [
+    "infected machines"
+   ],
+   "object_mentions": [
+    "credential harvesting"
+   ],
+   "subject_type": "Infrastructure",
+   "object_type": "Malware Characteristic:Behavior"
+  },
+  {
+   "subject": "Budworm advanced persistent threat (APT) group",
+   "relation": "may have been stopped early",
+   "object": "activity by the group may have been stopped early in the attack chain",
+   "subject_surface": "Budworm advanced persistent threat (APT) group",
+   "object_surface": "activity by the group may have been stopped early in the attack chain",
+   "subject_mentions": [
+    "Budworm advanced persistent threat (APT) group"
+   ],
+   "object_mentions": [
+    "activity by the group may have been stopped early in the attack chain"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Malware Characteristic:Behavior"
+  }
+ ],
+ "merge_stats": {
+  "removed_by_cleaner": 0,
+  "similarity_backend": "basel/ATTACK-BERT"
+ },
+ "doc": "budworm-tool-update-telecoms-govt",
+ "n_chunks": 1,
+ "parse_failures": 0,
+ "refusals": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "The Budworm advanced persistent threat (APT) group continues to actively develop its toolset. Most recently, the Threat Hunter Team in Symantec, part of Broadcom, discovered Budworm using an updated version of one of its key tools to target a Middle Eastern telecommunications organization and an Asian government. Both attacks occurred in August 2023. Budworm (aka LuckyMouse, Emissary Panda, APT27) deployed a previously unseen variant of its SysUpdate backdoor (SysUpdate DLL inicore_v2.3.30.dll). SysUpdate is exclusively used by Budworm. As well as its custom malware, Budworm also used a variety of living-off-the-land and publicly available tools in these attacks. It appears the activity by the group may have been stopped early in the attack chain as the only malicious activity seen on infected machines is credential harvesting.",
+   "raw": "{\"entities\": [{\"id\": \"C0_E1\", \"type\": \"Attacker\", \"mention\": \"Budworm advanced persistent threat (APT) group\"}, {\"id\": \"C0_E2\", \"type\": \"Organization\", \"mention\": \"Threat Hunter Team in Symantec\"}, {\"id\": \"C0_E3\", \"type\": \"Organization\", \"mention\": \"Broadcom\"}, {\"id\": \"C0_E4\", \"type\": \"Malware\", \"mention\": \"updated version of one of its key tools\"}, {\"id\": \"C0_E5\", \"type\": \"Organization\", \"mention\": \"Middle Eastern telecommunications organization\"}, {\"id\": \"C0_E6\", \"type\": \"Organization\", \"mention\": \"Asian government\"}, {\"id\": \"C0_E7\", \"type\": \"Event\", \"mention\": \"attacks\"}, {\"id\": \"C0_E8\", \"type\": \"Time\", \"mention\": \"August 2023\"}, {\"id\": \"C0_E9\", \"type\": \"Attacker\", \"mention\": \"LuckyMouse\"}, {\"id\": \"C0_E10\", \"type\": \"Attacker\", \"mention\": \"Emissary Panda\"}, {\"id\": \"C0_E11\", \"type\": \"Attacker\", \"mention\": \"APT27\"}, {\"id\": \"C0_E12\", \"type\": \"Malware\", \"mention\": \"previously unseen variant of its SysUpdate backdoor\"}, {\"id\": \"C0_E13\", \"type\": \"Malware\", \"mention\": \"SysUpdate\"}, {\"id\": \"C0_E14\", \"type\": \"Indicator:File\", \"mention\": \"inicore_v2.3.30.dll\"}, {\"id\": \"C0_E15\", \"type\": \"Tool\", \"mention\": \"living-off-the-land and publicly available tools\"}, {\"id\": \"C0_E16\", \"type\": \"Malware Characteristic:Behavior\", \"mention\": \"credential harvesting\"}, {\"id\": \"C0_E17\", \"type\": \"Infrastructure\", \"mention\": \"infected machines\"}, {\"id\": \"C0_E18\", \"type\": \"Malware Characteristic:Behavior\", \"mention\": \"activity by the group may have been stopped early in the attack chain\"}], \"relations\": [{\"source\": \"C0_E1\", \"target\": \"C0_E2\", \"relation_type\": \"was discovered by\"}, {\"source\": \"C0_E2\", \"target\": \"C0_E3\", \"relation_type\": \"is part of\"}, {\"source\": \"C0_E1\", \"target\": \"C0_E4\", \"relation_type\": \"used\"}, {\"source\": \"C0_E4\", \"target\": \"C0_E5\", \"relation_type\": \"targeted\"}, {\"source\": \"C0_E1\", \"target\": \"C0_E6\", \"relation_type\": \"targeted\"}, {\"source\": \"C0_E7\", \"target\": \"C0_E8\", \"relation_type\": \"occurred in\"}, {\"source\": \"C0_E9\", \"target\": \"C0_E1\", \"relation_type\": \"is alias of\"}, {\"source\": \"C0_E10\", \"target\": \"C0_E1\", \"relation_type\": \"is alias of\"}, {\"source\": \"C0_E11\", \"target\": \"C0_E1\", \"relation_type\": \"is alias of\"}, {\"source\": \"C0_E1\", \"target\": \"C0_E12\", \"relation_type\": \"deployed\"}, {\"source\": \"C0_E12\", \"target\": \"C0_E13\", \"relation_type\": \"is variant of\"}, {\"source\": \"C0_E12\", \"target\": \"C0_E14\", \"relation_type\": \"has file\"}, {\"source\": \"C0_E13\", \"target\": \"C0_E1\", \"relation_type\": \"is exclusively used by\"}, {\"source\": \"C0_E1\", \"target\": \"C0_E15\", \"relation_type\": \"used\"}, {\"source\": \"C0_E1\", \"target\": \"C0_E7\", \"relation_type\": \"conducted\"}, {\"source\": \"C0_E12\", \"target\": \"C0_E17\", \"relation_type\": \"infected\"}, {\"source\": \"C0_E17\", \"target\": \"C0_E16\", \"relation_type\": \"exhibits\"}, {\"source\": \"C0_E1\", \"target\": \"C0_E18\", \"relation_type\": \"may have been stopped early\"}]}",
+   "parse_error": null
+  }
+ ]
+}

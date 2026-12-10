@@ -1,0 +1,580 @@
+{
+ "text": "The Budworm advanced persistent threat (APT) group continues to actively develop its toolset. Most recently, the Threat Hunter Team in Symantec, part of Broadcom, discovered Budworm using an updated version of one of its key tools to target a Middle Eastern telecommunications organization and an Asian government. Both attacks occurred in August 2023. Budworm (aka LuckyMouse, Emissary Panda, APT27) deployed a previously unseen variant of its SysUpdate backdoor (SysUpdate DLL inicore_v2.3.30.dll). SysUpdate is exclusively used by Budworm. As well as its custom malware, Budworm also used a variety of living-off-the-land and publicly available tools in these attacks. It appears the activity by the group may have been stopped early in the attack chain as the only malicious activity seen on infected machines is credential harvesting.",
+ "IE": {
+  "triplets": [
+   {
+    "subject": "Budworm (Threat Actor)",
+    "relation": "is also known as",
+    "object": "LuckyMouse (Threat Actor)"
+   },
+   {
+    "subject": "Budworm (Threat Actor)",
+    "relation": "is also known as",
+    "object": "Emissary Panda (Threat Actor)"
+   },
+   {
+    "subject": "Budworm (Threat Actor)",
+    "relation": "is also known as",
+    "object": "APT27 (Threat Actor)"
+   },
+   {
+    "subject": "Symantec (Organization)",
+    "relation": "discovered",
+    "object": "Budworm (Threat Actor)"
+   },
+   {
+    "subject": "Budworm (Threat Actor)",
+    "relation": "targeted",
+    "object": "Middle Eastern telecommunications organization (Organization)"
+   },
+   {
+    "subject": "Budworm (Threat Actor)",
+    "relation": "targeted",
+    "object": "Asian government (Organization)"
+   },
+   {
+    "subject": "Budworm (Threat Actor)",
+    "relation": "conducted attacks during",
+    "object": "August 2023 (Time)"
+   },
+   {
+    "subject": "Budworm (Threat Actor)",
+    "relation": "deployed",
+    "object": "SysUpdate (Malware)"
+   },
+   {
+    "subject": "SysUpdate (Malware)",
+    "relation": "is a variant of",
+    "object": "SysUpdate DLL inicore_v2.3.30.dll (Malware)"
+   },
+   {
+    "subject": "Budworm (Threat Actor)",
+    "relation": "uses",
+    "object": "living-off-the-land tools (Indicator Type)"
+   },
+   {
+    "subject": "Budworm (Threat Actor)",
+    "relation": "performed",
+    "object": "credential harvesting (Attack Pattern)"
+   }
+  ],
+  "triples_count": 11,
+  "model_usage": {
+   "model": "gemini-3.1-flash-lite",
+   "input": {
+    "tokens": 2227,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 471,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 2698,
+    "cost": 0
+   }
+  },
+  "response_time": 1.7830040454864502,
+  "Prompt": {
+   "prompt_template": "ie.jinja",
+   "demo_retriever": "kNN",
+   "demos": [
+    [
+     "in-depth-look-at-apt35-aka-charming-kitten.json",
+     0.11644207857731467
+    ],
+    [
+     "grayfly-china-sidewalk-malware.json",
+     0.12454229048861669
+    ],
+    [
+     "iran-apt-seedworm-africa-telecoms.json",
+     0.2105402753091587
+    ]
+   ],
+   "demo_number": 3,
+   "permutation": "asc"
+  }
+ },
+ "ET": {
+  "typed_triplets": [
+   {
+    "subject": {
+     "text": "Budworm (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "is also known as",
+    "object": {
+     "text": "LuckyMouse (Threat Actor)",
+     "class": "Attacker"
+    }
+   },
+   {
+    "subject": {
+     "text": "Budworm (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "is also known as",
+    "object": {
+     "text": "Emissary Panda (Threat Actor)",
+     "class": "Attacker"
+    }
+   },
+   {
+    "subject": {
+     "text": "Budworm (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "is also known as",
+    "object": {
+     "text": "APT27 (Threat Actor)",
+     "class": "Attacker"
+    }
+   },
+   {
+    "subject": {
+     "text": "Symantec (Organization)",
+     "class": "Organization"
+    },
+    "relation": "discovered",
+    "object": {
+     "text": "Budworm (Threat Actor)",
+     "class": "Attacker"
+    }
+   },
+   {
+    "subject": {
+     "text": "Budworm (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "targeted",
+    "object": {
+     "text": "Middle Eastern telecommunications organization (Organization)",
+     "class": "Organization"
+    }
+   },
+   {
+    "subject": {
+     "text": "Budworm (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "targeted",
+    "object": {
+     "text": "Asian government (Organization)",
+     "class": "Organization"
+    }
+   },
+   {
+    "subject": {
+     "text": "Budworm (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "conducted attacks during",
+    "object": {
+     "text": "August 2023 (Time)",
+     "class": "Time"
+    }
+   },
+   {
+    "subject": {
+     "text": "Budworm (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "deployed",
+    "object": {
+     "text": "SysUpdate (Malware)",
+     "class": "Malware"
+    }
+   },
+   {
+    "subject": {
+     "text": "SysUpdate (Malware)",
+     "class": "Malware"
+    },
+    "relation": "is a variant of",
+    "object": {
+     "text": "SysUpdate DLL inicore_v2.3.30.dll (Malware)",
+     "class": "Malware"
+    }
+   },
+   {
+    "subject": {
+     "text": "Budworm (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "uses",
+    "object": {
+     "text": "living-off-the-land tools (Indicator Type)",
+     "class": "Tool"
+    }
+   },
+   {
+    "subject": {
+     "text": "Budworm (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "performed",
+    "object": {
+     "text": "credential harvesting (Attack Pattern)",
+     "class": "Malware Characteristic:Behavior"
+    }
+   }
+  ],
+  "response_time": 2.250594139099121,
+  "model_usage": {
+   "model": "gemini-3.1-flash-lite",
+   "input": {
+    "tokens": 1545,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 691,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 2236,
+    "cost": 0
+   }
+  }
+ },
+ "EA": {
+  "aligned_triplets": [
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Budworm (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [
+      "LuckyMouse (Threat Actor)",
+      "Emissary Panda (Threat Actor)",
+      "APT27 (Threat Actor)"
+     ],
+     "entity_text": "Budworm (Threat Actor)"
+    },
+    "relation": "is also known as",
+    "object": {
+     "mention_id": 1,
+     "mention_text": "LuckyMouse (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [
+      "Budworm (Threat Actor)",
+      "Emissary Panda (Threat Actor)",
+      "APT27 (Threat Actor)"
+     ],
+     "entity_text": "Budworm (Threat Actor)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Budworm (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [
+      "LuckyMouse (Threat Actor)",
+      "Emissary Panda (Threat Actor)",
+      "APT27 (Threat Actor)"
+     ],
+     "entity_text": "Budworm (Threat Actor)"
+    },
+    "relation": "is also known as",
+    "object": {
+     "mention_id": 2,
+     "mention_text": "Emissary Panda (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [
+      "Budworm (Threat Actor)",
+      "LuckyMouse (Threat Actor)",
+      "APT27 (Threat Actor)"
+     ],
+     "entity_text": "Budworm (Threat Actor)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Budworm (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [
+      "LuckyMouse (Threat Actor)",
+      "Emissary Panda (Threat Actor)",
+      "APT27 (Threat Actor)"
+     ],
+     "entity_text": "Budworm (Threat Actor)"
+    },
+    "relation": "is also known as",
+    "object": {
+     "mention_id": 3,
+     "mention_text": "APT27 (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [
+      "Budworm (Threat Actor)",
+      "LuckyMouse (Threat Actor)",
+      "Emissary Panda (Threat Actor)"
+     ],
+     "entity_text": "Budworm (Threat Actor)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 4,
+     "mention_text": "Symantec (Organization)",
+     "mention_class": "Organization",
+     "entity_id": 2,
+     "mention_merged": [
+      "Middle Eastern telecommunications organization (Organization)",
+      "Asian government (Organization)"
+     ],
+     "entity_text": "Symantec (Organization)"
+    },
+    "relation": "discovered",
+    "object": {
+     "mention_id": 0,
+     "mention_text": "Budworm (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [
+      "LuckyMouse (Threat Actor)",
+      "Emissary Panda (Threat Actor)",
+      "APT27 (Threat Actor)"
+     ],
+     "entity_text": "Budworm (Threat Actor)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Budworm (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [
+      "LuckyMouse (Threat Actor)",
+      "Emissary Panda (Threat Actor)",
+      "APT27 (Threat Actor)"
+     ],
+     "entity_text": "Budworm (Threat Actor)"
+    },
+    "relation": "targeted",
+    "object": {
+     "mention_id": 5,
+     "mention_text": "Middle Eastern telecommunications organization (Organization)",
+     "mention_class": "Organization",
+     "entity_id": 3,
+     "mention_merged": [
+      "Asian government (Organization)"
+     ],
+     "entity_text": "Middle Eastern telecommunications organization (Organization)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Budworm (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [
+      "LuckyMouse (Threat Actor)",
+      "Emissary Panda (Threat Actor)",
+      "APT27 (Threat Actor)"
+     ],
+     "entity_text": "Budworm (Threat Actor)"
+    },
+    "relation": "targeted",
+    "object": {
+     "mention_id": 6,
+     "mention_text": "Asian government (Organization)",
+     "mention_class": "Organization",
+     "entity_id": 3,
+     "mention_merged": [
+      "Middle Eastern telecommunications organization (Organization)"
+     ],
+     "entity_text": "Middle Eastern telecommunications organization (Organization)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Budworm (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [
+      "LuckyMouse (Threat Actor)",
+      "Emissary Panda (Threat Actor)",
+      "APT27 (Threat Actor)"
+     ],
+     "entity_text": "Budworm (Threat Actor)"
+    },
+    "relation": "conducted attacks during",
+    "object": {
+     "mention_id": 7,
+     "mention_text": "August 2023 (Time)",
+     "mention_class": "Time",
+     "entity_id": 4,
+     "mention_merged": [],
+     "entity_text": "August 2023 (Time)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Budworm (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [
+      "LuckyMouse (Threat Actor)",
+      "Emissary Panda (Threat Actor)",
+      "APT27 (Threat Actor)"
+     ],
+     "entity_text": "Budworm (Threat Actor)"
+    },
+    "relation": "deployed",
+    "object": {
+     "mention_id": 8,
+     "mention_text": "SysUpdate (Malware)",
+     "mention_class": "Malware",
+     "entity_id": 5,
+     "mention_merged": [
+      "SysUpdate DLL inicore_v2.3.30.dll (Malware)"
+     ],
+     "entity_text": "SysUpdate (Malware)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 8,
+     "mention_text": "SysUpdate (Malware)",
+     "mention_class": "Malware",
+     "entity_id": 5,
+     "mention_merged": [
+      "SysUpdate DLL inicore_v2.3.30.dll (Malware)"
+     ],
+     "entity_text": "SysUpdate (Malware)"
+    },
+    "relation": "is a variant of",
+    "object": {
+     "mention_id": 9,
+     "mention_text": "SysUpdate DLL inicore_v2.3.30.dll (Malware)",
+     "mention_class": "Malware",
+     "entity_id": 5,
+     "mention_merged": [
+      "SysUpdate (Malware)"
+     ],
+     "entity_text": "SysUpdate (Malware)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Budworm (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [
+      "LuckyMouse (Threat Actor)",
+      "Emissary Panda (Threat Actor)",
+      "APT27 (Threat Actor)"
+     ],
+     "entity_text": "Budworm (Threat Actor)"
+    },
+    "relation": "uses",
+    "object": {
+     "mention_id": 10,
+     "mention_text": "living-off-the-land tools (Indicator Type)",
+     "mention_class": "Tool",
+     "entity_id": 6,
+     "mention_merged": [],
+     "entity_text": "living-off-the-land tools (Indicator Type)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Budworm (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [
+      "LuckyMouse (Threat Actor)",
+      "Emissary Panda (Threat Actor)",
+      "APT27 (Threat Actor)"
+     ],
+     "entity_text": "Budworm (Threat Actor)"
+    },
+    "relation": "performed",
+    "object": {
+     "mention_id": 11,
+     "mention_text": "credential harvesting (Attack Pattern)",
+     "mention_class": "Malware Characteristic:Behavior",
+     "entity_id": 7,
+     "mention_merged": [],
+     "entity_text": "credential harvesting (Attack Pattern)"
+    }
+   }
+  ],
+  "mentions_num": 12,
+  "entity_num": 8,
+  "model_usage": {
+   "model": "gpt-4.1",
+   "input": {
+    "tokens": 95,
+    "cost": 0.00018999999999999998
+   },
+   "output": {
+    "tokens": 0,
+    "cost": 0.0
+   },
+   "total": {
+    "tokens": 95,
+    "cost": 0.00018999999999999998
+   }
+  },
+  "response_time": 0.7043988704681396
+ },
+ "LP": {
+  "predicted_links": [],
+  "response_time": 0,
+  "model_usage": {
+   "model": "gemini-3.1-flash-lite",
+   "input": {
+    "tokens": 0,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 0,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 0,
+    "cost": 0
+   }
+  },
+  "topic_node": {
+   "mention_id": 0,
+   "mention_text": "Budworm (Threat Actor)",
+   "mention_class": "Attacker",
+   "entity_id": 0,
+   "mention_merged": [
+    "LuckyMouse (Threat Actor)",
+    "Emissary Panda (Threat Actor)",
+    "APT27 (Threat Actor)"
+   ],
+   "entity_text": "Budworm (Threat Actor)"
+  },
+  "main_nodes": [],
+  "subgraphs": [
+   [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  "subgraph_num": 1
+ }
+}

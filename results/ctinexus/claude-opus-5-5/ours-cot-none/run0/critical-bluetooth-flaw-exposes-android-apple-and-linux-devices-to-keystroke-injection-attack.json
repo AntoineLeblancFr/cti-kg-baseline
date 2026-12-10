@@ -1,0 +1,421 @@
+{
+ "nodes": [
+  {
+   "id": "G1",
+   "type": "Attacker",
+   "mentions": [
+    "Attackers"
+   ]
+  },
+  {
+   "id": "G2",
+   "type": "Vulnerability",
+   "mentions": [
+    "CVE-2023-45866"
+   ]
+  },
+  {
+   "id": "G3",
+   "type": "Exploit Target",
+   "mentions": [
+    "macOS"
+   ]
+  },
+  {
+   "id": "G4",
+   "type": "Exploit Target",
+   "mentions": [
+    "iOS"
+   ]
+  },
+  {
+   "id": "G5",
+   "type": "Exploit Target",
+   "mentions": [
+    "Android"
+   ]
+  },
+  {
+   "id": "G6",
+   "type": "Exploit Target",
+   "mentions": [
+    "Linux"
+   ]
+  },
+  {
+   "id": "G7",
+   "type": "Infrastructure",
+   "mentions": [
+    "Bluetooth protocol"
+   ]
+  },
+  {
+   "id": "G8",
+   "type": "Exploit Target",
+   "mentions": [
+    "Bluetooth host state-machine"
+   ]
+  },
+  {
+   "id": "G9",
+   "type": "Tool",
+   "mentions": [
+    "emulated Bluetooth keyboard"
+   ]
+  },
+  {
+   "id": "G10",
+   "type": "Tool",
+   "mentions": [
+    "Python script"
+   ]
+  },
+  {
+   "id": "G11",
+   "type": "Infrastructure",
+   "mentions": [
+    "Linux computer"
+   ]
+  },
+  {
+   "id": "G12",
+   "type": "Infrastructure",
+   "mentions": [
+    "victim's phone or computer"
+   ]
+  },
+  {
+   "id": "G13",
+   "type": "Malware Characteristic:Capability",
+   "mentions": [
+    "control the targeted device"
+   ]
+  },
+  {
+   "id": "G14",
+   "type": "Malware Characteristic:Behavior",
+   "mentions": [
+    "inject keystrokes"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "G1",
+   "target": "G2",
+   "relation": "exploit",
+   "chunk": 0,
+   "source_surface": "Attackers",
+   "target_surface": "CVE-2023-45866"
+  },
+  {
+   "source": "G2",
+   "target": "G3",
+   "relation": "affects",
+   "chunk": 0,
+   "source_surface": "CVE-2023-45866",
+   "target_surface": "macOS"
+  },
+  {
+   "source": "G2",
+   "target": "G4",
+   "relation": "affects",
+   "chunk": 0,
+   "source_surface": "CVE-2023-45866",
+   "target_surface": "iOS"
+  },
+  {
+   "source": "G2",
+   "target": "G5",
+   "relation": "affects",
+   "chunk": 0,
+   "source_surface": "CVE-2023-45866",
+   "target_surface": "Android"
+  },
+  {
+   "source": "G2",
+   "target": "G6",
+   "relation": "affects",
+   "chunk": 0,
+   "source_surface": "CVE-2023-45866",
+   "target_surface": "Linux"
+  },
+  {
+   "source": "G2",
+   "target": "G13",
+   "relation": "allows",
+   "chunk": 0,
+   "source_surface": "CVE-2023-45866",
+   "target_surface": "control the targeted device"
+  },
+  {
+   "source": "G2",
+   "target": "G7",
+   "relation": "exists in",
+   "chunk": 0,
+   "source_surface": "CVE-2023-45866",
+   "target_surface": "Bluetooth protocol"
+  },
+  {
+   "source": "G2",
+   "target": "G8",
+   "relation": "tricks",
+   "chunk": 0,
+   "source_surface": "CVE-2023-45866",
+   "target_surface": "Bluetooth host state-machine"
+  },
+  {
+   "source": "G1",
+   "target": "G9",
+   "relation": "pair",
+   "chunk": 0,
+   "source_surface": "Attackers",
+   "target_surface": "emulated Bluetooth keyboard"
+  },
+  {
+   "source": "G9",
+   "target": "G12",
+   "relation": "paired with",
+   "chunk": 0,
+   "source_surface": "emulated Bluetooth keyboard",
+   "target_surface": "victim's phone or computer"
+  },
+  {
+   "source": "G9",
+   "target": "G10",
+   "relation": "implemented as",
+   "chunk": 0,
+   "source_surface": "emulated Bluetooth keyboard",
+   "target_surface": "Python script"
+  },
+  {
+   "source": "G10",
+   "target": "G11",
+   "relation": "runs on",
+   "chunk": 0,
+   "source_surface": "Python script",
+   "target_surface": "Linux computer"
+  },
+  {
+   "source": "G1",
+   "target": "G14",
+   "relation": "can",
+   "chunk": 0,
+   "source_surface": "Attackers",
+   "target_surface": "inject keystrokes"
+  }
+ ],
+ "triples": [
+  {
+   "subject": "Attackers",
+   "relation": "exploit",
+   "object": "CVE-2023-45866",
+   "subject_surface": "Attackers",
+   "object_surface": "CVE-2023-45866",
+   "subject_mentions": [
+    "Attackers"
+   ],
+   "object_mentions": [
+    "CVE-2023-45866"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Vulnerability"
+  },
+  {
+   "subject": "CVE-2023-45866",
+   "relation": "affects",
+   "object": "macOS",
+   "subject_surface": "CVE-2023-45866",
+   "object_surface": "macOS",
+   "subject_mentions": [
+    "CVE-2023-45866"
+   ],
+   "object_mentions": [
+    "macOS"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Exploit Target"
+  },
+  {
+   "subject": "CVE-2023-45866",
+   "relation": "affects",
+   "object": "iOS",
+   "subject_surface": "CVE-2023-45866",
+   "object_surface": "iOS",
+   "subject_mentions": [
+    "CVE-2023-45866"
+   ],
+   "object_mentions": [
+    "iOS"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Exploit Target"
+  },
+  {
+   "subject": "CVE-2023-45866",
+   "relation": "affects",
+   "object": "Android",
+   "subject_surface": "CVE-2023-45866",
+   "object_surface": "Android",
+   "subject_mentions": [
+    "CVE-2023-45866"
+   ],
+   "object_mentions": [
+    "Android"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Exploit Target"
+  },
+  {
+   "subject": "CVE-2023-45866",
+   "relation": "affects",
+   "object": "Linux",
+   "subject_surface": "CVE-2023-45866",
+   "object_surface": "Linux",
+   "subject_mentions": [
+    "CVE-2023-45866"
+   ],
+   "object_mentions": [
+    "Linux"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Exploit Target"
+  },
+  {
+   "subject": "CVE-2023-45866",
+   "relation": "allows",
+   "object": "control the targeted device",
+   "subject_surface": "CVE-2023-45866",
+   "object_surface": "control the targeted device",
+   "subject_mentions": [
+    "CVE-2023-45866"
+   ],
+   "object_mentions": [
+    "control the targeted device"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Malware Characteristic:Capability"
+  },
+  {
+   "subject": "CVE-2023-45866",
+   "relation": "exists in",
+   "object": "Bluetooth protocol",
+   "subject_surface": "CVE-2023-45866",
+   "object_surface": "Bluetooth protocol",
+   "subject_mentions": [
+    "CVE-2023-45866"
+   ],
+   "object_mentions": [
+    "Bluetooth protocol"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Infrastructure"
+  },
+  {
+   "subject": "CVE-2023-45866",
+   "relation": "tricks",
+   "object": "Bluetooth host state-machine",
+   "subject_surface": "CVE-2023-45866",
+   "object_surface": "Bluetooth host state-machine",
+   "subject_mentions": [
+    "CVE-2023-45866"
+   ],
+   "object_mentions": [
+    "Bluetooth host state-machine"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Exploit Target"
+  },
+  {
+   "subject": "Attackers",
+   "relation": "pair",
+   "object": "emulated Bluetooth keyboard",
+   "subject_surface": "Attackers",
+   "object_surface": "emulated Bluetooth keyboard",
+   "subject_mentions": [
+    "Attackers"
+   ],
+   "object_mentions": [
+    "emulated Bluetooth keyboard"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Tool"
+  },
+  {
+   "subject": "emulated Bluetooth keyboard",
+   "relation": "paired with",
+   "object": "victim's phone or computer",
+   "subject_surface": "emulated Bluetooth keyboard",
+   "object_surface": "victim's phone or computer",
+   "subject_mentions": [
+    "emulated Bluetooth keyboard"
+   ],
+   "object_mentions": [
+    "victim's phone or computer"
+   ],
+   "subject_type": "Tool",
+   "object_type": "Infrastructure"
+  },
+  {
+   "subject": "emulated Bluetooth keyboard",
+   "relation": "implemented as",
+   "object": "Python script",
+   "subject_surface": "emulated Bluetooth keyboard",
+   "object_surface": "Python script",
+   "subject_mentions": [
+    "emulated Bluetooth keyboard"
+   ],
+   "object_mentions": [
+    "Python script"
+   ],
+   "subject_type": "Tool",
+   "object_type": "Tool"
+  },
+  {
+   "subject": "Python script",
+   "relation": "runs on",
+   "object": "Linux computer",
+   "subject_surface": "Python script",
+   "object_surface": "Linux computer",
+   "subject_mentions": [
+    "Python script"
+   ],
+   "object_mentions": [
+    "Linux computer"
+   ],
+   "subject_type": "Tool",
+   "object_type": "Infrastructure"
+  },
+  {
+   "subject": "Attackers",
+   "relation": "can",
+   "object": "inject keystrokes",
+   "subject_surface": "Attackers",
+   "object_surface": "inject keystrokes",
+   "subject_mentions": [
+    "Attackers"
+   ],
+   "object_mentions": [
+    "inject keystrokes"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Malware Characteristic:Behavior"
+  }
+ ],
+ "merge_stats": {
+  "removed_by_cleaner": 0,
+  "similarity_backend": "basel/ATTACK-BERT"
+ },
+ "doc": "critical-bluetooth-flaw-exposes-android-apple-and-linux-devices-to-keystroke-injection-attack",
+ "n_chunks": 1,
+ "parse_failures": 0,
+ "refusals": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "Attackers can exploit a critical Bluetooth security vulnerability that's been lurking largely unnoticed for years on macOS, iOS, Android, and Linux device platforms. The keystroke injection vulnerability allows an attacker to control the targeted device as if they were attached by a Bluetooth keyboard, performing various functions remotely depending on the endpoint. Tracked as CVE-2023-45866, the flaw exists in how in the Bluetooth protocol is implemented on various platforms. It works by tricking the Bluetooth host state-machine into pairing with a fake keyboard without user confirmation. The vulnerability enables an attacker to pair an emulated Bluetooth keyboard with a victim's phone or computer, implementing the keyboard as a Python script that runs on a Linux computer. The attacker can then inject keystrokes, typing on the target device as if they were a Bluetooth keyboard legitimately attached to the target.",
+   "raw": "<thinking>\n1. Entities and types:\n   - \"Attackers\" / \"attacker\" → Attacker (one entity, reused for every mention).\n   - \"critical Bluetooth security vulnerability\" → Vulnerability. The same flaw is later called \"keystroke injection vulnerability\" and \"CVE-2023-45866\", so all three are merged into one entity.\n   - Affected platforms \"macOS\", \"iOS\", \"Android\", \"Linux\" → Exploit Target.\n   - \"Bluetooth protocol\" → Infrastructure.\n   - \"Bluetooth host state-machine\" → Exploit Target.\n   - \"fake keyboard\" / \"emulated Bluetooth keyboard\" → Tool.\n   - \"Python script\" → Tool.\n   - \"Linux computer\" → Infrastructure.\n   - \"victim's phone or computer\" → Infrastructure.\n   - \"control the targeted device\" → Malware Characteristic:Capability.\n   - \"inject keystrokes\" → Malware Characteristic:Behavior.\n\n2. Facts stated by the text:\n   - Attackers exploit the vulnerability.\n   - The vulnerability affects macOS, iOS, Android and Linux.\n   - The vulnerability allows control of the targeted device.\n   - The vulnerability is tracked as CVE-2023-45866; this is captured by merging it into the same entity.\n   - The flaw exists in how the Bluetooth protocol is implemented.\n   - It tricks the Bluetooth host state-machine into pairing with a fake keyboard.\n   - The attacker pairs the emulated keyboard with the victim's phone or computer.\n   - The keyboard is implemented as a Python script, which runs on a Linux computer.\n   - The attacker then injects keystrokes.\n\n3. Check: each relation goes from subject to object and uses a short predicate from the text; no unstated facts are added.\n</thinking>\n<json>\n{\"entities\":[\n{\"id\":\"C0_E1\",\"type\":\"Attacker\",\"mention\":\"Attackers\"},\n{\"id\":\"C0_E2\",\"type\":\"Vulnerability\",\"mention\":\"CVE-2023-45866\"},\n{\"id\":\"C0_E3\",\"type\":\"Exploit Target\",\"mention\":\"macOS\"},\n{\"id\":\"C0_E4\",\"type\":\"Exploit Target\",\"mention\":\"iOS\"},\n{\"id\":\"C0_E5\",\"type\":\"Exploit Target\",\"mention\":\"Android\"},\n{\"id\":\"C0_E6\",\"type\":\"Exploit Target\",\"mention\":\"Linux\"},\n{\"id\":\"C0_E7\",\"type\":\"Infrastructure\",\"mention\":\"Bluetooth protocol\"},\n{\"id\":\"C0_E8\",\"type\":\"Exploit Target\",\"mention\":\"Bluetooth host state-machine\"},\n{\"id\":\"C0_E9\",\"type\":\"Tool\",\"mention\":\"emulated Bluetooth keyboard\"},\n{\"id\":\"C0_E10\",\"type\":\"Tool\",\"mention\":\"Python script\"},\n{\"id\":\"C0_E11\",\"type\":\"Infrastructure\",\"mention\":\"Linux computer\"},\n{\"id\":\"C0_E12\",\"type\":\"Infrastructure\",\"mention\":\"victim's phone or computer\"},\n{\"id\":\"C0_E13\",\"type\":\"Malware Characteristic:Capability\",\"mention\":\"control the targeted device\"},\n{\"id\":\"C0_E14\",\"type\":\"Malware Characteristic:Behavior\",\"mention\":\"inject keystrokes\"}\n],\"relations\":[\n{\"source\":\"C0_E1\",\"target\":\"C0_E2\",\"relation_type\":\"exploit\"},\n{\"source\":\"C0_E2\",\"target\":\"C0_E3\",\"relation_type\":\"affects\"},\n{\"source\":\"C0_E2\",\"target\":\"C0_E4\",\"relation_type\":\"affects\"},\n{\"source\":\"C0_E2\",\"target\":\"C0_E5\",\"relation_type\":\"affects\"},\n{\"source\":\"C0_E2\",\"target\":\"C0_E6\",\"relation_type\":\"affects\"},\n{\"source\":\"C0_E2\",\"target\":\"C0_E13\",\"relation_type\":\"allows\"},\n{\"source\":\"C0_E2\",\"target\":\"C0_E7\",\"relation_type\":\"exists in\"},\n{\"source\":\"C0_E2\",\"target\":\"C0_E8\",\"relation_type\":\"tricks\"},\n{\"source\":\"C0_E1\",\"target\":\"C0_E9\",\"relation_type\":\"pair\"},\n{\"source\":\"C0_E9\",\"target\":\"C0_E12\",\"relation_type\":\"paired with\"},\n{\"source\":\"C0_E9\",\"target\":\"C0_E10\",\"relation_type\":\"implemented as\"},\n{\"source\":\"C0_E10\",\"target\":\"C0_E11\",\"relation_type\":\"runs on\"},\n{\"source\":\"C0_E1\",\"target\":\"C0_E14\",\"relation_type\":\"can\"}\n]}\n</json>",
+   "parse_error": null
+  }
+ ]
+}

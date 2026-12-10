@@ -1,0 +1,784 @@
+{
+ "nodes": [
+  {
+   "id": "T1566",
+   "mentions": [
+    "contact form on a website",
+    "contact form campaigns"
+   ]
+  },
+  {
+   "id": "T1204",
+   "mentions": [
+    "user clicking the link",
+    "user is presented with an ISO file"
+   ]
+  },
+  {
+   "id": "T1105",
+   "mentions": [
+    "zip file is then downloaded",
+    "executed a Cobalt Strike Beacon DLL",
+    "ProcDump64 was written to disk",
+    "Cobalt Strike Beacon DLL was then written over SMB",
+    "zip file is downloaded",
+    "dropped and executed multiple payloads",
+    "dropped the Sysinternals executable procdump64.exe",
+    "copied the n23.dll"
+   ]
+  },
+  {
+   "id": "T1218",
+   "mentions": [
+    "BumbleBee DLL is executed via rundll32"
+   ]
+  },
+  {
+   "id": "T1071",
+   "mentions": [
+    "contact was made with BumbleBee command and control servers",
+    "used multiple command and control servers"
+   ]
+  },
+  {
+   "id": "T1047",
+   "mentions": [
+    "ImagingDevices.exe was launched via WmiPrivse.exe",
+    "spawning these new processes using WmiPrvSE.exe"
+   ]
+  },
+  {
+   "id": "T1055",
+   "mentions": [
+    "Meterpreter agent was injected into the process",
+    "Meterpreter agent migrated to svchost.exe",
+    "migrated to svchost.exe",
+    "injecting into legitimate processes",
+    "ImagingDevices.exe injection",
+    "injected Cobalt Strike Processes"
+   ]
+  },
+  {
+   "id": "T1082",
+   "mentions": [
+    "utilized nltest, net, tasklist, and whoami to perform reconnaissance",
+    "perform a second round of reconnaissance",
+    "systeminfo",
+    "extracting LNK metadata",
+    "tracker database block details containing threat actor’s hostname, MAC Address",
+    "external tools such as AdFind and PowerSploit",
+    "Initial discovery was performed using various Windows utilities"
+   ]
+  },
+  {
+   "id": "T1548",
+   "mentions": [
+    "attempts to bypass UAC",
+    "utilizing the WSReset method",
+    "failed attempt to bypass UAC utilizing the slui hijacking method",
+    "succeeded on their final attempt, using the WSReset method",
+    "Meterpreter’s getsystem command",
+    "getsystem module was used to elevate access",
+    "bypassing UAC via WSReset",
+    "spawning new processes at a High integrity level",
+    "method using slui.exe"
+   ]
+  },
+  {
+   "id": "T1003",
+   "mentions": [
+    "access credentials",
+    "dump lsass",
+    "dump the lsass process",
+    "dumped SAM , SECURITY , and SYSTEM hives",
+    "dumping the lsass.exe process"
+   ]
+  },
+  {
+   "id": "T1087",
+   "mentions": [
+    "AdFind",
+    "find all user objects"
+   ]
+  },
+  {
+   "id": "T1482",
+   "mentions": [
+    "nltest"
+   ]
+  },
+  {
+   "id": "T1049",
+   "mentions": [
+    "net"
+   ]
+  },
+  {
+   "id": "T1012",
+   "mentions": [
+    "executed reg.exe to save a copy of the SAM , Security , and Software registry hives"
+   ]
+  },
+  {
+   "id": "T1021",
+   "mentions": [
+    "Lateral movement was then performed over SMB"
+   ]
+  },
+  {
+   "id": "T1570",
+   "mentions": [
+    "transfer a Cobalt Strike Beacon DLL’s",
+    "move laterally"
+   ]
+  },
+  {
+   "id": "T1569",
+   "mentions": [
+    "executed via remote services",
+    "executed via a service",
+    "ran it"
+   ]
+  },
+  {
+   "id": "T1210",
+   "mentions": [
+    "launched an exploit against the primary domain controller targeting the Zerologon",
+    "Netlogon spike",
+    "exploited CVE 2020 1472",
+    "exploit run against it"
+   ]
+  },
+  {
+   "id": "T1550",
+   "mentions": [
+    "used Pass the Hash",
+    "using Pass the Hash"
+   ]
+  },
+  {
+   "id": "T1135",
+   "mentions": [
+    "Invoke-Sharefinder",
+    "find (non-standard) shares",
+    "find (non-standard) shares on hosts"
+   ]
+  },
+  {
+   "id": "T1074",
+   "mentions": [
+    "output being written to disk"
+   ]
+  },
+  {
+   "id": "T1025",
+   "mentions": [
+    "once mounted"
+   ]
+  },
+  {
+   "id": "T1036",
+   "mentions": [
+    "shortcut mimicking a fake documents folder",
+    "modified (name and icon)"
+   ]
+  },
+  {
+   "id": "T1059",
+   "mentions": [
+    "runs a malicious DLL",
+    "Meterpreter implementation",
+    "using the native reg.exe utility",
+    "execution of the Invoke-ShareFinder command"
+   ]
+  },
+  {
+   "id": "T1219",
+   "mentions": [
+    "Meterpreter and Cobalt Strike payloads were used"
+   ]
+  },
+  {
+   "id": "T1098",
+   "mentions": [
+    "resetting the credential to all zeros",
+    "changing the password on the domain controller"
+   ]
+  },
+  {
+   "id": "T1190",
+   "mentions": [
+    "exploiting Zerologon"
+   ]
+  },
+  {
+   "id": "T1106",
+   "mentions": [
+    "using NtAllocateVirtualMemoryRemoteApiCall"
+   ]
+  },
+  {
+   "id": "T1489",
+   "mentions": [
+    "kill one of their processes",
+    "primary domain controller was unresponsive"
+   ]
+  },
+  {
+   "id": "T1559",
+   "mentions": [
+    "utilized various named pipes for inter-process communications"
+   ]
+  },
+  {
+   "id": "T1070",
+   "mentions": [
+    "deleting a number of their tools"
+   ]
+  },
+  {
+   "id": "T1018",
+   "mentions": [
+    "find ... computers in the domain"
+   ]
+  },
+  {
+   "id": "T1083",
+   "mentions": [
+    "view a file named sh.txt"
+   ]
+  },
+  {
+   "id": "T1068",
+   "mentions": [
+    "exploiting Zerologon"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "T1566",
+   "target": "T1204",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1204",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1204",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1218",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1218",
+   "target": "T1071",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1047",
+   "target": "T1055",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1082",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1082",
+   "target": "T1055",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1548",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1548",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1082",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1003",
+   "label": "NEXT",
+   "votes": 3,
+   "chunks": [
+    2,
+    3,
+    9
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1082",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1087",
+   "target": "T1482",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1049",
+   "target": "T1087",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1082",
+   "target": "T1087",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1012",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1021",
+   "target": "T1570",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1570",
+   "target": "T1569",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1569",
+   "target": "T1210",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1210",
+   "target": "T1550",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1550",
+   "target": "T1135",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1074",
+   "target": "T1135",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1074",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1569",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    4,
+    11
+   ]
+  },
+  {
+   "source": "T1566",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1025",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1025",
+   "target": "T1036",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1105",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1047",
+   "target": "T1105",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1219",
+   "target": "T1548",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1548",
+   "target": "T1210",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1210",
+   "target": "T1098",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1190",
+   "target": "T1550",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1106",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1489",
+   "target": "T1548",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1559",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1059",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1087",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1018",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1018",
+   "target": "T1087",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1083",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1135",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1068",
+   "target": "T1570",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  },
+  {
+   "source": "T1570",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  },
+  {
+   "source": "T1210",
+   "target": "T1489",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    12
+   ]
+  }
+ ],
+ "merge_stats": {
+  "invalid_technique": 0,
+  "invalid_relation": 0,
+  "self_pair": 9,
+  "dangling": 0
+ },
+ "doc": "r-dfir-7",
+ "n_chunks": 13,
+ "parse_failures": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "The intrusion started with a contact form on a website. It has been reported that this delivery method has been in use for intrusions since at least 2020. This campaign took place in May, and appears to have run as late as June 2022, based on OSINT data related to similar delivery fingerprints. The contact form gets filled out by the threat actor with a Copyright notice, purporting a violation of the Digital Millennium Copyright Act (DMCA). It then encourages the recipient to download a file showing the purported violation. Upon the user clicking the link, they arrive at a “Google” storage site on storage.googleapis.com. A zip file is then downloaded to the victim machine and once unzipped the user is presented with an ISO file.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"contact form on a website\": The actor uses a phishing lure via a contact form -> T1566.\n   - \"encourages the recipient to download a file\": The user is prompted to click a link -> T1204.\n   - \"zip file is then downloaded\": The file is transferred to the victim machine -> T1105.\n   - \"user is presented with an ISO file\": The user interacts with the downloaded file -> T1204.\n\n2. Temporal relations:\n   - The contact form (phishing) leads to the user clicking the link: C0_A1 NEXT C0_A2.\n   - Clicking the link results in the download: C0_A2 NEXT C0_A3.\n   - The zip file is downloaded, and then the user is presented with the ISO (unzipping/accessing): C0_A3 NEXT C0_A4.\n\n3. Check:\n   - T1566 (Phishing)\n   - T1204 (User Execution)\n   - T1105 (Ingress Tool Transfer)\n   - T1204 (User Execution - second occurrence)\n   - Relations are sequential (NEXT).\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C0_A1\",\n      \"type\": \"T1566\",\n      \"mention\": \"contact form on a website\"\n    },\n    {\n      \"id\": \"C0_A2\",\n      \"type\": \"T1204\",\n      \"mention\": \"user clicking the link\"\n    },\n    {\n      \"id\": \"C0_A3\",\n      \"type\": \"T1105\",\n      \"mention\": \"zip file is then downloaded\"\n    },\n    {\n      \"id\": \"C0_A4\",\n      \"type\": \"T1204\",\n      \"mention\": \"user is presented with an ISO file\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C0_A1\",\n      \"target\": \"C0_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A2\",\n      \"target\": \"C0_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A3\",\n      \"target\": \"C0_A4\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 1,
+   "text": "A zip file is then downloaded to the victim machine and once unzipped the user is presented with an ISO file. The ISO contains a LNK file and a DLL file. When the LNK is double-clicked, the BumbleBee DLL is executed via rundll32. Initially, contact was made with BumbleBee command and control servers but little other early activity was observed. Approximately 12 hours later, ImagingDevices.exe was launched via WmiPrivse.exe and a Meterpreter agent was injected into the process, like we have observed in previous reports. This process then utilized nltest, net, tasklist, and whoami to perform reconnaissance. About 37 minutes after launching ImagingDevices.exe, the Meterpreter agent migrated to svchost.exe.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"zip file is then downloaded\": T1105 (Ingress Tool Transfer)\n   - \"BumbleBee DLL is executed via rundll32\": T1218 (System Binary Proxy Execution)\n   - \"contact was made with BumbleBee command and control servers\": T1071 (Application Layer Protocol)\n   - \"ImagingDevices.exe was launched via WmiPrivse.exe\": T1047 (Windows Management Instrumentation)\n   - \"Meterpreter agent was injected into the process\": T1055 (Process Injection)\n   - \"utilized nltest, net, tasklist, and whoami to perform reconnaissance\": T1082 (System Information Discovery) - *Note: These tools are used for discovery; I will group them as one discovery action.*\n   - \"Meterpreter agent migrated to svchost.exe\": T1055 (Process Injection)\n\n2. Temporal relations:\n   - \"zip file is then downloaded\" -> \"BumbleBee DLL is executed\": C1_A1 NEXT C1_A2.\n   - \"BumbleBee DLL is executed\" -> \"contact was made with C2\": C1_A2 NEXT C1_A3.\n   - \"ImagingDevices.exe was launched via WmiPrivse.exe\" -> \"Meterpreter agent was injected\": C1_A4 OVERLAP C1_A5 (The injection happens via the launched process).\n   - \"Meterpreter agent was injected\" -> \"utilized nltest, net, tasklist, and whoami\": C1_A5 NEXT C1_A6.\n   - \"utilized nltest, net, tasklist, and whoami\" -> \"Meterpreter agent migrated to svchost.exe\": C1_A6 NEXT C1_A7.\n\n3. Check:\n   - C1_A1 (T1105)\n   - C1_A2 (T1218)\n   - C1_A3 (T1071)\n   - C1_A4 (T1047)\n   - C1_A5 (T1055)\n   - C1_A6 (T1082)\n   - C1_A7 (T1055)\n   - All techniques are valid. Relations follow the text flow.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C1_A1\",\n      \"type\": \"T1105\",\n      \"mention\": \"zip file is then downloaded\"\n    },\n    {\n      \"id\": \"C1_A2\",\n      \"type\": \"T1218\",\n      \"mention\": \"BumbleBee DLL is executed via rundll32\"\n    },\n    {\n      \"id\": \"C1_A3\",\n      \"type\": \"T1071\",\n      \"mention\": \"contact was made with BumbleBee command and control servers\"\n    },\n    {\n      \"id\": \"C1_A4\",\n      \"type\": \"T1047\",\n      \"mention\": \"ImagingDevices.exe was launched via WmiPrivse.exe\"\n    },\n    {\n      \"id\": \"C1_A5\",\n      \"type\": \"T1055\",\n      \"mention\": \"Meterpreter agent was injected into the process\"\n    },\n    {\n      \"id\": \"C1_A6\",\n      \"type\": \"T1082\",\n      \"mention\": \"utilized nltest, net, tasklist, and whoami to perform reconnaissance\"\n    },\n    {\n      \"id\": \"C1_A7\",\n      \"type\": \"T1055\",\n      \"mention\": \"Meterpreter agent migrated to svchost.exe\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C1_A1\",\n      \"target\": \"C1_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A2\",\n      \"target\": \"C1_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A4\",\n      \"target\": \"C1_A5\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C1_A5\",\n      \"target\": \"C1_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A6\",\n      \"target\": \"C1_A7\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 2,
+   "text": "About 37 minutes after launching ImagingDevices.exe, the Meterpreter agent migrated to svchost.exe. Upon migrating to the svchost process, there were attempts to bypass UAC and launch a Meterpreter executable. Several failed attempts to bypass UAC occurred, utilizing the WSReset method, followed by a failed attempt to bypass UAC utilizing the slui hijacking method. Finally, the threat actors succeeded on their final attempt, using the WSReset method. Once UAC was bypassed, Meterpreter’s getsystem command was successfully employed. Now in the SYSTEM context, this Meterpreter agent executed a Cobalt Strike Beacon DLL. The Cobalt Strike Beacon was utilized to perform a second round of reconnaissance and to access credentials.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"migrated to svchost.exe\": Process injection -> T1055.\n   - \"attempts to bypass UAC\": Abuse Elevation Control Mechanism -> T1548.\n   - \"utilizing the WSReset method\": Abuse Elevation Control Mechanism -> T1548.\n   - \"failed attempt to bypass UAC utilizing the slui hijacking method\": Abuse Elevation Control Mechanism -> T1548.\n   - \"succeeded on their final attempt, using the WSReset method\": Abuse Elevation Control Mechanism -> T1548.\n   - \"Meterpreter’s getsystem command\": Abuse Elevation Control Mechanism -> T1548.\n   - \"executed a Cobalt Strike Beacon DLL\": Ingress Tool Transfer (or execution of payload) -> T1105.\n   - \"perform a second round of reconnaissance\": System Information Discovery -> T1082.\n   - \"access credentials\": OS Credential Dumping -> T1003.\n\n2. Temporal relations:\n   - Migration happens before UAC bypass attempts: C2_A1 NEXT C2_A2.\n   - UAC bypass attempts (WSReset, slui, WSReset) are sequential: C2_A2 NEXT C2_A3, C2_A3 NEXT C2_A4, C2_A4 NEXT C2_A5.\n   - Once bypassed, getsystem is used: C2_A5 NEXT C2_A6.\n   - After getsystem (SYSTEM context), Beacon is executed: C2_A6 NEXT C2_A7.\n   - Beacon performs recon and credential access: C2_A7 NEXT C2_A8, C2_A7 NEXT C2_A9.\n   - Recon and credential access are concurrent: C2_A8 CONCURRENT C2_A9.\n\n3. Check:\n   - C2_A1: T1055 (Process Injection)\n   - C2_A2, C2_A3, C2_A4, C2_A5, C2_A6: T1548 (Abuse Elevation Control Mechanism)\n   - C2_A7: T1105 (Ingress Tool Transfer)\n   - C2_A8: T1082 (System Information Discovery)\n   - C2_A9: T1003 (OS Credential Dumping)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C2_A1\",\n      \"type\": \"T1055\",\n      \"mention\": \"migrated to svchost.exe\"\n    },\n    {\n      \"id\": \"C2_A2\",\n      \"type\": \"T1548\",\n      \"mention\": \"attempts to bypass UAC\"\n    },\n    {\n      \"id\": \"C2_A3\",\n      \"type\": \"T1548\",\n      \"mention\": \"utilizing the WSReset method\"\n    },\n    {\n      \"id\": \"C2_A4\",\n      \"type\": \"T1548\",\n      \"mention\": \"failed attempt to bypass UAC utilizing the slui hijacking method\"\n    },\n    {\n      \"id\": \"C2_A5\",\n      \"type\": \"T1548\",\n      \"mention\": \"succeeded on their final attempt, using the WSReset method\"\n    },\n    {\n      \"id\": \"C2_A6\",\n      \"type\": \"T1548\",\n      \"mention\": \"Meterpreter’s getsystem command\"\n    },\n    {\n      \"id\": \"C2_A7\",\n      \"type\": \"T1105\",\n      \"mention\": \"executed a Cobalt Strike Beacon DLL\"\n    },\n    {\n      \"id\": \"C2_A8\",\n      \"type\": \"T1082\",\n      \"mention\": \"perform a second round of reconnaissance\"\n    },\n    {\n      \"id\": \"C2_A9\",\n      \"type\": \"T1003\",\n      \"mention\": \"access credentials\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C2_A1\",\n      \"target\": \"C2_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A2\",\n      \"target\": \"C2_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A3\",\n      \"target\": \"C2_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A4\",\n      \"target\": \"C2_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A5\",\n      \"target\": \"C2_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A6\",\n      \"target\": \"C2_A7\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A7\",\n      \"target\": \"C2_A8\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A7\",\n      \"target\": \"C2_A9\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A8\",\n      \"target\": \"C2_A9\",\n      \"relation_type\": \"CONCURRENT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 3,
+   "text": "The Cobalt Strike Beacon was utilized to perform a second round of reconnaissance and to access credentials. AdFind, nltest, net, and systeminfo were used to facilitate this activity. The Sysinternals tool ProcDump64 was written to disk and used to dump lsass on the beachhead host. Then, the threat actors executed reg.exe to save a copy of the SAM , Security , and Software registry hives on the beachhead host. Lateral movement was then performed over SMB, to transfer a Cobalt Strike Beacon DLL’s to other workstation’s C$\\\\ProgramData\\. These were executed via remote services, but appeared to be there for redundant connections as the threat actors continued to perform their actions on the beachhead workstation. After a pause of about three hours, 19 hours since initial access, the threat actors launched an exploit against the primary domain controller targeting the Zerologon (CVE 2020 1472) vulnerability.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"AdFind, nltest, net, and systeminfo were used to facilitate this activity\" (reconnaissance):\n     - AdFind (Domain/Account discovery) -> T1087\n     - nltest (Domain Trust Discovery) -> T1482\n     - net (System Network Connections Discovery) -> T1049\n     - systeminfo (System Information Discovery) -> T1082\n   - \"ProcDump64 was written to disk\" -> T1105\n   - \"used to dump lsass\" -> T1003\n   - \"executed reg.exe to save a copy of the SAM , Security , and Software registry hives\" -> T1012\n   - \"Lateral movement was then performed over SMB\" -> T1021\n   - \"transfer a Cobalt Strike Beacon DLL’s\" -> T1570\n   - \"executed via remote services\" -> T1569\n   - \"launched an exploit against the primary domain controller targeting the Zerologon (CVE 2020 1472)\" -> T1210\n\n2. Temporal relations:\n   - Reconnaissance tools (C3_A1, C3_A2, C3_A3, C3_A4) are concurrent.\n   - ProcDump64 written (C3_A5) then used to dump lsass (C3_A6): C3_A5 NEXT C3_A6.\n   - Dumping lsass (C3_A6) then reg.exe (C3_A7): C3_A6 NEXT C3_A7.\n   - Lateral movement (C3_A8) involves transfer (C3_A9) and execution (C3_A10): C3_A8 OVERLAP C3_A9, C3_A9 NEXT C3_A10.\n   - Zerologon exploit (C3_A11) happens after previous actions.\n\n3. Check:\n   - C3_A1, C3_A2, C3_A3, C3_A4 are CONCURRENT.\n   - C3_A5 NEXT C3_A6.\n   - C3_A6 NEXT C3_A7.\n   - C3_A8 OVERLAP C3_A9.\n   - C3_A9 NEXT C3_A10.\n   - C3_A10 NEXT C3_A11.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\"id\": \"C3_A1\", \"type\": \"T1087\", \"mention\": \"AdFind\"},\n    {\"id\": \"C3_A2\", \"type\": \"T1482\", \"mention\": \"nltest\"},\n    {\"id\": \"C3_A3\", \"type\": \"T1049\", \"mention\": \"net\"},\n    {\"id\": \"C3_A4\", \"type\": \"T1082\", \"mention\": \"systeminfo\"},\n    {\"id\": \"C3_A5\", \"type\": \"T1105\", \"mention\": \"ProcDump64 was written to disk\"},\n    {\"id\": \"C3_A6\", \"type\": \"T1003\", \"mention\": \"dump lsass\"},\n    {\"id\": \"C3_A7\", \"type\": \"T1012\", \"mention\": \"executed reg.exe to save a copy of the SAM , Security , and Software registry hives\"},\n    {\"id\": \"C3_A8\", \"type\": \"T1021\", \"mention\": \"Lateral movement was then performed over SMB\"},\n    {\"id\": \"C3_A9\", \"type\": \"T1570\", \"mention\": \"transfer a Cobalt Strike Beacon DLL’s\"},\n    {\"id\": \"C3_A10\", \"type\": \"T1569\", \"mention\": \"executed via remote services\"},\n    {\"id\": \"C3_A11\", \"type\": \"T1210\", \"mention\": \"launched an exploit against the primary domain controller targeting the Zerologon\"}\n  ],\n  \"relations\": [\n    {\"source\": \"C3_A1\", \"target\": \"C3_A2\", \"relation_type\": \"CONCURRENT\"},\n    {\"source\": \"C3_A1\", \"target\": \"C3_A3\", \"relation_type\": \"CONCURRENT\"},\n    {\"source\": \"C3_A1\", \"target\": \"C3_A4\", \"relation_type\": \"CONCURRENT\"},\n    {\"source\": \"C3_A5\", \"target\": \"C3_A6\", \"relation_type\": \"NEXT\"},\n    {\"source\": \"C3_A6\", \"target\": \"C3_A7\", \"relation_type\": \"NEXT\"},\n    {\"source\": \"C3_A8\", \"target\": \"C3_A9\", \"relation_type\": \"OVERLAP\"},\n    {\"source\": \"C3_A9\", \"target\": \"C3_A10\", \"relation_type\": \"NEXT\"},\n    {\"source\": \"C3_A10\", \"target\": \"C3_A11\", \"relation_type\": \"NEXT\"}\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 4,
+   "text": "After a pause of about three hours, 19 hours since initial access, the threat actors launched an exploit against the primary domain controller targeting the Zerologon (CVE 2020 1472) vulnerability. After successfully exploiting the Domain controller, the threat actors used Pass the Hash to begin working in the context of a user who was a member of the Domain Admins group. From the beachhead host, Invoke-Sharefinder was executed with the output being written to disk. A Cobalt Strike Beacon DLL was then written over SMB to another Domain Controller and executed via a service. The threat actors were evicted from the environment and no further impact was observed. We assess with medium confidence this intrusion was related to pre-ransomware activity due to the tool set and techniques the actors displayed. As far as impact, one Domain Controller was left broken causing authentication failures across the domain.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"launched an exploit against the primary domain controller targeting the Zerologon (CVE 2020 1472)\": Exploitation of a public-facing/remote service -> T1210.\n   - \"used Pass the Hash\": Use of alternate authentication material -> T1550.\n   - \"Invoke-Sharefinder was executed\": Discovery of network shares -> T1135.\n   - \"output being written to disk\": Staging data -> T1074.\n   - \"Cobalt Strike Beacon DLL was then written over SMB\": Ingress tool transfer -> T1105.\n   - \"executed via a service\": System services execution -> T1569.\n\n2. Temporal relations:\n   - \"After successfully exploiting... the threat actors used Pass the Hash\": C4_A1 NEXT C4_A2.\n   - \"From the beachhead host, Invoke-Sharefinder was executed\": This follows the credential usage/access phase: C4_A2 NEXT C4_A3.\n   - \"output being written to disk\": The output is generated by the execution of the tool: C4_A3 OVERLAP C4_A4.\n   - \"A Cobalt Strike Beacon DLL was then written... and executed\": C4_A4 NEXT C4_A5, C4_A5 NEXT C4_A6.\n\n3. Check:\n   - T1210 (Exploitation of Remote Services)\n   - T1550 (Use Alternate Authentication Material)\n   - T1135 (Network Share Discovery)\n   - T1074 (Data Staged)\n   - T1105 (Ingress Tool Transfer)\n   - T1569 (System Services)\n   - All relations follow the temporal flow described in the text.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C4_A1\",\n      \"type\": \"T1210\",\n      \"mention\": \"launched an exploit against the primary domain controller targeting the Zerologon\"\n    },\n    {\n      \"id\": \"C4_A2\",\n      \"type\": \"T1550\",\n      \"mention\": \"used Pass the Hash\"\n    },\n    {\n      \"id\": \"C4_A3\",\n      \"type\": \"T1135\",\n      \"mention\": \"Invoke-Sharefinder\"\n    },\n    {\n      \"id\": \"C4_A4\",\n      \"type\": \"T1074\",\n      \"mention\": \"output being written to disk\"\n    },\n    {\n      \"id\": \"C4_A5\",\n      \"type\": \"T1105\",\n      \"mention\": \"Cobalt Strike Beacon DLL was then written over SMB\"\n    },\n    {\n      \"id\": \"C4_A6\",\n      \"type\": \"T1569\",\n      \"mention\": \"executed via a service\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C4_A1\",\n      \"target\": \"C4_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A2\",\n      \"target\": \"C4_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A3\",\n      \"target\": \"C4_A4\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C4_A4\",\n      \"target\": \"C4_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A5\",\n      \"target\": \"C4_A6\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 5,
+   "text": "As far as impact, one Domain Controller was left broken causing authentication failures across the domain. The intrusion in this case began with a link to a google domain, storage.googleapis.com. This delivery method has been observed in both thread hijacked email distribution, as well as contact form campaigns. We assess with medium-high confidence that the one observed in our intrusion was likely from a contact form campaign, as the initial access URL was spotted in the wild across various sites, impersonating various companies’ legal teams, trying to entice the user to download and review the malicious files. After clicking the link, the users end up at what, at first glance, may appear to be a legitimate google download site. Next, a zip file is downloaded to the victim’s system, which when unzipped reveals the ISO image file StolenImages_Evidence.iso , once mounted–lures the victim to open a shortcut mimicking a fake documents folder: The LNK was pointing to the following command, which runs a malicious DLL when the user double clicks on the LNK file: By extracting LNK metadata using Eric Zimmerman’s LECmd tool, we noticed that the initial BumbleBee payload was generated by the same threat actors reported in our previous BumbleBee report: The tracker database block details containing threat actor’s hostname, MAC Address, and other details are the exact same as seen our the last BumbleBee report. However, the payload was slightly modified (name and icon).",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"link to a google domain... contact form campaigns\": Phishing delivery -> T1566.\n   - \"zip file is downloaded\": Ingress Tool Transfer -> T1105.\n   - \"ISO image file... once mounted\": Data from Removable Media (ISO mounting acts as a virtual drive) -> T1025.\n   - \"open a shortcut mimicking a fake documents folder\": Masquerading -> T1036.\n   - \"runs a malicious DLL\": Execution via LNK file -> T1059 (Command and Scripting Interpreter, as LNK files execute commands).\n   - \"extracting LNK metadata\": System Information Discovery -> T1082.\n   - \"tracker database block details containing threat actor’s hostname, MAC Address\": System Information Discovery -> T1082.\n\n2. Temporal relations:\n   - Phishing leads to download: C5_A1 NEXT C5_A2.\n   - Download leads to ISO mounting: C5_A2 NEXT C5_A3.\n   - Mounting leads to opening shortcut: C5_A3 NEXT C5_A4.\n   - Shortcut runs DLL: C5_A4 NEXT C5_A5.\n   - Metadata extraction happens after the fact (analysis): C5_A6 and C5_A7 are concurrent discovery actions performed by the analyst.\n\n3. Check:\n   - T1566 (Phishing)\n   - T1105 (Ingress Tool Transfer)\n   - T1025 (Data from Removable Media)\n   - T1036 (Masquerading)\n   - T1059 (Command and Scripting Interpreter)\n   - T1082 (System Information Discovery)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C5_A1\",\n      \"type\": \"T1566\",\n      \"mention\": \"contact form campaigns\"\n    },\n    {\n      \"id\": \"C5_A2\",\n      \"type\": \"T1105\",\n      \"mention\": \"zip file is downloaded\"\n    },\n    {\n      \"id\": \"C5_A3\",\n      \"type\": \"T1025\",\n      \"mention\": \"once mounted\"\n    },\n    {\n      \"id\": \"C5_A4\",\n      \"type\": \"T1036\",\n      \"mention\": \"shortcut mimicking a fake documents folder\"\n    },\n    {\n      \"id\": \"C5_A5\",\n      \"type\": \"T1059\",\n      \"mention\": \"runs a malicious DLL\"\n    },\n    {\n      \"id\": \"C5_A6\",\n      \"type\": \"T1082\",\n      \"mention\": \"extracting LNK metadata\"\n    },\n    {\n      \"id\": \"C5_A7\",\n      \"type\": \"T1082\",\n      \"mention\": \"tracker database block details containing threat actor’s hostname, MAC Address\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C5_A1\",\n      \"target\": \"C5_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A2\",\n      \"target\": \"C5_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A3\",\n      \"target\": \"C5_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A4\",\n      \"target\": \"C5_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A6\",\n      \"target\": \"C5_A7\",\n      \"relation_type\": \"CONCURRENT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 6,
+   "text": "However, the payload was slightly modified (name and icon). The threat actors dropped and executed multiple payloads reaching out to different C2s. The graph below shows how the threat actors were able to pivot between C2s by either injecting into legitimate processes or dropping and executing new payloads. Like in our previous BumbleBee report, we see the use of injection into a legitimate Windows executable. And likewise, we see BumbleBee spawning these new processes using WmiPrvSE.exe. The graphic below shows all payloads dropped, executed, or injected by the threat actors. Both Meterpreter and Cobalt Strike payloads were used during this intrusion.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"payload was slightly modified (name and icon)\": Masquerading -> T1036.\n   - \"dropped and executed multiple payloads\": Ingress Tool Transfer -> T1105.\n   - \"injecting into legitimate processes\": Process Injection -> T1055.\n   - \"spawning these new processes using WmiPrvSE.exe\": Windows Management Instrumentation -> T1047.\n\n2. Temporal relations:\n   - \"dropped and executed multiple payloads... by either injecting... or dropping\": The injection and execution are methods used to carry out the payload deployment.\n   - \"BumbleBee spawning these new processes using WmiPrvSE.exe\": The spawning (execution) is performed via WMI.\n   - \"injecting into legitimate processes\": This is a specific method of execution/persistence.\n\n3. Refinement:\n   - C6_A1 (T1036): \"modified (name and icon)\"\n   - C6_A2 (T1105): \"dropped and executed multiple payloads\"\n   - C6_A3 (T1055): \"injecting into legitimate processes\"\n   - C6_A4 (T1047): \"spawning these new processes using WmiPrvSE.exe\"\n\n   Relations:\n   - C6_A1 NEXT C6_A2 (Modification precedes execution).\n   - C6_A3 OVERLAP C6_A2 (Injection is a method of execution).\n   - C6_A4 OVERLAP C6_A2 (WMI spawning is a method of execution).\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C6_A1\",\n      \"type\": \"T1036\",\n      \"mention\": \"modified (name and icon)\"\n    },\n    {\n      \"id\": \"C6_A2\",\n      \"type\": \"T1105\",\n      \"mention\": \"dropped and executed multiple payloads\"\n    },\n    {\n      \"id\": \"C6_A3\",\n      \"type\": \"T1055\",\n      \"mention\": \"injecting into legitimate processes\"\n    },\n    {\n      \"id\": \"C6_A4\",\n      \"type\": \"T1047\",\n      \"mention\": \"spawning these new processes using WmiPrvSE.exe\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C6_A1\",\n      \"target\": \"C6_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C6_A3\",\n      \"target\": \"C6_A2\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C6_A4\",\n      \"target\": \"C6_A2\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 7,
+   "text": "Both Meterpreter and Cobalt Strike payloads were used during this intrusion. The getsystem module was used to elevate access on the beachhead host. On the second day, a Netlogon spike was observed from the beachhead host to a domain controller. This spike was made up of various netlogon requests (NetrServerReqChallenge, NetrServerAuthenticate2, NetrServerPasswordSet2) from the beachhead host to the primary domain controller. A view of the traffic reveals that the threat actors had exploited CVE 2020 1472, otherwise known as ZeroLogon. In the PCAP below, we can see the packet where the exploit succeeds in resetting the credential to all zeros. On the domain controller, a 4742 event was generated showing the beachhead host changing the password on the domain controller, matching the timestamps to the network data.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"Meterpreter and Cobalt Strike payloads were used\": These are remote access tools/payloads -> T1219.\n   - \"getsystem module was used to elevate access\": Privilege escalation -> T1548.\n   - \"Netlogon spike... NetrServerReqChallenge, NetrServerAuthenticate2, NetrServerPasswordSet2\": These are specific network requests used to exploit the domain controller -> T1210 (Exploitation of Remote Services).\n   - \"exploited CVE 2020 1472\": ZeroLogon exploitation -> T1210.\n   - \"resetting the credential to all zeros\": Modifying the computer account password on the DC -> T1098 (Account Manipulation).\n   - \"4742 event was generated\": This is a side effect/log of the account change, but the action of changing the password is the primary activity -> T1098.\n\n2. Temporal relations:\n   - \"getsystem module was used to elevate access\": This happens after the initial payload deployment -> C7_A1 NEXT C7_A2.\n   - \"Netlogon spike... from the beachhead host to a domain controller\": This occurs after the elevation -> C7_A2 NEXT C7_A3.\n   - \"exploited CVE 2020 1472\": The exploit is the mechanism behind the Netlogon requests -> C7_A3 OVERLAP C7_A4.\n   - \"resetting the credential to all zeros\": This is the result of the exploit -> C7_A4 NEXT C7_A5.\n\n3. Check:\n   - C7_A1 (T1219): Meterpreter/Cobalt Strike.\n   - C7_A2 (T1548): getsystem.\n   - C7_A3 (T1210): Netlogon requests.\n   - C7_A4 (T1210): ZeroLogon exploit.\n   - C7_A5 (T1098): Password reset.\n   - Relations: C7_A1 -> C7_A2 (NEXT), C7_A2 -> C7_A3 (NEXT), C7_A3 <-> C7_A4 (OVERLAP), C7_A4 -> C7_A5 (NEXT).\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C7_A1\",\n      \"type\": \"T1219\",\n      \"mention\": \"Meterpreter and Cobalt Strike payloads were used\"\n    },\n    {\n      \"id\": \"C7_A2\",\n      \"type\": \"T1548\",\n      \"mention\": \"getsystem module was used to elevate access\"\n    },\n    {\n      \"id\": \"C7_A3\",\n      \"type\": \"T1210\",\n      \"mention\": \"Netlogon spike\"\n    },\n    {\n      \"id\": \"C7_A4\",\n      \"type\": \"T1210\",\n      \"mention\": \"exploited CVE 2020 1472\"\n    },\n    {\n      \"id\": \"C7_A5\",\n      \"type\": \"T1098\",\n      \"mention\": \"resetting the credential to all zeros\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C7_A1\",\n      \"target\": \"C7_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C7_A2\",\n      \"target\": \"C7_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C7_A3\",\n      \"target\": \"C7_A4\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C7_A4\",\n      \"target\": \"C7_A5\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 8,
+   "text": "On the domain controller, a 4742 event was generated showing the beachhead host changing the password on the domain controller, matching the timestamps to the network data. After exploiting Zerologon, the threat actors were also seen using Pass the Hash to begin working in the context of a user, who was a member of the Domain Admins group. ImagingDevices.exe injection into “svchost.exe -k UnistackSvcGroup -s WpnUserService” using NtAllocateVirtualMemoryRemoteApiCall. Several other processes were injected into as seen below: The threat actors were observed bypassing UAC via WSReset and DelegateExecute, spawning new processes at a High integrity level. While executing this UAC bypass, the threat actors seemed to be running into some kind of trouble during execution, which required them to try the technique several times and tried to kill one of their processes from a prior attempt. In addition to the WSReset UAC bypass, the threat actors tried a method using slui.exe. The data points to use of the Meterpreter implementation here.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"changing the password on the domain controller\": Account manipulation -> T1098.\n   - \"exploiting Zerologon\": Exploit public-facing application (or remote service, but Zerologon is a specific vulnerability exploitation) -> T1190.\n   - \"using Pass the Hash\": Use alternate authentication material -> T1550.\n   - \"ImagingDevices.exe injection into “svchost.exe...\": Process injection -> T1055.\n   - \"using NtAllocateVirtualMemoryRemoteApiCall\": Native API -> T1106.\n   - \"bypassing UAC via WSReset\": Abuse elevation control mechanism -> T1548.\n   - \"spawning new processes at a High integrity level\": Abuse elevation control mechanism -> T1548.\n   - \"kill one of their processes\": Service stop (or process termination) -> T1489.\n   - \"method using slui.exe\": Abuse elevation control mechanism -> T1548.\n   - \"Meterpreter implementation\": Command and Scripting Interpreter -> T1059.\n\n2. Temporal relations:\n   - \"After exploiting Zerologon, the threat actors were also seen using Pass the Hash\": C8_A2 NEXT C8_A3.\n   - \"ImagingDevices.exe injection... using NtAllocateVirtualMemoryRemoteApiCall\": C8_A4 OVERLAP C8_A5.\n   - \"bypassing UAC via WSReset... spawning new processes\": C8_A6 OVERLAP C8_A7.\n   - \"While executing this UAC bypass... tried to kill one of their processes\": C8_A6 OVERLAP C8_A8.\n   - \"In addition to the WSReset UAC bypass, the threat actors tried a method using slui.exe\": C8_A6 CONCURRENT C8_A9.\n\n3. Refinement:\n   - C8_A1 (T1098)\n   - C8_A2 (T1190)\n   - C8_A3 (T1550)\n   - C8_A4 (T1055)\n   - C8_A5 (T1106)\n   - C8_A6 (T1548)\n   - C8_A7 (T1548)\n   - C8_A8 (T1489)\n   - C8_A9 (T1548)\n   - C8_A10 (T1059)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C8_A1\",\n      \"type\": \"T1098\",\n      \"mention\": \"changing the password on the domain controller\"\n    },\n    {\n      \"id\": \"C8_A2\",\n      \"type\": \"T1190\",\n      \"mention\": \"exploiting Zerologon\"\n    },\n    {\n      \"id\": \"C8_A3\",\n      \"type\": \"T1550\",\n      \"mention\": \"using Pass the Hash\"\n    },\n    {\n      \"id\": \"C8_A4\",\n      \"type\": \"T1055\",\n      \"mention\": \"ImagingDevices.exe injection\"\n    },\n    {\n      \"id\": \"C8_A5\",\n      \"type\": \"T1106\",\n      \"mention\": \"using NtAllocateVirtualMemoryRemoteApiCall\"\n    },\n    {\n      \"id\": \"C8_A6\",\n      \"type\": \"T1548\",\n      \"mention\": \"bypassing UAC via WSReset\"\n    },\n    {\n      \"id\": \"C8_A7\",\n      \"type\": \"T1548\",\n      \"mention\": \"spawning new processes at a High integrity level\"\n    },\n    {\n      \"id\": \"C8_A8\",\n      \"type\": \"T1489\",\n      \"mention\": \"kill one of their processes\"\n    },\n    {\n      \"id\": \"C8_A9\",\n      \"type\": \"T1548\",\n      \"mention\": \"method using slui.exe\"\n    },\n    {\n      \"id\": \"C8_A10\",\n      \"type\": \"T1059\",\n      \"mention\": \"Meterpreter implementation\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C8_A2\",\n      \"target\": \"C8_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C8_A4\",\n      \"target\": \"C8_A5\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C8_A6\",\n      \"target\": \"C8_A7\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C8_A6\",\n      \"target\": \"C8_A8\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C8_A6\",\n      \"target\": \"C8_A9\",\n      \"relation_type\": \"CONCURRENT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 9,
+   "text": "The data points to use of the Meterpreter implementation here. [1] The threat actors were also seen deleting a number of their tools which were previously dropped to perform various tactics: Throughout the intrusion, the injected Cobalt Strike Processes utilized various named pipes for inter-process communications. Many of these pipes used default Cobalt Strike pipe patterns. Known Cobalt Strike pipes used: We also saw the unusual named pipes coming from ImagingDevices.exe which was injected with Meterpreter below: The threat actor dropped the Sysinternals executable procdump64.exe , which they then used to dump the lsass process. The command observed was: procdump64.exe -accepteula -ma lsass.exe C:\\ProgramData\\lsass.dmp Using the Cobalt Strike beacon, injected in a svchost.exe process, the threat actors dumped SAM , SECURITY , and SYSTEM hives using the native reg.exe utility. Below are the commands that were used: The Discovery phase was carried out in this case using both native Windows tools, and external tools such as AdFind and PowerSploit. Initial discovery was performed using various Windows utilities.",
+   "raw": "<thinking>\n1. **Actions and their techniques:**\n   - \"injected Cobalt Strike Processes\": Process Injection -> T1055.\n   - \"utilized various named pipes for inter-process communications\": Inter-Process Communication -> T1559.\n   - \"dropped the Sysinternals executable procdump64.exe\": Ingress Tool Transfer -> T1105.\n   - \"used to dump the lsass process\": OS Credential Dumping -> T1003.\n   - \"dumped SAM , SECURITY , and SYSTEM hives\": OS Credential Dumping -> T1003.\n   - \"using the native reg.exe utility\": Command and Scripting Interpreter -> T1059.\n   - \"Discovery phase was carried out... using... AdFind and PowerSploit\": System Information Discovery -> T1082.\n   - \"Initial discovery was performed using various Windows utilities\": System Information Discovery -> T1082.\n   - \"deleting a number of their tools\": Indicator Removal -> T1070.\n\n2. **Temporal relations:**\n   - \"injected Cobalt Strike Processes utilized...\": The injection (T1055) is the mechanism for the IPC (T1559), so they overlap.\n   - \"dropped... procdump64.exe, which they then used to dump...\": T1105 NEXT T1003.\n   - \"dumped SAM... using the native reg.exe\": T1059 OVERLAP T1003.\n   - \"Discovery phase... using... AdFind and PowerSploit\" and \"Initial discovery... using various Windows utilities\": These are concurrent discovery activities.\n\n3. **Refining and Checking:**\n   - C9_A1 (T1055) OVERLAP C9_A2 (T1559)\n   - C9_A3 (T1105) NEXT C9_A4 (T1003)\n   - C9_A5 (T1003) OVERLAP C9_A6 (T1059)\n   - C9_A7 (T1082) CONCURRENT C9_A8 (T1082)\n   - C9_A9 (T1070) is an independent action mentioned in the text.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C9_A1\",\n      \"type\": \"T1055\",\n      \"mention\": \"injected Cobalt Strike Processes\"\n    },\n    {\n      \"id\": \"C9_A2\",\n      \"type\": \"T1559\",\n      \"mention\": \"utilized various named pipes for inter-process communications\"\n    },\n    {\n      \"id\": \"C9_A3\",\n      \"type\": \"T1105\",\n      \"mention\": \"dropped the Sysinternals executable procdump64.exe\"\n    },\n    {\n      \"id\": \"C9_A4\",\n      \"type\": \"T1003\",\n      \"mention\": \"dump the lsass process\"\n    },\n    {\n      \"id\": \"C9_A5\",\n      \"type\": \"T1003\",\n      \"mention\": \"dumped SAM , SECURITY , and SYSTEM hives\"\n    },\n    {\n      \"id\": \"C9_A6\",\n      \"type\": \"T1059\",\n      \"mention\": \"using the native reg.exe utility\"\n    },\n    {\n      \"id\": \"C9_A7\",\n      \"type\": \"T1082\",\n      \"mention\": \"external tools such as AdFind and PowerSploit\"\n    },\n    {\n      \"id\": \"C9_A8\",\n      \"type\": \"T1082\",\n      \"mention\": \"Initial discovery was performed using various Windows utilities\"\n    },\n    {\n      \"id\": \"C9_A9\",\n      \"type\": \"T1070\",\n      \"mention\": \"deleting a number of their tools\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C9_A1\",\n      \"target\": \"C9_A2\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C9_A3\",\n      \"target\": \"C9_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C9_A5\",\n      \"target\": \"C9_A6\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C9_A7\",\n      \"target\": \"C9_A8\",\n      \"relation_type\": \"CONCURRENT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 10,
+   "text": "Initial discovery was performed using various Windows utilities. After dumping the lsass.exe process on the beachhead machine, the threat actors then launched af.exe (AdFind) to find all user objects and computers in the domain. System utilities used for discovery included: Throughout the intrusion, the threat actor kept on trying to view a file named sh.txt. The file appears to have been the intended output for execution of the Invoke-ShareFinder command. Execution of the command was visible in the PowerShell 4103 and 4104 logs. Invoke-Sharefoinder is a module in the PowerSploit framework. This command, in particular, can find (non-standard) shares on hosts in the local domain.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"Initial discovery was performed using various Windows utilities\": General discovery -> T1082 (System Information Discovery).\n   - \"dumping the lsass.exe process\": Credential dumping -> T1003.\n   - \"launched af.exe (AdFind) to find all user objects\": Account discovery -> T1087.\n   - \"launched af.exe (AdFind) to find ... computers in the domain\": Remote system discovery -> T1018.\n   - \"view a file named sh.txt\": File discovery -> T1083.\n   - \"execution of the Invoke-ShareFinder command\": PowerShell execution -> T1059.\n   - \"find (non-standard) shares on hosts\": Network share discovery -> T1135.\n\n2. Temporal relations:\n   - \"After dumping... the threat actors then launched af.exe\": C10_A2 NEXT C10_A3, C10_A2 NEXT C10_A4.\n   - \"launched af.exe (AdFind) to find all user objects and computers\": These happen concurrently as part of the same tool execution -> C10_A3 CONCURRENT C10_A4.\n   - \"execution of the Invoke-ShareFinder command\" results in \"view a file named sh.txt\": C10_A6 NEXT C10_A5.\n   - \"Invoke-ShareFinder... can find (non-standard) shares\": The command execution overlaps with the discovery of shares -> C10_A6 OVERLAP C10_A7.\n\n3. Check:\n   - C10_A1 (T1082): \"Initial discovery\"\n   - C10_A2 (T1003): \"dumping the lsass.exe\"\n   - C10_A3 (T1087): \"find all user objects\"\n   - C10_A4 (T1018): \"find ... computers\"\n   - C10_A5 (T1083): \"view a file named sh.txt\"\n   - C10_A6 (T1059): \"Invoke-ShareFinder command\"\n   - C10_A7 (T1135): \"find (non-standard) shares\"\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C10_A1\",\n      \"type\": \"T1082\",\n      \"mention\": \"Initial discovery was performed using various Windows utilities\"\n    },\n    {\n      \"id\": \"C10_A2\",\n      \"type\": \"T1003\",\n      \"mention\": \"dumping the lsass.exe process\"\n    },\n    {\n      \"id\": \"C10_A3\",\n      \"type\": \"T1087\",\n      \"mention\": \"find all user objects\"\n    },\n    {\n      \"id\": \"C10_A4\",\n      \"type\": \"T1018\",\n      \"mention\": \"find ... computers in the domain\"\n    },\n    {\n      \"id\": \"C10_A5\",\n      \"type\": \"T1083\",\n      \"mention\": \"view a file named sh.txt\"\n    },\n    {\n      \"id\": \"C10_A6\",\n      \"type\": \"T1059\",\n      \"mention\": \"execution of the Invoke-ShareFinder command\"\n    },\n    {\n      \"id\": \"C10_A7\",\n      \"type\": \"T1135\",\n      \"mention\": \"find (non-standard) shares\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C10_A2\",\n      \"target\": \"C10_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C10_A2\",\n      \"target\": \"C10_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C10_A3\",\n      \"target\": \"C10_A4\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C10_A6\",\n      \"target\": \"C10_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C10_A6\",\n      \"target\": \"C10_A7\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 11,
+   "text": "This command, in particular, can find (non-standard) shares on hosts in the local domain. The threat actors used the SMB protocol to move laterally after compromising the beachhead. They specifically copied the n23.dll (Cobalt Strike) file to the C:\\ProgramData path and then ran it. We can confirm that the file was copied and then launched via the new service by examining the various host’s system logs for event id 7045. Threat actors used multiple command and control servers to interact with the compromised environment. Cobalt Strike Server Config: After exploiting Zerologon on the domain controller, the threat actor tried a few more things and then took a break from the hands on keyboard portion of the intrusion. The threat actor was then evicted from the environment.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"find (non-standard) shares on hosts\": Network Share Discovery -> T1135.\n   - \"used the SMB protocol to move laterally\": Lateral Tool Transfer (using SMB) -> T1570.\n   - \"copied the n23.dll (Cobalt Strike) file\": Ingress Tool Transfer -> T1105.\n   - \"ran it\": System Services (via service creation) -> T1569.\n   - \"used multiple command and control servers\": Application Layer Protocol (C2) -> T1071.\n   - \"exploiting Zerologon on the domain controller\": Exploit Public-Facing Application (or similar, but Zerologon is specifically an exploit for privilege escalation/remote service) -> T1068.\n\n2. Temporal relations:\n   - \"copied the n23.dll ... and then ran it\": C11_A3 NEXT C11_A4.\n   - \"copied and then launched via the new service\": Confirms C11_A3 NEXT C11_A4.\n   - \"move laterally after compromising the beachhead\": C11_A2 is the lateral movement.\n   - \"exploiting Zerologon ... and then took a break\": C11_A6 is the initial exploit.\n\n3. Refinement:\n   - C11_A1: T1135 (find shares)\n   - C11_A2: T1570 (lateral movement via SMB)\n   - C11_A3: T1105 (copy n23.dll)\n   - C11_A4: T1569 (run via service)\n   - C11_A5: T1071 (C2 servers)\n   - C11_A6: T1068 (Zerologon exploit)\n\n4. Relations:\n   - C11_A6 NEXT C11_A2 (Exploit leads to lateral movement)\n   - C11_A2 NEXT C11_A3 (Lateral movement leads to file copy)\n   - C11_A3 NEXT C11_A4 (Copy leads to execution)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C11_A1\",\n      \"type\": \"T1135\",\n      \"mention\": \"find (non-standard) shares on hosts\"\n    },\n    {\n      \"id\": \"C11_A2\",\n      \"type\": \"T1570\",\n      \"mention\": \"move laterally\"\n    },\n    {\n      \"id\": \"C11_A3\",\n      \"type\": \"T1105\",\n      \"mention\": \"copied the n23.dll\"\n    },\n    {\n      \"id\": \"C11_A4\",\n      \"type\": \"T1569\",\n      \"mention\": \"ran it\"\n    },\n    {\n      \"id\": \"C11_A5\",\n      \"type\": \"T1071\",\n      \"mention\": \"used multiple command and control servers\"\n    },\n    {\n      \"id\": \"C11_A6\",\n      \"type\": \"T1068\",\n      \"mention\": \"exploiting Zerologon\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C11_A6\",\n      \"target\": \"C11_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C11_A2\",\n      \"target\": \"C11_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C11_A3\",\n      \"target\": \"C11_A4\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 12,
+   "text": "The threat actor was then evicted from the environment. During IR, it was found that the primary domain controller was unresponsive to domain authentication due to the exploit run against it, resulting in domain authentication breaking around the environment.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"exploit run against it\" (the domain controller): The text describes an exploit targeting a service/system, which caused a denial of service. This maps to T1190 (Exploit Public-Facing Application) or T1210 (Exploitation of Remote Services). Given it's a domain controller, T1210 is the most accurate fit for exploiting a remote service.\n   - \"primary domain controller was unresponsive to domain authentication\": This is the impact of the exploit, specifically a service stop or denial of service. This maps to T1489 (Service Stop).\n\n2. Temporal relations:\n   - The exploit was run, which resulted in the service becoming unresponsive.\n   - C12_A1 (Exploitation) NEXT C12_A2 (Service Stop).\n\n3. Check:\n   - T1210: Exploitation of Remote Services.\n   - T1489: Service Stop.\n   - Relations: NEXT is appropriate as the exploit caused the service to stop.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C12_A1\",\n      \"type\": \"T1210\",\n      \"mention\": \"exploit run against it\"\n    },\n    {\n      \"id\": \"C12_A2\",\n      \"type\": \"T1489\",\n      \"mention\": \"primary domain controller was unresponsive\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C12_A1\",\n      \"target\": \"C12_A2\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  }
+ ]
+}

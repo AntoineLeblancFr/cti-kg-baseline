@@ -1,0 +1,295 @@
+{
+ "doc": "new-ransomware-strains-cactus-and-3am",
+ "triples": [
+  {
+   "subject": "Kroll Cyber Threat Intelligence",
+   "relation": "published discoveries of",
+   "object": "CACTUS",
+   "subject_mentions": [
+    "Kroll Cyber Threat Intelligence"
+   ],
+   "object_mentions": [
+    "CACTUS"
+   ],
+   "subject_surface": "Kroll Cyber Threat Intelligence",
+   "object_surface": "CACTUS",
+   "subject_type": "Organization",
+   "object_type": "Attacker",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "has been targeting",
+   "object": "large commercial entities",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "large commercial entities"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": "large commercial entities",
+   "subject_type": "Attacker",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "has been active since",
+   "object": "March 2023",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "March 2023"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": "March 2023",
+   "subject_type": "Attacker",
+   "object_type": "Time",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "uses file extension",
+   "object": ".cts1",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    ".cts1"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": ".cts1",
+   "subject_type": "Attacker",
+   "object_type": "Indicator:File",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "requires key for",
+   "object": "decrypting the binary",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "decrypting the binary"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": "decrypting the binary",
+   "subject_type": "Attacker",
+   "object_type": "Malware Characteristic:Capability",
+   "stage": "EA"
+  },
+  {
+   "subject": "ntuser.dat",
+   "relation": "contains",
+   "object": "decryption key",
+   "subject_mentions": [
+    "ntuser.dat"
+   ],
+   "object_mentions": [
+    "decryption key"
+   ],
+   "subject_surface": "ntuser.dat",
+   "object_surface": "decryption key",
+   "subject_type": "Indicator:File",
+   "object_type": "Credential",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "uses",
+   "object": "Tox",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "Tox",
+    "TotalExec"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": "Tox",
+   "subject_type": "Attacker",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "exploits",
+   "object": "vulnerable VPN appliances",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "vulnerable VPN appliances"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": "vulnerable VPN appliances",
+   "subject_type": "Attacker",
+   "object_type": "Infrastructure",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "uses",
+   "object": "SoftPerfect Network Scanner",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "SoftPerfect Network Scanner",
+    "Splashtop",
+    "AnyDesk",
+    "SuperOps RMM",
+    "Cobalt Strike"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": "SoftPerfect Network Scanner",
+   "subject_type": "Attacker",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "uses",
+   "object": "PowerShell",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "PowerShell"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": "PowerShell",
+   "subject_type": "Attacker",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "uses",
+   "object": "SoftPerfect Network Scanner",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "SoftPerfect Network Scanner",
+    "Splashtop",
+    "AnyDesk",
+    "SuperOps RMM",
+    "Cobalt Strike"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": "Splashtop",
+   "subject_type": "Attacker",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "uses",
+   "object": "SoftPerfect Network Scanner",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "SoftPerfect Network Scanner",
+    "AnyDesk",
+    "Splashtop",
+    "SuperOps RMM",
+    "Cobalt Strike"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": "AnyDesk",
+   "subject_type": "Attacker",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "uses",
+   "object": "SoftPerfect Network Scanner",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "SoftPerfect Network Scanner",
+    "SuperOps RMM",
+    "Splashtop",
+    "AnyDesk",
+    "Cobalt Strike"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": "SuperOps RMM",
+   "subject_type": "Attacker",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "uses",
+   "object": "SoftPerfect Network Scanner",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "SoftPerfect Network Scanner",
+    "Cobalt Strike",
+    "Splashtop",
+    "AnyDesk",
+    "SuperOps RMM"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": "Cobalt Strike",
+   "subject_type": "Attacker",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "uses",
+   "object": "Chisel",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "Chisel"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": "Chisel",
+   "subject_type": "Attacker",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "uses",
+   "object": "Tox",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "Tox",
+    "TotalExec"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": "TotalExec",
+   "subject_type": "Attacker",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "ntuser.dat",
+   "relation": "stores a decryption key for",
+   "object": "CACTUS",
+   "subject_mentions": [
+    "ntuser.dat"
+   ],
+   "object_mentions": [
+    "CACTUS"
+   ],
+   "stage": "LP"
+  }
+ ]
+}

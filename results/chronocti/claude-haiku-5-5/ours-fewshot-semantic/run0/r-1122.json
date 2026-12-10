@@ -1,0 +1,720 @@
+{
+ "nodes": [
+  {
+   "id": "T1189",
+   "mentions": [
+    "potential watering hole hosted on a login page of a legitimate Israeli shipping company",
+    "the watering hole",
+    "infrastructure hosted a fake page for the alleged purchasing of robotic dolls, redirecting victims to an attacker controlled infrastructure"
+   ]
+  },
+  {
+   "id": "T1071",
+   "mentions": [
+    "sending a POST request with preliminary data about the logged user",
+    "The URL structure of the POST request",
+    "SUGARDUMP using SMTP-based communication",
+    "SUGARDUMP using HTTPs-based communication",
+    "using HTTPs-based communication",
+    "using SMTP for C2 communication",
+    "The malware then attempts to connect to “smtp.yandex.com” and “smtp.mail.yahoo.com” via port 587",
+    "using HTTP for C2 communication"
+   ]
+  },
+  {
+   "id": "T1036",
+   "mentions": [
+    "masquerading as legitimate services",
+    "we observed a similar PDB path (the part in bold ) used in a toolset",
+    "copy itself into “TabRoaming” folder again under the name “CrashReporter.exe”"
+   ]
+  },
+  {
+   "id": "T1566",
+   "mentions": [
+    "to harvest credentials to legitimate services, to send phishing lures",
+    "we observed UNC3890 utilize a .xls lure file designed as a fake job offer",
+    "a .xls lure file designed as a fake job offer",
+    "the usage of a video commercial for AI-based robotic dolls, used as a lure to deliver SUGARDUMP",
+    "domains with similar themes such as naturaldolls[. ]store (hosting a fake Outlook login page)",
+    "uses a commercial AI-driven robotic dolls as a lure",
+    "uses a fake NexisLexis job offer as a lure",
+    "The email is sent to one of these four email addresses",
+    "a .xls file which contains a fake job offer"
+   ]
+  },
+  {
+   "id": "T1119",
+   "mentions": [
+    "ZIP files containing scraped contents of Facebook and Instagram accounts",
+    "SUGARDUMP will attempt collect specific folders"
+   ]
+  },
+  {
+   "id": "T1204",
+   "mentions": [
+    "which installs SUGARDUMP",
+    "a .xls lure file designed as a fake job offer",
+    "upon execution, drops and executes two files",
+    "played using Windows Media Player while CrashReporter.exe is executed",
+    "CrashReporter.exe is executed",
+    "upon enablement attempts to execute an embedded PE file"
+   ]
+  },
+  {
+   "id": "T1003",
+   "mentions": [
+    "a credential harvesting tool",
+    "SUGARDUMP, a credential harvesting tool",
+    "the SUGARDUMP credential harvesting tool",
+    "This early version stores the credentials without exfiltrating them",
+    "The second variant prints the stolen credentials as a CMD output"
+   ]
+  },
+  {
+   "id": "T1105",
+   "mentions": [
+    "which installs SUGARDUMP, a credential harvesting tool",
+    "Most of the tools were available for download directly from UNC3890 controlled infrastructure",
+    "This variant was downloaded from a known UNC3890 C2"
+   ]
+  },
+  {
+   "id": "T1078",
+   "mentions": [
+    "After gaining initial access"
+   ]
+  },
+  {
+   "id": "T1095",
+   "mentions": [
+    "establishes a reverse shell over TCP"
+   ]
+  },
+  {
+   "id": "T1543",
+   "mentions": [
+    "create a new service called “Service1”"
+   ]
+  },
+  {
+   "id": "T1074",
+   "mentions": [
+    "creates a logging folder called “Logs”",
+    "A new folder named “ServiceLog” is created",
+    "a new log file is written with the message",
+    "The collected information is subsequently stored in the following format",
+    "The collected information is subsequently stored",
+    "The data is saved in a new file under %TEMP%\\\\DebugLogWindowsDefender.txt"
+   ]
+  },
+  {
+   "id": "T1124",
+   "mentions": [
+    "The name of the log files is the current date of the infected machine"
+   ]
+  },
+  {
+   "id": "T1016",
+   "mentions": [
+    "will then check for internet connectivity of the host"
+   ]
+  },
+  {
+   "id": "T1571",
+   "mentions": [
+    "establish a new TCP connection to an embedded C&C address via port 4585"
+   ]
+  },
+  {
+   "id": "T1059",
+   "mentions": [
+    "interpreted as a CMD command for execution"
+   ]
+  },
+  {
+   "id": "T1555",
+   "mentions": [
+    "harvesting credentials from Chrome, Opera and Edge Chromium browsers",
+    "saves the stolen credentials under in a .txt file",
+    "a browser credential harvesting tool",
+    "This version of SUGARDUMP harvest credentials from the following browsers",
+    "harvests credentials from Chromium-based browsers Chrome, Opera and Edge"
+   ]
+  },
+  {
+   "id": "T1005",
+   "mentions": [
+    "SUGARDUMP will access the following paths",
+    "the malware starts to harvest bowser related information on the host",
+    "also extracts the browser’s version, browsing history, bookmarks, and cookies",
+    "it creates a new file under: %<malware_current_execution_path>%\\CrashLogName.txt, and writes to the file the error details"
+   ]
+  },
+  {
+   "id": "T1552",
+   "mentions": [
+    "extract all of the available usernames and passwords from these folders"
+   ]
+  },
+  {
+   "id": "T1041",
+   "mentions": [
+    "to exfiltrate the stolen credentials",
+    "sends the stolen credentials to an UNC3890 C2 server",
+    "subsequently sent over HTTP to an UNC3890 C2 server"
+   ]
+  },
+  {
+   "id": "T1048",
+   "mentions": [
+    "This version utilizes Yahoo, Yandex and Gmail addresses for exfiltration",
+    "The malware will then send the file “CrashLog.txt” via email",
+    "\"CrashLogName.txt\" is also sent via email, using the same method mentioned above"
+   ]
+  },
+  {
+   "id": "T1083",
+   "mentions": [
+    "attempts to locate the folder: %AppData%\\\\Microsoft\\\\Edge\\\\User Data\\\\CrashPad\\\\",
+    "search for folder: %AppData%\\\\Microsoft\\\\Internet Explorer\\\\TabRoaming\\\\"
+   ]
+  },
+  {
+   "id": "T1053",
+   "mentions": [
+    "a scheduled task is created, which ensures the persistence of this version of SUGARDUMP",
+    "The scheduled task is configured to execute CrashReporter.exe during user logon"
+   ]
+  },
+  {
+   "id": "T1560",
+   "mentions": [
+    "The collected data is subsequently encoded using base64 and stored under",
+    "The collected data is subsequently encrypted using AES encryption using Cipher Block Chaining (CBC) mode"
+   ]
+  },
+  {
+   "id": "T1218",
+   "mentions": [
+    "using RunDLL"
+   ]
+  },
+  {
+   "id": "T1132",
+   "mentions": [
+    "the data is also encoded using Base64"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "T1189",
+   "target": "T1071",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1189",
+   "target": "T1566",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1566",
+   "target": "T1204",
+   "label": "NEXT",
+   "votes": 3,
+   "chunks": [
+    1,
+    2,
+    10
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1204",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1566",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1204",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1003",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1566",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1078",
+   "target": "T1003",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1543",
+   "target": "T1074",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1074",
+   "target": "T1124",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1016",
+   "target": "T1571",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1571",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1005",
+   "target": "T1119",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1119",
+   "target": "T1552",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1552",
+   "target": "T1074",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1074",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1041",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1071",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1048",
+   "target": "T1071",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1048",
+   "target": "T1566",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1566",
+   "target": "T1071",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1071",
+   "target": "T1555",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1555",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1204",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1204",
+   "target": "T1555",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1204",
+   "target": "T1555",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1204",
+   "target": "T1083",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1083",
+   "target": "T1036",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1053",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1053",
+   "target": "T1071",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1071",
+   "target": "T1005",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1005",
+   "target": "T1555",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1555",
+   "target": "T1005",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1005",
+   "target": "T1560",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1560",
+   "target": "T1048",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1048",
+   "target": "T1566",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1048",
+   "target": "T1005",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1005",
+   "target": "T1048",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1204",
+   "target": "T1218",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1218",
+   "target": "T1555",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1555",
+   "target": "T1041",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1041",
+   "target": "T1071",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1555",
+   "target": "T1074",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  },
+  {
+   "source": "T1074",
+   "target": "T1560",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  },
+  {
+   "source": "T1560",
+   "target": "T1132",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  },
+  {
+   "source": "T1132",
+   "target": "T1041",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  }
+ ],
+ "merge_stats": {
+  "invalid_technique": 0,
+  "invalid_relation": 0,
+  "self_pair": 4,
+  "dangling": 0
+ },
+ "doc": "r-1122",
+ "n_chunks": 12,
+ "parse_failures": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "While Mandiant primarily identified post-exploitation implants utilized by UNC3890, there are some findings that shed light about their initial access methodologies. Mandiant identified UNC3890 potentially used the following initial access vectors: Watering holes – Mandiant identified a potential watering hole hosted on a login page of a legitimate Israeli shipping company, which was likely compromised by UNC3890. The watering hole was active at least until November 2021, and upon entering the legitimate login page, the user would be sending a POST request with preliminary data about the logged user to an attacker controlled non-ASCII Punycode domain (lirıkedin[. ]com, interpreted as xn--lirkedin-vkb[.]com). The URL structure of the POST request: hxxps[:]//xn--lirkedin-vkb[.]com/object[.",
+   "raw": "{\"entities\": [{\"id\": \"C0_A1\", \"type\": \"T1189\", \"mention\": \"potential watering hole hosted on a login page of a legitimate Israeli shipping company\"}, {\"id\": \"C0_A2\", \"type\": \"T1071\", \"mention\": \"sending a POST request with preliminary data about the logged user\"}], \"relations\": [{\"source\": \"C0_A1\", \"target\": \"C0_A2\", \"relation_type\": \"NEXT\"}]}",
+   "parse_error": null
+  },
+  {
+   "chunk": 1,
+   "text": "The URL structure of the POST request: hxxps[:]//xn--lirkedin-vkb[.]com/object[. ]php?browser=<user_browser>&ip=<user_ip> When we inspected the watering hole, it was already inactive, but it was most likely used to target clients and users of that Israeli shipping company, in particular, one’s shipping or handling heat-sensitive cargo (based on the nature of the compromised website). We have an additional indication of an attempted targeting of another major Israeli shipping company by UNC3890, which is consistent with the watering hole. Credentials harvesting by masquerading as legitimate services – we uncovered several domains resolving to UNC3890’s C2 servers. Some of the domains were masquerading as legitimate services and entities, as can be observed in the table below. UNC3890 may have used these domains to harvest credentials to legitimate services, to send phishing lures, or to overall mask their activity and blend in with expected network traffic. It should be noted that many of these domains were hosted on the same infrastructure used by UNC3890, but date back to late 2020, which is before we can corroborate UNC3890 has been active. In addition, we identified an UNC3890 server that hosted several ZIP files containing scraped contents of Facebook and Instagram accounts of legitimate individuals. It is possible they were targeted by UNC3890, or used as lures in a social engineering effort. Fake job offers, potentially as part of a phishing or watering hole campaign – we observed UNC3890 utilize a .xls lure file designed as a fake job offer (MD5: 639f83fa4265ddbb43e85b763fe3dbac) which installs SUGARDUMP, a credential harvesting tool.",
+   "raw": "{\"entities\": [{\"id\": \"C1_A1\", \"type\": \"T1071\", \"mention\": \"The URL structure of the POST request\"}, {\"id\": \"C1_A2\", \"type\": \"T1189\", \"mention\": \"the watering hole\"}, {\"id\": \"C1_A3\", \"type\": \"T1036\", \"mention\": \"masquerading as legitimate services\"}, {\"id\": \"C1_A4\", \"type\": \"T1566\", \"mention\": \"to harvest credentials to legitimate services, to send phishing lures\"}, {\"id\": \"C1_A5\", \"type\": \"T1119\", \"mention\": \"ZIP files containing scraped contents of Facebook and Instagram accounts\"}, {\"id\": \"C1_A6\", \"type\": \"T1566\", \"mention\": \"we observed UNC3890 utilize a .xls lure file designed as a fake job offer\"}, {\"id\": \"C1_A7\", \"type\": \"T1204\", \"mention\": \"which installs SUGARDUMP\"}, {\"id\": \"C1_A8\", \"type\": \"T1003\", \"mention\": \"a credential harvesting tool\"}], \"relations\": [{\"source\": \"C1_A2\", \"target\": \"C1_A6\", \"relation_type\": \"CONCURRENT\"}, {\"source\": \"C1_A6\", \"target\": \"C1_A7\", \"relation_type\": \"NEXT\"}, {\"source\": \"C1_A7\", \"target\": \"C1_A8\", \"relation_type\": \"OVERLAP\"}, {\"source\": \"C1_A3\", \"target\": \"C1_A4\", \"relation_type\": \"OVERLAP\"}]}",
+   "parse_error": null
+  },
+  {
+   "chunk": 2,
+   "text": "Fake job offers, potentially as part of a phishing or watering hole campaign – we observed UNC3890 utilize a .xls lure file designed as a fake job offer (MD5: 639f83fa4265ddbb43e85b763fe3dbac) which installs SUGARDUMP, a credential harvesting tool. The job offer was for a software developer position in LexisNexis, a company offering a data analytics solution. Fake commercials for AI-based robotic dolls – one of UNC3890’s most recent endeavor to target victims includes the usage of a video commercial for AI-based robotic dolls, used as a lure to deliver SUGARDUMP. In addition, we observed UNC3890 usage of domains with similar themes such as naturaldolls[. ]store (hosting a fake Outlook login page) and xxx-doll[.]com. In addition, UNC3890 infrastructure hosted a fake page for the alleged purchasing of robotic dolls, redirecting victims to an attacker controlled infrastructure. After gaining initial access, UNC3890 utilizes a broad toolset to access and control the victim’s environment. In this sector we will focus on the analysis of two of UNC3890’s proprietary tools we identified in our investigation: the SUGARUSH backdoor, and the SUGARDUMP credential harvesting tool. We will also provide a brief analysis of the public tools utilized by UNC3890. Most of the tools were available for download directly from UNC3890 controlled infrastructure, indicating they may have been served as 1st stage implants. Alternatively, they may have been used as 2nd stages (or later), but UNC3890 may have misconfigured their infrastructure, making it publicly accessible.",
+   "raw": "{\"entities\": [{\"id\": \"C2_A1\", \"type\": \"T1566\", \"mention\": \"a .xls lure file designed as a fake job offer\"}, {\"id\": \"C2_A2\", \"type\": \"T1204\", \"mention\": \"a .xls lure file designed as a fake job offer\"}, {\"id\": \"C2_A3\", \"type\": \"T1105\", \"mention\": \"which installs SUGARDUMP, a credential harvesting tool\"}, {\"id\": \"C2_A4\", \"type\": \"T1003\", \"mention\": \"SUGARDUMP, a credential harvesting tool\"}, {\"id\": \"C2_A5\", \"type\": \"T1566\", \"mention\": \"the usage of a video commercial for AI-based robotic dolls, used as a lure to deliver SUGARDUMP\"}, {\"id\": \"C2_A6\", \"type\": \"T1189\", \"mention\": \"infrastructure hosted a fake page for the alleged purchasing of robotic dolls, redirecting victims to an attacker controlled infrastructure\"}, {\"id\": \"C2_A7\", \"type\": \"T1566\", \"mention\": \"domains with similar themes such as naturaldolls[. ]store (hosting a fake Outlook login page)\"}, {\"id\": \"C2_A8\", \"type\": \"T1078\", \"mention\": \"After gaining initial access\"}, {\"id\": \"C2_A9\", \"type\": \"T1105\", \"mention\": \"Most of the tools were available for download directly from UNC3890 controlled infrastructure\"}, {\"id\": \"C2_A10\", \"type\": \"T1003\", \"mention\": \"the SUGARDUMP credential harvesting tool\"}], \"relations\": [{\"source\": \"C2_A1\", \"target\": \"C2_A2\", \"relation_type\": \"NEXT\"}, {\"source\": \"C2_A2\", \"target\": \"C2_A3\", \"relation_type\": \"NEXT\"}, {\"source\": \"C2_A3\", \"target\": \"C2_A4\", \"relation_type\": \"NEXT\"}, {\"source\": \"C2_A5\", \"target\": \"C2_A3\", \"relation_type\": \"CONCURRENT\"}, {\"source\": \"C2_A8\", \"target\": \"C2_A10\", \"relation_type\": \"NEXT\"}]}",
+   "parse_error": null
+  },
+  {
+   "chunk": 3,
+   "text": "Alternatively, they may have been used as 2nd stages (or later), but UNC3890 may have misconfigured their infrastructure, making it publicly accessible. SUGARUSH is a small custom backdoor that establishes a reverse shell over TCP to a hardcoded C&C address. Upon first execution, SUGARUSH will create a new service called “Service1”. Subsequently, SUGARUSH creates a logging folder called “Logs”, and stores it under its current execution path. A new folder named “ServiceLog” is created in the “Logs” folder, and a new log file is written with the message “Service is started at <current_date>”. The name of the log files is the current date of the infected machine.",
+   "raw": "{\"entities\": [{\"id\": \"C3_A1\", \"type\": \"T1095\", \"mention\": \"establishes a reverse shell over TCP\"}, {\"id\": \"C3_A2\", \"type\": \"T1543\", \"mention\": \"create a new service called “Service1”\"}, {\"id\": \"C3_A3\", \"type\": \"T1074\", \"mention\": \"creates a logging folder called “Logs”\"}, {\"id\": \"C3_A4\", \"type\": \"T1074\", \"mention\": \"A new folder named “ServiceLog” is created\"}, {\"id\": \"C3_A5\", \"type\": \"T1074\", \"mention\": \"a new log file is written with the message\"}, {\"id\": \"C3_A6\", \"type\": \"T1124\", \"mention\": \"The name of the log files is the current date of the infected machine\"}], \"relations\": [{\"source\": \"C3_A2\", \"target\": \"C3_A3\", \"relation_type\": \"NEXT\"}, {\"source\": \"C3_A3\", \"target\": \"C3_A4\", \"relation_type\": \"NEXT\"}, {\"source\": \"C3_A4\", \"target\": \"C3_A5\", \"relation_type\": \"NEXT\"}, {\"source\": \"C3_A5\", \"target\": \"C3_A6\", \"relation_type\": \"OVERLAP\"}]}",
+   "parse_error": null
+  },
+  {
+   "chunk": 4,
+   "text": "The name of the log files is the current date of the infected machine. SUGARUSH will then check for internet connectivity of the host and will create a log file indicating the result with message “You are online at <current_date>” or “You are offline at <current_date>”. If the attempt for internet connection is successful, SUGARUSH will establish a new TCP connection to an embedded C&C address via port 4585. SUGARUSH then waits to receive an answer from the C2 which will be interpreted as a CMD command for execution. SUGARUSH Samples: SUGARDUMP is a small custom utility used for harvesting credentials from Chrome, Opera and Edge Chromium browsers. When executed SUGARDUMP will access the following paths: Out of each path SUGARDUMP will attempt collect specific folders: Afterwards, SUGARDUMP will extract all of the available usernames and passwords from these folders. The collected information is subsequently stored in the following format: We observed several versions of SUGARDUMP: - SUGARDUMP first known version, dated to early 2021.",
+   "raw": "{\"entities\": [{\"id\": \"C4_A1\", \"type\": \"T1016\", \"mention\": \"will then check for internet connectivity of the host\"}, {\"id\": \"C4_A2\", \"type\": \"T1571\", \"mention\": \"establish a new TCP connection to an embedded C&C address via port 4585\"}, {\"id\": \"C4_A3\", \"type\": \"T1059\", \"mention\": \"interpreted as a CMD command for execution\"}, {\"id\": \"C4_A4\", \"type\": \"T1555\", \"mention\": \"harvesting credentials from Chrome, Opera and Edge Chromium browsers\"}, {\"id\": \"C4_A5\", \"type\": \"T1005\", \"mention\": \"SUGARDUMP will access the following paths\"}, {\"id\": \"C4_A6\", \"type\": \"T1119\", \"mention\": \"SUGARDUMP will attempt collect specific folders\"}, {\"id\": \"C4_A7\", \"type\": \"T1552\", \"mention\": \"extract all of the available usernames and passwords from these folders\"}, {\"id\": \"C4_A8\", \"type\": \"T1074\", \"mention\": \"The collected information is subsequently stored in the following format\"}], \"relations\": [{\"source\": \"C4_A1\", \"target\": \"C4_A2\", \"relation_type\": \"NEXT\"}, {\"source\": \"C4_A2\", \"target\": \"C4_A3\", \"relation_type\": \"NEXT\"}, {\"source\": \"C4_A5\", \"target\": \"C4_A6\", \"relation_type\": \"NEXT\"}, {\"source\": \"C4_A6\", \"target\": \"C4_A7\", \"relation_type\": \"NEXT\"}, {\"source\": \"C4_A7\", \"target\": \"C4_A8\", \"relation_type\": \"NEXT\"}]}",
+   "parse_error": null
+  },
+  {
+   "chunk": 5,
+   "text": "The collected information is subsequently stored in the following format: We observed several versions of SUGARDUMP: - SUGARDUMP first known version, dated to early 2021. This early version stores the credentials without exfiltrating them. It is possible it was an unfinished version, or that UNC3890 used other tools and/or manually connect to the victim to exfiltrate the stolen credentials. - SUGARDUMP using SMTP-based communication, dated to late 2021-early 2022. This version utilizes Yahoo, Yandex and Gmail addresses for exfiltration, and uses a commercial AI-driven robotic dolls as a lure. - SUGARDUMP using HTTPs-based communication, dated to April 2022.",
+   "raw": "{\"entities\": [{\"id\": \"C5_A1\", \"type\": \"T1074\", \"mention\": \"The collected information is subsequently stored\"}, {\"id\": \"C5_A2\", \"type\": \"T1003\", \"mention\": \"This early version stores the credentials without exfiltrating them\"}, {\"id\": \"C5_A3\", \"type\": \"T1041\", \"mention\": \"to exfiltrate the stolen credentials\"}, {\"id\": \"C5_A4\", \"type\": \"T1071\", \"mention\": \"SUGARDUMP using SMTP-based communication\"}, {\"id\": \"C5_A5\", \"type\": \"T1048\", \"mention\": \"This version utilizes Yahoo, Yandex and Gmail addresses for exfiltration\"}, {\"id\": \"C5_A6\", \"type\": \"T1566\", \"mention\": \"uses a commercial AI-driven robotic dolls as a lure\"}, {\"id\": \"C5_A7\", \"type\": \"T1071\", \"mention\": \"SUGARDUMP using HTTPs-based communication\"}], \"relations\": [{\"source\": \"C5_A1\", \"target\": \"C5_A2\", \"relation_type\": \"OVERLAP\"}, {\"source\": \"C5_A2\", \"target\": \"C5_A3\", \"relation_type\": \"NEXT\"}, {\"source\": \"C5_A2\", \"target\": \"C5_A4\", \"relation_type\": \"NEXT\"}, {\"source\": \"C5_A4\", \"target\": \"C5_A5\", \"relation_type\": \"OVERLAP\"}, {\"source\": \"C5_A6\", \"target\": \"C5_A5\", \"relation_type\": \"OVERLAP\"}, {\"source\": \"C5_A4\", \"target\": \"C5_A7\", \"relation_type\": \"NEXT\"}]}",
+   "parse_error": null
+  },
+  {
+   "chunk": 6,
+   "text": "- SUGARDUMP using HTTPs-based communication, dated to April 2022. This version uses a fake NexisLexis job offer as a lure. SUGARDUMP first known version – dated to early 2021, we observed two variants of this version: the first one saves the stolen credentials under in a .txt file under the path: “C:\\\\Users\\\\User\\\\Desktop\\\\test2.txt”. The second variant prints the stolen credentials as a CMD output. We observed two PDB paths contained in SUGARDUMP samples: - C:\\Users\\User\\source\\repos \\passrecover\\passrecover\\obj\\Release\\passrecover.pdb – we observed a similar PDB path (the part in bold ) used in a toolset (for example, MD5: 69b2ab3369823032991d4b306a170425) by UNC2448, an actor affiliated with Iran, which was mentioned in a U.S. government statement in November 17, 2021. Since this is a rather generic PDB path, this similarity may be circumstantial, and we consider it a weak link.",
+   "raw": "{\"entities\": [{\"id\": \"C6_A1\", \"type\": \"T1566\", \"mention\": \"uses a fake NexisLexis job offer as a lure\"}, {\"id\": \"C6_A2\", \"type\": \"T1071\", \"mention\": \"using HTTPs-based communication\"}, {\"id\": \"C6_A3\", \"type\": \"T1555\", \"mention\": \"saves the stolen credentials under in a .txt file\"}, {\"id\": \"C6_A4\", \"type\": \"T1003\", \"mention\": \"The second variant prints the stolen credentials as a CMD output\"}, {\"id\": \"C6_A5\", \"type\": \"T1036\", \"mention\": \"we observed a similar PDB path (the part in bold ) used in a toolset\"}], \"relations\": [{\"source\": \"C6_A1\", \"target\": \"C6_A2\", \"relation_type\": \"NEXT\"}, {\"source\": \"C6_A2\", \"target\": \"C6_A3\", \"relation_type\": \"CONCURRENT\"}, {\"source\": \"C6_A3\", \"target\": \"C6_A4\", \"relation_type\": \"CONCURRENT\"}]}",
+   "parse_error": null
+  },
+  {
+   "chunk": 7,
+   "text": "Since this is a rather generic PDB path, this similarity may be circumstantial, and we consider it a weak link. - C:\\Users\\User\\Desktop\\sourc\\Chrome-Password-Recovery-master\\Chrome-Password-Recovery-master\\obj\\Debug\\ChromeRecovery.pdb SUGARDUMP using SMTP for C2 communication – dated to late 2021-early 2022. This variant was downloaded from a known UNC3890 C2 (URL: hxxp://128.199.6[. ]246/3-Video-VLC.exe), and is a slightly more advanced version with similar credential harvesting functionality. The downloaded file “3-Video-VLC.exe” (MD5: ae0a16b6feddd53d1d52ff50d85a42d5) is a Windows installer which, upon execution, drops and executes two files under the path %AppData%\\\\Roaming\\\\: - CrashReporter.exe (MD5: 084ad50044d6650f9ed314e99351a608) – a browser credential harvesting tool (SUGARDUMP). - RealDo1080.mp4 (MD5: d8fb3b6f5681cf5eec2b89be9b632b05) – a social engineering video, played using Windows Media Player while CrashReporter.exe is executed.",
+   "raw": "{\"entities\": [{\"id\": \"C7_A1\", \"type\": \"T1071\", \"mention\": \"using SMTP for C2 communication\"}, {\"id\": \"C7_A2\", \"type\": \"T1105\", \"mention\": \"This variant was downloaded from a known UNC3890 C2\"}, {\"id\": \"C7_A3\", \"type\": \"T1204\", \"mention\": \"upon execution, drops and executes two files\"}, {\"id\": \"C7_A4\", \"type\": \"T1555\", \"mention\": \"a browser credential harvesting tool\"}, {\"id\": \"C7_A5\", \"type\": \"T1204\", \"mention\": \"played using Windows Media Player while CrashReporter.exe is executed\"}], \"relations\": [{\"source\": \"C7_A2\", \"target\": \"C7_A3\", \"relation_type\": \"NEXT\"}, {\"source\": \"C7_A3\", \"target\": \"C7_A4\", \"relation_type\": \"NEXT\"}, {\"source\": \"C7_A4\", \"target\": \"C7_A5\", \"relation_type\": \"CONCURRENT\"}]}",
+   "parse_error": null
+  },
+  {
+   "chunk": 8,
+   "text": "- RealDo1080.mp4 (MD5: d8fb3b6f5681cf5eec2b89be9b632b05) – a social engineering video, played using Windows Media Player while CrashReporter.exe is executed. The video contains a commercial for AI-driven robotic dolls. Upon first execution, CrashReporter.exe (SUGARDUMP) attempts to locate the folder: %AppData%\\\\Microsoft\\\\Edge\\\\User Data\\\\CrashPad\\\\ If it wasn’t found it will search for folder: %AppData%\\\\Microsoft\\\\Internet Explorer\\\\TabRoaming\\\\ If the latter folder is not found as well, the malware proceeds to create it. The malware will then copy itself into “TabRoaming” folder again under the name “CrashReporter.exe”. Subsequently, a scheduled task is created, which ensures the persistence of this version of SUGARDUMP: - In Windows 7 the scheduled task is called: \"MicrosoftInternetExplorerCrashRepoeterTaskMachineUA\", and contains the description \"Keep your Microsoft software without any bugs. If this task is disabled or stopped, your Microsoft software may not work properly, meaning bugs that may arise cannot be fixed and features may not work.” - In other Windows OS versions the scheduled task is called: \"MicrosoftEdgeCrashRepoeterTaskMachineUA\", and contains the description “Keep your Microsoft software without any bugs. If this task is disabled or stopped, your Edge browser may not work properly, meaning bugs that may arise cannot be fixed and features may not work.”",
+   "raw": "{\"entities\": [{\"id\": \"C8_A1\", \"type\": \"T1204\", \"mention\": \"CrashReporter.exe is executed\"}, {\"id\": \"C8_A2\", \"type\": \"T1083\", \"mention\": \"attempts to locate the folder: %AppData%\\\\\\\\Microsoft\\\\\\\\Edge\\\\\\\\User Data\\\\\\\\CrashPad\\\\\\\\\"}, {\"id\": \"C8_A3\", \"type\": \"T1083\", \"mention\": \"search for folder: %AppData%\\\\\\\\Microsoft\\\\\\\\Internet Explorer\\\\\\\\TabRoaming\\\\\\\\\"}, {\"id\": \"C8_A4\", \"type\": \"T1036\", \"mention\": \"copy itself into “TabRoaming” folder again under the name “CrashReporter.exe”\"}, {\"id\": \"C8_A5\", \"type\": \"T1053\", \"mention\": \"a scheduled task is created, which ensures the persistence of this version of SUGARDUMP\"}], \"relations\": [{\"source\": \"C8_A1\", \"target\": \"C8_A2\", \"relation_type\": \"NEXT\"}, {\"source\": \"C8_A2\", \"target\": \"C8_A3\", \"relation_type\": \"NEXT\"}, {\"source\": \"C8_A3\", \"target\": \"C8_A4\", \"relation_type\": \"NEXT\"}, {\"source\": \"C8_A4\", \"target\": \"C8_A5\", \"relation_type\": \"NEXT\"}]}",
+   "parse_error": null
+  },
+  {
+   "chunk": 9,
+   "text": "If this task is disabled or stopped, your Edge browser may not work properly, meaning bugs that may arise cannot be fixed and features may not work.” The scheduled task is configured to execute CrashReporter.exe during user logon. The malware then attempts to connect to “smtp.yandex.com” and “smtp.mail.yahoo.com” via port 587. If the attempt is successful, the malware starts to harvest bowser related information on the host. This version of SUGARDUMP harvest credentials from the following browsers: - Firefox (added functionality with relation to the previous version ) - Chrome - Opera - Edge For each browser the malware attempts to extract login credentials from the following paths: This version of SUGARDUMP also extracts the browser’s version, browsing history, bookmarks, and cookies. The extracted data structure looks as follows: The collected data is subsequently encoded using base64 and stored under: %<malware_execution_folder>%\\\\CrashLog.txt The malware will then send the file “CrashLog.txt” via email, by connecting and sending it from one of the two following email addresses: The email is sent to one of these four email addresses: The subject for each message would be “VLC Player”, with “CrashLog.txt” attached. If SUGARDUMP fails to send the message, it creates a new file under: %<malware_current_execution_path>%\\\\CrashLogName.txt, and writes to the file the error details. \"CrashLogName.txt\" is also sent via email, using the same method mentioned above.",
+   "raw": "{\"entities\": [{\"id\": \"C9_A1\", \"type\": \"T1053\", \"mention\": \"The scheduled task is configured to execute CrashReporter.exe during user logon\"}, {\"id\": \"C9_A2\", \"type\": \"T1071\", \"mention\": \"The malware then attempts to connect to “smtp.yandex.com” and “smtp.mail.yahoo.com” via port 587\"}, {\"id\": \"C9_A3\", \"type\": \"T1005\", \"mention\": \"the malware starts to harvest bowser related information on the host\"}, {\"id\": \"C9_A4\", \"type\": \"T1555\", \"mention\": \"This version of SUGARDUMP harvest credentials from the following browsers\"}, {\"id\": \"C9_A5\", \"type\": \"T1005\", \"mention\": \"also extracts the browser’s version, browsing history, bookmarks, and cookies\"}, {\"id\": \"C9_A6\", \"type\": \"T1560\", \"mention\": \"The collected data is subsequently encoded using base64 and stored under\"}, {\"id\": \"C9_A7\", \"type\": \"T1048\", \"mention\": \"The malware will then send the file “CrashLog.txt” via email\"}, {\"id\": \"C9_A8\", \"type\": \"T1566\", \"mention\": \"The email is sent to one of these four email addresses\"}, {\"id\": \"C9_A9\", \"type\": \"T1005\", \"mention\": \"it creates a new file under: %<malware_current_execution_path>%\\\\CrashLogName.txt, and writes to the file the error details\"}, {\"id\": \"C9_A10\", \"type\": \"T1048\", \"mention\": \"\\\"CrashLogName.txt\\\" is also sent via email, using the same method mentioned above\"}], \"relations\": [{\"source\": \"C9_A1\", \"target\": \"C9_A2\", \"relation_type\": \"NEXT\"}, {\"source\": \"C9_A2\", \"target\": \"C9_A3\", \"relation_type\": \"NEXT\"}, {\"source\": \"C9_A3\", \"target\": \"C9_A4\", \"relation_type\": \"NEXT\"}, {\"source\": \"C9_A4\", \"target\": \"C9_A5\", \"relation_type\": \"NEXT\"}, {\"source\": \"C9_A5\", \"target\": \"C9_A6\", \"relation_type\": \"NEXT\"}, {\"source\": \"C9_A6\", \"target\": \"C9_A7\", \"relation_type\": \"NEXT\"}, {\"source\": \"C9_A7\", \"target\": \"C9_A8\", \"relation_type\": \"NEXT\"}, {\"source\": \"C9_A7\", \"target\": \"C9_A9\", \"relation_type\": \"NEXT\"}, {\"source\": \"C9_A9\", \"target\": \"C9_A10\", \"relation_type\": \"NEXT\"}]}",
+   "parse_error": null
+  },
+  {
+   "chunk": 10,
+   "text": "\"CrashLogName.txt\" is also sent via email, using the same method mentioned above. Afterwards, the malware terminates its execution. SUGARDUMP using HTTP for C2 communication – dated to April 2022, this version sends the stolen credentials to an UNC3890 C2 server (144.202.123[.]248:80). We observed this version dropped by a .xls file which contains a fake job offer to a software developer position in NexisLexis, a data analytics platform (MD5: 639f83fa4265ddbb43e85b763fe3dbac). The .xls file contains a Macro, which upon enablement attempts to execute an embedded PE file using RunDLL (MD5: e125ed072fc4529687d98cf4c62e283e). The PE file is the newest version of SUGARDUMP we observed so far. Like previous versions, this version of SUGARDUMP harvests credentials from Chromium-based browsers Chrome, Opera and Edge.",
+   "raw": "{\"entities\": [{\"id\": \"C10_A1\", \"type\": \"T1566\", \"mention\": \"a .xls file which contains a fake job offer\"}, {\"id\": \"C10_A2\", \"type\": \"T1204\", \"mention\": \"upon enablement attempts to execute an embedded PE file\"}, {\"id\": \"C10_A3\", \"type\": \"T1218\", \"mention\": \"using RunDLL\"}, {\"id\": \"C10_A4\", \"type\": \"T1555\", \"mention\": \"harvests credentials from Chromium-based browsers Chrome, Opera and Edge\"}, {\"id\": \"C10_A5\", \"type\": \"T1041\", \"mention\": \"sends the stolen credentials to an UNC3890 C2 server\"}, {\"id\": \"C10_A6\", \"type\": \"T1071\", \"mention\": \"using HTTP for C2 communication\"}], \"relations\": [{\"source\": \"C10_A1\", \"target\": \"C10_A2\", \"relation_type\": \"NEXT\"}, {\"source\": \"C10_A2\", \"target\": \"C10_A3\", \"relation_type\": \"OVERLAP\"}, {\"source\": \"C10_A3\", \"target\": \"C10_A4\", \"relation_type\": \"NEXT\"}, {\"source\": \"C10_A4\", \"target\": \"C10_A5\", \"relation_type\": \"NEXT\"}, {\"source\": \"C10_A6\", \"target\": \"C10_A5\", \"relation_type\": \"OVERLAP\"}]}",
+   "parse_error": null
+  },
+  {
+   "chunk": 11,
+   "text": "Like previous versions, this version of SUGARDUMP harvests credentials from Chromium-based browsers Chrome, Opera and Edge. The data is saved in a new file under %TEMP%\\\\DebugLogWindowsDefender.txt. The collected data is subsequently encrypted using AES encryption using Cipher Block Chaining (CBC) mode. The encryption key is the Sha256 of an embedded password: “1qazXSW@3edc123456be name KHODA 110 ! !)1qazXSW@3edc”. The word “KHODA” means god in Farsi. After the encryption process, the data is also encoded using Base64, and subsequently sent over HTTP to an UNC3890 C2 server: 144.202.123[.]248:80. The .NET project for this version of SUGARDUMP was named \"yaal\", which is the Farsi word for a horse’s mane. This, along with the use of the word “KHODA” in SUGARDUMP’s encryption key, may strengthen the possibility that the developers of SUGARDUMP are Farsi speakers. SUGARDUMP Samples:",
+   "raw": "{\"entities\": [{\"id\": \"C11_A1\", \"type\": \"T1555\", \"mention\": \"harvests credentials from Chromium-based browsers Chrome, Opera and Edge\"}, {\"id\": \"C11_A2\", \"type\": \"T1074\", \"mention\": \"The data is saved in a new file under %TEMP%\\\\\\\\DebugLogWindowsDefender.txt\"}, {\"id\": \"C11_A3\", \"type\": \"T1560\", \"mention\": \"The collected data is subsequently encrypted using AES encryption using Cipher Block Chaining (CBC) mode\"}, {\"id\": \"C11_A4\", \"type\": \"T1132\", \"mention\": \"the data is also encoded using Base64\"}, {\"id\": \"C11_A5\", \"type\": \"T1041\", \"mention\": \"subsequently sent over HTTP to an UNC3890 C2 server\"}], \"relations\": [{\"source\": \"C11_A1\", \"target\": \"C11_A2\", \"relation_type\": \"NEXT\"}, {\"source\": \"C11_A2\", \"target\": \"C11_A3\", \"relation_type\": \"NEXT\"}, {\"source\": \"C11_A3\", \"target\": \"C11_A4\", \"relation_type\": \"NEXT\"}, {\"source\": \"C11_A4\", \"target\": \"C11_A5\", \"relation_type\": \"NEXT\"}]}",
+   "parse_error": null
+  }
+ ]
+}

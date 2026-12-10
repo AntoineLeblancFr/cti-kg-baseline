@@ -1,0 +1,1862 @@
+{
+ "nodes": [
+  {
+   "id": "T1564",
+   "mentions": [
+    "The ISO image delivered a hidden directory",
+    "a hidden directory named max",
+    "hidden folder named max"
+   ]
+  },
+  {
+   "id": "T1204",
+   "mentions": [
+    "Clicking on the LNK file",
+    "the user clicked on the ISO file",
+    "the victim clicked on the LNK file"
+   ]
+  },
+  {
+   "id": "T1059",
+   "mentions": [
+    "executes the batch file",
+    "a batch script",
+    "batch files",
+    "PowerShell",
+    "Trying to execute this locally",
+    "executed a PowerShell command",
+    "Cobalt Strike beacons then began to execute successfully",
+    "The PowerShell command Get-EventLog",
+    "a PowerShell implementation",
+    "localdisk.bat, was also executed",
+    "executed PowerShell to pop up an alert message",
+    "executed PowerShell",
+    "executed using a command line argument",
+    "triggered the execution of the batch file eyewear.bat",
+    "execution of the batch file eyewear.bat",
+    "then executed locally",
+    "executed locally",
+    "PowerShell form",
+    "PowerShell Get-help cmdlet",
+    "launched the Invoke-ShareFinder command via Cobalt Strike",
+    "via PowerShell",
+    "PowerShell script",
+    "called using find.bat",
+    "AD.bat",
+    "The dS.bat file was executed",
+    "execute PowerShell Cobalt Strike beacons",
+    "PowerShell Cobalt Strike beacon",
+    "PowerShell beacons",
+    "AnyDesk service password was set manually using the command line",
+    "issued a command that displayed an alert",
+    "executed a new Cobalt Strike PowerShell beacon on a 3rd server",
+    "pass.bat",
+    "The script pass.bat proceeded"
+   ]
+  },
+  {
+   "id": "T1105",
+   "mentions": [
+    "copies the IcedID payload to the user’s AppData\\Local\\Temp folder",
+    "download Cobalt Strike PowerShell code",
+    "downloading a variety of beacon executables",
+    "installed the RSAT tools onto the beachhead host",
+    "staged a ransomware binary on the backup server",
+    "dropped three scripts",
+    "used the IcedID malware to drop a Cobalt Strike beacon",
+    "deploying new beacons",
+    "This command was downloaded from a remote site",
+    "downloaded from a remote site to a file named pon!.txt",
+    "installed RSAT",
+    "file downloads relating to tooling/scripts",
+    "accessing the dropmefiles[. ]com domain",
+    "downloaded the lsass.exe beacon from their attacker hosted infrastructure",
+    "Other binaries and scripts were dropped onto one endpoint",
+    "ADGet was dropped into a user’s temp folder",
+    "opened Internet Explorer to download their beacons",
+    "dropped locker_64.exe on the backup server",
+    "dropped several batch scripts on the server"
+   ]
+  },
+  {
+   "id": "T1218",
+   "mentions": [
+    "loads it using rundll32",
+    "the first Cobalt Strike beacon DLL was executed",
+    "first Cobalt Strike beacon DLL was executed from the IcedID malware",
+    "DLL was executed using rundll32.exe",
+    "execut it using regsvr32.exe",
+    "invoked by RunDLL32.exe",
+    "IcedID malware running via Rundll32",
+    "This was installed from the ProgramData folder"
+   ]
+  },
+  {
+   "id": "T1053",
+   "mentions": [
+    "A scheduled task was created",
+    "was repeated every hour"
+   ]
+  },
+  {
+   "id": "T1482",
+   "mentions": [
+    "discover domain trusts",
+    "AdFind",
+    "domain trust discovery"
+   ]
+  },
+  {
+   "id": "T1069",
+   "mentions": [
+    "domain admins",
+    "reviewed Group Policy Objects",
+    "groups",
+    "net group administartors /domain"
+   ]
+  },
+  {
+   "id": "T1016",
+   "mentions": [
+    "workstation configuration"
+   ]
+  },
+  {
+   "id": "T1087",
+   "mentions": [
+    "discovery using net",
+    "Adget",
+    "collect logon events on all domain administrators",
+    "use of the net command to discover standard accounts",
+    "AD enumeration",
+    "executed with an output filename argument",
+    "The AD objects will be enumerated",
+    "used adfind to enumerate AD objects"
+   ]
+  },
+  {
+   "id": "T1219",
+   "mentions": [
+    "installed Atera and Splashtop remote access software",
+    "repeated the install of the remote access software package",
+    "install AnyDesk on several servers",
+    "three different Remote Access Software were used"
+   ]
+  },
+  {
+   "id": "T1134",
+   "mentions": [
+    "GetSystem privilege escalation technique",
+    "elevating to SYSTEM on the beachhead host",
+    "named pipe impersonation technique",
+    "impersonates the NT AUTHORITY\\SYSTEM account",
+    "opening a handle to WinLogon in order to duplicate the token"
+   ]
+  },
+  {
+   "id": "T1068",
+   "mentions": [
+    "exploit CVE-2020-1472 (ZeroLogon)",
+    "triggered several network signatures for CVE-2020-1472",
+    "triggered several network signatures for CVE-2020-1472 otherwise known as ZeroLogon"
+   ]
+  },
+  {
+   "id": "T1018",
+   "mentions": [
+    "DNS lookups on hosts across the environment",
+    "perform DNS lookups on hosts across the environment",
+    "conduct discovery",
+    "Get-ADComputer to collect the details on hosts",
+    "nslookup hostname",
+    "a domain host discovery script",
+    "ns.bat file contained thousands of nslookup commands"
+   ]
+  },
+  {
+   "id": "T1570",
+   "mentions": [
+    "copying their Cobalt Strike DLL over to the host",
+    "distribute and execute Cobalt Strike beacons",
+    "beacon spreading activity",
+    "copy the ransomware executable to all hosts",
+    "copy the ransomware binary across to hosts"
+   ]
+  },
+  {
+   "id": "T1569",
+   "mentions": [
+    "executing it via a remote service",
+    "execute the staged ransomware payload using PsExec",
+    "enable psexec to execute the ransomware on all the remote hosts"
+   ]
+  },
+  {
+   "id": "T1003",
+   "mentions": [
+    "dump LSASS memory",
+    "ProcDump was used to dump LSASS memory",
+    "Mimikatz executable",
+    "DCSync activities",
+    "completing DCSync activities",
+    "several variants of Mimikatz in binary and PowerShell form",
+    "Commands used to collect credentials and export to text files",
+    "Credentials were also dumped via DCSync",
+    "the operator used the Cobalt Strike DCSync command",
+    "inject malicious code in LSASS process to access credentials",
+    "Process dump of the LSASS process",
+    "DCSync"
+   ]
+  },
+  {
+   "id": "T1129",
+   "mentions": [
+    "beacons were also loaded on the host using DLLs"
+   ]
+  },
+  {
+   "id": "T1078",
+   "mentions": [
+    "clear text credentials for one of the domain administrator accounts",
+    "using two compromised high privilege accounts",
+    "compromising administrator accounts",
+    "used the reset password"
+   ]
+  },
+  {
+   "id": "T1047",
+   "mentions": [
+    "issued remote commands using WMIC",
+    "remote WMIC commands",
+    "remote WMI commands",
+    "The use of WMIC",
+    "used wmic.exe",
+    "WmiPrvSe.exe (WMI Provider Host) executed"
+   ]
+  },
+  {
+   "id": "T1021",
+   "mentions": [
+    "RDP into the domain controller",
+    "starting the RDP session",
+    "beginning to move laterally",
+    "executables run from their interactive RDP session",
+    "connect to another computer",
+    "RDP traffic",
+    "opened an RDP connection back to the primary domain controller"
+   ]
+  },
+  {
+   "id": "T1102",
+   "mentions": [
+    "loaded textbin[. ]net, a pastebin style site",
+    "The payloads were stored on textbin[.]net"
+   ]
+  },
+  {
+   "id": "T1036",
+   "mentions": [
+    "lsass.exe, lsasss.exe",
+    "masquerading as a folder",
+    "renaming executable files by either appending a double extension or adding extra characters to the filename",
+    "lsass.exe beacon",
+    "AdFind, which was renamed to find.exe",
+    "C:\\ProgramData\\lsass.exe",
+    "attempted to masquerade dropped files as legitimate Microsoft Windows executables",
+    "renamed to 64.exe"
+   ]
+  },
+  {
+   "id": "T1562",
+   "mentions": [
+    "disable Windows Defender Antivirus",
+    "ran the following command to try and clear the way for their activity"
+   ]
+  },
+  {
+   "id": "T1135",
+   "mentions": [
+    "Invoke-ShareFinder",
+    "enumerating network shares",
+    "determine drives, including mounted network shares",
+    "ShareFinder.txt was created in the ProgramData folder by the ShareFinder.ps1 script"
+   ]
+  },
+  {
+   "id": "T1071",
+   "mentions": [
+    "several more Cobalt Strike beacons were launched",
+    "winlogon.exe performed DNS requests",
+    "reaching out to the command and control server",
+    "made a connection to 64.227.12[. ]180:80 for it’s first call back",
+    "significant increase in outbound network connections to C2 servers",
+    "generated over 10K connections"
+   ]
+  },
+  {
+   "id": "T1082",
+   "mentions": [
+    "collect disk data on hosts",
+    "workstation configuration discovery",
+    "systeminfo",
+    "cmd.exe /C hostname",
+    "Executing this query would return all events in the Security log",
+    "determine the host disk drive configuration"
+   ]
+  },
+  {
+   "id": "T1567",
+   "mentions": [
+    "used Rclone to exfiltrate copies of the backup files to the Mega.io cloud storage service",
+    "rclone.exe was used in order to exfiltrate data to a MEGA cloud storage"
+   ]
+  },
+  {
+   "id": "T1098",
+   "mentions": [
+    "reset every users password",
+    "password update Event 4742 for one of the Domain Controller passwords",
+    "reset all the user accounts in the domain to a single password"
+   ]
+  },
+  {
+   "id": "T1486",
+   "mentions": [
+    "were encrypted with Quantum ransomware",
+    "encrypted with Quantum ransomware",
+    "the ransomware being executed",
+    "executed using the text file in the command arguments",
+    "tried again on a different server using a DLL",
+    "executed the ramsomware using that",
+    "try to execute the binary with a target list again",
+    "the payload was executed"
+   ]
+  },
+  {
+   "id": "T1566",
+   "mentions": [
+    "delivered as a ZIP archive via a malicious spam mail campaign",
+    "delivered the initial malware as a zip file"
+   ]
+  },
+  {
+   "id": "T1074",
+   "mentions": [
+    "moved a DLL file named eyewear.dat"
+   ]
+  },
+  {
+   "id": "T1559",
+   "mentions": [
+    "launch Internet Explorer via a COM object",
+    "The beacon creates the named pipe",
+    "over 70 pipes were created",
+    "over 20 pipes being created"
+   ]
+  },
+  {
+   "id": "T1543",
+   "mentions": [
+    "GetSystem creates a service"
+   ]
+  },
+  {
+   "id": "T1106",
+   "mentions": [
+    "call ImpersonateLoggedOnUser",
+    "used the function CreateRemoteThread"
+   ]
+  },
+  {
+   "id": "T1553",
+   "mentions": [
+    "designed to evade controls such as Mark-of-the-Web restrictions"
+   ]
+  },
+  {
+   "id": "T1055",
+   "mentions": [
+    "Multiple suspicious calls to the function CreateRemoteThread",
+    "rundll32 processes exhibiting common process injection behavior",
+    "Multiple injections into the LSASS process",
+    "injected Rundll32.exe process",
+    "two injected processes",
+    "a beacon injected into a single Rundll32.exe process"
+   ]
+  },
+  {
+   "id": "T1124",
+   "mentions": [
+    "Standard time discovery"
+   ]
+  },
+  {
+   "id": "T1049",
+   "mentions": [
+    "netstat -anop tcp"
+   ]
+  },
+  {
+   "id": "T1033",
+   "mentions": [
+    "this discovery technique"
+   ]
+  },
+  {
+   "id": "T1027",
+   "mentions": [
+    "double base64 encoded",
+    "use of compression and PE loading characteristics"
+   ]
+  },
+  {
+   "id": "T1560",
+   "mentions": [
+    "generating a zip output file"
+   ]
+  },
+  {
+   "id": "T1608",
+   "mentions": [
+    "The payloads were stored on textbin[.]net"
+   ]
+  },
+  {
+   "id": "T1090",
+   "mentions": [
+    "proxy RDP connections",
+    "attempts to proxy RDP traffic"
+   ]
+  },
+  {
+   "id": "T1573",
+   "mentions": [
+    "command and control traffic moved over to TLS on port 443",
+    "Cobalt Strike SSL"
+   ]
+  },
+  {
+   "id": "T1005",
+   "mentions": [
+    "accessing collected data such as ShareFinder.txt using Notepad",
+    "documents from the organization were opened remotely"
+   ]
+  },
+  {
+   "id": "T1115",
+   "mentions": [
+    "copying the contents to the clipboard"
+   ]
+  },
+  {
+   "id": "T1041",
+   "mentions": [
+    "the documents were exfiltrated over one of the encrypted C2 channels"
+   ]
+  },
+  {
+   "id": "T1112",
+   "mentions": [
+    "registry events observed indicating .Quantum file extension Shell Open Command artifacts"
+   ]
+  },
+  {
+   "id": "T1070",
+   "mentions": [
+    "Locker files were then deleted"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "T1204",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 3,
+   "chunks": [
+    0,
+    9,
+    10
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1105",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1218",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    0,
+    10
+   ]
+  },
+  {
+   "source": "T1053",
+   "target": "T1218",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1218",
+   "target": "T1482",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1218",
+   "target": "T1069",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1218",
+   "target": "T1016",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1069",
+   "target": "T1482",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1016",
+   "target": "T1482",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1016",
+   "target": "T1069",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1218",
+   "target": "T1087",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1087",
+   "target": "T1482",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1482",
+   "target": "T1219",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1219",
+   "target": "T1134",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    1,
+    2
+   ]
+  },
+  {
+   "source": "T1134",
+   "target": "T1068",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    1,
+    13
+   ]
+  },
+  {
+   "source": "T1068",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1018",
+   "target": "T1059",
+   "label": "OVERLAP",
+   "votes": 3,
+   "chunks": [
+    1,
+    2,
+    21
+   ]
+  },
+  {
+   "source": "T1018",
+   "target": "T1570",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1570",
+   "target": "T1569",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    2,
+    8
+   ]
+  },
+  {
+   "source": "T1569",
+   "target": "T1219",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1134",
+   "target": "T1003",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1087",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1129",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1129",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1129",
+   "target": "T1078",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1078",
+   "target": "T1047",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1018",
+   "target": "T1047",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1047",
+   "target": "T1570",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1570",
+   "target": "T1021",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1021",
+   "target": "T1102",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1102",
+   "target": "T1105",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 6,
+   "chunks": [
+    4,
+    8,
+    14,
+    15,
+    32,
+    33
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 3,
+   "chunks": [
+    4,
+    8,
+    31
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1105",
+   "label": "OVERLAP",
+   "votes": 3,
+   "chunks": [
+    4,
+    11,
+    20
+   ]
+  },
+  {
+   "source": "T1021",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    5,
+    10
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1562",
+   "label": "OVERLAP",
+   "votes": 2,
+   "chunks": [
+    5,
+    14
+   ]
+  },
+  {
+   "source": "T1069",
+   "target": "T1562",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1562",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1135",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1135",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1018",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    5,
+    22
+   ]
+  },
+  {
+   "source": "T1018",
+   "target": "T1003",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1087",
+   "label": "OVERLAP",
+   "votes": 3,
+   "chunks": [
+    6,
+    19,
+    23
+   ]
+  },
+  {
+   "source": "T1087",
+   "target": "T1071",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1071",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1059",
+   "label": "CONCURRENT",
+   "votes": 2,
+   "chunks": [
+    6,
+    7
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1047",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1047",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1047",
+   "target": "T1059",
+   "label": "OVERLAP",
+   "votes": 3,
+   "chunks": [
+    7,
+    24,
+    25
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1082",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1082",
+   "target": "T1570",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1570",
+   "target": "T1219",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1219",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    7,
+    29
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1567",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1567",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1570",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1098",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1569",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1569",
+   "target": "T1486",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    8,
+    33
+   ]
+  },
+  {
+   "source": "T1566",
+   "target": "T1204",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1204",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1074",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1218",
+   "label": "OVERLAP",
+   "votes": 2,
+   "chunks": [
+    9,
+    10
+   ]
+  },
+  {
+   "source": "T1074",
+   "target": "T1218",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1218",
+   "target": "T1486",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1564",
+   "target": "T1218",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1543",
+   "target": "T1559",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    13
+   ]
+  },
+  {
+   "source": "T1559",
+   "target": "T1134",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    13
+   ]
+  },
+  {
+   "source": "T1106",
+   "target": "T1134",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    13
+   ]
+  },
+  {
+   "source": "T1068",
+   "target": "T1098",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    14
+   ]
+  },
+  {
+   "source": "T1553",
+   "target": "T1566",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    14
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1055",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    15
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1071",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    15,
+    28
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1078",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    16
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1059",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    16
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1106",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    17
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1055",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    17
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1218",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    17
+   ]
+  },
+  {
+   "source": "T1071",
+   "target": "T1218",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    17
+   ]
+  },
+  {
+   "source": "T1124",
+   "target": "T1482",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    17
+   ]
+  },
+  {
+   "source": "T1082",
+   "target": "T1482",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    17
+   ]
+  },
+  {
+   "source": "T1082",
+   "target": "T1087",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    17
+   ]
+  },
+  {
+   "source": "T1069",
+   "target": "T1087",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    17
+   ]
+  },
+  {
+   "source": "T1049",
+   "target": "T1082",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    17
+   ]
+  },
+  {
+   "source": "T1018",
+   "target": "T1082",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    17
+   ]
+  },
+  {
+   "source": "T1124",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    17
+   ]
+  },
+  {
+   "source": "T1082",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    17
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1135",
+   "label": "OVERLAP",
+   "votes": 2,
+   "chunks": [
+    20,
+    24
+   ]
+  },
+  {
+   "source": "T1078",
+   "target": "T1082",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    20
+   ]
+  },
+  {
+   "source": "T1027",
+   "target": "T1059",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    21
+   ]
+  },
+  {
+   "source": "T1018",
+   "target": "T1033",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    21
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1087",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    22
+   ]
+  },
+  {
+   "source": "T1087",
+   "target": "T1560",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    22
+   ]
+  },
+  {
+   "source": "T1087",
+   "target": "T1560",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    23
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    23
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1087",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    23
+   ]
+  },
+  {
+   "source": "T1047",
+   "target": "T1082",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    23
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1059",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    24
+   ]
+  },
+  {
+   "source": "T1102",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    24
+   ]
+  },
+  {
+   "source": "T1608",
+   "target": "T1047",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    25
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1090",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    25
+   ]
+  },
+  {
+   "source": "T1021",
+   "target": "T1090",
+   "label": "OVERLAP",
+   "votes": 2,
+   "chunks": [
+    25,
+    30
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1090",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    25
+   ]
+  },
+  {
+   "source": "T1021",
+   "target": "T1055",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    25
+   ]
+  },
+  {
+   "source": "T1021",
+   "target": "T1105",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    25
+   ]
+  },
+  {
+   "source": "T1071",
+   "target": "T1573",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    27
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1559",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    27
+   ]
+  },
+  {
+   "source": "T1218",
+   "target": "T1219",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    29
+   ]
+  },
+  {
+   "source": "T1135",
+   "target": "T1005",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    30
+   ]
+  },
+  {
+   "source": "T1005",
+   "target": "T1115",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    30
+   ]
+  },
+  {
+   "source": "T1005",
+   "target": "T1041",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    31
+   ]
+  },
+  {
+   "source": "T1041",
+   "target": "T1567",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    31
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1486",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    31
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1036",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    32
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1486",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    32
+   ]
+  },
+  {
+   "source": "T1486",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    32
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1486",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    32
+   ]
+  },
+  {
+   "source": "T1486",
+   "target": "T1021",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    32
+   ]
+  },
+  {
+   "source": "T1021",
+   "target": "T1486",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    32
+   ]
+  },
+  {
+   "source": "T1486",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    32
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1098",
+   "label": "OVERLAP",
+   "votes": 2,
+   "chunks": [
+    32,
+    33
+   ]
+  },
+  {
+   "source": "T1098",
+   "target": "T1570",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    33
+   ]
+  },
+  {
+   "source": "T1570",
+   "target": "T1078",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    33
+   ]
+  },
+  {
+   "source": "T1078",
+   "target": "T1569",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    33
+   ]
+  },
+  {
+   "source": "T1112",
+   "target": "T1486",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    33
+   ]
+  },
+  {
+   "source": "T1486",
+   "target": "T1070",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    33
+   ]
+  }
+ ],
+ "merge_stats": {
+  "invalid_technique": 0,
+  "invalid_relation": 0,
+  "self_pair": 8,
+  "dangling": 0
+ },
+ "doc": "r-dfir-3",
+ "n_chunks": 34,
+ "parse_failures": 3,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "The ISO image delivered a hidden directory containing a IcedID payload and a batch file. After being successfully mounted (double clicked), the end user only sees a malicious LNK file named documents inside the virtual hard drive. Clicking on the LNK file executes the batch file, which copies the IcedID payload to the user’s AppData\\Local\\Temp folder and loads it using rundll32. A scheduled task was created at that time to maintain persistence on this host as well. Upon the execution of the IcedID payload, discovery commands using Windows utilities such as net, nltest, and ipconfig were executed to discover domain trusts, domain admins, workstation configuration, etc. Around 16 hours after the initial execution, the first Cobalt Strike beacon DLL was executed from the IcedID malware.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"The ISO image delivered a hidden directory\": the ISO hides its payload directory -> T1564.\n   - \"Clicking on the LNK file\": the user runs the malicious LNK -> T1204.\n   - \"executes the batch file\": a batch script runs -> T1059.\n   - \"copies the IcedID payload to the user’s AppData\\Local\\Temp folder\": the payload is moved onto the host -> T1105.\n   - \"loads it using rundll32\": proxy execution through a signed system binary -> T1218.\n   - \"A scheduled task was created\": persistence on the host -> T1053.\n   - \"discover domain trusts\": nltest-style trust enumeration -> T1482.\n   - \"domain admins\": net group lookup of privileged groups -> T1069.\n   - \"workstation configuration\": ipconfig network configuration discovery -> T1016.\n   - \"the first Cobalt Strike beacon DLL was executed\": the beacon DLL is run through rundll32-style proxy execution -> T1218.\n\n2. Temporal relations:\n   - Clicking the LNK \"executes the batch file\": the click comes first -> A2 NEXT A3.\n   - The batch file \"copies the IcedID payload\": the copy is carried out by the script -> A3 OVERLAP A4.\n   - It copies the payload \"and loads it using rundll32\": copy then load -> A4 NEXT A5.\n   - The scheduled task was created \"at that time\": it coincides with the rundll32 load -> A5 CONCURRENT A6.\n   - \"Upon the execution of the IcedID payload, discovery commands...\": the load precedes discovery -> A5 NEXT A7, A5 NEXT A8, A5 NEXT A9.\n   - The discovery commands were launched together in one phase -> A7 CONCURRENT A8, A7 CONCURRENT A9, A8 CONCURRENT A9.\n   - \"Around 16 hours after the initial execution\": the payload load precedes the beacon execution -> A5 NEXT A10.\n\n3. Check: every type is a listed parent technique. The ISO hiding step (A1) has no stated temporal cue linking it to the other actions, so it stays unconnected.\n</thinking>\n<json>\n{\"entities\":[\n{\"id\":\"C0_A1\",\"type\":\"T1564\",\"mention\":\"The ISO image delivered a hidden directory\"},\n{\"id\":\"C0_A2\",\"type\":\"T1204\",\"mention\":\"Clicking on the LNK file\"},\n{\"id\":\"C0_A3\",\"type\":\"T1059\",\"mention\":\"executes the batch file\"},\n{\"id\":\"C0_A4\",\"type\":\"T1105\",\"mention\":\"copies the IcedID payload to the user’s AppData\\\\Local\\\\Temp folder\"},\n{\"id\":\"C0_A5\",\"type\":\"T1218\",\"mention\":\"loads it using rundll32\"},\n{\"id\":\"C0_A6\",\"type\":\"T1053\",\"mention\":\"A scheduled task was created\"},\n{\"id\":\"C0_A7\",\"type\":\"T1482\",\"mention\":\"discover domain trusts\"},\n{\"id\":\"C0_A8\",\"type\":\"T1069\",\"mention\":\"domain admins\"},\n{\"id\":\"C0_A9\",\"type\":\"T1016\",\"mention\":\"workstation configuration\"},\n{\"id\":\"C0_A10\",\"type\":\"T1218\",\"mention\":\"the first Cobalt Strike beacon DLL was executed\"}\n],\n\"relations\":[\n{\"source\":\"C0_A2\",\"target\":\"C0_A3\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C0_A3\",\"target\":\"C0_A4\",\"relation_type\":\"OVERLAP\"},\n{\"source\":\"C0_A4\",\"target\":\"C0_A5\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C0_A5\",\"target\":\"C0_A6\",\"relation_type\":\"CONCURRENT\"},\n{\"source\":\"C0_A5\",\"target\":\"C0_A7\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C0_A5\",\"target\":\"C0_A8\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C0_A5\",\"target\":\"C0_A9\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C0_A7\",\"target\":\"C0_A8\",\"relation_type\":\"CONCURRENT\"},\n{\"source\":\"C0_A7\",\"target\":\"C0_A9\",\"relation_type\":\"CONCURRENT\"},\n{\"source\":\"C0_A8\",\"target\":\"C0_A9\",\"relation_type\":\"CONCURRENT\"},\n{\"source\":\"C0_A5\",\"target\":\"C0_A10\",\"relation_type\":\"NEXT\"}\n]}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 1,
+   "text": "Around 16 hours after the initial execution, the first Cobalt Strike beacon DLL was executed from the IcedID malware. This led to another round of discovery using net followed by AdFind. The threat actor installed Atera and Splashtop remote access software via an MSI file. After that, the threat actors tried a GetSystem privilege escalation technique, which was blocked by antivirus. The threat actor then proceeded to exploit CVE-2020-1472 (ZeroLogon). This was followed by a batch script used to perform DNS lookups on hosts across the environment.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"first Cobalt Strike beacon DLL was executed from the IcedID malware\": the beacon DLL is run by a system binary, likely rundll32 -> T1218.\n   - \"discovery using net\": account and group enumeration -> T1087.\n   - \"AdFind\": queries of the domain and its trusts -> T1482.\n   - \"installed Atera and Splashtop remote access software\" -> T1219.\n   - \"GetSystem privilege escalation technique\": token manipulation to gain SYSTEM -> T1134.\n   - \"exploit CVE-2020-1472 (ZeroLogon)\" -> T1068.\n   - \"a batch script\": a command interpreter is used -> T1059.\n   - \"DNS lookups on hosts across the environment\": finding other systems on the network -> T1018.\n\n2. Temporal relations:\n   - The beacon execution \"led to\" the discovery: A1 NEXT A2.\n   - The net discovery was \"followed by AdFind\": A2 NEXT A3.\n   - The remote access software is installed after the discovery: A3 NEXT A4.\n   - \"After that\", the GetSystem attempt: A4 NEXT A5.\n   - \"then proceeded to exploit\" ZeroLogon: A5 NEXT A6.\n   - \"followed by a batch script\": A6 NEXT A7.\n   - The batch script is used to perform the DNS lookups, so the two run together and one requires the other: A7 OVERLAP A8.\n\n3. Check: all techniques are in the list, NEXT runs from earlier to later actions, and the only OVERLAP pair is given once.\n</thinking>\n\n<json>\n{\"entities\":[{\"id\":\"C1_A1\",\"type\":\"T1218\",\"mention\":\"first Cobalt Strike beacon DLL was executed from the IcedID malware\"},{\"id\":\"C1_A2\",\"type\":\"T1087\",\"mention\":\"discovery using net\"},{\"id\":\"C1_A3\",\"type\":\"T1482\",\"mention\":\"AdFind\"},{\"id\":\"C1_A4\",\"type\":\"T1219\",\"mention\":\"installed Atera and Splashtop remote access software\"},{\"id\":\"C1_A5\",\"type\":\"T1134\",\"mention\":\"GetSystem privilege escalation technique\"},{\"id\":\"C1_A6\",\"type\":\"T1068\",\"mention\":\"exploit CVE-2020-1472 (ZeroLogon)\"},{\"id\":\"C1_A7\",\"type\":\"T1059\",\"mention\":\"a batch script\"},{\"id\":\"C1_A8\",\"type\":\"T1018\",\"mention\":\"DNS lookups on hosts across the environment\"}],\n\"relations\":[{\"source\":\"C1_A1\",\"target\":\"C1_A2\",\"relation_type\":\"NEXT\"},{\"source\":\"C1_A2\",\"target\":\"C1_A3\",\"relation_type\":\"NEXT\"},{\"source\":\"C1_A3\",\"target\":\"C1_A4\",\"relation_type\":\"NEXT\"},{\"source\":\"C1_A4\",\"target\":\"C1_A5\",\"relation_type\":\"NEXT\"},{\"source\":\"C1_A5\",\"target\":\"C1_A6\",\"relation_type\":\"NEXT\"},{\"source\":\"C1_A6\",\"target\":\"C1_A7\",\"relation_type\":\"NEXT\"},{\"source\":\"C1_A7\",\"target\":\"C1_A8\",\"relation_type\":\"OVERLAP\"}]}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 2,
+   "text": "This was followed by a batch script used to perform DNS lookups on hosts across the environment. After this, the threat actors began their first lateral movement to a server in the environment by copying their Cobalt Strike DLL over to the host and executing it via a remote service. They then repeated the install of the remote access software package. Some two hours later, another Cobalt Strike beacon was executed. With this beacon, the threat actors succeeded in elevating to SYSTEM on the beachhead host and proceeded to dump LSASS memory. Another round of activity took place using system tools, batch files, and Adget.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - A1, \"a batch script\": a batch script is run -> T1059.\n   - A2, \"perform DNS lookups on hosts across the environment\": discovery of remote systems -> T1018.\n   - A3, \"copying their Cobalt Strike DLL over to the host\": a tool is moved to another host inside the network -> T1570.\n   - A4, \"executing it via a remote service\": the DLL is started through a remote service -> T1569.\n   - A5, \"repeated the install of the remote access software package\" -> T1219.\n   - A6, \"another Cobalt Strike beacon was executed\": this is execution, but no technique in the list fits it well. T1059 would be a stretch, so I skip this action.\n   - A7, \"elevating to SYSTEM on the beachhead host\": privilege escalation. Access Token Manipulation (T1134) is the closest listed technique and is commonly used by Cobalt Strike -> T1134.\n   - A8, \"dump LSASS memory\" -> T1003.\n\n2. Temporal relations:\n   - The batch script is the means of doing the DNS lookups, so they run together: A1 OVERLAP A2.\n   - \"After this, ... lateral movement\": the lookups come before the copy: A2 NEXT A3.\n   - \"copying ... and executing it\": the copy comes before the execution: A3 NEXT A4.\n   - \"They then repeated the install\": A4 NEXT A5.\n   - \"Some two hours later ... elevating to SYSTEM\": A5 NEXT A7.\n   - \"and proceeded to dump LSASS memory\": A7 NEXT A8.\n\n3. Check: all techniques are in the list, every NEXT runs from the earlier action to the later one, and only actions linked by an explicit cue are chained.\n</thinking>\n<json>\n{\"entities\":[{\"id\":\"C2_A1\",\"type\":\"T1059\",\"mention\":\"a batch script\"},{\"id\":\"C2_A2\",\"type\":\"T1018\",\"mention\":\"perform DNS lookups on hosts across the environment\"},{\"id\":\"C2_A3\",\"type\":\"T1570\",\"mention\":\"copying their Cobalt Strike DLL over to the host\"},{\"id\":\"C2_A4\",\"type\":\"T1569\",\"mention\":\"executing it via a remote service\"},{\"id\":\"C2_A5\",\"type\":\"T1219\",\"mention\":\"repeated the install of the remote access software package\"},{\"id\":\"C2_A7\",\"type\":\"T1134\",\"mention\":\"elevating to SYSTEM on the beachhead host\"},{\"id\":\"C2_A8\",\"type\":\"T1003\",\"mention\":\"dump LSASS memory\"}],\n\"relations\":[{\"source\":\"C2_A1\",\"target\":\"C2_A2\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C2_A2\",\"target\":\"C2_A3\",\"relation_type\":\"NEXT\"},{\"source\":\"C2_A3\",\"target\":\"C2_A4\",\"relation_type\":\"NEXT\"},{\"source\":\"C2_A4\",\"target\":\"C2_A5\",\"relation_type\":\"NEXT\"},{\"source\":\"C2_A5\",\"target\":\"C2_A7\",\"relation_type\":\"NEXT\"},{\"source\":\"C2_A7\",\"target\":\"C2_A8\",\"relation_type\":\"NEXT\"}]}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 3,
+   "text": "Another round of activity took place using system tools, batch files, and Adget. Several more beacons were also loaded on the host using DLLs and PowerShell. At this point, the threat actors had the clear text credentials for one of the domain administrator accounts and began moving laterally to other systems. They issued remote commands using WMIC to conduct discovery, as well as distribute and execute Cobalt Strike beacons. These actions, however, failed to get a beacon to launch on the domain controller being targeted. After an hour or so of failures, the threat actors proceeded to RDP into the domain controller.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - A1, \"batch files\" (T1059): command execution through batch scripts.\n   - A2, \"Adget\" (T1087): Adget is an Active Directory enumeration tool, so this is account and domain discovery.\n   - A3, \"beacons were also loaded on the host using DLLs\" (T1129): the beacons are loaded through shared modules.\n   - A4, \"PowerShell\" (T1059): beacons also loaded via PowerShell.\n   - A5, \"clear text credentials for one of the domain administrator accounts\" (T1078): the actors use a valid domain admin account.\n   - A6, \"issued remote commands using WMIC\" (T1047): remote command execution over WMI.\n   - A7, \"conduct discovery\" (T1018): discovery of remote systems, done through the WMIC commands.\n   - A8, \"distribute and execute Cobalt Strike beacons\" (T1570): moving the beacons to other systems.\n   - A9, \"RDP into the domain controller\" (T1021): lateral movement over remote services.\n\n2. Temporal cues and relations:\n   - The batch files and Adget run in the same round of activity: A1 CONCURRENT A2.\n   - Beacons are loaded via DLLs and via PowerShell in parallel: A3 CONCURRENT A4.\n   - The new beacons come after that round of activity: A1 NEXT A3.\n   - \"At this point\" the actors have the credentials, so this follows the beacon loading: A3 NEXT A5.\n   - They then move laterally with the domain admin account: A5 NEXT A6.\n   - The WMIC commands carry out the discovery and the beacon distribution: A6 OVERLAP A7, A6 OVERLAP A8.\n   - \"After an hour or so of failures\" they RDP into the domain controller: A8 NEXT A9.\n\n3. Check: every technique is in the list, and NEXT relations run from the earlier action to the later one.\n</thinking>\n<json>\n{\"entities\":[\n{\"id\":\"C3_A1\",\"type\":\"T1059\",\"mention\":\"batch files\"},\n{\"id\":\"C3_A2\",\"type\":\"T1087\",\"mention\":\"Adget\"},\n{\"id\":\"C3_A3\",\"type\":\"T1129\",\"mention\":\"beacons were also loaded on the host using DLLs\"},\n{\"id\":\"C3_A4\",\"type\":\"T1059\",\"mention\":\"PowerShell\"},\n{\"id\":\"C3_A5\",\"type\":\"T1078\",\"mention\":\"clear text credentials for one of the domain administrator accounts\"},\n{\"id\":\"C3_A6\",\"type\":\"T1047\",\"mention\":\"issued remote commands using WMIC\"},\n{\"id\":\"C3_A7\",\"type\":\"T1018\",\"mention\":\"conduct discovery\"},\n{\"id\":\"C3_A8\",\"type\":\"T1570\",\"mention\":\"distribute and execute Cobalt Strike beacons\"},\n{\"id\":\"C3_A9\",\"type\":\"T1021\",\"mention\":\"RDP into the domain controller\"}\n],\n\"relations\":[\n{\"source\":\"C3_A1\",\"target\":\"C3_A2\",\"relation_type\":\"CONCURRENT\"},\n{\"source\":\"C3_A3\",\"target\":\"C3_A4\",\"relation_type\":\"CONCURRENT\"},\n{\"source\":\"C3_A1\",\"target\":\"C3_A3\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C3_A3\",\"target\":\"C3_A5\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C3_A5\",\"target\":\"C3_A6\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C3_A6\",\"target\":\"C3_A7\",\"relation_type\":\"OVERLAP\"},\n{\"source\":\"C3_A6\",\"target\":\"C3_A8\",\"relation_type\":\"OVERLAP\"},\n{\"source\":\"C3_A8\",\"target\":\"C3_A9\",\"relation_type\":\"NEXT\"}\n]}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 4,
+   "text": "After an hour or so of failures, the threat actors proceeded to RDP into the domain controller. Once there, they then loaded textbin[. ]net, a pastebin style site, to download Cobalt Strike PowerShell code to the host in a file named pon.txt. Trying to execute this locally failed as well, and the threat actor moved on to downloading a variety of beacon executables (e.g. lsass.exe, lsasss.exe, etc.). These beacons, however, continued to crash and fail to run.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"RDP into the domain controller\": remote access over RDP -> T1021.\n   - \"loaded textbin[. ]net, a pastebin style site\": use of a web service to host the payload -> T1102.\n   - \"download Cobalt Strike PowerShell code\": transfer of a tool to the host -> T1105.\n   - \"Trying to execute this locally\": runs the PowerShell code -> T1059.\n   - \"downloading a variety of beacon executables\": a second transfer -> T1105 (one action per occurrence).\n   - \"lsass.exe, lsasss.exe\": the beacons are named after a legitimate system process -> T1036.\n\n2. Temporal relations:\n   - \"Once there, they then loaded\": the RDP session comes before loading the site: C4_A1 NEXT C4_A2.\n   - The site is loaded in order to download the code, so the two happen together: C4_A2 OVERLAP C4_A3.\n   - The code is downloaded before the attempt to execute it: C4_A3 NEXT C4_A4.\n   - \"the threat actor moved on to downloading\" after the execution failed: C4_A4 NEXT C4_A5.\n   - The masquerading names belong to the downloaded beacons themselves: C4_A5 OVERLAP C4_A6.\n\n3. Check: every technique is in the list. Each NEXT runs from the earlier to the later action. The OVERLAP pairs are given once each.\n</thinking>\n<json>\n{\"entities\":[{\"id\":\"C4_A1\",\"type\":\"T1021\",\"mention\":\"RDP into the domain controller\"},{\"id\":\"C4_A2\",\"type\":\"T1102\",\"mention\":\"loaded textbin[. ]net, a pastebin style site\"},{\"id\":\"C4_A3\",\"type\":\"T1105\",\"mention\":\"download Cobalt Strike PowerShell code\"},{\"id\":\"C4_A4\",\"type\":\"T1059\",\"mention\":\"Trying to execute this locally\"},{\"id\":\"C4_A5\",\"type\":\"T1105\",\"mention\":\"downloading a variety of beacon executables\"},{\"id\":\"C4_A6\",\"type\":\"T1036\",\"mention\":\"lsass.exe, lsasss.exe\"}],\"relations\":[{\"source\":\"C4_A1\",\"target\":\"C4_A2\",\"relation_type\":\"NEXT\"},{\"source\":\"C4_A2\",\"target\":\"C4_A3\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C4_A3\",\"target\":\"C4_A4\",\"relation_type\":\"NEXT\"},{\"source\":\"C4_A4\",\"target\":\"C4_A5\",\"relation_type\":\"NEXT\"},{\"source\":\"C4_A5\",\"target\":\"C4_A6\",\"relation_type\":\"OVERLAP\"}]}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 5,
+   "text": "These beacons, however, continued to crash and fail to run. Around an hour after starting the RDP session, the threat actors executed a PowerShell command to disable Windows Defender Antivirus on the host and reviewed Group Policy Objects for the domain. The Cobalt Strike beacons then began to execute successfully on the domain controller. Now, with Cobalt Strike beacons on the domain controller, the threat actors continued with discovery actions using Invoke-ShareFinder and other PowerShell and system utilities. A few hours after, the threat actors installed the RSAT tools onto the beachhead host. However, they appear to have been unfamiliar with the tools and called up the help menu before using Get-ADComputer to collect the details on hosts in the environment. Back on the domain controller, ProcDump was used to dump LSASS memory.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"beacons, however, continued to crash and fail to run\": the beacons failed, so this is not a completed action. I skip it.\n   - \"starting the RDP session\": use of Remote Desktop -> T1021.\n   - \"executed a PowerShell command\": PowerShell -> T1059.\n   - \"disable Windows Defender Antivirus\": weakening the host's defences -> T1562.\n   - \"reviewed Group Policy Objects\": the closest listed technique is Permission Groups Discovery -> T1069. The fit is approximate; I keep it.\n   - \"Cobalt Strike beacons then began to execute successfully\": PowerShell / command execution -> T1059. Treated as a generic execution.\n   - \"discovery actions using Invoke-ShareFinder\" -> T1135.\n   - \"installed the RSAT tools onto the beachhead host\" -> T1105. This is a transfer of tools onto a host; the fit is reasonable.\n   - \"Get-ADComputer to collect the details on hosts\" -> T1018.\n   - \"ProcDump was used to dump LSASS memory\" -> T1003.\n\n2. Temporal relations:\n   - \"Around an hour after starting the RDP session\": the RDP session (A1) comes before the PowerShell command (A2): A1 NEXT A2.\n   - The PowerShell command is the means of disabling Defender, so they run together: A2 OVERLAP A3.\n   - The GPO review is reported alongside the Defender action in the same phase: A3 CONCURRENT A4.\n   - \"The Cobalt Strike beacons then began to execute\": this follows the Defender action: A3 NEXT A5.\n   - \"Now, with Cobalt Strike beacons ... continued with discovery\": beacon execution precedes share discovery: A5 NEXT A6.\n   - \"A few hours after, ... installed the RSAT tools\": share discovery precedes the install: A6 NEXT A7.\n   - \"before using Get-ADComputer\": the install precedes the host discovery: A7 NEXT A8.\n   - \"Back on the domain controller, ProcDump was used\": the narrative places this after the host discovery: A8 NEXT A9.\n\n3. Check: every technique is in the list. Each NEXT runs from the earlier action to the later one. The OVERLAP and CONCURRENT pairs are each given once.\n</thinking>\n<json>\n{\"entities\":[\n{\"id\":\"C5_A1\",\"type\":\"T1021\",\"mention\":\"starting the RDP session\"},\n{\"id\":\"C5_A2\",\"type\":\"T1059\",\"mention\":\"executed a PowerShell command\"},\n{\"id\":\"C5_A3\",\"type\":\"T1562\",\"mention\":\"disable Windows Defender Antivirus\"},\n{\"id\":\"C5_A4\",\"type\":\"T1069\",\"mention\":\"reviewed Group Policy Objects\"},\n{\"id\":\"C5_A5\",\"type\":\"T1059\",\"mention\":\"Cobalt Strike beacons then began to execute successfully\"},\n{\"id\":\"C5_A6\",\"type\":\"T1135\",\"mention\":\"Invoke-ShareFinder\"},\n{\"id\":\"C5_A7\",\"type\":\"T1105\",\"mention\":\"installed the RSAT tools onto the beachhead host\"},\n{\"id\":\"C5_A8\",\"type\":\"T1018\",\"mention\":\"Get-ADComputer to collect the details on hosts\"},\n{\"id\":\"C5_A9\",\"type\":\"T1003\",\"mention\":\"ProcDump was used to dump LSASS memory\"}\n],\n\"relations\":[\n{\"source\":\"C5_A1\",\"target\":\"C5_A2\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C5_A2\",\"target\":\"C5_A3\",\"relation_type\":\"OVERLAP\"},\n{\"source\":\"C5_A3\",\"target\":\"C5_A4\",\"relation_type\":\"CONCURRENT\"},\n{\"source\":\"C5_A3\",\"target\":\"C5_A5\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C5_A5\",\"target\":\"C5_A6\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C5_A6\",\"target\":\"C5_A7\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C5_A7\",\"target\":\"C5_A8\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C5_A8\",\"target\":\"C5_A9\",\"relation_type\":\"NEXT\"}\n]}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 6,
+   "text": "Back on the domain controller, ProcDump was used to dump LSASS memory. The PowerShell command Get-EventLog was then used to collect logon events on all domain administrators in the network. The threat actors went quiet for around seven hours. When they returned, several more Cobalt Strike beacons were launched and several different Mimikatz implementations were executed on the domain controller, including a Mimikatz executable and a PowerShell implementation. For the next several hours, repeats of previous discovery actions and additional beacons executed using remote WMIC commands, were observed. During this time, Windows event logs point to the threat actors completing DCSync activities on one of the domain controllers.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"ProcDump was used to dump LSASS memory\": credential dumping from LSASS -> T1003.\n   - \"The PowerShell command Get-EventLog\": use of PowerShell -> T1059.\n   - \"collect logon events on all domain administrators\": discovery of the domain admin accounts -> T1087.\n   - \"several more Cobalt Strike beacons were launched\": the beacons communicate with the C2 -> T1071.\n   - \"Mimikatz executable\": a second credential dumping action -> T1003.\n   - \"a PowerShell implementation\": the Mimikatz variant runs in PowerShell -> T1059.\n   - \"repeats of previous discovery actions\": too vague to type with a listed technique, so it is skipped.\n   - \"remote WMIC commands\": beacons executed through WMI -> T1047.\n   - \"DCSync activities\": a third credential dumping action -> T1003.\n\n2. Temporal relations:\n   - \"was then used\" after the LSASS dump: A1 NEXT A2.\n   - The Get-EventLog command is how the logon events are collected, so the two run together and one requires the other: A2 OVERLAP A3.\n   - \"When they returned\" after the quiet period: A3 NEXT A4.\n   - Beacons were launched and Mimikatz implementations were executed in the same return phase, at the same time but independently: A4 CONCURRENT A5.\n   - The Mimikatz executable and the PowerShell implementation are executed in the same phase, independently: A5 CONCURRENT A6.\n   - The PowerShell Mimikatz runs through PowerShell, which is captured by typing A6 as T1059; no extra relation is needed.\n   - \"For the next several hours\" the WMIC beacon execution follows the Mimikatz executions: A5 NEXT A7.\n   - \"During this time\" the DCSync happens in the same period as the WMIC beacons, independently: A7 CONCURRENT A8.\n\n3. Check: every technique is in the list, NEXT goes from the earlier action to the later one, and each OVERLAP/CONCURRENT pair is given once.\n</thinking>\n<json>\n{\"entities\":[\n{\"id\":\"C6_A1\",\"type\":\"T1003\",\"mention\":\"ProcDump was used to dump LSASS memory\"},\n{\"id\":\"C6_A2\",\"type\":\"T1059\",\"mention\":\"The PowerShell command Get-EventLog\"},\n{\"id\":\"C6_A3\",\"type\":\"T1087\",\"mention\":\"collect logon events on all domain administrators\"},\n{\"id\":\"C6_A4\",\"type\":\"T1071\",\"mention\":\"several more Cobalt Strike beacons were launched\"},\n{\"id\":\"C6_A5\",\"type\":\"T1003\",\"mention\":\"Mimikatz executable\"},\n{\"id\":\"C6_A6\",\"type\":\"T1059\",\"mention\":\"a PowerShell implementation\"},\n{\"id\":\"C6_A7\",\"type\":\"T1047\",\"mention\":\"remote WMIC commands\"},\n{\"id\":\"C6_A8\",\"type\":\"T1003\",\"mention\":\"DCSync activities\"}\n],\n\"relations\":[\n{\"source\":\"C6_A1\",\"target\":\"C6_A2\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C6_A2\",\"target\":\"C6_A3\",\"relation_type\":\"OVERLAP\"},\n{\"source\":\"C6_A3\",\"target\":\"C6_A4\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C6_A4\",\"target\":\"C6_A5\",\"relation_type\":\"CONCURRENT\"},\n{\"source\":\"C6_A5\",\"target\":\"C6_A6\",\"relation_type\":\"CONCURRENT\"},\n{\"source\":\"C6_A5\",\"target\":\"C6_A7\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C6_A7\",\"target\":\"C6_A8\",\"relation_type\":\"CONCURRENT\"}\n]}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 7,
+   "text": "During this time, Windows event logs point to the threat actors completing DCSync activities on one of the domain controllers. A new batch file, localdisk.bat, was also executed using remote WMI commands, to collect disk data on hosts around the environment. These discovery actions were completed several times again in other various batch files. On the start of the fourth day, the threat actors continued to repeat their previous discovery and beacon spreading activity. Near the end of the day, the threat actors moved to install AnyDesk on several servers including a backup management host, likely as a further means of persistence or later command and control. Next, the threat actor executed PowerShell to pop up an alert message on several hosts, letting the user know that the machine was infected with Cobalt Strike.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"completing DCSync activities\": credential dumping from a domain controller -> T1003.\n   - \"localdisk.bat, was also executed\": running a batch file -> T1059.\n   - \"remote WMI commands\": the batch file is launched through WMI -> T1047.\n   - \"collect disk data on hosts\": gathering information about the hosts' disks -> T1082.\n   - \"beacon spreading activity\": moving Cobalt Strike beacons to other hosts -> T1570.\n   - \"install AnyDesk on several servers\": remote access software -> T1219.\n   - \"executed PowerShell to pop up an alert message\": PowerShell execution -> T1059.\n\n2. Temporal relations:\n   - The batch file is run by means of the remote WMI commands, so the two happen together and one requires the other: C7_A2 OVERLAP C7_A3.\n   - The batch file is run in order to collect the disk data: C7_A2 OVERLAP C7_A4.\n   - DCSync happens \"during this time\", while the batch file is executed \"also\" but independently: C7_A1 CONCURRENT C7_A2.\n   - On the fourth day the actors repeated their discovery and beacon spreading; this comes after the disk data collection: C7_A4 NEXT C7_A5.\n   - \"Near the end of the day\" they installed AnyDesk, after the beacon spreading: C7_A5 NEXT C7_A6.\n   - \"Next\" they executed PowerShell for the alert message: C7_A6 NEXT C7_A7.\n\n3. Check: every technique is in the list, and NEXT goes from the earlier action to the later one.\n</thinking>\n<json>\n{\"entities\":[{\"id\":\"C7_A1\",\"type\":\"T1003\",\"mention\":\"completing DCSync activities\"},{\"id\":\"C7_A2\",\"type\":\"T1059\",\"mention\":\"localdisk.bat, was also executed\"},{\"id\":\"C7_A3\",\"type\":\"T1047\",\"mention\":\"remote WMI commands\"},{\"id\":\"C7_A4\",\"type\":\"T1082\",\"mention\":\"collect disk data on hosts\"},{\"id\":\"C7_A5\",\"type\":\"T1570\",\"mention\":\"beacon spreading activity\"},{\"id\":\"C7_A6\",\"type\":\"T1219\",\"mention\":\"install AnyDesk on several servers\"},{\"id\":\"C7_A7\",\"type\":\"T1059\",\"mention\":\"executed PowerShell to pop up an alert message\"}],\n\"relations\":[{\"source\":\"C7_A2\",\"target\":\"C7_A3\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C7_A2\",\"target\":\"C7_A4\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C7_A1\",\"target\":\"C7_A2\",\"relation_type\":\"CONCURRENT\"},{\"source\":\"C7_A4\",\"target\":\"C7_A5\",\"relation_type\":\"NEXT\"},{\"source\":\"C7_A5\",\"target\":\"C7_A6\",\"relation_type\":\"NEXT\"},{\"source\":\"C7_A6\",\"target\":\"C7_A7\",\"relation_type\":\"NEXT\"}]}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 8,
+   "text": "Next, the threat actor executed PowerShell to pop up an alert message on several hosts, letting the user know that the machine was infected with Cobalt Strike. After completing this activity, they used Rclone to exfiltrate copies of the backup files to the Mega.io cloud storage service. The threat actors then staged a ransomware binary on the backup server but did not immediately execute it. Around two hours after dropping the file, it was executed using a command line argument, which included a list of hosts to target. This appeared to fail. The threat actors then proceeded to execute the payload manually in several ways, across various hosts. Finally, they connected to a domain controller and dropped three scripts; one to copy the ransomware executable to all hosts, one to reset every users password in the organization, and a final one to execute the staged ransomware payload using PsExec. Once executed, the ransomware left the ransom note README_TO_DECRYPT.html, which informs the victim that Quantum ransomware is responsible for the intrusion. The time to ransomware was just over 78 hours from the initial IcedID infection. All domain joined systems were encrypted with Quantum ransomware.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - A1 \"executed PowerShell\": PowerShell -> T1059.\n   - A2 \"used Rclone to exfiltrate copies of the backup files to the Mega.io cloud storage service\": exfiltration to cloud storage -> T1567.\n   - A3 \"staged a ransomware binary on the backup server\": transfer of the payload -> T1105.\n   - A4 \"executed using a command line argument\": command-line execution -> T1059.\n   - A5 \"dropped three scripts\": a further file transfer -> T1105.\n   - A6 \"copy the ransomware executable to all hosts\": tool moved between internal hosts -> T1570.\n   - A7 \"reset every users password\": account manipulation -> T1098.\n   - A8 \"execute the staged ransomware payload using PsExec\": PsExec runs the payload as a service -> T1569.\n   - A9 \"were encrypted with Quantum ransomware\": encryption for impact -> T1486.\n   - \"connected to a domain controller\" was considered as T1021. It is not kept, to keep the graph compact.\n2. Temporal relations:\n   - \"After completing this activity, they used Rclone\": A1 NEXT A2.\n   - \"The threat actors then staged a ransomware binary\": A2 NEXT A3.\n   - \"Around two hours after dropping the file, it was executed\": A3 NEXT A4.\n   - The scripts were dropped after the failed command-line run (\"Finally\"): A4 NEXT A5.\n   - The dropped scripts are what perform the copy, the password reset and the PsExec execution: A5 NEXT A6, A5 NEXT A7, A5 NEXT A8.\n   - The executable is copied to all hosts before the staged payload is executed: A6 NEXT A8.\n   - \"Once executed\", the ransomware encrypts the systems: A8 NEXT A9.\n3. Check: every technique is in the list. Each NEXT goes from the earlier action to the later one. A6 and A7 are only listed together, so they are not chained to each other.\n</thinking>\n<json>\n{\"entities\":[\n{\"id\":\"C8_A1\",\"type\":\"T1059\",\"mention\":\"executed PowerShell\"},\n{\"id\":\"C8_A2\",\"type\":\"T1567\",\"mention\":\"used Rclone to exfiltrate copies of the backup files to the Mega.io cloud storage service\"},\n{\"id\":\"C8_A3\",\"type\":\"T1105\",\"mention\":\"staged a ransomware binary on the backup server\"},\n{\"id\":\"C8_A4\",\"type\":\"T1059\",\"mention\":\"executed using a command line argument\"},\n{\"id\":\"C8_A5\",\"type\":\"T1105\",\"mention\":\"dropped three scripts\"},\n{\"id\":\"C8_A6\",\"type\":\"T1570\",\"mention\":\"copy the ransomware executable to all hosts\"},\n{\"id\":\"C8_A7\",\"type\":\"T1098\",\"mention\":\"reset every users password\"},\n{\"id\":\"C8_A8\",\"type\":\"T1569\",\"mention\":\"execute the staged ransomware payload using PsExec\"},\n{\"id\":\"C8_A9\",\"type\":\"T1486\",\"mention\":\"were encrypted with Quantum ransomware\"}\n],\n\"relations\":[\n{\"source\":\"C8_A1\",\"target\":\"C8_A2\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C8_A2\",\"target\":\"C8_A3\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C8_A3\",\"target\":\"C8_A4\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C8_A4\",\"target\":\"C8_A5\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C8_A5\",\"target\":\"C8_A6\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C8_A5\",\"target\":\"C8_A7\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C8_A5\",\"target\":\"C8_A8\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C8_A6\",\"target\":\"C8_A8\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C8_A8\",\"target\":\"C8_A9\",\"relation_type\":\"NEXT\"}\n]}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 9,
+   "text": "All domain joined systems were encrypted with Quantum ransomware. This intrusion began by the execution of a malicious LNK embedded in an ISO file (masquerading as a folder). The ISO file was delivered as a ZIP archive via a malicious spam mail campaign. First, the user clicked on the ISO file, which created a new virtual hard drive disk. Such activity can be tracked with Event 12 from Microsoft-Windows-VHDMP/Operational. This ISO file contains a LNK named documents and a hidden directory named max containing a cobalt strike DLL beacon and a batch file. As we can see below using LECmd by Eric Zimmerman, the file documents.lnk points to max\\eyewear.bat. As a consequence, when the victim clicked on the LNK file, it triggered the execution of the batch file eyewear.bat The batch file eyewear.bat then executed two commands: It first moved a DLL file named eyewear.dat, initially located in a hidden folder named max, to the user’s AppData\\Local\\Temp\\ folder : Then, DLL was executed using rundll32.exe : Want to block ISOs from automatically mounting when double clicked?",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"encrypted with Quantum ransomware\": ransomware encrypts systems -> T1486.\n   - \"delivered as a ZIP archive via a malicious spam mail campaign\": phishing delivery -> T1566.\n   - \"LNK embedded in an ISO file (masquerading as a folder)\": the LNK disguises itself as a folder -> T1036.\n   - \"the user clicked on the ISO file\": the user runs the malicious file -> T1204.\n   - \"a hidden directory named max\": the payload sits in a hidden folder -> T1564.\n   - \"when the victim clicked on the LNK file\": user execution -> T1204.\n   - \"triggered the execution of the batch file eyewear.bat\": batch script interpreter -> T1059.\n   - \"moved a DLL file named eyewear.dat ... to the user’s AppData\\Local\\Temp\\ folder\": a local file move. No listed technique fits cleanly; T1074 (Data Staged) is the closest, but it is a weak fit. I keep it to preserve the sequence.\n   - \"DLL was executed using rundll32.exe\": rundll32 proxy execution -> T1218.\n2. Temporal relations:\n   - The spam mail delivers the ISO before the user clicks it: A2 NEXT A4.\n   - The user clicks the ISO, then the LNK inside it: A4 NEXT A6.\n   - Clicking the LNK triggers the batch file: A6 NEXT A7.\n   - The batch file runs the move and then the DLL execution. Each command overlaps with the running batch script: A7 OVERLAP A8 and A7 OVERLAP A9.\n   - \"It first moved ... Then, DLL was executed\": A8 NEXT A9.\n   - The ransomware encryption happens at the end of the intrusion: A9 NEXT A1.\n   - The LNK masquerading is the action the victim interacts with: A3 OVERLAP A6.\n   - The hidden folder is not chained to other actions; it is only described.\n3. Check: every technique is in the list, NEXT goes from earlier to later, and only text-supported relations are included.\n</thinking>\n<json>\n{\"entities\":[\n{\"id\":\"C9_A1\",\"type\":\"T1486\",\"mention\":\"encrypted with Quantum ransomware\"},\n{\"id\":\"C9_A2\",\"type\":\"T1566\",\"mention\":\"delivered as a ZIP archive via a malicious spam mail campaign\"},\n{\"id\":\"C9_A3\",\"type\":\"T1036\",\"mention\":\"masquerading as a folder\"},\n{\"id\":\"C9_A4\",\"type\":\"T1204\",\"mention\":\"the user clicked on the ISO file\"},\n{\"id\":\"C9_A5\",\"type\":\"T1564\",\"mention\":\"a hidden directory named max\"},\n{\"id\":\"C9_A6\",\"type\":\"T1204\",\"mention\":\"the victim clicked on the LNK file\"},\n{\"id\":\"C9_A7\",\"type\":\"T1059\",\"mention\":\"triggered the execution of the batch file eyewear.bat\"},\n{\"id\":\"C9_A8\",\"type\":\"T1074\",\"mention\":\"moved a DLL file named eyewear.dat\"},\n{\"id\":\"C9_A9\",\"type\":\"T1218\",\"mention\":\"DLL was executed using rundll32.exe\"}\n],\n\"relations\":[\n{\"source\":\"C9_A2\",\"target\":\"C9_A4\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C9_A4\",\"target\":\"C9_A6\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C9_A3\",\"target\":\"C9_A6\",\"relation_type\":\"OVERLAP\"},\n{\"source\":\"C9_A6\",\"target\":\"C9_A7\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C9_A7\",\"target\":\"C9_A8\",\"relation_type\":\"OVERLAP\"},\n{\"source\":\"C9_A7\",\"target\":\"C9_A9\",\"relation_type\":\"OVERLAP\"},\n{\"source\":\"C9_A8\",\"target\":\"C9_A9\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C9_A9\",\"target\":\"C9_A1\",\"relation_type\":\"NEXT\"}\n]}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 10,
+   "text": "As a consequence, when the victim clicked on the LNK file, it triggered the execution of the batch file eyewear.bat The batch file eyewear.bat then executed two commands: It first moved a DLL file named eyewear.dat, initially located in a hidden folder named max, to the user’s AppData\\Local\\Temp\\ folder : Then, DLL was executed using rundll32.exe : Want to block ISOs from automatically mounting when double clicked? Check out Huntress’s recent writeup. On the second day of the intrusion, the threat actors used the IcedID malware to drop a Cobalt Strike beacon and execut it using regsvr32.exe. After beginning to move laterally, the threat actors used many other execution techniques such as PowerShell and executables run from their interactive RDP session in addition to DLLs. A number of application crashes were observed across several compromised hosts. This activity was a result of the threat actors attempting to execute various dropped tools or beacons on the endpoint, triggering a Windows Error Reporting (WER) fault process. Application crashes are recorded in the Windows Application event log under Event ID 1000 and 1001. The NSA Cyber Windows Event Monitoring Guidance, has the following statement: Application crashes may warrant investigation to determine if the crash is malicious or benign.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - A1 \"the victim clicked on the LNK file\": user opens a malicious file -> T1204.\n   - A2 \"execution of the batch file eyewear.bat\": batch script run by the command interpreter -> T1059.\n   - A3 \"hidden folder named max\": the DLL was kept in a hidden folder -> T1564.\n   - A4 \"DLL was executed using rundll32.exe\": signed binary used to run the DLL -> T1218.\n   - A5 \"used the IcedID malware to drop a Cobalt Strike beacon\": tool transfer to the host -> T1105.\n   - A6 \"execut it using regsvr32.exe\": signed binary proxy execution -> T1218.\n   - A7 \"beginning to move laterally\": lateral movement over remote services -> T1021.\n   - A8 \"PowerShell\": script interpreter -> T1059.\n   - A9 \"executables run from their interactive RDP session\": RDP -> T1021.\n\n2. Temporal relations:\n   - The click triggered the batch file: A1 NEXT A2.\n   - The batch file \"first moved\" the DLL out of the hidden folder, \"then\" executed it. Hiding the file is a state rather than an action in this sequence, so A3 is linked to A4 with NEXT. The batch file runs the rundll32 command itself, so A2 OVERLAP A4.\n   - The beacon is dropped, then executed with regsvr32: A5 NEXT A6.\n   - \"After beginning to move laterally, the threat actors used ... PowerShell\": A7 NEXT A8.\n   - Executables were run \"from their interactive RDP session\", so the RDP use (A9) and the lateral movement (A7) overlap: A7 OVERLAP A9.\n\n3. Check: every technique is in the list, NEXT runs from the earlier to the later action, and OVERLAP pairs are given once each.\n</thinking>\n<json>\n{\"entities\":[\n{\"id\":\"C10_A1\",\"type\":\"T1204\",\"mention\":\"the victim clicked on the LNK file\"},\n{\"id\":\"C10_A2\",\"type\":\"T1059\",\"mention\":\"execution of the batch file eyewear.bat\"},\n{\"id\":\"C10_A3\",\"type\":\"T1564\",\"mention\":\"hidden folder named max\"},\n{\"id\":\"C10_A4\",\"type\":\"T1218\",\"mention\":\"DLL was executed using rundll32.exe\"},\n{\"id\":\"C10_A5\",\"type\":\"T1105\",\"mention\":\"used the IcedID malware to drop a Cobalt Strike beacon\"},\n{\"id\":\"C10_A6\",\"type\":\"T1218\",\"mention\":\"execut it using regsvr32.exe\"},\n{\"id\":\"C10_A7\",\"type\":\"T1021\",\"mention\":\"beginning to move laterally\"},\n{\"id\":\"C10_A8\",\"type\":\"T1059\",\"mention\":\"PowerShell\"},\n{\"id\":\"C10_A9\",\"type\":\"T1021\",\"mention\":\"executables run from their interactive RDP session\"}\n],\"relations\":[\n{\"source\":\"C10_A1\",\"target\":\"C10_A2\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C10_A3\",\"target\":\"C10_A4\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C10_A2\",\"target\":\"C10_A4\",\"relation_type\":\"OVERLAP\"},\n{\"source\":\"C10_A5\",\"target\":\"C10_A6\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C10_A7\",\"target\":\"C10_A8\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C10_A7\",\"target\":\"C10_A9\",\"relation_type\":\"OVERLAP\"}\n]}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 11,
+   "text": "The NSA Cyber Windows Event Monitoring Guidance, has the following statement: Application crashes may warrant investigation to determine if the crash is malicious or benign. In this case, the threat actors attempted to rectify the issue by deploying new beacons, renaming executable files by either appending a double extension or adding extra characters to the filename (i.e. lsass.exe to lsasss.exe). Some of these crashes may have been in response to being detected by Microsoft Defender. These signatures were found in the logs on various hosts. There was evidence that that the Cobalt Strike aggressor script AnnoyKit was leveraged to launch Internet Explorer via a COM object.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"deploying new beacons\": a new Cobalt Strike beacon is pushed onto hosts -> T1105.\n   - \"renaming executable files by either appending a double extension or adding extra characters to the filename\": disguising the binaries' names -> T1036.\n   - \"launch Internet Explorer via a COM object\": execution through COM -> T1559.\n\n2. Temporal relations:\n   - The new beacons were deployed as part of the same effort that renamed the executables, so the two actions happen together and one serves the other: C11_A1 OVERLAP C11_A2.\n   - The COM-based launch of Internet Explorer has no stated timing link to the other actions, so it gets no relation.\n\n3. Check: all three techniques are in the vocabulary, and only the one relation supported by the text is kept.\n</thinking>\n<json>\n{\"entities\":[{\"id\":\"C11_A1\",\"type\":\"T1105\",\"mention\":\"deploying new beacons\"},{\"id\":\"C11_A2\",\"type\":\"T1036\",\"mention\":\"renaming executable files by either appending a double extension or adding extra characters to the filename\"},{\"id\":\"C11_A3\",\"type\":\"T1559\",\"mention\":\"launch Internet Explorer via a COM object\"}],\"relations\":[{\"source\":\"C11_A1\",\"target\":\"C11_A2\",\"relation_type\":\"OVERLAP\"}]}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 12,
+   "text": "There was evidence that that the Cobalt Strike aggressor script AnnoyKit was leveraged to launch Internet Explorer via a COM object. Decoded from Base64: The decoded PowerShell function is readable in the PowerShell logs: The PowerShell script used is publicly available, and can be found here, along with the CNA script. We were unable to ascertain the purpose of running this script or how it furthered the threat actor’s goals. IcedID created a DLL named Utucka.dll just after the initial execution. A scheduled task was then created using this same DLL. First execution was observed on Day 1 at 8:00 PM and was repeated every hour.",
+   "raw": "",
+   "parse_error": "empty answer"
+  },
+  {
+   "chunk": 13,
+   "text": "First execution was observed on Day 1 at 8:00 PM and was repeated every hour. The named pipe impersonation technique was used multiple times on different hosts in order to get system privileges. This is a common technique used by threat actors, and implemented by the GetSystemCobalt Strike command. As seen in the screenshot below, GetSystem creates a service and connects to a pipe. The beacon creates the named pipe (seen in Sysmon EventID 17) and impersonates the NT AUTHORITY\\SYSTEM account used to connect to the pipe. The MITRE Cyber Analytics Repository (CAR) details the Get System elevation, CAR-2021-02-002: Get System Elevation Multiple access to WinLogon with granted access 0x40 (PROCESS_DUP_HANDLE) were performed. Such access can be tracked with Sysmon event ID 10 (ProcessAccess). As explained in this blog written by Jonathan JOHNSON, opening a handle to WinLogon in order to duplicate the token and call ImpersonateLoggedOnUser is a known Cobalt Strike technique. On the second day of the intrusion, a spike in NetLogon traffic was observed from the beachhead host to a domain controller. This traffic then triggered several network signatures for CVE-2020-1472 otherwise known as ZeroLogon.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"was repeated every hour\": the hourly repeated execution looks like a scheduled task -> T1053. This is somewhat uncertain, but I include it.\n   - \"named pipe impersonation technique\": impersonating a token through a named pipe to get system privileges -> T1134.\n   - \"GetSystem creates a service\": creating a service -> T1543.\n   - \"The beacon creates the named pipe\": interprocess communication through a pipe -> T1559.\n   - \"impersonates the NT AUTHORITY\\SYSTEM account\": token impersonation -> T1134.\n   - \"opening a handle to WinLogon in order to duplicate the token\": token duplication -> T1134.\n   - \"call ImpersonateLoggedOnUser\": a Windows API call -> T1106.\n   - \"triggered several network signatures for CVE-2020-1472\": ZeroLogon exploitation for privilege escalation -> T1068.\n\n2. Temporal relations:\n   - GetSystem \"creates a service and connects to a pipe\": the service creation comes first and the pipe is then created: A3 NEXT A4.\n   - The beacon creates the pipe and impersonates the account that connects to it: A4 NEXT A5.\n   - The named pipe impersonation is carried out by the impersonation step, so the two run together: A2 OVERLAP A5.\n   - Duplicating the token is done \"in order to\" call ImpersonateLoggedOnUser, and the call carries it out: A6 OVERLAP A7.\n   - The ZeroLogon activity happened \"On the second day\", after the Day 1 activity: A2 NEXT A8.\n\n3. Check: every technique is in the list, NEXT goes from the earlier action to the later one, and actions that are only listed together are not chained.\n</thinking>\n<json>\n{\"entities\":[{\"id\":\"C13_A1\",\"type\":\"T1053\",\"mention\":\"was repeated every hour\"},{\"id\":\"C13_A2\",\"type\":\"T1134\",\"mention\":\"named pipe impersonation technique\"},{\"id\":\"C13_A3\",\"type\":\"T1543\",\"mention\":\"GetSystem creates a service\"},{\"id\":\"C13_A4\",\"type\":\"T1559\",\"mention\":\"The beacon creates the named pipe\"},{\"id\":\"C13_A5\",\"type\":\"T1134\",\"mention\":\"impersonates the NT AUTHORITY\\\\SYSTEM account\"},{\"id\":\"C13_A6\",\"type\":\"T1134\",\"mention\":\"opening a handle to WinLogon in order to duplicate the token\"},{\"id\":\"C13_A7\",\"type\":\"T1106\",\"mention\":\"call ImpersonateLoggedOnUser\"},{\"id\":\"C13_A8\",\"type\":\"T1068\",\"mention\":\"triggered several network signatures for CVE-2020-1472\"}],\n\"relations\":[{\"source\":\"C13_A3\",\"target\":\"C13_A4\",\"relation_type\":\"NEXT\"},{\"source\":\"C13_A4\",\"target\":\"C13_A5\",\"relation_type\":\"NEXT\"},{\"source\":\"C13_A2\",\"target\":\"C13_A5\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C13_A6\",\"target\":\"C13_A7\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C13_A2\",\"target\":\"C13_A8\",\"relation_type\":\"NEXT\"}]}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 14,
+   "text": "This traffic then triggered several network signatures for CVE-2020-1472 otherwise known as ZeroLogon. The event logs corroborated a successful exploitation with a password update Event 4742 for one of the Domain Controller passwords. The threat actors delivered the initial malware as a zip file, with the contents of a ISO file, which contained their payload to gain access to the target environment. These packages are designed to evade controls such as Mark-of-the-Web restrictions. On one host, the threat actors ran the following command to try and clear the way for their activity, likely due to the difficulty the threat actors were having with beacons crashing. This command was downloaded from a remote site to a file named pon!.txt and then executed locally.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"triggered several network signatures for CVE-2020-1472 otherwise known as ZeroLogon\": exploiting the domain controller's Netlogon service to escalate privileges -> T1068.\n   - \"password update Event 4742 for one of the Domain Controller passwords\": the exploit changes the DC machine account password -> T1098.\n   - \"delivered the initial malware as a zip file\": phishing delivery of the first payload -> T1566.\n   - \"designed to evade controls such as Mark-of-the-Web restrictions\": the ISO packaging bypasses MOTW -> T1553.\n   - \"ran the following command to try and clear the way for their activity\": likely disabling defenses -> T1562.\n   - \"This command was downloaded from a remote site\": file brought onto the host -> T1105.\n   - \"then executed locally\": command execution -> T1059.\n2. Temporal relations:\n   - The exploitation is what produces the password update: A1 OVERLAP A2.\n   - The packages are delivered and evade MOTW in the same step: A3 OVERLAP A4.\n   - \"downloaded ... and then executed locally\": A6 NEXT A7.\n   - The executed command is the one meant to clear the way for their activity: A7 OVERLAP A5.\n3. Check: all techniques are in the list, the NEXT relation runs from the download to the execution, and actions that are only listed together are not chained.\n</thinking>\n<json>\n{\"entities\":[{\"id\":\"C14_A1\",\"type\":\"T1068\",\"mention\":\"triggered several network signatures for CVE-2020-1472 otherwise known as ZeroLogon\"},{\"id\":\"C14_A2\",\"type\":\"T1098\",\"mention\":\"password update Event 4742 for one of the Domain Controller passwords\"},{\"id\":\"C14_A3\",\"type\":\"T1566\",\"mention\":\"delivered the initial malware as a zip file\"},{\"id\":\"C14_A4\",\"type\":\"T1553\",\"mention\":\"designed to evade controls such as Mark-of-the-Web restrictions\"},{\"id\":\"C14_A5\",\"type\":\"T1562\",\"mention\":\"ran the following command to try and clear the way for their activity\"},{\"id\":\"C14_A6\",\"type\":\"T1105\",\"mention\":\"This command was downloaded from a remote site\"},{\"id\":\"C14_A7\",\"type\":\"T1059\",\"mention\":\"then executed locally\"}],\n\"relations\":[{\"source\":\"C14_A1\",\"target\":\"C14_A2\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C14_A3\",\"target\":\"C14_A4\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C14_A6\",\"target\":\"C14_A7\",\"relation_type\":\"NEXT\"},{\"source\":\"C14_A7\",\"target\":\"C14_A5\",\"relation_type\":\"OVERLAP\"}]}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 15,
+   "text": "This command was downloaded from a remote site to a file named pon!.txt and then executed locally. Multiple suspicious calls to the function CreateRemoteThread (Sysmon Event ID 8) were observed. This is a known behavior of Cobalt Strike and its function shinject, which can be used to inject a new beacon or a specific program to another process on the victim’s computer. As a result, we observed abnormal winlogon.exe process behavior; winlogon.exe performed DNS requests (Sysmon event ID 22) to a Cobalt Strike C2 domain guteyutu[.]com. The injection is also visible from memory dumps. Several hosts showed rundll32 processes exhibiting common process injection behavior, where the MZ file header is seen in the starting memory address in rundll32 processes with PAGE_EXECUTE_READWRITE permissions.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"downloaded from a remote site to a file named pon!.txt\": a file is transferred to the victim -> T1105.\n   - \"executed locally\": the downloaded command is run -> T1059.\n   - \"Multiple suspicious calls to the function CreateRemoteThread\": these calls inject code into other processes -> T1055. The call is made through a Windows API, but I keep one action per occurrence and type it by its purpose, injection.\n   - \"winlogon.exe performed DNS requests\": C2 traffic over DNS -> T1071.\n   - \"rundll32 processes exhibiting common process injection behavior\": a second injection occurrence -> T1055.\n\n2. Temporal relations:\n   - \"downloaded ... and then executed\": the download comes first, so A1 NEXT A2.\n   - The execution leads to the injection; the injection follows the command being run, so A2 NEXT A3.\n   - \"As a result, we observed abnormal winlogon.exe process behavior\": the DNS requests happen after the injection, so A3 NEXT A4.\n   - The rundll32 injection shows the same behavior as the CreateRemoteThread injection. They are the same phase but separate observations, so A3 CONCURRENT A5.\n\n3. Check: every technique is in the list. Each NEXT relation goes from the earlier action to the later one. The single CONCURRENT relation is given once for the pair.\n</thinking>\n<json>\n{\"entities\":[{\"id\":\"C15_A1\",\"type\":\"T1105\",\"mention\":\"downloaded from a remote site to a file named pon!.txt\"},{\"id\":\"C15_A2\",\"type\":\"T1059\",\"mention\":\"executed locally\"},{\"id\":\"C15_A3\",\"type\":\"T1055\",\"mention\":\"Multiple suspicious calls to the function CreateRemoteThread\"},{\"id\":\"C15_A4\",\"type\":\"T1071\",\"mention\":\"winlogon.exe performed DNS requests\"},{\"id\":\"C15_A5\",\"type\":\"T1055\",\"mention\":\"rundll32 processes exhibiting common process injection behavior\"}],\n\"relations\":[{\"source\":\"C15_A1\",\"target\":\"C15_A2\",\"relation_type\":\"NEXT\"},{\"source\":\"C15_A2\",\"target\":\"C15_A3\",\"relation_type\":\"NEXT\"},{\"source\":\"C15_A3\",\"target\":\"C15_A4\",\"relation_type\":\"NEXT\"},{\"source\":\"C15_A3\",\"target\":\"C15_A5\",\"relation_type\":\"CONCURRENT\"}]}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 16,
+   "text": "Several hosts showed rundll32 processes exhibiting common process injection behavior, where the MZ file header is seen in the starting memory address in rundll32 processes with PAGE_EXECUTE_READWRITE permissions. Many of these beacons could also be detected in memory scanning with the Malpedia Cobalt Strike rule. A sample of a scanning run is displayed below: Multiple tools and scripts were used to access and collect credentials from compromised hosts. There were several variants of Mimikatz in binary and PowerShell form: Commands used to collect credentials and export to text files stored in the C:\\ProgramData folder included the following: Credentials were also dumped via DCSync using two compromised high privilege accounts. The activity was observed in Windows Security Event ID 4662, with known indicators including non-computer based account, an access mask of 0x100, and object IDs. DCSync was observed across 12 events, with separate events for each object ID. It is likely the operator used the Cobalt Strike DCSync command, having observed them already enter this directly in the host OS command shell. For additional details, SpecterOps has an article covering the DCSync technique.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"rundll32 processes exhibiting common process injection behavior\": Cobalt Strike beacons injected into rundll32 -> T1055.\n   - \"There were several variants of Mimikatz in binary and PowerShell form\": credential dumping -> T1003.\n   - \"Commands used to collect credentials and export to text files\": credential dumping by command -> T1003.\n   - \"Credentials were also dumped via DCSync\": a separate DCSync dump -> T1003.\n   - \"the operator used the Cobalt Strike DCSync command\": the command used to carry out the DCSync -> T1003.\n   - \"PowerShell form\": Mimikatz also ran as PowerShell -> T1059.\n   - \"using two compromised high privilege accounts\": DCSync relies on these accounts -> T1078.\n2. Temporal relations:\n   - The DCSync dump is done \"using\" the compromised accounts, so the two actions run together and one requires the other: C16_A4 OVERLAP C16_A6.\n   - The Cobalt Strike DCSync command is how the DCSync was performed: C16_A4 OVERLAP C16_A7.\n   - Mimikatz in PowerShell form needs the interpreter to run: C16_A2 OVERLAP C16_A5.\n3. Check: every type is a listed parent technique. The text gives no explicit order between the injection and the credential dumping, so I leave them unchained.\n</thinking>\n<json>\n{\"entities\":[\n{\"id\":\"C16_A1\",\"type\":\"T1055\",\"mention\":\"rundll32 processes exhibiting common process injection behavior\"},\n{\"id\":\"C16_A2\",\"type\":\"T1003\",\"mention\":\"several variants of Mimikatz in binary and PowerShell form\"},\n{\"id\":\"C16_A3\",\"type\":\"T1003\",\"mention\":\"Commands used to collect credentials and export to text files\"},\n{\"id\":\"C16_A4\",\"type\":\"T1003\",\"mention\":\"Credentials were also dumped via DCSync\"},\n{\"id\":\"C16_A5\",\"type\":\"T1059\",\"mention\":\"PowerShell form\"},\n{\"id\":\"C16_A6\",\"type\":\"T1078\",\"mention\":\"using two compromised high privilege accounts\"},\n{\"id\":\"C16_A7\",\"type\":\"T1003\",\"mention\":\"the operator used the Cobalt Strike DCSync command\"}\n],\n\"relations\":[\n{\"source\":\"C16_A4\",\"target\":\"C16_A6\",\"relation_type\":\"OVERLAP\"},\n{\"source\":\"C16_A4\",\"target\":\"C16_A7\",\"relation_type\":\"OVERLAP\"},\n{\"source\":\"C16_A2\",\"target\":\"C16_A5\",\"relation_type\":\"OVERLAP\"}\n]}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 17,
+   "text": "For additional details, SpecterOps has an article covering the DCSync technique. Multiple injections into the LSASS process were observed on multiple hosts. Threat actors used the function CreateRemoteThread in order to inject malicious code in LSASS process to access credentials. Process dump of the LSASS process was undertaken using the Sysinternals ProcDump utility: This process was invoked by RunDLL32.exe which was an injected Cobalt Strike beacon reaching out to the command and control server at 111.90.143[.]191. A number of familiar discovery techniques were utilized using various OS commands to discover information relating to the user, host, and network configuration. Standard time discovery, domain trust discovery, workstation configuration discovery, and use of the net command to discover standard accounts and groups were observed. From the IcedID malware running via Rundll32, the following LOLBAS commands were observed: From Nigu.exe (Cobalt Strike beacon), the following LOLBAS commands were observed: Discovery commands observed from other Cobalt Strike beacons using LOLBAS included: systeminfo netstat -anop tcp cmd.exe /C echo %%temp%% cmd.exe /C hostname cmd.exe /C nslookup hostname Following the first discovery stage, the threat actor installed RSAT (Remote Server Administration Tools) on the beachhead host, which contains the ActiveDirectory PowerShell Module.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"DCSync technique\": this is only a reference to a SpecterOps article, not an observed action. Skipped.\n   - A1 \"Multiple injections into the LSASS process\" -> T1055 (Process Injection).\n   - A2 \"used the function CreateRemoteThread\" -> T1106 (Native API).\n   - A3 \"inject malicious code in LSASS process to access credentials\" -> T1003 (OS Credential Dumping).\n   - A4 \"Process dump of the LSASS process\" -> T1003.\n   - A5 \"invoked by RunDLL32.exe\" -> T1218 (System Binary Proxy Execution).\n   - A6 \"reaching out to the command and control server\" -> T1071 (Application Layer Protocol).\n   - A7 \"Standard time discovery\" -> T1124.\n   - A8 \"domain trust discovery\" -> T1482.\n   - A9 \"workstation configuration discovery\" -> T1082.\n   - A10 \"use of the net command to discover standard accounts\" -> T1087.\n   - A11 \"and groups\" -> T1069.\n   - A12 \"systeminfo\" -> T1082.\n   - A13 \"netstat -anop tcp\" -> T1049.\n   - A14 \"cmd.exe /C hostname\" -> T1082.\n   - A15 \"nslookup hostname\" -> T1018.\n   - A16 \"installed RSAT\" -> T1105.\n   - A17 \"IcedID malware running via Rundll32\" -> T1218.\n\n2. Temporal cues and relations:\n   - CreateRemoteThread is the means used to inject into LSASS: A2 OVERLAP A1.\n   - The injection is done \"in order to ... access credentials\": A1 OVERLAP A3.\n   - The LSASS dump was invoked by RunDLL32: A5 OVERLAP A4.\n   - The RunDLL32 process was a beacon contacting the C2: A5 OVERLAP A6.\n   - The discovery techniques were observed together in one phase, so they are CONCURRENT: A7–A8, A8–A9, A9–A10, A10–A11.\n   - The commands in the LOLBAS list run as one batch, so they are CONCURRENT: A12–A13, A13–A14, A14–A15.\n   - \"Following the first discovery stage, the threat actor installed RSAT\": the discovery comes first. A7 NEXT A16 and A12 NEXT A16.\n\n3. Check: all types are parent techniques from the list. Each NEXT runs from the earlier discovery action to the later RSAT install. Each OVERLAP and CONCURRENT pair is given once.\n</thinking>\n<json>\n{\"entities\":[\n{\"id\":\"C17_A1\",\"type\":\"T1055\",\"mention\":\"Multiple injections into the LSASS process\"},\n{\"id\":\"C17_A2\",\"type\":\"T1106\",\"mention\":\"used the function CreateRemoteThread\"},\n{\"id\":\"C17_A3\",\"type\":\"T1003\",\"mention\":\"inject malicious code in LSASS process to access credentials\"},\n{\"id\":\"C17_A4\",\"type\":\"T1003\",\"mention\":\"Process dump of the LSASS process\"},\n{\"id\":\"C17_A5\",\"type\":\"T1218\",\"mention\":\"invoked by RunDLL32.exe\"},\n{\"id\":\"C17_A6\",\"type\":\"T1071\",\"mention\":\"reaching out to the command and control server\"},\n{\"id\":\"C17_A7\",\"type\":\"T1124\",\"mention\":\"Standard time discovery\"},\n{\"id\":\"C17_A8\",\"type\":\"T1482\",\"mention\":\"domain trust discovery\"},\n{\"id\":\"C17_A9\",\"type\":\"T1082\",\"mention\":\"workstation configuration discovery\"},\n{\"id\":\"C17_A10\",\"type\":\"T1087\",\"mention\":\"use of the net command to discover standard accounts\"},\n{\"id\":\"C17_A11\",\"type\":\"T1069\",\"mention\":\"groups\"},\n{\"id\":\"C17_A12\",\"type\":\"T1082\",\"mention\":\"systeminfo\"},\n{\"id\":\"C17_A13\",\"type\":\"T1049\",\"mention\":\"netstat -anop tcp\"},\n{\"id\":\"C17_A14\",\"type\":\"T1082\",\"mention\":\"cmd.exe /C hostname\"},\n{\"id\":\"C17_A15\",\"type\":\"T1018\",\"mention\":\"nslookup hostname\"},\n{\"id\":\"C17_A16\",\"type\":\"T1105\",\"mention\":\"installed RSAT\"},\n{\"id\":\"C17_A17\",\"type\":\"T1218\",\"mention\":\"IcedID malware running via Rundll32\"}\n],\n\"relations\":[\n{\"source\":\"C17_A2\",\"target\":\"C17_A1\",\"relation_type\":\"OVERLAP\"},\n{\"source\":\"C17_A1\",\"target\":\"C17_A3\",\"relation_type\":\"OVERLAP\"},\n{\"source\":\"C17_A5\",\"target\":\"C17_A4\",\"relation_type\":\"OVERLAP\"},\n{\"source\":\"C17_A5\",\"target\":\"C17_A6\",\"relation_type\":\"OVERLAP\"},\n{\"source\":\"C17_A7\",\"target\":\"C17_A8\",\"relation_type\":\"CONCURRENT\"},\n{\"source\":\"C17_A8\",\"target\":\"C17_A9\",\"relation_type\":\"CONCURRENT\"},\n{\"source\":\"C17_A9\",\"target\":\"C17_A10\",\"relation_type\":\"CONCURRENT\"},\n{\"source\":\"C17_A10\",\"target\":\"C17_A11\",\"relation_type\":\"CONCURRENT\"},\n{\"source\":\"C17_A12\",\"target\":\"C17_A13\",\"relation_type\":\"CONCURRENT\"},\n{\"source\":\"C17_A13\",\"target\":\"C17_A14\",\"relation_type\":\"CONCURRENT\"},\n{\"source\":\"C17_A14\",\"target\":\"C17_A15\",\"relation_type\":\"CONCURRENT\"},\n{\"source\":\"C17_A7\",\"target\":\"C17_A16\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C17_A12\",\"target\":\"C17_A16\",\"relation_type\":\"NEXT\"}\n]}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 18,
+   "text": "From the IcedID malware running via Rundll32, the following LOLBAS commands were observed: From Nigu.exe (Cobalt Strike beacon), the following LOLBAS commands were observed: Discovery commands observed from other Cobalt Strike beacons using LOLBAS included: systeminfo netstat -anop tcp cmd.exe /C echo %%temp%% cmd.exe /C hostname cmd.exe /C nslookup hostname Following the first discovery stage, the threat actor installed RSAT (Remote Server Administration Tools) on the beachhead host, which contains the ActiveDirectory PowerShell Module. One interesting fact to notice, the threat actors had to consult the help menu of Get-ADComputer and Export-CSV using Get-Help. Domain computers’ properties were then enumerated using the Get-ADComputer. PowerShell cmdlet and names were exported in a CSV file named ADComputers.csv. In addition, threat actors searched for Active Directory related DLLs in other directories: We observed mistakes made by the threat actors during hands-on keyboard activities, these included typos and incorrect use of commands. An example of an incorrect named command was nslook up (should have been nslookup) that also incorrectly passed the username, instead of the host name. Another example, the misspelling of administrators: net group administartors /domain Further examples included typos of commands: Other operator errors observed included the use of Cobalt Strike commands being passed as a parameter instead of a beacon task.",
+   "raw": "",
+   "parse_error": "empty answer"
+  },
+  {
+   "chunk": 19,
+   "text": "Another example, the misspelling of administrators: net group administartors /domain Further examples included typos of commands: Other operator errors observed included the use of Cobalt Strike commands being passed as a parameter instead of a beacon task. The use of DCSync is documented in a previous TheDFIRReport titled ‘Cobalt Strike, a Defender’s Guide During AD enumeration, the operator made use of the PowerShell Get-help cmdlet to troubleshoot the following: Two file sharing web sites were used to access files, these were dropmefiles[. ]com and file[.]io. Both of these services were accessed on day two from one Domain Controller on the network, with file downloads relating to tooling/scripts. On day three, a second Domain Controller was observed accessing the dropmefiles[. ]com domain.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"net group administartors /domain\": enumeration of domain groups -> T1069.\n   - \"DCSync\": dumping credentials from AD -> T1003.\n   - \"AD enumeration\": discovery of domain accounts -> T1087.\n   - \"PowerShell Get-help cmdlet\": PowerShell use -> T1059.\n   - \"file downloads relating to tooling/scripts\": tools pulled from file-sharing web sites -> T1105.\n   - \"accessing the dropmefiles[. ]com domain\" on day three: the same web service accessed again -> T1105 (one action per occurrence).\n2. Temporal relations:\n   - The Get-help cmdlet was used \"During AD enumeration\": the two actions overlap -> C19_A3 OVERLAP C19_A4.\n   - Downloads happened \"on day two\" and the second Domain Controller accessed the site \"On day three\": C19_A5 NEXT C19_A6.\n3. Check: all techniques are in the list, the NEXT relation goes from the earlier day to the later day, and DCSync and the net group command are only listed, so they are not chained.\n</thinking>\n<json>\n{\"entities\":[{\"id\":\"C19_A1\",\"type\":\"T1069\",\"mention\":\"net group administartors /domain\"},{\"id\":\"C19_A2\",\"type\":\"T1003\",\"mention\":\"DCSync\"},{\"id\":\"C19_A3\",\"type\":\"T1087\",\"mention\":\"AD enumeration\"},{\"id\":\"C19_A4\",\"type\":\"T1059\",\"mention\":\"PowerShell Get-help cmdlet\"},{\"id\":\"C19_A5\",\"type\":\"T1105\",\"mention\":\"file downloads relating to tooling/scripts\"},{\"id\":\"C19_A6\",\"type\":\"T1105\",\"mention\":\"accessing the dropmefiles[. ]com domain\"}],\"relations\":[{\"source\":\"C19_A3\",\"target\":\"C19_A4\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C19_A5\",\"target\":\"C19_A6\",\"relation_type\":\"NEXT\"}]}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 20,
+   "text": "]com domain. Reviewing the WebCacheV01.dat on the domain controllers, reveals more details on the sites loaded, including the files that where downloaded from those sites: The threat actors downloaded the lsass.exe beacon from their attacker hosted infrastructure at 199.127.60[.]117. In addition, the threat actors also used Internet Explorer on the domain controller to search Bing. This is quite unusual to search directly on the victim’s browser. The current search results point to how to change the hidden view attribute in file explorer in reference to the ProgramData folder. Other tools observed in use, included Invoke-ShareFinder, this is a common tool that we frequently encountered in cases for enumerating network shares and identifying data and potential targets. We have a detailed report covering Invoke-ShareFinder. In this case, there is a clear indication that the operator launched the Invoke-ShareFinder command via Cobalt Strike, as observed in Event ID 800: Once the threat actors had achieved privilege escalation by compromising administrator accounts, an unusual, but interesting discovery technique was observed as seen below. Executing this query would return all events in the Security log that references the specified account and with a source network address. Events returned would include process creation, logins, etc.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"downloaded the lsass.exe beacon from their attacker hosted infrastructure\": a tool is transferred to the victim -> T1105.\n   - \"lsass.exe beacon\": the beacon is named after a legitimate Windows process to blend in -> T1036.\n   - \"used Internet Explorer on the domain controller to search Bing\": the search was about changing the hidden view attribute. It matches no listed technique, so I skip it.\n   - \"Invoke-ShareFinder ... enumerating network shares\": share enumeration -> T1135.\n   - \"launched the Invoke-ShareFinder command via Cobalt Strike, as observed in Event ID 800\": Event ID 800 is PowerShell logging, so this is PowerShell execution -> T1059.\n   - \"compromising administrator accounts\": use of valid administrator accounts -> T1078.\n   - \"privilege escalation\": this is not a separate action, so I skip it.\n   - \"Executing this query would return all events in the Security log\": the query reads Security log events to learn about the account -> T1082 (system information discovery).\n\n2. Temporal relations:\n   - The PowerShell command launches Invoke-ShareFinder, so the two actions run together: A3 OVERLAP A4.\n   - \"Once the threat actors had achieved privilege escalation by compromising administrator accounts ... discovery technique was observed\": the account compromise comes first: A5 NEXT A6.\n   - The beacon is downloaded under the lsass.exe name, so the transfer and the masquerading happen together: A1 OVERLAP A2.\n\n3. Check: every technique is in the list. NEXT goes from the earlier action to the later one. Actions that are only listed together are not chained.\n</thinking>\n<json>\n{\"entities\":[{\"id\":\"C20_A1\",\"type\":\"T1105\",\"mention\":\"downloaded the lsass.exe beacon from their attacker hosted infrastructure\"},{\"id\":\"C20_A2\",\"type\":\"T1036\",\"mention\":\"lsass.exe beacon\"},{\"id\":\"C20_A3\",\"type\":\"T1135\",\"mention\":\"enumerating network shares\"},{\"id\":\"C20_A4\",\"type\":\"T1059\",\"mention\":\"launched the Invoke-ShareFinder command via Cobalt Strike\"},{\"id\":\"C20_A5\",\"type\":\"T1078\",\"mention\":\"compromising administrator accounts\"},{\"id\":\"C20_A6\",\"type\":\"T1082\",\"mention\":\"Executing this query would return all events in the Security log\"}],\"relations\":[{\"source\":\"C20_A1\",\"target\":\"C20_A2\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C20_A3\",\"target\":\"C20_A4\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C20_A5\",\"target\":\"C20_A6\",\"relation_type\":\"NEXT\"}]}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 21,
+   "text": "Events returned would include process creation, logins, etc. Its likely that this discovery technique forms an extension of T1033 – System Owner/User Discovery, where the threat actor was leveraging this data source to understand the account pattern of life, any indicators from compromise, and to potentially blend in adversary activities. Other discovery activities observed included a domain host discovery script via PowerShell. This was double base64 encoded. Decoding this revealed another PowerShell Base64 encoded string: The -e is short for -EncodedCommand. The base64 encoding starts with JAB that is a common pattern for UTF-16 starting with $. Refer to the Base64 cheatsheet by Forian Roth here.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"this discovery technique\": the threat actor queries event logs (process creation, logins) to understand account activity. The text itself frames this as an extension of T1033, System Owner/User Discovery -> T1033.\n   - \"a domain host discovery script\": finding other hosts in the domain -> T1018 (Remote System Discovery).\n   - \"via PowerShell\": the script runs through PowerShell -> T1059.\n   - \"double base64 encoded\": the script is hidden behind two layers of encoding -> T1027 (Obfuscated Files or Information).\n2. Temporal relations:\n   - The discovery script is run through PowerShell, so the two actions happen together and one needs the other: discovery OVERLAP PowerShell.\n   - The encoded command is what PowerShell executes, so the encoding and the PowerShell run are tied together: PowerShell OVERLAP obfuscation.\n   - The event-log discovery and the domain host discovery belong to the same discovery phase but are independent (\"Other discovery activities observed\"): CONCURRENT.\n3. Check: all techniques are in the list, and no NEXT relation is claimed because the text gives no ordering between these actions.\n</thinking>\n\n<json>\n{\"entities\":[{\"id\":\"C21_A1\",\"type\":\"T1033\",\"mention\":\"this discovery technique\"},{\"id\":\"C21_A2\",\"type\":\"T1018\",\"mention\":\"a domain host discovery script\"},{\"id\":\"C21_A3\",\"type\":\"T1059\",\"mention\":\"via PowerShell\"},{\"id\":\"C21_A4\",\"type\":\"T1027\",\"mention\":\"double base64 encoded\"}],\"relations\":[{\"source\":\"C21_A2\",\"target\":\"C21_A3\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C21_A3\",\"target\":\"C21_A4\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C21_A1\",\"target\":\"C21_A2\",\"relation_type\":\"CONCURRENT\"}]}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 22,
+   "text": "Refer to the Base64 cheatsheet by Forian Roth here. There are many different variations of EncodedCommand, with shorthand and aliases available. Unit42 (PaloAlto) provides a good article on trends and observations of PowerShell encoded commands: Decoding this again using CyberChef shows the resulting PowerShell script: Other binaries and scripts were dropped onto one endpoint: The ns.bat file contained thousands of nslookup commands with a corresponding hostname from the network, with output appended to a ns.txt file. An Active Directory collection tool named ADGet was dropped into a user’s temp folder and executed with an output filename argument. No file meta data is provided. Its a simple to use tool, the application is invoked from the command line and passes an output file name to save enumerated AD objects. ADGet is an uncommon tool, however, its function is very similar to ADfind–the key difference is that LDAP queries are not passed, they are instead coded into the binary itself. The AD objects will be enumerated generating a zip output file containing the following TSV (tab separated files) files if using a default configuration: These files can be viewed with any editor or reader that supports CSV or TSV.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"Decoding this again using CyberChef shows the resulting PowerShell script\": the attacker ran a PowerShell script that was hidden by Base64 encoding -> T1059 (interpreter use). The encoding itself could also be T1027; I keep only the PowerShell action.\n   - \"Other binaries and scripts were dropped onto one endpoint\": files moved onto the victim -> T1105.\n   - \"ns.bat file contained thousands of nslookup commands\": resolving hostnames from the network -> T1018.\n   - \"ADGet was dropped into a user’s temp folder\": a second file transfer -> T1105 (one action per occurrence).\n   - \"executed with an output filename argument\": enumerating AD objects; the tool collects accounts and other AD data -> T1087.\n   - \"generating a zip output file\": collected data is archived -> T1560.\n\n2. Temporal relations:\n   - The files are dropped before the batch file runs: A2 NEXT A3.\n   - ADGet is \"dropped ... and executed\", so the drop comes first: A4 NEXT A5.\n   - Enumeration produces the zip, so the zip is created during the enumeration: A5 OVERLAP A6.\n\n3. Check: every technique is in the vocabulary, NEXT goes from the earlier action to the later one, and actions that are only listed together are not chained.\n</thinking>\n<json>\n{\"entities\":[{\"id\":\"C22_A1\",\"type\":\"T1059\",\"mention\":\"PowerShell script\"},{\"id\":\"C22_A2\",\"type\":\"T1105\",\"mention\":\"Other binaries and scripts were dropped onto one endpoint\"},{\"id\":\"C22_A3\",\"type\":\"T1018\",\"mention\":\"ns.bat file contained thousands of nslookup commands\"},{\"id\":\"C22_A4\",\"type\":\"T1105\",\"mention\":\"ADGet was dropped into a user’s temp folder\"},{\"id\":\"C22_A5\",\"type\":\"T1087\",\"mention\":\"executed with an output filename argument\"},{\"id\":\"C22_A6\",\"type\":\"T1560\",\"mention\":\"generating a zip output file\"}],\n\"relations\":[{\"source\":\"C22_A2\",\"target\":\"C22_A3\",\"relation_type\":\"NEXT\"},{\"source\":\"C22_A4\",\"target\":\"C22_A5\",\"relation_type\":\"NEXT\"},{\"source\":\"C22_A5\",\"target\":\"C22_A6\",\"relation_type\":\"OVERLAP\"}]}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 23,
+   "text": "The AD objects will be enumerated generating a zip output file containing the following TSV (tab separated files) files if using a default configuration: These files can be viewed with any editor or reader that supports CSV or TSV. While Adget was seen used, prior to that tool being run the threat actors also deployed the tried and true AdFind, which was renamed to find.exe and called using find.bat. Another batch file named AD.bat was dropped into the ProgramData folder on one host and used adfind to enumerate AD objects. The AD.bat file had the following commands: Interestingly, the first line in the batch file denotes the WMI output configuration in HTML form (from XSL file c:\\windows\\system32\\wbem\\en-US\\htable.xsl). The HTML was never used. Its likely the code was reused from other open source pentest enumerations scripts available, such as: The use of WMIC was leveraged by a batch file named dS.bat that queried a number of target hosts to determine the host disk drive configuration. This can be useful to determine drives, including mounted network shares.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"The AD objects will be enumerated\" (Adget): AD enumeration of accounts and objects -> T1087.\n   - \"generating a zip output file\": the collected data is archived -> T1560.\n   - \"AdFind, which was renamed to find.exe\": the tool is renamed to hide it -> T1036.\n   - \"called using find.bat\": a batch script runs the tool -> T1059.\n   - \"used adfind to enumerate AD objects\": a second AD enumeration -> T1087.\n   - \"AD.bat\": a second batch script -> T1059.\n   - \"The use of WMIC\": WMI -> T1047.\n   - \"determine the host disk drive configuration\": discovery of drives, including mounted shares -> T1082.\n\n2. Temporal cues and relations:\n   - The enumeration generates the zip file: C23_A1 NEXT C23_A2.\n   - \"prior to that tool being run the threat actors also deployed ... AdFind\": AdFind runs before Adget. The AdFind actions therefore come before the Adget enumeration: C23_A4 NEXT C23_A1.\n   - AdFind was renamed before being called: C23_A3 NEXT C23_A4.\n   - AD.bat \"used adfind to enumerate AD objects\": the batch script carries out the enumeration: C23_A6 OVERLAP C23_A5.\n   - dS.bat leveraged WMIC to query the disk drive configuration: C23_A7 OVERLAP C23_A8.\n\n3. Check: every technique is in the list. NEXT goes from the earlier action to the later one. Actions that are only listed together are not chained.\n</thinking>\n<json>\n{\"entities\":[{\"id\":\"C23_A1\",\"type\":\"T1087\",\"mention\":\"The AD objects will be enumerated\"},{\"id\":\"C23_A2\",\"type\":\"T1560\",\"mention\":\"generating a zip output file\"},{\"id\":\"C23_A3\",\"type\":\"T1036\",\"mention\":\"AdFind, which was renamed to find.exe\"},{\"id\":\"C23_A4\",\"type\":\"T1059\",\"mention\":\"called using find.bat\"},{\"id\":\"C23_A5\",\"type\":\"T1087\",\"mention\":\"used adfind to enumerate AD objects\"},{\"id\":\"C23_A6\",\"type\":\"T1059\",\"mention\":\"AD.bat\"},{\"id\":\"C23_A7\",\"type\":\"T1047\",\"mention\":\"The use of WMIC\"},{\"id\":\"C23_A8\",\"type\":\"T1082\",\"mention\":\"determine the host disk drive configuration\"}],\n\"relations\":[{\"source\":\"C23_A1\",\"target\":\"C23_A2\",\"relation_type\":\"NEXT\"},{\"source\":\"C23_A3\",\"target\":\"C23_A4\",\"relation_type\":\"NEXT\"},{\"source\":\"C23_A4\",\"target\":\"C23_A1\",\"relation_type\":\"NEXT\"},{\"source\":\"C23_A6\",\"target\":\"C23_A5\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C23_A7\",\"target\":\"C23_A8\",\"relation_type\":\"OVERLAP\"}]}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 24,
+   "text": "This can be useful to determine drives, including mounted network shares. The dS.bat file was executed by the injected Rundll32.exe process. During hands-on discovery by the threat actors, the Group Policy was viewed by the Microsoft Management Console application to view Domain Group Policy Objects. This can provide useful information concerning any restrictions or configuration settings for hosts on the network. Threat actors used wmic.exe in order to execute PowerShell Cobalt Strike beacons on multiple workstations and servers. The payloads were stored on textbin[.]net.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"determine drives, including mounted network shares\": discovery of drives and network shares -> T1135.\n   - \"The dS.bat file was executed\": a batch script runs -> T1059.\n   - \"the injected Rundll32.exe process\": code injected into rundll32 -> T1055.\n   - \"the Group Policy was viewed by the Microsoft Management Console\": viewing domain Group Policy Objects. This is Group Policy Discovery, a parent technique that is not in the list, so the action is skipped.\n   - \"used wmic.exe\": remote execution through WMI -> T1047.\n   - \"execute PowerShell Cobalt Strike beacons\": PowerShell payloads run -> T1059.\n   - \"The payloads were stored on textbin[.]net\": payloads hosted on a web service -> T1102 (Web Service).\n2. Relations:\n   - The dS.bat file was executed by the injected process, so the two actions run together and one requires the other: A2 OVERLAP A3.\n   - The batch file is what determines the drives, so it carries out the share discovery: A1 OVERLAP A2.\n   - wmic was used in order to execute the PowerShell beacons, so they run together: A4 OVERLAP A5.\n   - The beacons were retrieved from textbin before they were executed: A6 NEXT A5.\n3. Check: every type is a listed parent technique, and the NEXT relation goes from the earlier action (payload retrieval) to the later one (execution).\n</thinking>\n<json>\n{\"entities\":[{\"id\":\"C24_A1\",\"type\":\"T1135\",\"mention\":\"determine drives, including mounted network shares\"},{\"id\":\"C24_A2\",\"type\":\"T1059\",\"mention\":\"The dS.bat file was executed\"},{\"id\":\"C24_A3\",\"type\":\"T1055\",\"mention\":\"injected Rundll32.exe process\"},{\"id\":\"C24_A4\",\"type\":\"T1047\",\"mention\":\"used wmic.exe\"},{\"id\":\"C24_A5\",\"type\":\"T1059\",\"mention\":\"execute PowerShell Cobalt Strike beacons\"},{\"id\":\"C24_A6\",\"type\":\"T1102\",\"mention\":\"The payloads were stored on textbin[.]net\"}],\"relations\":[{\"source\":\"C24_A2\",\"target\":\"C24_A3\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C24_A1\",\"target\":\"C24_A2\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C24_A4\",\"target\":\"C24_A5\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C24_A6\",\"target\":\"C24_A5\",\"relation_type\":\"NEXT\"}]}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 25,
+   "text": "The payloads were stored on textbin[.]net. As we can see above, WmiPrvSe.exe (WMI Provider Host) executed the PowerShell Cobalt Strike beacon on the remote computers. Remote Desktop Protocol The beacon C:\\ProgramData\\lsass.exe was used to proxy RDP connections and connect to another computer. Proxying RDP traffic via a process such as a Cobalt Strike beacon reduces the exposure of the threat actor’s own infrastructure, and blends RDP activity to those of internal hosts on the network. The use of RDP was extensively used throughout the intrusion, using a variety of processes (beacon injected or standalone). The common processes observed were two injected processes, and the Nigu.exe/lsass.exe. These processes are unusual for establishing RDP connections. During these RDP sessions, the threat actors often opened Internet Explorer to download their beacons or commands they wanted to run on lateral hosts.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"The payloads were stored on textbin[.]net\": hosting payloads on an external site -> T1608 (Stage Capabilities). T1102 (Web Service) would also fit; I keep T1608.\n   - \"WmiPrvSe.exe (WMI Provider Host) executed the PowerShell Cobalt Strike beacon\": WMI execution -> T1047, and the PowerShell beacon itself -> T1059.\n   - \"used to proxy RDP connections\": the beacon relays RDP traffic -> T1090.\n   - \"connect to another computer\": lateral movement over RDP -> T1021.\n   - \"two injected processes\": beacon injected into processes -> T1055.\n   - \"opened Internet Explorer to download their beacons\": downloading tools onto the host -> T1105.\n   - \"C:\\ProgramData\\lsass.exe\": the beacon is named after a legitimate Windows binary -> T1036.\n\n2. Temporal relations:\n   - The payloads are staged on textbin before they are executed: A1 NEXT A2.\n   - WMI runs the PowerShell beacon, so the two happen together and one requires the other: A2 OVERLAP A3.\n   - The beacon executes first, then is used to proxy RDP: A3 NEXT A4.\n   - The proxy carries the RDP connection: A4 OVERLAP A5.\n   - The masqueraded binary lsass.exe is the process proxying RDP: A9 OVERLAP A4.\n   - RDP is also established from injected processes: A6 OVERLAP A5.\n   - \"During these RDP sessions\" Internet Explorer is used to download beacons: A5 OVERLAP A7.\n\n3. Check: every technique is in the list, NEXT goes from the earlier to the later action, and each OVERLAP is given once per pair.\n</thinking>\n<json>\n{\"entities\":[{\"id\":\"C25_A1\",\"type\":\"T1608\",\"mention\":\"The payloads were stored on textbin[.]net\"},{\"id\":\"C25_A2\",\"type\":\"T1047\",\"mention\":\"WmiPrvSe.exe (WMI Provider Host) executed\"},{\"id\":\"C25_A3\",\"type\":\"T1059\",\"mention\":\"PowerShell Cobalt Strike beacon\"},{\"id\":\"C25_A4\",\"type\":\"T1090\",\"mention\":\"proxy RDP connections\"},{\"id\":\"C25_A5\",\"type\":\"T1021\",\"mention\":\"connect to another computer\"},{\"id\":\"C25_A6\",\"type\":\"T1055\",\"mention\":\"two injected processes\"},{\"id\":\"C25_A7\",\"type\":\"T1105\",\"mention\":\"opened Internet Explorer to download their beacons\"},{\"id\":\"C25_A9\",\"type\":\"T1036\",\"mention\":\"C:\\\\ProgramData\\\\lsass.exe\"}],\n\"relations\":[{\"source\":\"C25_A1\",\"target\":\"C25_A2\",\"relation_type\":\"NEXT\"},{\"source\":\"C25_A2\",\"target\":\"C25_A3\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C25_A3\",\"target\":\"C25_A4\",\"relation_type\":\"NEXT\"},{\"source\":\"C25_A4\",\"target\":\"C25_A5\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C25_A9\",\"target\":\"C25_A4\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C25_A6\",\"target\":\"C25_A5\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C25_A5\",\"target\":\"C25_A7\",\"relation_type\":\"OVERLAP\"}]}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 26,
+   "text": "During these RDP sessions, the threat actors often opened Internet Explorer to download their beacons or commands they wanted to run on lateral hosts. An example would be pon.txt. This file was opened during their RDP session and contained the PowerShell commands used to launch a new beacon: pon.txt contents: Remote services were also created in order to propagate Cobalt Strike beacons in the network. AnyDesk was used to move laterally between a workstation and a backup server as shown below with Sysmon event 3 (Network connection): To achieve collection of various directories on multiple hosts, the threat actors used the dir command through the administrative share c$ and redirected the output to a file text named listing.txt. In addition, multiple text files were also created to store the output of various discovery commands and scripts. The malware configuration: Initially the IcedID malware made a connection to 64.227.12[.",
+   "raw": "",
+   "parse_error": "empty answer"
+  },
+  {
+   "chunk": 27,
+   "text": "The malware configuration: Initially the IcedID malware made a connection to 64.227.12[. ]180:80 for it’s first call back. This aligns with the domain present in the malware configuration details. After the first call over an unencrypted port, command and control traffic moved over to TLS on port 443. Connections were made to various IP’s over the length of the intrusion, but two made up the majority of the traffic. IcedID C2 beaconing over the intrusion: There were a number of beacons deployed across the environment, over 70 pipes were created. The beacons used recognizable default Cobalt Strike configurations and attempted to masquerade dropped files as legitimate Microsoft Windows executables.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"made a connection to 64.227.12[. ]180:80 for it’s first call back\": IcedID C2 over HTTP -> T1071.\n   - \"command and control traffic moved over to TLS on port 443\": C2 moved to an encrypted channel -> T1573.\n   - \"over 70 pipes were created\": Cobalt Strike named pipes, i.e. inter-process communication -> T1559.\n   - \"attempted to masquerade dropped files as legitimate Microsoft Windows executables\" -> T1036.\n2. Temporal relations:\n   - \"After the first call over an unencrypted port, command and control traffic moved over to TLS\": the first callback comes before the TLS traffic, so C27_A1 NEXT C27_A2.\n   - The beacons created the pipes and also masqueraded their dropped files. Both behaviours belong to the same beacon deployment phase, but neither depends on the other, so C27_A3 CONCURRENT C27_A4.\n3. Check: all four techniques are in the list, the single NEXT runs from the earlier to the later action, and the other actions are only linked where the text ties them together.\n</thinking>\n<json>\n{\"entities\":[{\"id\":\"C27_A1\",\"type\":\"T1071\",\"mention\":\"made a connection to 64.227.12[. ]180:80 for it’s first call back\"},{\"id\":\"C27_A2\",\"type\":\"T1573\",\"mention\":\"command and control traffic moved over to TLS on port 443\"},{\"id\":\"C27_A3\",\"type\":\"T1559\",\"mention\":\"over 70 pipes were created\"},{\"id\":\"C27_A4\",\"type\":\"T1036\",\"mention\":\"attempted to masquerade dropped files as legitimate Microsoft Windows executables\"}],\"relations\":[{\"source\":\"C27_A1\",\"target\":\"C27_A2\",\"relation_type\":\"NEXT\"},{\"source\":\"C27_A3\",\"target\":\"C27_A4\",\"relation_type\":\"CONCURRENT\"}]}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 28,
+   "text": "The beacons used recognizable default Cobalt Strike configurations and attempted to masquerade dropped files as legitimate Microsoft Windows executables. For example, on one host, we could observe over 20 pipes being created, in a pattern of postex_xxxx or MSSE-xxxx-server. When beacons were deployed within the environment, there was a significant increase in outbound network connections to C2 servers. For example, a beacon injected into a single Rundll32.exe process generated over 10K connections in a three hour window, consistently across two days. The threat actors deployed various beacons over the course of the intrusion using different methods including executables, DLLs, and PowerShell beacons. Over the length of the intrusion four different Cobalt Strike servers were observed in use. Some lasted the majority of the intrusion while others only lasted a few days.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"attempted to masquerade dropped files as legitimate Microsoft Windows executables\": disguising files -> T1036.\n   - \"over 20 pipes being created\": named pipes used by Cobalt Strike -> T1559 (Inter-Process Communication).\n   - \"significant increase in outbound network connections to C2 servers\": C2 traffic -> T1071.\n   - \"a beacon injected into a single Rundll32.exe process\": process injection -> T1055.\n   - \"generated over 10K connections\": C2 traffic from the injected beacon -> T1071 (a second occurrence).\n   - \"PowerShell beacons\": beacons run through PowerShell -> T1059.\n\n2. Temporal relations:\n   - \"When beacons were deployed ... there was a significant increase in outbound network connections\": the connections follow deployment, but no deployment action was extracted as a node. No relation is added for this cue.\n   - The beacon injected into Rundll32.exe \"generated over 10K connections\": the injection comes first and the C2 traffic follows -> A4 NEXT A5.\n\n3. Check:\n   - All six techniques are in the vocabulary and are parent IDs.\n   - The single NEXT goes from the earlier action (injection) to the later one (connections).\n   - The remaining actions are only listed together, so they are not chained.\n</thinking>\n<json>\n{\"entities\":[{\"id\":\"C28_A1\",\"type\":\"T1036\",\"mention\":\"attempted to masquerade dropped files as legitimate Microsoft Windows executables\"},{\"id\":\"C28_A2\",\"type\":\"T1559\",\"mention\":\"over 20 pipes being created\"},{\"id\":\"C28_A3\",\"type\":\"T1071\",\"mention\":\"significant increase in outbound network connections to C2 servers\"},{\"id\":\"C28_A4\",\"type\":\"T1055\",\"mention\":\"a beacon injected into a single Rundll32.exe process\"},{\"id\":\"C28_A5\",\"type\":\"T1071\",\"mention\":\"generated over 10K connections\"},{\"id\":\"C28_A6\",\"type\":\"T1059\",\"mention\":\"PowerShell beacons\"}],\"relations\":[{\"source\":\"C28_A4\",\"target\":\"C28_A5\",\"relation_type\":\"NEXT\"}]}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 29,
+   "text": "Some lasted the majority of the intrusion while others only lasted a few days. Cobalt Strike SSL characteristics: Analysis of the Nigu.exe binary indicated use of compression and PE loading characteristics, typically observed for Cobalt Strike payload beacon. Using CAPA, the results listed the following capabilities: Embedded within the binary were strings such as: “inflate 1.2.11 Copyright 1995-2017 Mark Adler”. Once the file was unpacked and the Cobalt Strike beacon binary carved, the Cobalt Strike configuration could be determined as follows: Configurations for other Cobalt Strike servers observed: As shown above, three different Remote Access Software were used by the threat actor: It is unclear why the threat actor used three different tools in order to establish an interactive and persistent command and control channel. The AnyDesk service password was set manually using the command line as shown below: The software packages were bundled within a single Microsoft Software Installer (MSI) package, named hp.msi. This was installed from the ProgramData folder, resulting in the installation of the remote management tools. The activity can be correlated against the Application log for MSI installer events (Event ID 1033).",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - Cobalt Strike SSL / the beacon communicating over an encrypted channel -> T1573, mention \"Cobalt Strike SSL\".\n   - \"use of compression and PE loading characteristics\" -> obfuscated/packed binary, T1027. This fits better than T1620.\n   - \"three different Remote Access Software were used\" -> T1219.\n   - \"The AnyDesk service password was set manually using the command line\" -> command-line use, T1059.\n   - \"This was installed from the ProgramData folder\" (hp.msi) -> T1218 (msiexec proxy execution).\n   - \"persistent command and control channel\" -> already covered by the T1219 action, so no separate node.\n\n2. Temporal relations:\n   - The MSI is installed first, which results in the remote management tools being installed: T1218 NEXT T1219.\n   - The AnyDesk password is set after AnyDesk has been installed: T1219 NEXT T1059.\n   - No other temporal cues link the remaining actions.\n\n3. Check: all techniques are in the list, NEXT runs from earlier to later action, and listed-only actions are not chained.\n</thinking>\n<json>\n{\"entities\":[{\"id\":\"C29_A1\",\"type\":\"T1573\",\"mention\":\"Cobalt Strike SSL\"},{\"id\":\"C29_A2\",\"type\":\"T1027\",\"mention\":\"use of compression and PE loading characteristics\"},{\"id\":\"C29_A3\",\"type\":\"T1219\",\"mention\":\"three different Remote Access Software were used\"},{\"id\":\"C29_A4\",\"type\":\"T1059\",\"mention\":\"AnyDesk service password was set manually using the command line\"},{\"id\":\"C29_A5\",\"type\":\"T1218\",\"mention\":\"This was installed from the ProgramData folder\"}],\"relations\":[{\"source\":\"C29_A5\",\"target\":\"C29_A3\",\"relation_type\":\"NEXT\"},{\"source\":\"C29_A3\",\"target\":\"C29_A4\",\"relation_type\":\"NEXT\"}]}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 30,
+   "text": "The activity can be correlated against the Application log for MSI installer events (Event ID 1033). During the intrusion, the threat actors were observed accessing collected data such as ShareFinder.txt using Notepad and then copying the contents to the clipboard. Whilst the process activity indicated Active Directory accounts being used, correlating this activity to Clipboard activity indicated matching sessions, process IDs, and the true source of the user. In this case, ShareFinder.txt was created in the ProgramData folder by the ShareFinder.ps1 script. Approximately 2 seconds later, the threat actors accessed this file and copied the contents. While the threat actors made attempts to proxy RDP traffic and minimize external RDP access, the threat actors’ workstation was revealed in several Windows logs. Sysmon Event ID 24 linked the threat actors host name HYPERV and the IPv4 address of 199.101.184[.]230. This host name was also in the Security events: For example, Event 4779 relating to a user disconnecting from a terminal session, reveals the client name of the source workstation. The client address was the internal workstation where the RDP traffic was being proxied through. During the second day of the intrusion, documents from the organization were opened remotely from 212.102.59[.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"ShareFinder.txt was created in the ProgramData folder by the ShareFinder.ps1 script\": the PowerShell script enumerates network shares -> T1135 (network share discovery).\n   - \"accessing collected data such as ShareFinder.txt using Notepad\": reading collected data on the host -> T1005.\n   - \"copying the contents to the clipboard\": T1115 (Clipboard Data) fits best.\n   - \"attempts to proxy RDP traffic\": RDP itself is a remote service -> T1021; proxying the traffic -> T1090. I model the proxy as T1090 and add a separate RDP action:\n     - \"RDP traffic was being proxied through\" -> T1090.\n     - RDP use, from \"user disconnecting from a terminal session\" -> T1021.\n   - \"documents from the organization were opened remotely\": possibly T1005, but the text is truncated, so I skip it.\n\n2. Temporal relations:\n   - The ShareFinder script creates the file, then \"Approximately 2 seconds later\" the actors access it: A1 NEXT A2.\n   - \"accessing ... and then copying the contents to the clipboard\": A2 NEXT A3.\n   - The RDP traffic was being proxied while RDP was in use: A4 OVERLAP A5.\n\n3. Check: all techniques are in the list, NEXT goes from earlier to later, and the skipped action has no relations.\n</thinking>\n<json>\n{\"entities\":[{\"id\":\"C30_A1\",\"type\":\"T1135\",\"mention\":\"ShareFinder.txt was created in the ProgramData folder by the ShareFinder.ps1 script\"},{\"id\":\"C30_A2\",\"type\":\"T1005\",\"mention\":\"accessing collected data such as ShareFinder.txt using Notepad\"},{\"id\":\"C30_A3\",\"type\":\"T1115\",\"mention\":\"copying the contents to the clipboard\"},{\"id\":\"C30_A4\",\"type\":\"T1090\",\"mention\":\"attempts to proxy RDP traffic\"},{\"id\":\"C30_A5\",\"type\":\"T1021\",\"mention\":\"RDP traffic\"}],\"relations\":[{\"source\":\"C30_A1\",\"target\":\"C30_A2\",\"relation_type\":\"NEXT\"},{\"source\":\"C30_A2\",\"target\":\"C30_A3\",\"relation_type\":\"NEXT\"},{\"source\":\"C30_A4\",\"target\":\"C30_A5\",\"relation_type\":\"OVERLAP\"}]}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 31,
+   "text": "During the second day of the intrusion, documents from the organization were opened remotely from 212.102.59[. ]162 and 165.231.182[.]14. This occurred before Rclone was used, which leads us to believe the documents were exfiltrated over one of the encrypted C2 channels. On the backup server, rclone.exe was used in order to exfiltrate data to a MEGA cloud storage. From the rclone.exe configuration file, we can retrieve the user’s mail address and password. Interestingly, the operator issued a command that displayed an alert informing the end user of a compromise, specifically with Cobalt Strike. Its unclear why the operator chose to do this, as this was around three hours prior to the ransomware being executed or a ransom note being dropped. The alert message that was visible: The activity can be observed in the PowerShell WinEvent logs: The threat actors dropped the first of their ransomware binaries on the fourth day of the intrusion. Around 40 minutes after creating the alert messages for Cobalt Strike to show up, they dropped locker_64.exe on the backup server.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - C31_A1, \"documents from the organization were opened remotely\": collection of the organization's documents -> T1005.\n   - C31_A2, \"the documents were exfiltrated over one of the encrypted C2 channels\" -> T1041.\n   - C31_A3, \"rclone.exe was used in order to exfiltrate data to a MEGA cloud storage\" -> T1567.\n   - C31_A4, \"issued a command that displayed an alert\": the activity appears in the PowerShell WinEvent logs, so this is command execution -> T1059.\n   - C31_A5, \"dropped locker_64.exe on the backup server\": the ransomware is transferred to the victim -> T1105.\n   - C31_A6, \"the ransomware being executed\": encryption for impact -> T1486.\n\n2. Temporal relations:\n   - The documents were opened, and are believed to have been exfiltrated over C2: C31_A1 NEXT C31_A2.\n   - \"This occurred before Rclone was used\": C31_A2 NEXT C31_A3.\n   - \"Around 40 minutes after creating the alert messages ... they dropped locker_64.exe\": C31_A4 NEXT C31_A5.\n   - The ransomware is dropped first and executed later: C31_A5 NEXT C31_A6.\n\n3. Check: every type is a listed parent technique, all IDs start with \"C31_\", and each NEXT runs from the earlier action to the later one. No relation is added between the Rclone exfiltration and the alert command, since the text does not state their order.\n</thinking>\n<json>\n{\"entities\":[{\"id\":\"C31_A1\",\"type\":\"T1005\",\"mention\":\"documents from the organization were opened remotely\"},{\"id\":\"C31_A2\",\"type\":\"T1041\",\"mention\":\"the documents were exfiltrated over one of the encrypted C2 channels\"},{\"id\":\"C31_A3\",\"type\":\"T1567\",\"mention\":\"rclone.exe was used in order to exfiltrate data to a MEGA cloud storage\"},{\"id\":\"C31_A4\",\"type\":\"T1059\",\"mention\":\"issued a command that displayed an alert\"},{\"id\":\"C31_A5\",\"type\":\"T1105\",\"mention\":\"dropped locker_64.exe on the backup server\"},{\"id\":\"C31_A6\",\"type\":\"T1486\",\"mention\":\"the ransomware being executed\"}],\"relations\":[{\"source\":\"C31_A1\",\"target\":\"C31_A2\",\"relation_type\":\"NEXT\"},{\"source\":\"C31_A2\",\"target\":\"C31_A3\",\"relation_type\":\"NEXT\"},{\"source\":\"C31_A4\",\"target\":\"C31_A5\",\"relation_type\":\"NEXT\"},{\"source\":\"C31_A5\",\"target\":\"C31_A6\",\"relation_type\":\"NEXT\"}]}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 32,
+   "text": "Around 40 minutes after creating the alert messages for Cobalt Strike to show up, they dropped locker_64.exe on the backup server. They created a file (2.txt) and populated it with a list of hosts they had uncovered during their discovery activity. The locker_64.exe file was then renamed to 64.exe and executed using the text file in the command arguments: The threat actors attempted to execute the malware across all hosts in the target list, but only execution on the backup server was observed. The threat actor then tried again on a different server using a DLL this time: Again, only execution on the server was observed. They then executed a new Cobalt Strike PowerShell beacon on a 3rd server and executed the ramsomware using that. They then opened an RDP connection back to the primary domain controller and proceeded to try to execute the binary with a target list again. After only affecting the single host, the threat actors dropped several batch scripts on the server: The script pass.bat proceeded to reset all the user accounts in the domain to a single password set by the threat actors.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"dropped locker_64.exe on the backup server\": the ransomware is transferred to the host -> T1105.\n   - \"renamed to 64.exe\": the binary is renamed to hide it -> T1036.\n   - \"executed using the text file in the command arguments\": the ransomware runs against the hosts in the list and encrypts them -> T1486.\n   - \"tried again on a different server using a DLL\": a second execution of the ransomware -> T1486.\n   - \"executed a new Cobalt Strike PowerShell beacon on a 3rd server\": PowerShell execution -> T1059.\n   - \"executed the ramsomware using that\": a third ransomware execution -> T1486.\n   - \"opened an RDP connection back to the primary domain controller\": RDP -> T1021.\n   - \"try to execute the binary with a target list again\": a fourth ransomware execution -> T1486.\n   - \"dropped several batch scripts on the server\": the scripts are transferred to the server -> T1105.\n   - \"pass.bat proceeded to reset all the user accounts in the domain\": a batch script runs -> T1059.\n   - The same password reset changes the domain accounts -> T1098 (Account Manipulation).\n\n2. Temporal relations:\n   - The file is dropped, then renamed (\"was then renamed\"): A1 NEXT A2.\n   - The renamed file is executed: A2 NEXT A3.\n   - \"The threat actor then tried again on a different server\": A3 NEXT A4.\n   - \"They then executed a new Cobalt Strike PowerShell beacon\": A4 NEXT A5.\n   - The ransomware is executed \"using that\" beacon: A5 OVERLAP A6.\n   - \"They then opened an RDP connection\": A6 NEXT A7.\n   - Over RDP they \"proceeded to try to execute the binary\": A7 NEXT A8.\n   - \"After only affecting the single host, the threat actors dropped several batch scripts\": A8 NEXT A9.\n   - \"pass.bat proceeded to reset\" the accounts after the scripts are dropped: A9 NEXT A10.\n   - The script and the password reset are the same activity: A10 OVERLAP A11.\n\n3. Check: every technique is in the list, NEXT runs from the earlier to the later action, and each OVERLAP pair is given once.\n</thinking>\n<json>\n{\"entities\":[\n{\"id\":\"C32_A1\",\"type\":\"T1105\",\"mention\":\"dropped locker_64.exe on the backup server\"},\n{\"id\":\"C32_A2\",\"type\":\"T1036\",\"mention\":\"renamed to 64.exe\"},\n{\"id\":\"C32_A3\",\"type\":\"T1486\",\"mention\":\"executed using the text file in the command arguments\"},\n{\"id\":\"C32_A4\",\"type\":\"T1486\",\"mention\":\"tried again on a different server using a DLL\"},\n{\"id\":\"C32_A5\",\"type\":\"T1059\",\"mention\":\"executed a new Cobalt Strike PowerShell beacon on a 3rd server\"},\n{\"id\":\"C32_A6\",\"type\":\"T1486\",\"mention\":\"executed the ramsomware using that\"},\n{\"id\":\"C32_A7\",\"type\":\"T1021\",\"mention\":\"opened an RDP connection back to the primary domain controller\"},\n{\"id\":\"C32_A8\",\"type\":\"T1486\",\"mention\":\"try to execute the binary with a target list again\"},\n{\"id\":\"C32_A9\",\"type\":\"T1105\",\"mention\":\"dropped several batch scripts on the server\"},\n{\"id\":\"C32_A10\",\"type\":\"T1059\",\"mention\":\"pass.bat\"},\n{\"id\":\"C32_A11\",\"type\":\"T1098\",\"mention\":\"reset all the user accounts in the domain to a single password\"}\n],\n\"relations\":[\n{\"source\":\"C32_A1\",\"target\":\"C32_A2\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C32_A2\",\"target\":\"C32_A3\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C32_A3\",\"target\":\"C32_A4\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C32_A4\",\"target\":\"C32_A5\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C32_A5\",\"target\":\"C32_A6\",\"relation_type\":\"OVERLAP\"},\n{\"source\":\"C32_A6\",\"target\":\"C32_A7\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C32_A7\",\"target\":\"C32_A8\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C32_A8\",\"target\":\"C32_A9\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C32_A9\",\"target\":\"C32_A10\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C32_A10\",\"target\":\"C32_A11\",\"relation_type\":\"OVERLAP\"}\n]}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 33,
+   "text": "After only affecting the single host, the threat actors dropped several batch scripts on the server: The script pass.bat proceeded to reset all the user accounts in the domain to a single password set by the threat actors. There were thousands of Windows Security Event ID 4724 events generated within a two minute period. This password reset would enable the next scripts to function as intended while also hampering any recovery activity. The 1.bat file then proceeded to copy the ransomware binary across to hosts in the environment. Finally 2.bat used the reset password to enable psexec to execute the ransomware on all the remote hosts. When the payload was executed, there were some telltale registry events observed indicating .Quantum file extension Shell Open Command artifacts. The HTML message was dropped in various directories across the endpoints: The HTML file displayed the all but familiar message: The following Locker files were then deleted:",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"dropped several batch scripts on the server\": the scripts are placed on the server -> T1105.\n   - \"reset all the user accounts in the domain to a single password\": account passwords are changed -> T1098 (Account Manipulation).\n   - \"copy the ransomware binary across to hosts\": the binary is moved between hosts -> T1570.\n   - \"used the reset password to enable psexec\": reuse of the account credentials -> T1078 (Valid Accounts).\n   - \"psexec to execute the ransomware on all the remote hosts\": execution through PsExec -> T1569 (System Services).\n   - \"registry events observed indicating .Quantum file extension Shell Open Command\": registry modification -> T1112.\n   - \"execute the ransomware\" / \".Quantum file extension\": files are encrypted -> T1486.\n   - \"Locker files were then deleted\": cleanup of the tool's files -> T1070.\n   - The batch scripts themselves run as script execution -> T1059 (\"pass.bat proceeded\").\n2. Temporal relations:\n   - The scripts are dropped first, then pass.bat runs: C33_A1 NEXT C33_A2.\n   - pass.bat performs the password reset, so the two overlap: C33_A2 OVERLAP C33_A3.\n   - \"This password reset would enable the next scripts\", then \"1.bat ... then proceeded to copy\": C33_A3 NEXT C33_A4.\n   - \"Finally 2.bat\": the copy comes before the reset password is used: C33_A4 NEXT C33_A5.\n   - The reset password is used to run psexec: C33_A5 OVERLAP C33_A6.\n   - PsExec executes the ransomware: C33_A6 NEXT C33_A7.\n   - \"When the payload was executed\", the registry events appear: C33_A7 OVERLAP C33_A8.\n   - \"then deleted\": the ransomware runs before the Locker files are removed: C33_A7 NEXT C33_A9.\n3. Check: every technique is in the list, NEXT goes from the earlier to the later action, and OVERLAP is given once per pair.\n</thinking>\n<json>\n{\"entities\":[\n{\"id\":\"C33_A1\",\"type\":\"T1105\",\"mention\":\"dropped several batch scripts on the server\"},\n{\"id\":\"C33_A2\",\"type\":\"T1059\",\"mention\":\"The script pass.bat proceeded\"},\n{\"id\":\"C33_A3\",\"type\":\"T1098\",\"mention\":\"reset all the user accounts in the domain to a single password\"},\n{\"id\":\"C33_A4\",\"type\":\"T1570\",\"mention\":\"copy the ransomware binary across to hosts\"},\n{\"id\":\"C33_A5\",\"type\":\"T1078\",\"mention\":\"used the reset password\"},\n{\"id\":\"C33_A6\",\"type\":\"T1569\",\"mention\":\"enable psexec to execute the ransomware on all the remote hosts\"},\n{\"id\":\"C33_A7\",\"type\":\"T1486\",\"mention\":\"the payload was executed\"},\n{\"id\":\"C33_A8\",\"type\":\"T1112\",\"mention\":\"registry events observed indicating .Quantum file extension Shell Open Command artifacts\"},\n{\"id\":\"C33_A9\",\"type\":\"T1070\",\"mention\":\"Locker files were then deleted\"}\n],\n\"relations\":[\n{\"source\":\"C33_A1\",\"target\":\"C33_A2\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C33_A2\",\"target\":\"C33_A3\",\"relation_type\":\"OVERLAP\"},\n{\"source\":\"C33_A3\",\"target\":\"C33_A4\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C33_A4\",\"target\":\"C33_A5\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C33_A5\",\"target\":\"C33_A6\",\"relation_type\":\"OVERLAP\"},\n{\"source\":\"C33_A6\",\"target\":\"C33_A7\",\"relation_type\":\"NEXT\"},\n{\"source\":\"C33_A7\",\"target\":\"C33_A8\",\"relation_type\":\"OVERLAP\"},\n{\"source\":\"C33_A7\",\"target\":\"C33_A9\",\"relation_type\":\"NEXT\"}\n]}\n</json>",
+   "parse_error": null
+  }
+ ]
+}

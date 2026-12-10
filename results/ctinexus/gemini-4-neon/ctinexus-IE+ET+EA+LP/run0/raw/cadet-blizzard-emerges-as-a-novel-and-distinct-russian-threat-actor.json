@@ -1,0 +1,352 @@
+{
+ "text": "Today, Microsoft Threat Intelligence is sharing updated details about techniques of a threat actor formerly tracked as DEV-0586\u2014a distinct Russian state-sponsored threat actor that has now been elevated to the name Cadet Blizzard. Microsoft assesses that Cadet Blizzard operations are associated with the Russian General Staff Main Intelligence Directorate (GRU) but are separate from other known and more established GRU-affiliated groups such as Forest Blizzard (STRONTIUM) and Seashell Blizzard (IRIDIUM). While Microsoft constantly tracks a number of activity groups with varying degrees of Russian government affiliation, the emergence of a novel GRU affiliated actor, particularly one which has conducted destructive cyber operations likely supporting broader military objectives in Ukraine, is a notable development in the Russian cyber threat landscape. A month before Russia invaded Ukraine, Cadet Blizzard foreshadowed future destructive activity when it created and deployed WhisperGate, a destructive capability that wipes Master Boot Records (MBRs), against Ukrainian government organizations. Cadet Blizzard is also linked to the defacements of several Ukrainian organization websites, as well as multiple operations, including the hack-and-leak forum known as \u201cFree Civilian\u201d.",
+ "IE": {
+  "triplets": [
+   {
+    "subject": "Cadet Blizzard (Threat Actor)",
+    "relation": "formerly tracked as",
+    "object": "DEV-0586 (Threat Actor)"
+   },
+   {
+    "subject": "Cadet Blizzard (Threat Actor)",
+    "relation": "associated with",
+    "object": "Russian General Staff Main Intelligence Directorate (GRU) (Orginzation)"
+   },
+   {
+    "subject": "Cadet Blizzard (Threat Actor)",
+    "relation": "conducts",
+    "object": "destructive cyber operations (Attack Pattern)"
+   },
+   {
+    "subject": "Cadet Blizzard (Threat Actor)",
+    "relation": "deployed",
+    "object": "WhisperGate (Malware)"
+   },
+   {
+    "subject": "WhisperGate (Malware)",
+    "relation": "targets",
+    "object": "Ukrainian government (Orginzation)"
+   },
+   {
+    "subject": "Cadet Blizzard (Threat Actor)",
+    "relation": "linked to",
+    "object": "Free Civilian (Campaign)"
+   }
+  ],
+  "triples_count": 6,
+  "model_usage": {
+   "model": "gemini-4-neon",
+   "input": {
+    "tokens": 2733,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 2087,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 4820,
+    "cost": 0
+   }
+  },
+  "response_time": 44.42274618148804,
+  "Prompt": {
+   "prompt_template": "ie.jinja",
+   "demo_retriever": "kNN",
+   "demos": [
+    [
+     "midnight-blizzard-conducts-targeted-social-engineering-over-microsoft-teams.json",
+     0.16305686413492487
+    ],
+    [
+     "ukraine-remains-russias-biggest-cyber-focus-in-2023.json",
+     0.18270734755324525
+    ],
+    [
+     "star-blizzard-increases-sophistication-and-evasion-in-ongoing-attacks.json",
+     0.2493246479236236
+    ]
+   ],
+   "demo_number": 3,
+   "permutation": "asc"
+  }
+ },
+ "ET": {
+  "typed_triplets": [
+   {
+    "subject": {
+     "text": "Cadet Blizzard (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "formerly tracked as",
+    "object": {
+     "text": "DEV-0586 (Threat Actor)",
+     "class": "Attacker"
+    }
+   },
+   {
+    "subject": {
+     "text": "Cadet Blizzard (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "associated with",
+    "object": {
+     "text": "Russian General Staff Main Intelligence Directorate (GRU) (Orginzation)",
+     "class": "Organization"
+    }
+   },
+   {
+    "subject": {
+     "text": "Cadet Blizzard (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "conducts",
+    "object": {
+     "text": "destructive cyber operations (Attack Pattern)",
+     "class": "Event"
+    }
+   },
+   {
+    "subject": {
+     "text": "Cadet Blizzard (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "deployed",
+    "object": {
+     "text": "WhisperGate (Malware)",
+     "class": "Malware"
+    }
+   },
+   {
+    "subject": {
+     "text": "WhisperGate (Malware)",
+     "class": "Malware"
+    },
+    "relation": "targets",
+    "object": {
+     "text": "Ukrainian government (Orginzation)",
+     "class": "Organization"
+    }
+   },
+   {
+    "subject": {
+     "text": "Cadet Blizzard (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "linked to",
+    "object": {
+     "text": "Free Civilian (Campaign)",
+     "class": "Event"
+    }
+   }
+  ],
+  "response_time": 17.8720281124115,
+  "model_usage": {
+   "model": "gemini-4-neon",
+   "input": {
+    "tokens": 1376,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 1831,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 3207,
+    "cost": 0
+   }
+  }
+ },
+ "EA": {
+  "aligned_triplets": [
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Cadet Blizzard (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [
+      "DEV-0586 (Threat Actor)"
+     ],
+     "entity_text": "Cadet Blizzard (Threat Actor)"
+    },
+    "relation": "formerly tracked as",
+    "object": {
+     "mention_id": 1,
+     "mention_text": "DEV-0586 (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [
+      "Cadet Blizzard (Threat Actor)"
+     ],
+     "entity_text": "Cadet Blizzard (Threat Actor)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Cadet Blizzard (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [
+      "DEV-0586 (Threat Actor)"
+     ],
+     "entity_text": "Cadet Blizzard (Threat Actor)"
+    },
+    "relation": "associated with",
+    "object": {
+     "mention_id": 2,
+     "mention_text": "Russian General Staff Main Intelligence Directorate (GRU) (Orginzation)",
+     "mention_class": "Organization",
+     "entity_id": 1,
+     "mention_merged": [
+      "Ukrainian government (Orginzation)"
+     ],
+     "entity_text": "Russian General Staff Main Intelligence Directorate (GRU) (Orginzation)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Cadet Blizzard (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [
+      "DEV-0586 (Threat Actor)"
+     ],
+     "entity_text": "Cadet Blizzard (Threat Actor)"
+    },
+    "relation": "conducts",
+    "object": {
+     "mention_id": 3,
+     "mention_text": "destructive cyber operations (Attack Pattern)",
+     "mention_class": "Event",
+     "entity_id": 2,
+     "mention_merged": [],
+     "entity_text": "destructive cyber operations (Attack Pattern)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Cadet Blizzard (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [
+      "DEV-0586 (Threat Actor)"
+     ],
+     "entity_text": "Cadet Blizzard (Threat Actor)"
+    },
+    "relation": "deployed",
+    "object": {
+     "mention_id": 4,
+     "mention_text": "WhisperGate (Malware)",
+     "mention_class": "Malware",
+     "entity_id": 4,
+     "mention_merged": [],
+     "entity_text": "WhisperGate (Malware)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 4,
+     "mention_text": "WhisperGate (Malware)",
+     "mention_class": "Malware",
+     "entity_id": 4,
+     "mention_merged": [],
+     "entity_text": "WhisperGate (Malware)"
+    },
+    "relation": "targets",
+    "object": {
+     "mention_id": 5,
+     "mention_text": "Ukrainian government (Orginzation)",
+     "mention_class": "Organization",
+     "entity_id": 1,
+     "mention_merged": [
+      "Russian General Staff Main Intelligence Directorate (GRU) (Orginzation)"
+     ],
+     "entity_text": "Russian General Staff Main Intelligence Directorate (GRU) (Orginzation)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Cadet Blizzard (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [
+      "DEV-0586 (Threat Actor)"
+     ],
+     "entity_text": "Cadet Blizzard (Threat Actor)"
+    },
+    "relation": "linked to",
+    "object": {
+     "mention_id": 6,
+     "mention_text": "Free Civilian (Campaign)",
+     "mention_class": "Event",
+     "entity_id": 3,
+     "mention_merged": [],
+     "entity_text": "Free Civilian (Campaign)"
+    }
+   }
+  ],
+  "mentions_num": 7,
+  "entity_num": 5,
+  "model_usage": {
+   "model": "gpt-4.1",
+   "input": {
+    "tokens": 63,
+    "cost": 0.000126
+   },
+   "output": {
+    "tokens": 0,
+    "cost": 0.0
+   },
+   "total": {
+    "tokens": 63,
+    "cost": 0.000126
+   }
+  },
+  "response_time": 0.3785419464111328
+ },
+ "LP": {
+  "predicted_links": [],
+  "response_time": 0,
+  "model_usage": {
+   "model": "gemini-4-neon",
+   "input": {
+    "tokens": 0,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 0,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 0,
+    "cost": 0
+   }
+  },
+  "topic_node": {
+   "mention_id": 0,
+   "mention_text": "Cadet Blizzard (Threat Actor)",
+   "mention_class": "Attacker",
+   "entity_id": 0,
+   "mention_merged": [
+    "DEV-0586 (Threat Actor)"
+   ],
+   "entity_text": "Cadet Blizzard (Threat Actor)"
+  },
+  "main_nodes": [],
+  "subgraphs": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  ],
+  "subgraph_num": 1
+ }
+}

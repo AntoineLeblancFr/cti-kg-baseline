@@ -1,0 +1,440 @@
+{
+ "doc": "an-in-depth-look-at-rhysida-ransomware",
+ "triples": [
+  {
+   "subject": "Rhysida",
+   "relation": "came to public attention in",
+   "object": "May 2023",
+   "subject_mentions": [
+    "Rhysida",
+    "g.ps1",
+    "PowerShell version of Rhysida ransomware",
+    "Trojan.PS1.SILENTKILL.A"
+   ],
+   "object_mentions": [
+    "May 2023"
+   ],
+   "subject_surface": "Rhysida",
+   "object_surface": "May 2023",
+   "subject_type": "Malware",
+   "object_type": "Time",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "attacked",
+   "object": "Chilean Army",
+   "subject_mentions": [
+    "Rhysida",
+    "g.ps1",
+    "PowerShell version of Rhysida ransomware",
+    "Trojan.PS1.SILENTKILL.A"
+   ],
+   "object_mentions": [
+    "Chilean Army"
+   ],
+   "subject_surface": "Rhysida",
+   "object_surface": "Chilean Army",
+   "subject_type": "Malware",
+   "object_type": "Organization",
+   "stage": "EA"
+  },
+  {
+   "subject": "Threat Actor",
+   "relation": "was linked to attack on",
+   "object": "Prospect Medical Holdings",
+   "subject_mentions": [
+    "Threat Actor"
+   ],
+   "object_mentions": [
+    "Prospect Medical Holdings",
+    "U.S. Department of Health and Human Services"
+   ],
+   "subject_surface": "Threat Actor",
+   "object_surface": "Prospect Medical Holdings",
+   "subject_type": "Attacker",
+   "object_type": "Organization",
+   "stage": "EA"
+  },
+  {
+   "subject": "Prospect Medical Holdings",
+   "relation": "classified as substantial threat to healthcare sector",
+   "object": "Rhysida",
+   "subject_mentions": [
+    "Prospect Medical Holdings",
+    "U.S. Department of Health and Human Services"
+   ],
+   "object_mentions": [
+    "Rhysida",
+    "g.ps1",
+    "PowerShell version of Rhysida ransomware",
+    "Trojan.PS1.SILENTKILL.A"
+   ],
+   "subject_surface": "U.S. Department of Health and Human Services",
+   "object_surface": "Rhysida",
+   "subject_type": "Organization",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "gains access to victim systems via",
+   "object": "lateral movement",
+   "subject_mentions": [
+    "Rhysida",
+    "g.ps1",
+    "PowerShell version of Rhysida ransomware",
+    "Trojan.PS1.SILENTKILL.A"
+   ],
+   "object_mentions": [
+    "lateral movement",
+    "phishing"
+   ],
+   "subject_surface": "Rhysida",
+   "object_surface": "phishing",
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic:Behavior",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "uses",
+   "object": "PsExec",
+   "subject_mentions": [
+    "Rhysida",
+    "g.ps1",
+    "PowerShell version of Rhysida ransomware",
+    "Trojan.PS1.SILENTKILL.A"
+   ],
+   "object_mentions": [
+    "PsExec",
+    "Cobalt Strike"
+   ],
+   "subject_surface": "Rhysida",
+   "object_surface": "Cobalt Strike",
+   "subject_type": "Malware",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "PsExec",
+   "relation": "is used for",
+   "object": "lateral movement",
+   "subject_mentions": [
+    "PsExec",
+    "Cobalt Strike"
+   ],
+   "object_mentions": [
+    "lateral movement",
+    "phishing"
+   ],
+   "subject_surface": "Cobalt Strike",
+   "object_surface": "lateral movement",
+   "subject_type": "Tool",
+   "object_type": "Malware Characteristic:Behavior",
+   "stage": "EA"
+  },
+  {
+   "subject": "Threat Actor",
+   "relation": "uses",
+   "object": "PsExec",
+   "subject_mentions": [
+    "Threat Actor"
+   ],
+   "object_mentions": [
+    "PsExec",
+    "Cobalt Strike"
+   ],
+   "subject_surface": "Threat Actor",
+   "object_surface": "PsExec",
+   "subject_type": "Attacker",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "PsExec",
+   "relation": "deploys",
+   "object": "Rhysida",
+   "subject_mentions": [
+    "PsExec",
+    "Cobalt Strike"
+   ],
+   "object_mentions": [
+    "Rhysida",
+    "g.ps1",
+    "PowerShell version of Rhysida ransomware",
+    "Trojan.PS1.SILENTKILL.A"
+   ],
+   "subject_surface": "PsExec",
+   "object_surface": "g.ps1",
+   "subject_type": "Tool",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "PsExec",
+   "relation": "deploys",
+   "object": "Rhysida ransomware payload",
+   "subject_mentions": [
+    "PsExec",
+    "Cobalt Strike"
+   ],
+   "object_mentions": [
+    "Rhysida ransomware payload"
+   ],
+   "subject_surface": "PsExec",
+   "object_surface": "Rhysida ransomware payload",
+   "subject_type": "Tool",
+   "object_type": "Malware Characteristic:Payload",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "identified as",
+   "object": "Rhysida",
+   "subject_mentions": [
+    "Rhysida",
+    "g.ps1",
+    "PowerShell version of Rhysida ransomware",
+    "Trojan.PS1.SILENTKILL.A"
+   ],
+   "object_mentions": [
+    "Rhysida",
+    "Trojan.PS1.SILENTKILL.A",
+    "g.ps1",
+    "PowerShell version of Rhysida ransomware"
+   ],
+   "subject_surface": "g.ps1",
+   "object_surface": "Trojan.PS1.SILENTKILL.A",
+   "subject_type": "Malware",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "terminates",
+   "object": "remote desktop protocol configurations",
+   "subject_mentions": [
+    "Rhysida",
+    "g.ps1",
+    "PowerShell version of Rhysida ransomware",
+    "Trojan.PS1.SILENTKILL.A"
+   ],
+   "object_mentions": [
+    "remote desktop protocol configurations",
+    "antivirus processes",
+    "antivirus services",
+    "shadow copies"
+   ],
+   "subject_surface": "g.ps1",
+   "object_surface": "antivirus processes",
+   "subject_type": "Malware",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "terminates",
+   "object": "remote desktop protocol configurations",
+   "subject_mentions": [
+    "Rhysida",
+    "g.ps1",
+    "PowerShell version of Rhysida ransomware",
+    "Trojan.PS1.SILENTKILL.A"
+   ],
+   "object_mentions": [
+    "remote desktop protocol configurations",
+    "antivirus services",
+    "antivirus processes",
+    "shadow copies"
+   ],
+   "subject_surface": "g.ps1",
+   "object_surface": "antivirus services",
+   "subject_type": "Malware",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "erases",
+   "object": "remote desktop protocol configurations",
+   "subject_mentions": [
+    "Rhysida",
+    "g.ps1",
+    "PowerShell version of Rhysida ransomware",
+    "Trojan.PS1.SILENTKILL.A"
+   ],
+   "object_mentions": [
+    "remote desktop protocol configurations",
+    "shadow copies",
+    "antivirus processes",
+    "antivirus services"
+   ],
+   "subject_surface": "g.ps1",
+   "object_surface": "shadow copies",
+   "subject_type": "Malware",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "alters",
+   "object": "remote desktop protocol configurations",
+   "subject_mentions": [
+    "Rhysida",
+    "g.ps1",
+    "PowerShell version of Rhysida ransomware",
+    "Trojan.PS1.SILENTKILL.A"
+   ],
+   "object_mentions": [
+    "remote desktop protocol configurations",
+    "antivirus processes",
+    "antivirus services",
+    "shadow copies"
+   ],
+   "subject_surface": "g.ps1",
+   "object_surface": "remote desktop protocol configurations",
+   "subject_type": "Malware",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "modifies",
+   "object": "active directory password",
+   "subject_mentions": [
+    "Rhysida",
+    "g.ps1",
+    "PowerShell version of Rhysida ransomware",
+    "Trojan.PS1.SILENTKILL.A"
+   ],
+   "object_mentions": [
+    "active directory password"
+   ],
+   "subject_surface": "g.ps1",
+   "object_surface": "active directory password",
+   "subject_type": "Malware",
+   "object_type": "Credential",
+   "stage": "EA"
+  },
+  {
+   "subject": "Threat Actor",
+   "relation": "updated",
+   "object": "Rhysida",
+   "subject_mentions": [
+    "Threat Actor"
+   ],
+   "object_mentions": [
+    "Rhysida",
+    "g.ps1",
+    "PowerShell version of Rhysida ransomware",
+    "Trojan.PS1.SILENTKILL.A"
+   ],
+   "subject_surface": "Threat Actor",
+   "object_surface": "g.ps1",
+   "subject_type": "Attacker",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "led to",
+   "object": "Rhysida",
+   "subject_mentions": [
+    "Rhysida",
+    "g.ps1",
+    "PowerShell version of Rhysida ransomware",
+    "Trojan.PS1.SILENTKILL.A"
+   ],
+   "object_mentions": [
+    "Rhysida",
+    "PowerShell version of Rhysida ransomware",
+    "g.ps1",
+    "Trojan.PS1.SILENTKILL.A"
+   ],
+   "subject_surface": "g.ps1",
+   "object_surface": "PowerShell version of Rhysida ransomware",
+   "subject_type": "Malware",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "uses",
+   "object": "4096-bit RSA key",
+   "subject_mentions": [
+    "Rhysida",
+    "g.ps1",
+    "PowerShell version of Rhysida ransomware",
+    "Trojan.PS1.SILENTKILL.A"
+   ],
+   "object_mentions": [
+    "4096-bit RSA key"
+   ],
+   "subject_surface": "Rhysida",
+   "object_surface": "4096-bit RSA key",
+   "subject_type": "Malware",
+   "object_type": "Credential",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "uses AES-CTR for",
+   "object": "file encryption",
+   "subject_mentions": [
+    "Rhysida",
+    "g.ps1",
+    "PowerShell version of Rhysida ransomware",
+    "Trojan.PS1.SILENTKILL.A"
+   ],
+   "object_mentions": [
+    "file encryption"
+   ],
+   "subject_surface": "Rhysida",
+   "object_surface": "file encryption",
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic:Capability",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "appends",
+   "object": ".rhysida extension",
+   "subject_mentions": [
+    "Rhysida",
+    "g.ps1",
+    "PowerShell version of Rhysida ransomware",
+    "Trojan.PS1.SILENTKILL.A"
+   ],
+   "object_mentions": [
+    ".rhysida extension",
+    "CriticalBreachDetected.pdf"
+   ],
+   "subject_surface": "Rhysida",
+   "object_surface": ".rhysida extension",
+   "subject_type": "Malware",
+   "object_type": "Indicator:File",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "deposits ransom note",
+   "object": ".rhysida extension",
+   "subject_mentions": [
+    "Rhysida",
+    "g.ps1",
+    "PowerShell version of Rhysida ransomware",
+    "Trojan.PS1.SILENTKILL.A"
+   ],
+   "object_mentions": [
+    ".rhysida extension",
+    "CriticalBreachDetected.pdf"
+   ],
+   "subject_surface": "Rhysida",
+   "object_surface": "CriticalBreachDetected.pdf",
+   "subject_type": "Malware",
+   "object_type": "Indicator:File",
+   "stage": "EA"
+  }
+ ]
+}

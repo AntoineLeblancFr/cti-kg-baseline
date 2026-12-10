@@ -1,0 +1,347 @@
+{
+ "text": "More than 3,000 Internet-accessible Apache ActiveMQ Servers are exposed to a critical remote code execution vulnerability that an attacker has begun actively targeting to drop ransomware. The Apache Software Foundation (ASF) disclosed the vulnerability, tracked as CVE-2023-46604, on Oct. 27. The bug allows a remote attacker with access to an ActiveMQ message broker to execute arbitrary commands on affected systems. Proof-of-concept exploit code and full details of the vulnerability are publicly available, meaning that threat actors have both the means and the information to launch attacks against the vulnerability. Researchers at Rapid7 reported observing exploit activity targeting the flaw at two customer locations, starting the same day that ASF disclosed the threat. In both instances, the adversary attempted to deploy ransomware binaries on target systems in an effort to ransom the victim organizations. They described both targeted organizations as running outdated versions of Apache ActiveMQ. The researchers attributed the malicious activity to the HelloKitty ransomware family, based on the ransom note and other attack attributes. HelloKitty ransomware has been percolating in the wild since at least 2020. Its operators have tended to favor double-extortion attacks in which they have not just encrypted the data but also stolen it as additional leverage for extracting a ransom from victims. The HelloKitty ransomware attacks leveraging the ActiveMQ flaw appeared somewhat rudimentary. In one of the attacks, the threat actor made more than a half dozen attempts to encrypt the data, prompting the researchers to label to threat actor as 'clumsy' in their report.",
+ "IE": {
+  "triplets": [
+   {
+    "subject": "CVE-2023-46604 (Vulnerability)",
+    "relation": "affects",
+    "object": "Apache ActiveMQ (Application)"
+   },
+   {
+    "subject": "CVE-2023-46604 (Vulnerability)",
+    "relation": "is",
+    "object": "remote code execution (Vulnerability Type)"
+   },
+   {
+    "subject": "Apache Software Foundation (Orginzation)",
+    "relation": "disclosed",
+    "object": "CVE-2023-46604 (Vulnerability)"
+   },
+   {
+    "subject": "HelloKitty (Malware)",
+    "relation": "is",
+    "object": "ransomware (Malware Type)"
+   },
+   {
+    "subject": "HelloKitty (Malware)",
+    "relation": "exploits",
+    "object": "CVE-2023-46604 (Vulnerability)"
+   },
+   {
+    "subject": "HelloKitty (Malware)",
+    "relation": "uses",
+    "object": "double-extortion (Attack Pattern)"
+   }
+  ],
+  "triples_count": 6,
+  "model_usage": {
+   "model": "gemini-4-neon",
+   "input": {
+    "tokens": 2888,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 1916,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 4804,
+    "cost": 0
+   }
+  },
+  "response_time": 52.79274582862854,
+  "Prompt": {
+   "prompt_template": "ie.jinja",
+   "demo_retriever": "kNN",
+   "demos": [
+    [
+     "ragnar-locker-ransomware.json",
+     0.1589566790837511
+    ],
+    [
+     "apache-erp-0day-underscores-dangers-of-incomplete-patches.json",
+     0.17011167628222676
+    ],
+    [
+     "public-exploits-atlassian-confluence-flaw.json",
+     0.17198496457400986
+    ]
+   ],
+   "demo_number": 3,
+   "permutation": "asc"
+  }
+ },
+ "ET": {
+  "typed_triplets": [
+   {
+    "subject": {
+     "text": "CVE-2023-46604 (Vulnerability)",
+     "class": "Vulnerability"
+    },
+    "relation": "affects",
+    "object": {
+     "text": "Apache ActiveMQ (Application)",
+     "class": "Exploit Target"
+    }
+   },
+   {
+    "subject": {
+     "text": "CVE-2023-46604 (Vulnerability)",
+     "class": "Vulnerability"
+    },
+    "relation": "is",
+    "object": {
+     "text": "remote code execution (Vulnerability Type)",
+     "class": "Vulnerability"
+    }
+   },
+   {
+    "subject": {
+     "text": "Apache Software Foundation (Orginzation)",
+     "class": "Organization"
+    },
+    "relation": "disclosed",
+    "object": {
+     "text": "CVE-2023-46604 (Vulnerability)",
+     "class": "Vulnerability"
+    }
+   },
+   {
+    "subject": {
+     "text": "HelloKitty (Malware)",
+     "class": "Malware"
+    },
+    "relation": "is",
+    "object": {
+     "text": "ransomware (Malware Type)",
+     "class": "Malware"
+    }
+   },
+   {
+    "subject": {
+     "text": "HelloKitty (Malware)",
+     "class": "Malware"
+    },
+    "relation": "exploits",
+    "object": {
+     "text": "CVE-2023-46604 (Vulnerability)",
+     "class": "Vulnerability"
+    }
+   },
+   {
+    "subject": {
+     "text": "HelloKitty (Malware)",
+     "class": "Malware"
+    },
+    "relation": "uses",
+    "object": {
+     "text": "double-extortion (Attack Pattern)",
+     "class": "Malware Characteristic:Behavior"
+    }
+   }
+  ],
+  "response_time": 14.491251945495605,
+  "model_usage": {
+   "model": "gemini-4-neon",
+   "input": {
+    "tokens": 1398,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 1421,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 2819,
+    "cost": 0
+   }
+  }
+ },
+ "EA": {
+  "aligned_triplets": [
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "CVE-2023-46604 (Vulnerability)",
+     "mention_class": "Vulnerability",
+     "entity_id": 0,
+     "mention_merged": [
+      "remote code execution (Vulnerability Type)"
+     ],
+     "entity_text": "CVE-2023-46604 (Vulnerability)"
+    },
+    "relation": "affects",
+    "object": {
+     "mention_id": 1,
+     "mention_text": "Apache ActiveMQ (Application)",
+     "mention_class": "Exploit Target",
+     "entity_id": 1,
+     "mention_merged": [],
+     "entity_text": "Apache ActiveMQ (Application)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "CVE-2023-46604 (Vulnerability)",
+     "mention_class": "Vulnerability",
+     "entity_id": 0,
+     "mention_merged": [
+      "remote code execution (Vulnerability Type)"
+     ],
+     "entity_text": "CVE-2023-46604 (Vulnerability)"
+    },
+    "relation": "is",
+    "object": {
+     "mention_id": 2,
+     "mention_text": "remote code execution (Vulnerability Type)",
+     "mention_class": "Vulnerability",
+     "entity_id": 0,
+     "mention_merged": [
+      "CVE-2023-46604 (Vulnerability)"
+     ],
+     "entity_text": "CVE-2023-46604 (Vulnerability)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 3,
+     "mention_text": "Apache Software Foundation (Orginzation)",
+     "mention_class": "Organization",
+     "entity_id": 2,
+     "mention_merged": [],
+     "entity_text": "Apache Software Foundation (Orginzation)"
+    },
+    "relation": "disclosed",
+    "object": {
+     "mention_id": 0,
+     "mention_text": "CVE-2023-46604 (Vulnerability)",
+     "mention_class": "Vulnerability",
+     "entity_id": 0,
+     "mention_merged": [
+      "remote code execution (Vulnerability Type)"
+     ],
+     "entity_text": "CVE-2023-46604 (Vulnerability)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 4,
+     "mention_text": "HelloKitty (Malware)",
+     "mention_class": "Malware",
+     "entity_id": 3,
+     "mention_merged": [],
+     "entity_text": "HelloKitty (Malware)"
+    },
+    "relation": "is",
+    "object": {
+     "mention_id": 5,
+     "mention_text": "ransomware (Malware Type)",
+     "mention_class": "Malware",
+     "entity_id": 4,
+     "mention_merged": [],
+     "entity_text": "ransomware (Malware Type)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 4,
+     "mention_text": "HelloKitty (Malware)",
+     "mention_class": "Malware",
+     "entity_id": 3,
+     "mention_merged": [],
+     "entity_text": "HelloKitty (Malware)"
+    },
+    "relation": "exploits",
+    "object": {
+     "mention_id": 0,
+     "mention_text": "CVE-2023-46604 (Vulnerability)",
+     "mention_class": "Vulnerability",
+     "entity_id": 0,
+     "mention_merged": [
+      "remote code execution (Vulnerability Type)"
+     ],
+     "entity_text": "CVE-2023-46604 (Vulnerability)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 4,
+     "mention_text": "HelloKitty (Malware)",
+     "mention_class": "Malware",
+     "entity_id": 3,
+     "mention_merged": [],
+     "entity_text": "HelloKitty (Malware)"
+    },
+    "relation": "uses",
+    "object": {
+     "mention_id": 6,
+     "mention_text": "double-extortion (Attack Pattern)",
+     "mention_class": "Malware Characteristic:Behavior",
+     "entity_id": 5,
+     "mention_merged": [],
+     "entity_text": "double-extortion (Attack Pattern)"
+    }
+   }
+  ],
+  "mentions_num": 7,
+  "entity_num": 6,
+  "model_usage": {
+   "model": "gpt-4.1",
+   "input": {
+    "tokens": 57,
+    "cost": 0.00011399999999999999
+   },
+   "output": {
+    "tokens": 0,
+    "cost": 0.0
+   },
+   "total": {
+    "tokens": 57,
+    "cost": 0.00011399999999999999
+   }
+  },
+  "response_time": 0.34185075759887695
+ },
+ "LP": {
+  "predicted_links": [],
+  "response_time": 0,
+  "model_usage": {
+   "model": "gemini-4-neon",
+   "input": {
+    "tokens": 0,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 0,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 0,
+    "cost": 0
+   }
+  },
+  "topic_node": {
+   "mention_id": 0,
+   "mention_text": "CVE-2023-46604 (Vulnerability)",
+   "mention_class": "Vulnerability",
+   "entity_id": 0,
+   "mention_merged": [
+    "remote code execution (Vulnerability Type)"
+   ],
+   "entity_text": "CVE-2023-46604 (Vulnerability)"
+  },
+  "main_nodes": [],
+  "subgraphs": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  ],
+  "subgraph_num": 1
+ }
+}

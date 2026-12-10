@@ -1,0 +1,25 @@
+{
+  "benchmark": "chronocti",
+  "strategy": "fewshot",
+  "chunking": "none",
+  "oracle": false,
+  "clean": true,
+  "provider": "claude",
+  "model": "claude-opus-5-5",
+  "gen_config": {
+    "temperature": 0.0,
+    "top_k": 1,
+    "top_p": 0.0
+  },
+  "model_settings": {
+    "effort": "low"
+  },
+  "theta": 0.35,
+  "m": 5,
+  "o": 1,
+  "fixed_size": 7,
+  "vocabulary": "ChronoCTI (120 ATT&CK techniques; NEXT / OVERLAP / CONCURRENT)",
+  "example_source": "ChronoCTI training report r-dfir-40 (train split; gold relations of the dataset)",
+  "prompt_version": 1,
+  "split": "eval"
+}

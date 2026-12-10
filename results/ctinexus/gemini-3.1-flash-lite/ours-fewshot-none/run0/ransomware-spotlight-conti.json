@@ -1,0 +1,517 @@
+{
+ "nodes": [
+  {
+   "id": "G1",
+   "type": "Attacker",
+   "mentions": [
+    "Conti"
+   ]
+  },
+  {
+   "id": "G2",
+   "type": "Malware",
+   "mentions": [
+    "BazarLoader"
+   ]
+  },
+  {
+   "id": "G3",
+   "type": "Indicator:Email",
+   "mentions": [
+    "phishing emails"
+   ]
+  },
+  {
+   "id": "G4",
+   "type": "Indicator:URL",
+   "mentions": [
+    "Google Drive link"
+   ]
+  },
+  {
+   "id": "G5",
+   "type": "Malware",
+   "mentions": [
+    "ransomware"
+   ]
+  },
+  {
+   "id": "G6",
+   "type": "Vulnerability",
+   "mentions": [
+    "CVE-2018-13379"
+   ]
+  },
+  {
+   "id": "G7",
+   "type": "Vulnerability",
+   "mentions": [
+    "CVE-2018-13374"
+   ]
+  },
+  {
+   "id": "G8",
+   "type": "Exploit Target",
+   "mentions": [
+    "FortiGate firewall"
+   ]
+  },
+  {
+   "id": "G9",
+   "type": "Tool",
+   "mentions": [
+    "Cobalt Strike"
+   ]
+  },
+  {
+   "id": "G10",
+   "type": "Vulnerability",
+   "mentions": [
+    "ProxyShell Microsoft Exchange vulnerabilities"
+   ]
+  },
+  {
+   "id": "G11",
+   "type": "Tool",
+   "mentions": [
+    "Whoami"
+   ]
+  },
+  {
+   "id": "G12",
+   "type": "Tool",
+   "mentions": [
+    "Nltest"
+   ]
+  },
+  {
+   "id": "G13",
+   "type": "Tool",
+   "mentions": [
+    "Net"
+   ]
+  },
+  {
+   "id": "G14",
+   "type": "Malware Characteristic:Behavior",
+   "mentions": [
+    "double extortion tactics"
+   ]
+  },
+  {
+   "id": "G15",
+   "type": "Tool",
+   "mentions": [
+    "ShareFinder"
+   ]
+  },
+  {
+   "id": "G16",
+   "type": "Credential",
+   "mentions": [
+    "domain admin credentials"
+   ]
+  },
+  {
+   "id": "G17",
+   "type": "Vulnerability",
+   "mentions": [
+    "Zerologon (CVE-2020-1472)"
+   ]
+  },
+  {
+   "id": "G18",
+   "type": "Vulnerability",
+   "mentions": [
+    "PrintNightmare (CVE-2021-1675)"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "G1",
+   "target": "G2",
+   "relation": "arrives through",
+   "chunk": 0,
+   "source_surface": "Conti",
+   "target_surface": "BazarLoader"
+  },
+  {
+   "source": "G2",
+   "target": "G3",
+   "relation": "delivered via",
+   "chunk": 0,
+   "source_surface": "BazarLoader",
+   "target_surface": "phishing emails"
+  },
+  {
+   "source": "G3",
+   "target": "G4",
+   "relation": "contains",
+   "chunk": 0,
+   "source_surface": "phishing emails",
+   "target_surface": "Google Drive link"
+  },
+  {
+   "source": "G5",
+   "target": "G6",
+   "relation": "exploits",
+   "chunk": 0,
+   "source_surface": "ransomware",
+   "target_surface": "CVE-2018-13379"
+  },
+  {
+   "source": "G5",
+   "target": "G7",
+   "relation": "exploits",
+   "chunk": 0,
+   "source_surface": "ransomware",
+   "target_surface": "CVE-2018-13374"
+  },
+  {
+   "source": "G6",
+   "target": "G8",
+   "relation": "targets",
+   "chunk": 0,
+   "source_surface": "CVE-2018-13379",
+   "target_surface": "FortiGate firewall"
+  },
+  {
+   "source": "G5",
+   "target": "G9",
+   "relation": "deploys",
+   "chunk": 0,
+   "source_surface": "ransomware",
+   "target_surface": "Cobalt Strike"
+  },
+  {
+   "source": "G1",
+   "target": "G10",
+   "relation": "arrives via exploitation of",
+   "chunk": 0,
+   "source_surface": "Conti",
+   "target_surface": "ProxyShell Microsoft Exchange vulnerabilities"
+  },
+  {
+   "source": "G1",
+   "target": "G11",
+   "relation": "uses",
+   "chunk": 0,
+   "source_surface": "Conti",
+   "target_surface": "Whoami"
+  },
+  {
+   "source": "G1",
+   "target": "G12",
+   "relation": "uses",
+   "chunk": 0,
+   "source_surface": "Conti",
+   "target_surface": "Nltest"
+  },
+  {
+   "source": "G1",
+   "target": "G13",
+   "relation": "uses",
+   "chunk": 0,
+   "source_surface": "Conti",
+   "target_surface": "Net"
+  },
+  {
+   "source": "G1",
+   "target": "G14",
+   "relation": "employs",
+   "chunk": 0,
+   "source_surface": "Conti",
+   "target_surface": "double extortion tactics"
+  },
+  {
+   "source": "G1",
+   "target": "G15",
+   "relation": "uses",
+   "chunk": 0,
+   "source_surface": "Conti",
+   "target_surface": "ShareFinder"
+  },
+  {
+   "source": "G1",
+   "target": "G16",
+   "relation": "relies on finding",
+   "chunk": 0,
+   "source_surface": "Conti",
+   "target_surface": "domain admin credentials"
+  },
+  {
+   "source": "G1",
+   "target": "G17",
+   "relation": "uses",
+   "chunk": 0,
+   "source_surface": "Conti",
+   "target_surface": "Zerologon (CVE-2020-1472)"
+  },
+  {
+   "source": "G1",
+   "target": "G18",
+   "relation": "uses",
+   "chunk": 0,
+   "source_surface": "Conti",
+   "target_surface": "PrintNightmare (CVE-2021-1675)"
+  }
+ ],
+ "triples": [
+  {
+   "subject": "Conti",
+   "relation": "arrives through",
+   "object": "BazarLoader",
+   "subject_surface": "Conti",
+   "object_surface": "BazarLoader",
+   "subject_mentions": [
+    "Conti"
+   ],
+   "object_mentions": [
+    "BazarLoader"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Malware"
+  },
+  {
+   "subject": "BazarLoader",
+   "relation": "delivered via",
+   "object": "phishing emails",
+   "subject_surface": "BazarLoader",
+   "object_surface": "phishing emails",
+   "subject_mentions": [
+    "BazarLoader"
+   ],
+   "object_mentions": [
+    "phishing emails"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Indicator:Email"
+  },
+  {
+   "subject": "phishing emails",
+   "relation": "contains",
+   "object": "Google Drive link",
+   "subject_surface": "phishing emails",
+   "object_surface": "Google Drive link",
+   "subject_mentions": [
+    "phishing emails"
+   ],
+   "object_mentions": [
+    "Google Drive link"
+   ],
+   "subject_type": "Indicator:Email",
+   "object_type": "Indicator:URL"
+  },
+  {
+   "subject": "ransomware",
+   "relation": "exploits",
+   "object": "CVE-2018-13379",
+   "subject_surface": "ransomware",
+   "object_surface": "CVE-2018-13379",
+   "subject_mentions": [
+    "ransomware"
+   ],
+   "object_mentions": [
+    "CVE-2018-13379"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Vulnerability"
+  },
+  {
+   "subject": "ransomware",
+   "relation": "exploits",
+   "object": "CVE-2018-13374",
+   "subject_surface": "ransomware",
+   "object_surface": "CVE-2018-13374",
+   "subject_mentions": [
+    "ransomware"
+   ],
+   "object_mentions": [
+    "CVE-2018-13374"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Vulnerability"
+  },
+  {
+   "subject": "CVE-2018-13379",
+   "relation": "targets",
+   "object": "FortiGate firewall",
+   "subject_surface": "CVE-2018-13379",
+   "object_surface": "FortiGate firewall",
+   "subject_mentions": [
+    "CVE-2018-13379"
+   ],
+   "object_mentions": [
+    "FortiGate firewall"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Exploit Target"
+  },
+  {
+   "subject": "ransomware",
+   "relation": "deploys",
+   "object": "Cobalt Strike",
+   "subject_surface": "ransomware",
+   "object_surface": "Cobalt Strike",
+   "subject_mentions": [
+    "ransomware"
+   ],
+   "object_mentions": [
+    "Cobalt Strike"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Tool"
+  },
+  {
+   "subject": "Conti",
+   "relation": "arrives via exploitation of",
+   "object": "ProxyShell Microsoft Exchange vulnerabilities",
+   "subject_surface": "Conti",
+   "object_surface": "ProxyShell Microsoft Exchange vulnerabilities",
+   "subject_mentions": [
+    "Conti"
+   ],
+   "object_mentions": [
+    "ProxyShell Microsoft Exchange vulnerabilities"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Vulnerability"
+  },
+  {
+   "subject": "Conti",
+   "relation": "uses",
+   "object": "Whoami",
+   "subject_surface": "Conti",
+   "object_surface": "Whoami",
+   "subject_mentions": [
+    "Conti"
+   ],
+   "object_mentions": [
+    "Whoami"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Tool"
+  },
+  {
+   "subject": "Conti",
+   "relation": "uses",
+   "object": "Nltest",
+   "subject_surface": "Conti",
+   "object_surface": "Nltest",
+   "subject_mentions": [
+    "Conti"
+   ],
+   "object_mentions": [
+    "Nltest"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Tool"
+  },
+  {
+   "subject": "Conti",
+   "relation": "uses",
+   "object": "Net",
+   "subject_surface": "Conti",
+   "object_surface": "Net",
+   "subject_mentions": [
+    "Conti"
+   ],
+   "object_mentions": [
+    "Net"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Tool"
+  },
+  {
+   "subject": "Conti",
+   "relation": "employs",
+   "object": "double extortion tactics",
+   "subject_surface": "Conti",
+   "object_surface": "double extortion tactics",
+   "subject_mentions": [
+    "Conti"
+   ],
+   "object_mentions": [
+    "double extortion tactics"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Malware Characteristic:Behavior"
+  },
+  {
+   "subject": "Conti",
+   "relation": "uses",
+   "object": "ShareFinder",
+   "subject_surface": "Conti",
+   "object_surface": "ShareFinder",
+   "subject_mentions": [
+    "Conti"
+   ],
+   "object_mentions": [
+    "ShareFinder"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Tool"
+  },
+  {
+   "subject": "Conti",
+   "relation": "relies on finding",
+   "object": "domain admin credentials",
+   "subject_surface": "Conti",
+   "object_surface": "domain admin credentials",
+   "subject_mentions": [
+    "Conti"
+   ],
+   "object_mentions": [
+    "domain admin credentials"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Credential"
+  },
+  {
+   "subject": "Conti",
+   "relation": "uses",
+   "object": "Zerologon (CVE-2020-1472)",
+   "subject_surface": "Conti",
+   "object_surface": "Zerologon (CVE-2020-1472)",
+   "subject_mentions": [
+    "Conti"
+   ],
+   "object_mentions": [
+    "Zerologon (CVE-2020-1472)"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Vulnerability"
+  },
+  {
+   "subject": "Conti",
+   "relation": "uses",
+   "object": "PrintNightmare (CVE-2021-1675)",
+   "subject_surface": "Conti",
+   "object_surface": "PrintNightmare (CVE-2021-1675)",
+   "subject_mentions": [
+    "Conti"
+   ],
+   "object_mentions": [
+    "PrintNightmare (CVE-2021-1675)"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Vulnerability"
+  }
+ ],
+ "merge_stats": {
+  "removed_by_cleaner": 0,
+  "similarity_backend": "basel/ATTACK-BERT"
+ },
+ "doc": "ransomware-spotlight-conti",
+ "n_chunks": 1,
+ "parse_failures": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "Conti can arrive in the system through BazarLoader, which is delivered via phishing emails containing a Google Drive link that downloads the malware.Alternatively, the ransomware can arrive via exploiting the the FortiGate firewall vulnerabilities CVE-2018-13379 and CVE-2018-13374. After successfully exploiting the application, the ransomware deploys Cobalt Strike to gain a foothold on the system. Conti can also arrive as a result of the exploitation of the ProxyShell Microsoft Exchange vulnerabilities. The Conti group uses tools such as Whoami, Nltest, and Net. These tools give the operators information about where they are in the system, and what rights and permissions they have. Since the operators employ double extortion tactics, they actively look for files to exfiltrate in the discovery stage. The threat actors use tools such as ShareFinder to identify the shares needed for exfiltration and ransomware deployment. Although the group mostly relies on finding the domain admin credentials to gain full access to the domain, they may also use a couple of exploits like Zerologon (CVE-2020-1472) and PrintNightmare (CVE-2021-1675), to elevate their privilege and further strengthen their foothold in the network.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C0_E1\",\n      \"type\": \"Attacker\",\n      \"mention\": \"Conti\"\n    },\n    {\n      \"id\": \"C0_E2\",\n      \"type\": \"Malware\",\n      \"mention\": \"BazarLoader\"\n    },\n    {\n      \"id\": \"C0_E3\",\n      \"type\": \"Indicator:Email\",\n      \"mention\": \"phishing emails\"\n    },\n    {\n      \"id\": \"C0_E4\",\n      \"type\": \"Indicator:URL\",\n      \"mention\": \"Google Drive link\"\n    },\n    {\n      \"id\": \"C0_E5\",\n      \"type\": \"Malware\",\n      \"mention\": \"ransomware\"\n    },\n    {\n      \"id\": \"C0_E6\",\n      \"type\": \"Vulnerability\",\n      \"mention\": \"CVE-2018-13379\"\n    },\n    {\n      \"id\": \"C0_E7\",\n      \"type\": \"Vulnerability\",\n      \"mention\": \"CVE-2018-13374\"\n    },\n    {\n      \"id\": \"C0_E8\",\n      \"type\": \"Exploit Target\",\n      \"mention\": \"FortiGate firewall\"\n    },\n    {\n      \"id\": \"C0_E9\",\n      \"type\": \"Tool\",\n      \"mention\": \"Cobalt Strike\"\n    },\n    {\n      \"id\": \"C0_E10\",\n      \"type\": \"Vulnerability\",\n      \"mention\": \"ProxyShell Microsoft Exchange vulnerabilities\"\n    },\n    {\n      \"id\": \"C0_E11\",\n      \"type\": \"Tool\",\n      \"mention\": \"Whoami\"\n    },\n    {\n      \"id\": \"C0_E12\",\n      \"type\": \"Tool\",\n      \"mention\": \"Nltest\"\n    },\n    {\n      \"id\": \"C0_E13\",\n      \"type\": \"Tool\",\n      \"mention\": \"Net\"\n    },\n    {\n      \"id\": \"C0_E14\",\n      \"type\": \"Malware Characteristic:Behavior\",\n      \"mention\": \"double extortion tactics\"\n    },\n    {\n      \"id\": \"C0_E15\",\n      \"type\": \"Tool\",\n      \"mention\": \"ShareFinder\"\n    },\n    {\n      \"id\": \"C0_E16\",\n      \"type\": \"Credential\",\n      \"mention\": \"domain admin credentials\"\n    },\n    {\n      \"id\": \"C0_E17\",\n      \"type\": \"Vulnerability\",\n      \"mention\": \"Zerologon (CVE-2020-1472)\"\n    },\n    {\n      \"id\": \"C0_E18\",\n      \"type\": \"Vulnerability\",\n      \"mention\": \"PrintNightmare (CVE-2021-1675)\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C0_E1\",\n      \"target\": \"C0_E2\",\n      \"relation_type\": \"arrives through\"\n    },\n    {\n      \"source\": \"C0_E2\",\n      \"target\": \"C0_E3\",\n      \"relation_type\": \"delivered via\"\n    },\n    {\n      \"source\": \"C0_E3\",\n      \"target\": \"C0_E4\",\n      \"relation_type\": \"contains\"\n    },\n    {\n      \"source\": \"C0_E5\",\n      \"target\": \"C0_E6\",\n      \"relation_type\": \"exploits\"\n    },\n    {\n      \"source\": \"C0_E5\",\n      \"target\": \"C0_E7\",\n      \"relation_type\": \"exploits\"\n    },\n    {\n      \"source\": \"C0_E6\",\n      \"target\": \"C0_E8\",\n      \"relation_type\": \"targets\"\n    },\n    {\n      \"source\": \"C0_E5\",\n      \"target\": \"C0_E9\",\n      \"relation_type\": \"deploys\"\n    },\n    {\n      \"source\": \"C0_E1\",\n      \"target\": \"C0_E10\",\n      \"relation_type\": \"arrives via exploitation of\"\n    },\n    {\n      \"source\": \"C0_E1\",\n      \"target\": \"C0_E11\",\n      \"relation_type\": \"uses\"\n    },\n    {\n      \"source\": \"C0_E1\",\n      \"target\": \"C0_E12\",\n      \"relation_type\": \"uses\"\n    },\n    {\n      \"source\": \"C0_E1\",\n      \"target\": \"C0_E13\",\n      \"relation_type\": \"uses\"\n    },\n    {\n      \"source\": \"C0_E1\",\n      \"target\": \"C0_E14\",\n      \"relation_type\": \"employs\"\n    },\n    {\n      \"source\": \"C0_E1\",\n      \"target\": \"C0_E15\",\n      \"relation_type\": \"uses\"\n    },\n    {\n      \"source\": \"C0_E1\",\n      \"target\": \"C0_E16\",\n      \"relation_type\": \"relies on finding\"\n    },\n    {\n      \"source\": \"C0_E1\",\n      \"target\": \"C0_E17\",\n      \"relation_type\": \"uses\"\n    },\n    {\n      \"source\": \"C0_E1\",\n      \"target\": \"C0_E18\",\n      \"relation_type\": \"uses\"\n    }\n  ]\n}",
+   "parse_error": null
+  }
+ ]
+}

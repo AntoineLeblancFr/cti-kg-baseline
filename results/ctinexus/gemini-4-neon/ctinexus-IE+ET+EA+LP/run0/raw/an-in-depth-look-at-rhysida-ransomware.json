@@ -1,0 +1,448 @@
+{
+ "text": "Rhysida ransomware came to public attention in May 2023. The group has been associated with several significant breaches, including an attack on the Chilean Army where they leaked stolen documents on their data leak site. The threat actor was also linked to an attack on Prospect Medical Holdings, impacting 17 hospitals and 166 clinics across the U.S. Following this attack, the U.S. Department of Health and Human Services (HC3) classified Rhysida as a substantial threat to the healthcare sector. Rhysida typically gains access to a victim's system through phishing tactics, followed by the use of Cobalt Strike for lateral movement within the system. Additionally, the threat actors use PsExec to deploy both PowerShell scripts and the Rhysida ransomware payload. The PowerShell script, known as g.ps1 and identified as Trojan.PS1.SILENTKILL.A, serves various purposes for the threat actors, including terminating antivirus processes and services, erasing shadow copies, altering remote desktop protocol (RDP) configurations, and modifying the active directory (AD) password. Notably, during the execution of the script (g.ps1), it appears that the threat actors updated it, ultimately leading to a PowerShell version of Rhysida ransomware. Rhysida uses a 4096-bit RSA key and AES-CTR for file encryption. After successfully encrypting files, it appends the .rhysida extension to them and deposits a ransom note named CriticalBreachDetected.pdf.",
+ "IE": {
+  "triplets": [
+   {
+    "subject": "Rhysida (Malware)",
+    "relation": "is a",
+    "object": "ransomware (Malware Type)"
+   },
+   {
+    "subject": "Rhysida (Malware)",
+    "relation": "came to public attention in",
+    "object": "May 2023 (Time)"
+   },
+   {
+    "subject": "Rhysida (Threat Actor)",
+    "relation": "attacked",
+    "object": "Chilean Army (Orginzation)"
+   },
+   {
+    "subject": "Rhysida (Threat Actor)",
+    "relation": "attacked",
+    "object": "Prospect Medical Holdings (Orginzation)"
+   },
+   {
+    "subject": "U.S. Department of Health and Human Services (Orginzation)",
+    "relation": "classified as a threat",
+    "object": "Rhysida (Threat Actor)"
+   },
+   {
+    "subject": "Rhysida (Threat Actor)",
+    "relation": "gains access via",
+    "object": "phishing (Attack Pattern)"
+   },
+   {
+    "subject": "Rhysida (Threat Actor)",
+    "relation": "uses for lateral movement",
+    "object": "Cobalt Strike (Application)"
+   },
+   {
+    "subject": "Rhysida (Malware)",
+    "relation": "performs",
+    "object": "file encryption (Attack Pattern)"
+   }
+  ],
+  "triples_count": 8,
+  "model_usage": {
+   "model": "gemini-4-neon",
+   "input": {
+    "tokens": 3831,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 2100,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 5931,
+    "cost": 0
+   }
+  },
+  "response_time": 60.46315407752991,
+  "Prompt": {
+   "prompt_template": "ie.jinja",
+   "demo_retriever": "kNN",
+   "demos": [
+    [
+     "in-depth-look-at-yanluowang-ransomware.json",
+     0.12090267903314837
+    ],
+    [
+     "new-ransomware-strains-cryptnet-mallox-and-xollam.json",
+     0.12418223354283683
+    ],
+    [
+     "fargo-ransomware-attacking-microsoft-sql-servers.json",
+     0.13429910751439347
+    ]
+   ],
+   "demo_number": 3,
+   "permutation": "asc"
+  }
+ },
+ "ET": {
+  "typed_triplets": [
+   {
+    "subject": {
+     "text": "Rhysida (Malware)",
+     "class": "Malware"
+    },
+    "relation": "is a",
+    "object": {
+     "text": "ransomware (Malware Type)",
+     "class": "Malware"
+    }
+   },
+   {
+    "subject": {
+     "text": "Rhysida (Malware)",
+     "class": "Malware"
+    },
+    "relation": "came to public attention in",
+    "object": {
+     "text": "May 2023 (Time)",
+     "class": "Time"
+    }
+   },
+   {
+    "subject": {
+     "text": "Rhysida (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "attacked",
+    "object": {
+     "text": "Chilean Army (Orginzation)",
+     "class": "Organization"
+    }
+   },
+   {
+    "subject": {
+     "text": "Rhysida (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "attacked",
+    "object": {
+     "text": "Prospect Medical Holdings (Orginzation)",
+     "class": "Organization"
+    }
+   },
+   {
+    "subject": {
+     "text": "U.S. Department of Health and Human Services (Orginzation)",
+     "class": "Organization"
+    },
+    "relation": "classified as a threat",
+    "object": {
+     "text": "Rhysida (Threat Actor)",
+     "class": "Attacker"
+    }
+   },
+   {
+    "subject": {
+     "text": "Rhysida (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "gains access via",
+    "object": {
+     "text": "phishing (Attack Pattern)",
+     "class": "This entity cannot be classified into any of the existing types"
+    }
+   },
+   {
+    "subject": {
+     "text": "Rhysida (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "uses for lateral movement",
+    "object": {
+     "text": "Cobalt Strike (Application)",
+     "class": "Tool"
+    }
+   },
+   {
+    "subject": {
+     "text": "Rhysida (Malware)",
+     "class": "Malware"
+    },
+    "relation": "performs",
+    "object": {
+     "text": "file encryption (Attack Pattern)",
+     "class": "Malware Characteristic:Behavior"
+    }
+   }
+  ],
+  "response_time": 21.99635910987854,
+  "model_usage": {
+   "model": "gemini-4-neon",
+   "input": {
+    "tokens": 1486,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 2746,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 4232,
+    "cost": 0
+   }
+  }
+ },
+ "EA": {
+  "aligned_triplets": [
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Rhysida (Malware)",
+     "mention_class": "Malware",
+     "entity_id": 0,
+     "mention_merged": [
+      "ransomware (Malware Type)"
+     ],
+     "entity_text": "Rhysida (Malware)"
+    },
+    "relation": "is a",
+    "object": {
+     "mention_id": 1,
+     "mention_text": "ransomware (Malware Type)",
+     "mention_class": "Malware",
+     "entity_id": 0,
+     "mention_merged": [
+      "Rhysida (Malware)"
+     ],
+     "entity_text": "Rhysida (Malware)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Rhysida (Malware)",
+     "mention_class": "Malware",
+     "entity_id": 0,
+     "mention_merged": [
+      "ransomware (Malware Type)"
+     ],
+     "entity_text": "Rhysida (Malware)"
+    },
+    "relation": "came to public attention in",
+    "object": {
+     "mention_id": 2,
+     "mention_text": "May 2023 (Time)",
+     "mention_class": "Time",
+     "entity_id": 1,
+     "mention_merged": [],
+     "entity_text": "May 2023 (Time)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 3,
+     "mention_text": "Rhysida (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 2,
+     "mention_merged": [],
+     "entity_text": "Rhysida (Threat Actor)"
+    },
+    "relation": "attacked",
+    "object": {
+     "mention_id": 4,
+     "mention_text": "Chilean Army (Orginzation)",
+     "mention_class": "Organization",
+     "entity_id": 3,
+     "mention_merged": [],
+     "entity_text": "Chilean Army (Orginzation)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 3,
+     "mention_text": "Rhysida (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 2,
+     "mention_merged": [],
+     "entity_text": "Rhysida (Threat Actor)"
+    },
+    "relation": "attacked",
+    "object": {
+     "mention_id": 5,
+     "mention_text": "Prospect Medical Holdings (Orginzation)",
+     "mention_class": "Organization",
+     "entity_id": 4,
+     "mention_merged": [
+      "U.S. Department of Health and Human Services (Orginzation)"
+     ],
+     "entity_text": "Prospect Medical Holdings (Orginzation)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 6,
+     "mention_text": "U.S. Department of Health and Human Services (Orginzation)",
+     "mention_class": "Organization",
+     "entity_id": 4,
+     "mention_merged": [
+      "Prospect Medical Holdings (Orginzation)"
+     ],
+     "entity_text": "Prospect Medical Holdings (Orginzation)"
+    },
+    "relation": "classified as a threat",
+    "object": {
+     "mention_id": 3,
+     "mention_text": "Rhysida (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 2,
+     "mention_merged": [],
+     "entity_text": "Rhysida (Threat Actor)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 3,
+     "mention_text": "Rhysida (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 2,
+     "mention_merged": [],
+     "entity_text": "Rhysida (Threat Actor)"
+    },
+    "relation": "gains access via",
+    "object": {
+     "mention_id": 7,
+     "mention_text": "phishing (Attack Pattern)",
+     "mention_class": "This entity cannot be classified into any of the existing types",
+     "entity_id": 5,
+     "mention_merged": [],
+     "entity_text": "phishing (Attack Pattern)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 3,
+     "mention_text": "Rhysida (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 2,
+     "mention_merged": [],
+     "entity_text": "Rhysida (Threat Actor)"
+    },
+    "relation": "uses for lateral movement",
+    "object": {
+     "mention_id": 8,
+     "mention_text": "Cobalt Strike (Application)",
+     "mention_class": "Tool",
+     "entity_id": 6,
+     "mention_merged": [],
+     "entity_text": "Cobalt Strike (Application)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Rhysida (Malware)",
+     "mention_class": "Malware",
+     "entity_id": 0,
+     "mention_merged": [
+      "ransomware (Malware Type)"
+     ],
+     "entity_text": "Rhysida (Malware)"
+    },
+    "relation": "performs",
+    "object": {
+     "mention_id": 9,
+     "mention_text": "file encryption (Attack Pattern)",
+     "mention_class": "Malware Characteristic:Behavior",
+     "entity_id": 7,
+     "mention_merged": [],
+     "entity_text": "file encryption (Attack Pattern)"
+    }
+   }
+  ],
+  "mentions_num": 10,
+  "entity_num": 8,
+  "model_usage": {
+   "model": "gpt-4.1",
+   "input": {
+    "tokens": 81,
+    "cost": 0.00016199999999999998
+   },
+   "output": {
+    "tokens": 0,
+    "cost": 0.0
+   },
+   "total": {
+    "tokens": 81,
+    "cost": 0.00016199999999999998
+   }
+  },
+  "response_time": 0.4599182605743408
+ },
+ "LP": {
+  "predicted_links": [
+   {
+    "subject": {
+     "entity_id": 0,
+     "mention_text": "Rhysida (Malware)"
+    },
+    "relation": "is deployed by",
+    "object": {
+     "mention_id": 3,
+     "mention_text": "Rhysida (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 2,
+     "mention_merged": [],
+     "entity_text": "Rhysida (Threat Actor)"
+    }
+   }
+  ],
+  "response_time": 10.039590835571289,
+  "model_usage": {
+   "model": "gemini-4-neon",
+   "input": {
+    "tokens": 1391,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 1043,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 2434,
+    "cost": 0
+   }
+  },
+  "topic_node": {
+   "mention_id": 3,
+   "mention_text": "Rhysida (Threat Actor)",
+   "mention_class": "Attacker",
+   "entity_id": 2,
+   "mention_merged": [],
+   "entity_text": "Rhysida (Threat Actor)"
+  },
+  "main_nodes": [
+   {
+    "mention_id": 0,
+    "mention_text": "Rhysida (Malware)",
+    "mention_class": "Malware",
+    "entity_id": 0,
+    "mention_merged": [
+     "ransomware (Malware Type)"
+    ],
+    "entity_text": "Rhysida (Malware)"
+   }
+  ],
+  "subgraphs": [
+   [
+    0,
+    1,
+    7
+   ],
+   [
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  ],
+  "subgraph_num": 2
+ }
+}

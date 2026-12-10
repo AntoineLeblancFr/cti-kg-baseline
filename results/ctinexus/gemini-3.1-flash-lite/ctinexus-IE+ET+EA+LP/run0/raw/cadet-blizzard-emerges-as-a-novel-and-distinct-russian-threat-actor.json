@@ -1,0 +1,447 @@
+{
+ "text": "Today, Microsoft Threat Intelligence is sharing updated details about techniques of a threat actor formerly tracked as DEV-0586\u2014a distinct Russian state-sponsored threat actor that has now been elevated to the name Cadet Blizzard. Microsoft assesses that Cadet Blizzard operations are associated with the Russian General Staff Main Intelligence Directorate (GRU) but are separate from other known and more established GRU-affiliated groups such as Forest Blizzard (STRONTIUM) and Seashell Blizzard (IRIDIUM). While Microsoft constantly tracks a number of activity groups with varying degrees of Russian government affiliation, the emergence of a novel GRU affiliated actor, particularly one which has conducted destructive cyber operations likely supporting broader military objectives in Ukraine, is a notable development in the Russian cyber threat landscape. A month before Russia invaded Ukraine, Cadet Blizzard foreshadowed future destructive activity when it created and deployed WhisperGate, a destructive capability that wipes Master Boot Records (MBRs), against Ukrainian government organizations. Cadet Blizzard is also linked to the defacements of several Ukrainian organization websites, as well as multiple operations, including the hack-and-leak forum known as \u201cFree Civilian\u201d.",
+ "IE": {
+  "triplets": [
+   {
+    "subject": "Cadet Blizzard",
+    "relation": "formerly tracked as",
+    "object": "DEV-0586"
+   },
+   {
+    "subject": "Cadet Blizzard",
+    "relation": "associated with",
+    "object": "Russian General Staff Main Intelligence Directorate (GRU)"
+   },
+   {
+    "subject": "Cadet Blizzard",
+    "relation": "conducted",
+    "object": "destructive cyber operations"
+   },
+   {
+    "subject": "Cadet Blizzard",
+    "relation": "created and deployed",
+    "object": "WhisperGate"
+   },
+   {
+    "subject": "WhisperGate",
+    "relation": "wipes",
+    "object": "Master Boot Records (MBRs)"
+   },
+   {
+    "subject": "WhisperGate",
+    "relation": "targeted",
+    "object": "Ukrainian government organizations"
+   },
+   {
+    "subject": "Cadet Blizzard",
+    "relation": "linked to",
+    "object": "defacements of several Ukrainian organization websites"
+   },
+   {
+    "subject": "Cadet Blizzard",
+    "relation": "linked to",
+    "object": "Free Civilian"
+   },
+   {
+    "subject": "Free Civilian",
+    "relation": "is a",
+    "object": "hack-and-leak forum"
+   }
+  ],
+  "triples_count": 9,
+  "model_usage": {
+   "model": "gemini-3.1-flash-lite",
+   "input": {
+    "tokens": 2117,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 346,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 2463,
+    "cost": 0
+   }
+  },
+  "response_time": 1.3993961811065674,
+  "Prompt": {
+   "prompt_template": "ie.jinja",
+   "demo_retriever": "kNN",
+   "demos": [
+    [
+     "midnight-blizzard-conducts-targeted-social-engineering-over-microsoft-teams.json",
+     0.16305686413492487
+    ],
+    [
+     "ukraine-remains-russias-biggest-cyber-focus-in-2023.json",
+     0.18270734755324525
+    ],
+    [
+     "star-blizzard-increases-sophistication-and-evasion-in-ongoing-attacks.json",
+     0.2493246479236236
+    ]
+   ],
+   "demo_number": 3,
+   "permutation": "asc"
+  }
+ },
+ "ET": {
+  "typed_triplets": [
+   {
+    "subject": {
+     "text": "Cadet Blizzard",
+     "class": "Attacker"
+    },
+    "relation": "formerly tracked as",
+    "object": {
+     "text": "DEV-0586",
+     "class": "Attacker"
+    }
+   },
+   {
+    "subject": {
+     "text": "Cadet Blizzard",
+     "class": "Attacker"
+    },
+    "relation": "associated with",
+    "object": {
+     "text": "Russian General Staff Main Intelligence Directorate (GRU)",
+     "class": "Organization"
+    }
+   },
+   {
+    "subject": {
+     "text": "Cadet Blizzard",
+     "class": "Attacker"
+    },
+    "relation": "conducted",
+    "object": {
+     "text": "destructive cyber operations",
+     "class": "Event"
+    }
+   },
+   {
+    "subject": {
+     "text": "Cadet Blizzard",
+     "class": "Attacker"
+    },
+    "relation": "created and deployed",
+    "object": {
+     "text": "WhisperGate",
+     "class": "Malware"
+    }
+   },
+   {
+    "subject": {
+     "text": "WhisperGate",
+     "class": "Malware"
+    },
+    "relation": "wipes",
+    "object": {
+     "text": "Master Boot Records (MBRs)",
+     "class": "Malware Characteristic:Capability"
+    }
+   },
+   {
+    "subject": {
+     "text": "WhisperGate",
+     "class": "Malware"
+    },
+    "relation": "targeted",
+    "object": {
+     "text": "Ukrainian government organizations",
+     "class": "Exploit Target"
+    }
+   },
+   {
+    "subject": {
+     "text": "Cadet Blizzard",
+     "class": "Attacker"
+    },
+    "relation": "linked to",
+    "object": {
+     "text": "defacements of several Ukrainian organization websites",
+     "class": "Event"
+    }
+   },
+   {
+    "subject": {
+     "text": "Cadet Blizzard",
+     "class": "Attacker"
+    },
+    "relation": "linked to",
+    "object": {
+     "text": "Free Civilian",
+     "class": "Organization"
+    }
+   },
+   {
+    "subject": {
+     "text": "Free Civilian",
+     "class": "Organization"
+    },
+    "relation": "is a",
+    "object": {
+     "text": "hack-and-leak forum",
+     "class": "Infrastructure"
+    }
+   }
+  ],
+  "response_time": 1.682624101638794,
+  "model_usage": {
+   "model": "gemini-3.1-flash-lite",
+   "input": {
+    "tokens": 1394,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 525,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 1919,
+    "cost": 0
+   }
+  }
+ },
+ "EA": {
+  "aligned_triplets": [
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Cadet Blizzard",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [],
+     "entity_text": "Cadet Blizzard"
+    },
+    "relation": "formerly tracked as",
+    "object": {
+     "mention_id": 1,
+     "mention_text": "DEV-0586",
+     "mention_class": "Attacker",
+     "entity_id": 1,
+     "mention_merged": [],
+     "entity_text": "DEV-0586"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Cadet Blizzard",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [],
+     "entity_text": "Cadet Blizzard"
+    },
+    "relation": "associated with",
+    "object": {
+     "mention_id": 2,
+     "mention_text": "Russian General Staff Main Intelligence Directorate (GRU)",
+     "mention_class": "Organization",
+     "entity_id": 3,
+     "mention_merged": [],
+     "entity_text": "Russian General Staff Main Intelligence Directorate (GRU)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Cadet Blizzard",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [],
+     "entity_text": "Cadet Blizzard"
+    },
+    "relation": "conducted",
+    "object": {
+     "mention_id": 3,
+     "mention_text": "destructive cyber operations",
+     "mention_class": "Event",
+     "entity_id": 4,
+     "mention_merged": [
+      "defacements of several Ukrainian organization websites"
+     ],
+     "entity_text": "destructive cyber operations"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Cadet Blizzard",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [],
+     "entity_text": "Cadet Blizzard"
+    },
+    "relation": "created and deployed",
+    "object": {
+     "mention_id": 4,
+     "mention_text": "WhisperGate",
+     "mention_class": "Malware",
+     "entity_id": 5,
+     "mention_merged": [],
+     "entity_text": "WhisperGate"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 4,
+     "mention_text": "WhisperGate",
+     "mention_class": "Malware",
+     "entity_id": 5,
+     "mention_merged": [],
+     "entity_text": "WhisperGate"
+    },
+    "relation": "wipes",
+    "object": {
+     "mention_id": 5,
+     "mention_text": "Master Boot Records (MBRs)",
+     "mention_class": "Malware Characteristic:Capability",
+     "entity_id": 6,
+     "mention_merged": [],
+     "entity_text": "Master Boot Records (MBRs)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 4,
+     "mention_text": "WhisperGate",
+     "mention_class": "Malware",
+     "entity_id": 5,
+     "mention_merged": [],
+     "entity_text": "WhisperGate"
+    },
+    "relation": "targeted",
+    "object": {
+     "mention_id": 6,
+     "mention_text": "Ukrainian government organizations",
+     "mention_class": "Exploit Target",
+     "entity_id": 7,
+     "mention_merged": [],
+     "entity_text": "Ukrainian government organizations"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Cadet Blizzard",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [],
+     "entity_text": "Cadet Blizzard"
+    },
+    "relation": "linked to",
+    "object": {
+     "mention_id": 7,
+     "mention_text": "defacements of several Ukrainian organization websites",
+     "mention_class": "Event",
+     "entity_id": 4,
+     "mention_merged": [
+      "destructive cyber operations"
+     ],
+     "entity_text": "destructive cyber operations"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Cadet Blizzard",
+     "mention_class": "Attacker",
+     "entity_id": 0,
+     "mention_merged": [],
+     "entity_text": "Cadet Blizzard"
+    },
+    "relation": "linked to",
+    "object": {
+     "mention_id": 8,
+     "mention_text": "Free Civilian",
+     "mention_class": "Organization",
+     "entity_id": 2,
+     "mention_merged": [],
+     "entity_text": "Free Civilian"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 8,
+     "mention_text": "Free Civilian",
+     "mention_class": "Organization",
+     "entity_id": 2,
+     "mention_merged": [],
+     "entity_text": "Free Civilian"
+    },
+    "relation": "is a",
+    "object": {
+     "mention_id": 9,
+     "mention_text": "hack-and-leak forum",
+     "mention_class": "Infrastructure",
+     "entity_id": 8,
+     "mention_merged": [],
+     "entity_text": "hack-and-leak forum"
+    }
+   }
+  ],
+  "mentions_num": 10,
+  "entity_num": 9,
+  "model_usage": {
+   "model": "gpt-4.1",
+   "input": {
+    "tokens": 52,
+    "cost": 0.000104
+   },
+   "output": {
+    "tokens": 0,
+    "cost": 0.0
+   },
+   "total": {
+    "tokens": 52,
+    "cost": 0.000104
+   }
+  },
+  "response_time": 0.45545291900634766
+ },
+ "LP": {
+  "predicted_links": [],
+  "response_time": 0,
+  "model_usage": {
+   "model": "gemini-3.1-flash-lite",
+   "input": {
+    "tokens": 0,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 0,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 0,
+    "cost": 0
+   }
+  },
+  "topic_node": {
+   "mention_id": 0,
+   "mention_text": "Cadet Blizzard",
+   "mention_class": "Attacker",
+   "entity_id": 0,
+   "mention_merged": [],
+   "entity_text": "Cadet Blizzard"
+  },
+  "main_nodes": [],
+  "subgraphs": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  ],
+  "subgraph_num": 1
+ }
+}

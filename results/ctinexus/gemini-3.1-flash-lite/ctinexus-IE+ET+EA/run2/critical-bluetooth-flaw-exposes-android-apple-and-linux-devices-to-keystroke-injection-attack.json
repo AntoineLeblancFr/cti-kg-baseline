@@ -1,0 +1,196 @@
+{
+ "doc": "critical-bluetooth-flaw-exposes-android-apple-and-linux-devices-to-keystroke-injection-attack",
+ "triples": [
+  {
+   "subject": "CVE-2023-45866",
+   "relation": "affects",
+   "object": "macOS",
+   "subject_mentions": [
+    "CVE-2023-45866"
+   ],
+   "object_mentions": [
+    "macOS",
+    "iOS",
+    "Android",
+    "targeted device"
+   ],
+   "subject_surface": "CVE-2023-45866",
+   "object_surface": "macOS",
+   "subject_type": "Vulnerability",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2023-45866",
+   "relation": "affects",
+   "object": "macOS",
+   "subject_mentions": [
+    "CVE-2023-45866"
+   ],
+   "object_mentions": [
+    "macOS",
+    "iOS",
+    "Android",
+    "targeted device"
+   ],
+   "subject_surface": "CVE-2023-45866",
+   "object_surface": "iOS",
+   "subject_type": "Vulnerability",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2023-45866",
+   "relation": "affects",
+   "object": "macOS",
+   "subject_mentions": [
+    "CVE-2023-45866"
+   ],
+   "object_mentions": [
+    "macOS",
+    "Android",
+    "iOS",
+    "targeted device"
+   ],
+   "subject_surface": "CVE-2023-45866",
+   "object_surface": "Android",
+   "subject_type": "Vulnerability",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2023-45866",
+   "relation": "affects",
+   "object": "macOS",
+   "subject_mentions": [
+    "CVE-2023-45866"
+   ],
+   "object_mentions": [
+    "macOS",
+    "Linux",
+    "iOS",
+    "Android"
+   ],
+   "subject_surface": "CVE-2023-45866",
+   "object_surface": "Linux",
+   "subject_type": "Vulnerability",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2023-45866",
+   "relation": "is a",
+   "object": "keystroke injection vulnerability",
+   "subject_mentions": [
+    "CVE-2023-45866"
+   ],
+   "object_mentions": [
+    "keystroke injection vulnerability"
+   ],
+   "subject_surface": "CVE-2023-45866",
+   "object_surface": "keystroke injection vulnerability",
+   "subject_type": "Vulnerability",
+   "object_type": "Malware Characteristic:Capability",
+   "stage": "EA"
+  },
+  {
+   "subject": "keystroke injection vulnerability",
+   "relation": "allows",
+   "object": "attacker",
+   "subject_mentions": [
+    "keystroke injection vulnerability"
+   ],
+   "object_mentions": [
+    "attacker"
+   ],
+   "subject_surface": "keystroke injection vulnerability",
+   "object_surface": "attacker",
+   "subject_type": "Malware Characteristic:Capability",
+   "object_type": "Attacker",
+   "stage": "EA"
+  },
+  {
+   "subject": "attacker",
+   "relation": "can control",
+   "object": "macOS",
+   "subject_mentions": [
+    "attacker"
+   ],
+   "object_mentions": [
+    "macOS",
+    "targeted device",
+    "iOS",
+    "Android"
+   ],
+   "subject_surface": "attacker",
+   "object_surface": "targeted device",
+   "subject_type": "Attacker",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2023-45866",
+   "relation": "exists in",
+   "object": "Bluetooth protocol",
+   "subject_mentions": [
+    "CVE-2023-45866"
+   ],
+   "object_mentions": [
+    "Bluetooth protocol"
+   ],
+   "subject_surface": "CVE-2023-45866",
+   "object_surface": "Bluetooth protocol",
+   "subject_type": "Vulnerability",
+   "object_type": "This entity cannot be classified into any of the existing types",
+   "stage": "EA"
+  },
+  {
+   "subject": "attacker",
+   "relation": "can pair",
+   "object": "emulated Bluetooth keyboard",
+   "subject_mentions": [
+    "attacker"
+   ],
+   "object_mentions": [
+    "emulated Bluetooth keyboard"
+   ],
+   "subject_surface": "attacker",
+   "object_surface": "emulated Bluetooth keyboard",
+   "subject_type": "Attacker",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "emulated Bluetooth keyboard",
+   "relation": "is implemented as",
+   "object": "Python script",
+   "subject_mentions": [
+    "emulated Bluetooth keyboard"
+   ],
+   "object_mentions": [
+    "Python script"
+   ],
+   "subject_surface": "emulated Bluetooth keyboard",
+   "object_surface": "Python script",
+   "subject_type": "Tool",
+   "object_type": "Indicator:File",
+   "stage": "EA"
+  },
+  {
+   "subject": "attacker",
+   "relation": "can inject",
+   "object": "keystrokes",
+   "subject_mentions": [
+    "attacker"
+   ],
+   "object_mentions": [
+    "keystrokes"
+   ],
+   "subject_surface": "attacker",
+   "object_surface": "keystrokes",
+   "subject_type": "Attacker",
+   "object_type": "Malware Characteristic:Behavior",
+   "stage": "EA"
+  }
+ ]
+}

@@ -1,0 +1,400 @@
+{
+ "nodes": [
+  {
+   "id": "T1119",
+   "mentions": [
+    "collecting data"
+   ]
+  },
+  {
+   "id": "T1027",
+   "mentions": [
+    "obfuscation",
+    "masked as encrypted files",
+    "wiper driver is embedded in its resources"
+   ]
+  },
+  {
+   "id": "T1622",
+   "mentions": [
+    "antidebugging"
+   ]
+  },
+  {
+   "id": "T1564",
+   "mentions": [
+    "antiforensic tricks"
+   ]
+  },
+  {
+   "id": "T1140",
+   "mentions": [
+    "decrypts the three resources",
+    "decrypted by the dropper",
+    "decrypts several strings in memory",
+    "decrypts two files",
+    "resource decrypted",
+    "worm component is extracted"
+   ]
+  },
+  {
+   "id": "T1105",
+   "mentions": [
+    "installs them on the system",
+    "drops the file key8854321.pub",
+    "retrieves the resources within the PE file",
+    "creates the file",
+    "files dropped on the system",
+    "wiper dropped on the system"
+   ]
+  },
+  {
+   "id": "T1543",
+   "mentions": [
+    "creates the service MaintenaceSrv",
+    "creates the new malicious service MaintenaceSrv",
+    "changes the configuration parameter of the service",
+    "creates the service",
+    "creates a service to run the driver"
+   ]
+  },
+  {
+   "id": "T1485",
+   "mentions": [
+    "runs the wiper",
+    "overwrites all data in all folders and disk sectors",
+    "wiper runs to destroy the data",
+    "overwrites every file"
+   ]
+  },
+  {
+   "id": "T1059",
+   "mentions": [
+    "runs the wiper"
+   ]
+  },
+  {
+   "id": "T1529",
+   "mentions": [
+    "reboots",
+    "forces the reboot"
+   ]
+  },
+  {
+   "id": "T1082",
+   "mentions": [
+    "gather information on the system"
+   ]
+  },
+  {
+   "id": "T1569",
+   "mentions": [
+    "enables the service RemoteRegistry"
+   ]
+  },
+  {
+   "id": "T1112",
+   "mentions": [
+    "remotely modify the registry",
+    "enabling the registry key LocalAccountTokenFilterPolicy"
+   ]
+  },
+  {
+   "id": "T1135",
+   "mentions": [
+    "checks whether the following shares exist"
+   ]
+  },
+  {
+   "id": "T1091",
+   "mentions": [
+    "copy itself and spread"
+   ]
+  },
+  {
+   "id": "T1007",
+   "mentions": [
+    "queries the service"
+   ]
+  },
+  {
+   "id": "T1106",
+   "mentions": [
+    "retrieves the resources within the PE file",
+    "LogonUser and ImpersonateLoggedOnUser",
+    "ImpersonateNamedPipeClient"
+   ]
+  },
+  {
+   "id": "T1070",
+   "mentions": [
+    "sets the time to August 2012"
+   ]
+  },
+  {
+   "id": "T1124",
+   "mentions": [
+    "date is briefly modified on the system"
+   ]
+  },
+  {
+   "id": "T1134",
+   "mentions": [
+    "elevates its privilege by impersonating the token"
+   ]
+  },
+  {
+   "id": "T1046",
+   "mentions": [
+    "scan for the local network"
+   ]
+  },
+  {
+   "id": "T1071",
+   "mentions": [
+    "connect to a potential control server"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "T1027",
+   "target": "T1119",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1027",
+   "target": "T1622",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1564",
+   "target": "T1622",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1140",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1543",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1543",
+   "target": "T1485",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1543",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1485",
+   "target": "T1529",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    1,
+    5
+   ]
+  },
+  {
+   "source": "T1027",
+   "target": "T1140",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    1,
+    5
+   ]
+  },
+  {
+   "source": "T1140",
+   "target": "T1082",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    1,
+    2
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1140",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1112",
+   "target": "T1569",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1135",
+   "target": "T1091",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1007",
+   "target": "T1106",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1070",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1070",
+   "target": "T1124",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1106",
+   "target": "T1134",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1134",
+   "target": "T1543",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1485",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1140",
+   "target": "T1543",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1046",
+   "target": "T1071",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  }
+ ],
+ "merge_stats": {
+  "invalid_technique": 0,
+  "invalid_relation": 0,
+  "self_pair": 5,
+  "dangling": 0
+ },
+ "doc": "r-961",
+ "n_chunks": 6,
+ "parse_failures": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "Shamoon is a dropper that carries three resources. The dropper is responsible for collecting data as well as embedding evasion techniques such as obfuscation, antidebugging, or antiforensic tricks. The dropper requires an argument to run. It decrypts the three resources and installs them on the system in the %System% folder. It also creates the service MaintenaceSrv, which runs the wiper.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"collecting data\": T1119 (Automated Collection)\n   - \"obfuscation\": T1027 (Obfuscated Files or Information)\n   - \"antidebugging\": T1622 (Debugger Evasion)\n   - \"antiforensic tricks\": T1564 (Hide Artifacts)\n   - \"decrypts the three resources\": T1140 (Deobfuscate/Decode Files or Information)\n   - \"installs them on the system\": T1105 (Ingress Tool Transfer)\n   - \"creates the service MaintenaceSrv\": T1543 (Create or Modify System Process)\n   - \"runs the wiper\": T1485 (Data Destruction)\n\n2. Temporal relations:\n   - The dropper performs collection and evasion (obfuscation, antidebugging, antiforensic) as part of its initial setup: C0_A1, C0_A2, C0_A3, C0_A4 are CONCURRENT.\n   - \"It decrypts... and installs\": Decryption happens before installation: C0_A5 NEXT C0_A6.\n   - \"creates the service... which runs the wiper\": Service creation leads to the execution of the wiper: C0_A7 NEXT C0_A8.\n   - The installation of resources is a prerequisite for the service creation: C0_A6 NEXT C0_A7.\n\n3. Check:\n   - All techniques are in the provided list.\n   - Relations follow the logical flow described in the text.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C0_A1\",\n      \"type\": \"T1119\",\n      \"mention\": \"collecting data\"\n    },\n    {\n      \"id\": \"C0_A2\",\n      \"type\": \"T1027\",\n      \"mention\": \"obfuscation\"\n    },\n    {\n      \"id\": \"C0_A3\",\n      \"type\": \"T1622\",\n      \"mention\": \"antidebugging\"\n    },\n    {\n      \"id\": \"C0_A4\",\n      \"type\": \"T1564\",\n      \"mention\": \"antiforensic tricks\"\n    },\n    {\n      \"id\": \"C0_A5\",\n      \"type\": \"T1140\",\n      \"mention\": \"decrypts the three resources\"\n    },\n    {\n      \"id\": \"C0_A6\",\n      \"type\": \"T1105\",\n      \"mention\": \"installs them on the system\"\n    },\n    {\n      \"id\": \"C0_A7\",\n      \"type\": \"T1543\",\n      \"mention\": \"creates the service MaintenaceSrv\"\n    },\n    {\n      \"id\": \"C0_A8\",\n      \"type\": \"T1485\",\n      \"mention\": \"runs the wiper\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C0_A1\",\n      \"target\": \"C0_A2\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C0_A2\",\n      \"target\": \"C0_A3\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C0_A3\",\n      \"target\": \"C0_A4\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C0_A5\",\n      \"target\": \"C0_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A6\",\n      \"target\": \"C0_A7\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A7\",\n      \"target\": \"C0_A8\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 1,
+   "text": "It also creates the service MaintenaceSrv, which runs the wiper. The typo in the service name eases detection. The Advanced Threat Research team has watched this service evolve over the years. The following tables highlight the differences: The wiper uses ElRawDisk.sys to access the user’s raw disk and overwrites all data in all folders and disk sectors, causing a critical state of the infected machine before it finally reboots. The result is either a blue screen or driver error that renders the machine unusable. The dropper contains other malicious components masked as encrypted files embedded in PE section. These resources are decrypted by the dropper and contain: - MNU: The communication module - LNG: The wiper component - PIC: The 64-bit version of the dropper Shamoon 2018 needs an argument to run and infect machines. It decrypts several strings in memory that gather information on the system and determine whether to drop the 32-bit or 64-bit version.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"creates the service MaintenaceSrv\": Persistence/Execution via service -> T1543.\n   - \"runs the wiper\": Execution of the wiper component -> T1059 (assuming script/binary execution).\n   - \"overwrites all data in all folders and disk sectors\": Data destruction -> T1485.\n   - \"reboots\": System reboot -> T1529.\n   - \"masked as encrypted files\": Obfuscated files -> T1027.\n   - \"decrypted by the dropper\": Deobfuscate/Decode files -> T1140.\n   - \"gather information on the system\": System information discovery -> T1082.\n\n2. Temporal relations:\n   - \"creates the service... which runs the wiper\": C1_A1 OVERLAP C1_A2.\n   - \"wiper... overwrites all data... before it finally reboots\": C1_A3 NEXT C1_A4.\n   - \"masked as encrypted files... decrypted by the dropper\": C1_A5 NEXT C1_A6.\n   - \"decrypts several strings... that gather information\": C1_A6 NEXT C1_A7.\n\n3. Check:\n   - C1_A1 (T1543) \"creates the service\"\n   - C1_A2 (T1059) \"runs the wiper\"\n   - C1_A3 (T1485) \"overwrites all data\"\n   - C1_A4 (T1529) \"reboots\"\n   - C1_A5 (T1027) \"masked as encrypted files\"\n   - C1_A6 (T1140) \"decrypted by the dropper\"\n   - C1_A7 (T1082) \"gather information\"\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C1_A1\",\n      \"type\": \"T1543\",\n      \"mention\": \"creates the service MaintenaceSrv\"\n    },\n    {\n      \"id\": \"C1_A2\",\n      \"type\": \"T1059\",\n      \"mention\": \"runs the wiper\"\n    },\n    {\n      \"id\": \"C1_A3\",\n      \"type\": \"T1485\",\n      \"mention\": \"overwrites all data in all folders and disk sectors\"\n    },\n    {\n      \"id\": \"C1_A4\",\n      \"type\": \"T1529\",\n      \"mention\": \"reboots\"\n    },\n    {\n      \"id\": \"C1_A5\",\n      \"type\": \"T1027\",\n      \"mention\": \"masked as encrypted files\"\n    },\n    {\n      \"id\": \"C1_A6\",\n      \"type\": \"T1140\",\n      \"mention\": \"decrypted by the dropper\"\n    },\n    {\n      \"id\": \"C1_A7\",\n      \"type\": \"T1082\",\n      \"mention\": \"gather information on the system\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C1_A1\",\n      \"target\": \"C1_A2\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C1_A3\",\n      \"target\": \"C1_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A5\",\n      \"target\": \"C1_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A6\",\n      \"target\": \"C1_A7\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 2,
+   "text": "It decrypts several strings in memory that gather information on the system and determine whether to drop the 32-bit or 64-bit version. It also drops the file key8854321.pub (MD5: 41f8cd9ac3fb6b1771177e5770537518) in the folder c:\\Windows\\Temp\\key8854321.pub. The malware decrypts two files used later: Shamoon enables the service RemoteRegistry, which allows a program to remotely modify the registry. It also disables remote user account control by enabling the registry key LocalAccountTokenFilterPolicy. The malware checks whether the following shares exist to copy itself and spread: Shamoon queries the service to retrieve specific information related to the LocalService account. It then retrieves the resources within the PE file to drop the components.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"decrypts several strings in memory\": Deobfuscation -> T1140.\n   - \"gather information on the system\": System Information Discovery -> T1082.\n   - \"drops the file key8854321.pub\": Ingress Tool Transfer -> T1105.\n   - \"decrypts two files\": Deobfuscation -> T1140.\n   - \"enables the service RemoteRegistry\": System Services -> T1569.\n   - \"remotely modify the registry\": Modify Registry -> T1112.\n   - \"disables remote user account control by enabling the registry key LocalAccountTokenFilterPolicy\": Modify Registry -> T1112.\n   - \"checks whether the following shares exist\": Network Share Discovery -> T1135.\n   - \"copy itself and spread\": Replication Through Removable Media (or lateral movement, but T1091 fits the \"copy/spread\" context) -> T1091.\n   - \"queries the service to retrieve specific information\": System Service Discovery -> T1007.\n   - \"retrieves the resources within the PE file to drop the components\": Native API (used to extract resources) -> T1106.\n\n2. Temporal relations:\n   - \"decrypts strings... gather information\": C2_A1 NEXT C2_A2.\n   - \"drops the file... decrypts two files\": C2_A3 NEXT C2_A4.\n   - \"enables the service... allows a program to remotely modify\": C2_A5 OVERLAP C2_A6.\n   - \"disables remote user account control... enabling the registry key\": C2_A7 (Modify Registry).\n   - \"checks whether the following shares exist... to copy itself\": C2_A8 NEXT C2_A9.\n   - \"queries the service... retrieves the resources\": C2_A10 NEXT C2_A11.\n\n3. Refinement:\n   - C2_A1 (T1140) NEXT C2_A2 (T1082).\n   - C2_A3 (T1105) NEXT C2_A4 (T1140).\n   - C2_A5 (T1569) OVERLAP C2_A6 (T1112).\n   - C2_A8 (T1135) NEXT C2_A9 (T1091).\n   - C2_A10 (T1007) NEXT C2_A11 (T1106).\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C2_A1\",\n      \"type\": \"T1140\",\n      \"mention\": \"decrypts several strings in memory\"\n    },\n    {\n      \"id\": \"C2_A2\",\n      \"type\": \"T1082\",\n      \"mention\": \"gather information on the system\"\n    },\n    {\n      \"id\": \"C2_A3\",\n      \"type\": \"T1105\",\n      \"mention\": \"drops the file key8854321.pub\"\n    },\n    {\n      \"id\": \"C2_A4\",\n      \"type\": \"T1140\",\n      \"mention\": \"decrypts two files\"\n    },\n    {\n      \"id\": \"C2_A5\",\n      \"type\": \"T1569\",\n      \"mention\": \"enables the service RemoteRegistry\"\n    },\n    {\n      \"id\": \"C2_A6\",\n      \"type\": \"T1112\",\n      \"mention\": \"remotely modify the registry\"\n    },\n    {\n      \"id\": \"C2_A7\",\n      \"type\": \"T1112\",\n      \"mention\": \"enabling the registry key LocalAccountTokenFilterPolicy\"\n    },\n    {\n      \"id\": \"C2_A8\",\n      \"type\": \"T1135\",\n      \"mention\": \"checks whether the following shares exist\"\n    },\n    {\n      \"id\": \"C2_A9\",\n      \"type\": \"T1091\",\n      \"mention\": \"copy itself and spread\"\n    },\n    {\n      \"id\": \"C2_A10\",\n      \"type\": \"T1007\",\n      \"mention\": \"queries the service\"\n    },\n    {\n      \"id\": \"C2_A11\",\n      \"type\": \"T1106\",\n      \"mention\": \"retrieves the resources within the PE file\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C2_A1\",\n      \"target\": \"C2_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A3\",\n      \"target\": \"C2_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A5\",\n      \"target\": \"C2_A6\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C2_A8\",\n      \"target\": \"C2_A9\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A10\",\n      \"target\": \"C2_A11\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 3,
+   "text": "It then retrieves the resources within the PE file to drop the components. Finding the location of the resource: Shamoon creates the file and sets the time to August 2012 as an antiforensic trick. It puts this date on any file it can destroy. The modification time can be used as an antiforensic trick to bypass detection based on the timeline, for example. We also observed that in some cases the date is briefly modified on the system, faking the date of each file. The files dropped on the system are stored in C:\\\\Windows\\System32\\.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"retrieves the resources within the PE file to drop the components\": Extracting embedded files -> T1105 (Ingress Tool Transfer).\n   - \"Shamoon creates the file\": File creation -> T1083 (File and Directory Discovery - as it relates to the creation/staging of files in the system). *Correction*: Creating files is often associated with T1105 or T1059, but given the context of dropping components, T1105 is appropriate.\n   - \"sets the time to August 2012 as an antiforensic trick\": Timestomping -> T1070 (Indicator Removal).\n   - \"date is briefly modified on the system\": Modifying system time -> T1124 (System Time Discovery - used here for evasion/antiforensics).\n\n2. Temporal relations:\n   - \"retrieves the resources... to drop the components\": The retrieval leads to the creation of files: C3_A1 NEXT C3_A2.\n   - \"Shamoon creates the file and sets the time\": The creation happens before the timestomping: C3_A2 NEXT C3_A3.\n   - \"date is briefly modified on the system\": This is a separate action related to the antiforensic process: C3_A3 CONCURRENT C3_A4.\n\n3. Refinement:\n   - C3_A1: \"retrieves the resources\" (T1105)\n   - C3_A2: \"creates the file\" (T1105)\n   - C3_A3: \"sets the time\" (T1070)\n   - C3_A4: \"date is briefly modified\" (T1124)\n\n4. Check:\n   - C3_A1 NEXT C3_A2 (Retrieval leads to creation)\n   - C3_A2 NEXT C3_A3 (Creation leads to timestomping)\n   - C3_A3 CONCURRENT C3_A4 (Both are antiforensic time-based actions)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C3_A1\",\n      \"type\": \"T1105\",\n      \"mention\": \"retrieves the resources within the PE file\"\n    },\n    {\n      \"id\": \"C3_A2\",\n      \"type\": \"T1105\",\n      \"mention\": \"creates the file\"\n    },\n    {\n      \"id\": \"C3_A3\",\n      \"type\": \"T1070\",\n      \"mention\": \"sets the time to August 2012\"\n    },\n    {\n      \"id\": \"C3_A4\",\n      \"type\": \"T1124\",\n      \"mention\": \"date is briefly modified on the system\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C3_A1\",\n      \"target\": \"C3_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A2\",\n      \"target\": \"C3_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A3\",\n      \"target\": \"C3_A4\",\n      \"relation_type\": \"CONCURRENT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 4,
+   "text": "The files dropped on the system are stored in C:\\\\Windows\\System32\\. Before creating the malicious service, Shamoon elevates its privilege by impersonating the token. It first uses LogonUser and ImpersonateLoggedOnUser, then ImpersonateNamedPipeClient. Metasploit uses a similar technique to elevate privileges. Elevating privileges is critical for malware to perform additional system modifications, which are usually restricted. Shamoon creates the new malicious service MaintenaceSrv. It creates the service with the option Autostart (StartType: 2) and runs the service with its own process (ServiceType: 0x10): If the service is already created, it changes the configuration parameter of the service with the previous configuration.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"files dropped on the system\": Ingress Tool Transfer -> T1105.\n   - \"elevates its privilege by impersonating the token\": Access Token Manipulation -> T1134.\n   - \"uses LogonUser and ImpersonateLoggedOnUser\": Native API -> T1106.\n   - \"ImpersonateNamedPipeClient\": Native API -> T1106.\n   - \"creates the new malicious service MaintenaceSrv\": Create or Modify System Process -> T1543.\n   - \"changes the configuration parameter of the service\": Create or Modify System Process -> T1543.\n\n2. Temporal relations:\n   - \"Before creating the malicious service, Shamoon elevates its privilege\": C4_A2 NEXT C4_A5.\n   - \"It first uses LogonUser... then ImpersonateNamedPipeClient\": C4_A3 NEXT C4_A4.\n   - \"elevates its privilege by impersonating the token... It first uses [APIs]\": C4_A3 OVERLAP C4_A2, C4_A4 OVERLAP C4_A2.\n   - \"If the service is already created, it changes the configuration\": C4_A5 NEXT C4_A6.\n\n3. Check:\n   - C4_A1 (T1105) - Dropping files.\n   - C4_A2 (T1134) - Privilege elevation via token.\n   - C4_A3 (T1106) - LogonUser/ImpersonateLoggedOnUser.\n   - C4_A4 (T1106) - ImpersonateNamedPipeClient.\n   - C4_A5 (T1543) - Create service.\n   - C4_A6 (T1543) - Modify service config.\n   - Relations: C4_A2 is the goal, achieved by C4_A3/C4_A4 (OVERLAP). C4_A2 happens before C4_A5 (NEXT). C4_A5 happens before C4_A6 (NEXT).\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C4_A1\",\n      \"type\": \"T1105\",\n      \"mention\": \"files dropped on the system\"\n    },\n    {\n      \"id\": \"C4_A2\",\n      \"type\": \"T1134\",\n      \"mention\": \"elevates its privilege by impersonating the token\"\n    },\n    {\n      \"id\": \"C4_A3\",\n      \"type\": \"T1106\",\n      \"mention\": \"LogonUser and ImpersonateLoggedOnUser\"\n    },\n    {\n      \"id\": \"C4_A4\",\n      \"type\": \"T1106\",\n      \"mention\": \"ImpersonateNamedPipeClient\"\n    },\n    {\n      \"id\": \"C4_A5\",\n      \"type\": \"T1543\",\n      \"mention\": \"creates the new malicious service MaintenaceSrv\"\n    },\n    {\n      \"id\": \"C4_A6\",\n      \"type\": \"T1543\",\n      \"mention\": \"changes the configuration parameter of the service\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C4_A3\",\n      \"target\": \"C4_A2\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C4_A4\",\n      \"target\": \"C4_A2\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C4_A3\",\n      \"target\": \"C4_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A2\",\n      \"target\": \"C4_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A5\",\n      \"target\": \"C4_A6\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 5,
+   "text": "It creates the service with the option Autostart (StartType: 2) and runs the service with its own process (ServiceType: 0x10): If the service is already created, it changes the configuration parameter of the service with the previous configuration. It finally finishes creating MaintenaceSrv: The wiper dropped on the system can have any one of the following names: Next the wiper runs to destroy the data. The wiper component is dropped into the System32 folder. It takes one parameter to run. The wiper driver is embedded in its resources. We can see the encrypted resources, 101, in this screenshot: The resource decrypted is the driver ElRawDisk.sys, which wipes the disk. Extracting the resource: This preceding file is not malicious but is considered risky because it is the original driver. The wiper creates a service to run the driver with the following command: sc create hdv_725x type= kernel start= demand binpath= WINDOWS\\hdv_725x.sys 2>&1 >nul The following screenshot shows the execution of this command: The malware overwrites every file in c:\\Windows\\System32, placing the machine in a critical state. All the files on the system are overwritten. The overwriting process: Finally, it forces the reboot with the following command: Once the system is rebooted it shows a blue screen: The worm component is extracted from the resources from the dropper. Destructive malware usually uses spreading techniques to infect machines as quickly as possible. The worm component can take the following names: We noticed the capability to scan for the local network and connect to a potential control server: Although the worm component can spread the dropper and connect to a remote server, the component was not used in this version.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"creates the service\": T1543 (Create or Modify System Process)\n   - \"changes the configuration parameter of the service\": T1543 (Create or Modify System Process)\n   - \"wiper dropped on the system\": T1105 (Ingress Tool Transfer)\n   - \"wiper runs to destroy the data\": T1485 (Data Destruction)\n   - \"wiper driver is embedded in its resources\": T1027 (Obfuscated Files or Information)\n   - \"resource decrypted is the driver\": T1140 (Deobfuscate/Decode Files or Information)\n   - \"creates a service to run the driver\": T1543 (Create or Modify System Process)\n   - \"overwrites every file in c:\\Windows\\System32\": T1485 (Data Destruction)\n   - \"forces the reboot\": T1529 (System Shutdown/Reboot)\n   - \"worm component is extracted\": T1140 (Deobfuscate/Decode Files or Information)\n   - \"scan for the local network\": T1046 (Network Service Discovery)\n   - \"connect to a potential control server\": T1071 (Application Layer Protocol)\n\n2. Temporal relations:\n   - \"creates the service\" then \"changes the configuration\": C5_A1 NEXT C5_A2.\n   - \"wiper dropped\" then \"wiper runs\": C5_A3 NEXT C5_A4.\n   - \"embedded in resources\" then \"resource decrypted\": C5_A5 NEXT C5_A6.\n   - \"creates a service\" to run the driver: C5_A6 NEXT C5_A7.\n   - \"overwrites every file\" (wiper action): C5_A4 OVERLAP C5_A8.\n   - \"forces the reboot\" after overwriting: C5_A8 NEXT C5_A9.\n   - \"scan for the local network\" and \"connect to a potential control server\" (worm component): C5_A11 CONCURRENT C5_A12.\n\n3. Check: All techniques are from the provided list. Relations follow the text flow.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C5_A1\",\n      \"type\": \"T1543\",\n      \"mention\": \"creates the service\"\n    },\n    {\n      \"id\": \"C5_A2\",\n      \"type\": \"T1543\",\n      \"mention\": \"changes the configuration parameter of the service\"\n    },\n    {\n      \"id\": \"C5_A3\",\n      \"type\": \"T1105\",\n      \"mention\": \"wiper dropped on the system\"\n    },\n    {\n      \"id\": \"C5_A4\",\n      \"type\": \"T1485\",\n      \"mention\": \"wiper runs to destroy the data\"\n    },\n    {\n      \"id\": \"C5_A5\",\n      \"type\": \"T1027\",\n      \"mention\": \"wiper driver is embedded in its resources\"\n    },\n    {\n      \"id\": \"C5_A6\",\n      \"type\": \"T1140\",\n      \"mention\": \"resource decrypted\"\n    },\n    {\n      \"id\": \"C5_A7\",\n      \"type\": \"T1543\",\n      \"mention\": \"creates a service to run the driver\"\n    },\n    {\n      \"id\": \"C5_A8\",\n      \"type\": \"T1485\",\n      \"mention\": \"overwrites every file\"\n    },\n    {\n      \"id\": \"C5_A9\",\n      \"type\": \"T1529\",\n      \"mention\": \"forces the reboot\"\n    },\n    {\n      \"id\": \"C5_A10\",\n      \"type\": \"T1140\",\n      \"mention\": \"worm component is extracted\"\n    },\n    {\n      \"id\": \"C5_A11\",\n      \"type\": \"T1046\",\n      \"mention\": \"scan for the local network\"\n    },\n    {\n      \"id\": \"C5_A12\",\n      \"type\": \"T1071\",\n      \"mention\": \"connect to a potential control server\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C5_A1\",\n      \"target\": \"C5_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A3\",\n      \"target\": \"C5_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A5\",\n      \"target\": \"C5_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A6\",\n      \"target\": \"C5_A7\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A4\",\n      \"target\": \"C5_A8\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C5_A8\",\n      \"target\": \"C5_A9\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A11\",\n      \"target\": \"C5_A12\",\n      \"relation_type\": \"CONCURRENT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  }
+ ]
+}

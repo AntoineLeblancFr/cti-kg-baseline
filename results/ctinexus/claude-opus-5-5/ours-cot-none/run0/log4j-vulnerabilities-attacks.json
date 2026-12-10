@@ -1,0 +1,354 @@
+{
+ "nodes": [
+  {
+   "id": "G1",
+   "type": "Exploit Target",
+   "mentions": [
+    "Log4j"
+   ]
+  },
+  {
+   "id": "G2",
+   "type": "Vulnerability",
+   "mentions": [
+    "CVE-2021-44228"
+   ]
+  },
+  {
+   "id": "G3",
+   "type": "Vulnerability",
+   "mentions": [
+    "CVE-2021-45046"
+   ]
+  },
+  {
+   "id": "G4",
+   "type": "Vulnerability",
+   "mentions": [
+    "CVE-2021-45105"
+   ]
+  },
+  {
+   "id": "G5",
+   "type": "Malware Characteristic:Capability",
+   "mentions": [
+    "remote code execution"
+   ]
+  },
+  {
+   "id": "G6",
+   "type": "Malware Characteristic:Capability",
+   "mentions": [
+    "denial of service"
+   ]
+  },
+  {
+   "id": "G7",
+   "type": "Vulnerability",
+   "mentions": [
+    "Log4Shell"
+   ]
+  },
+  {
+   "id": "G8",
+   "type": "Time",
+   "mentions": [
+    "December 9"
+   ]
+  },
+  {
+   "id": "G9",
+   "type": "Malware",
+   "mentions": [
+    "coin miners"
+   ]
+  },
+  {
+   "id": "G10",
+   "type": "Malware",
+   "mentions": [
+    "Dridex malware"
+   ]
+  },
+  {
+   "id": "G11",
+   "type": "Malware",
+   "mentions": [
+    "Conti"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "G2",
+   "target": "G1",
+   "relation": "is in",
+   "chunk": 0,
+   "source_surface": "CVE-2021-44228",
+   "target_surface": "Log4j"
+  },
+  {
+   "source": "G3",
+   "target": "G1",
+   "relation": "is in",
+   "chunk": 0,
+   "source_surface": "CVE-2021-45046",
+   "target_surface": "Log4j"
+  },
+  {
+   "source": "G4",
+   "target": "G1",
+   "relation": "is in",
+   "chunk": 0,
+   "source_surface": "CVE-2021-45105",
+   "target_surface": "Log4j"
+  },
+  {
+   "source": "G2",
+   "target": "G5",
+   "relation": "can lead to",
+   "chunk": 0,
+   "source_surface": "CVE-2021-44228",
+   "target_surface": "remote code execution"
+  },
+  {
+   "source": "G3",
+   "target": "G5",
+   "relation": "can lead to",
+   "chunk": 0,
+   "source_surface": "CVE-2021-45046",
+   "target_surface": "remote code execution"
+  },
+  {
+   "source": "G4",
+   "target": "G6",
+   "relation": "can lead to",
+   "chunk": 0,
+   "source_surface": "CVE-2021-45105",
+   "target_surface": "denial of service"
+  },
+  {
+   "source": "G2",
+   "target": "G7",
+   "relation": "dubbed",
+   "chunk": 0,
+   "source_surface": "CVE-2021-44228",
+   "target_surface": "Log4Shell"
+  },
+  {
+   "source": "G2",
+   "target": "G8",
+   "relation": "publicly disclosed on",
+   "chunk": 0,
+   "source_surface": "CVE-2021-44228",
+   "target_surface": "December 9"
+  },
+  {
+   "source": "G2",
+   "target": "G9",
+   "relation": "exploited to deploy",
+   "chunk": 0,
+   "source_surface": "CVE-2021-44228",
+   "target_surface": "coin miners"
+  },
+  {
+   "source": "G2",
+   "target": "G10",
+   "relation": "exploited to deploy",
+   "chunk": 0,
+   "source_surface": "CVE-2021-44228",
+   "target_surface": "Dridex malware"
+  },
+  {
+   "source": "G2",
+   "target": "G11",
+   "relation": "exploited to deploy",
+   "chunk": 0,
+   "source_surface": "CVE-2021-44228",
+   "target_surface": "Conti"
+  }
+ ],
+ "triples": [
+  {
+   "subject": "CVE-2021-44228",
+   "relation": "is in",
+   "object": "Log4j",
+   "subject_surface": "CVE-2021-44228",
+   "object_surface": "Log4j",
+   "subject_mentions": [
+    "CVE-2021-44228"
+   ],
+   "object_mentions": [
+    "Log4j"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Exploit Target"
+  },
+  {
+   "subject": "CVE-2021-45046",
+   "relation": "is in",
+   "object": "Log4j",
+   "subject_surface": "CVE-2021-45046",
+   "object_surface": "Log4j",
+   "subject_mentions": [
+    "CVE-2021-45046"
+   ],
+   "object_mentions": [
+    "Log4j"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Exploit Target"
+  },
+  {
+   "subject": "CVE-2021-45105",
+   "relation": "is in",
+   "object": "Log4j",
+   "subject_surface": "CVE-2021-45105",
+   "object_surface": "Log4j",
+   "subject_mentions": [
+    "CVE-2021-45105"
+   ],
+   "object_mentions": [
+    "Log4j"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Exploit Target"
+  },
+  {
+   "subject": "CVE-2021-44228",
+   "relation": "can lead to",
+   "object": "remote code execution",
+   "subject_surface": "CVE-2021-44228",
+   "object_surface": "remote code execution",
+   "subject_mentions": [
+    "CVE-2021-44228"
+   ],
+   "object_mentions": [
+    "remote code execution"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Malware Characteristic:Capability"
+  },
+  {
+   "subject": "CVE-2021-45046",
+   "relation": "can lead to",
+   "object": "remote code execution",
+   "subject_surface": "CVE-2021-45046",
+   "object_surface": "remote code execution",
+   "subject_mentions": [
+    "CVE-2021-45046"
+   ],
+   "object_mentions": [
+    "remote code execution"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Malware Characteristic:Capability"
+  },
+  {
+   "subject": "CVE-2021-45105",
+   "relation": "can lead to",
+   "object": "denial of service",
+   "subject_surface": "CVE-2021-45105",
+   "object_surface": "denial of service",
+   "subject_mentions": [
+    "CVE-2021-45105"
+   ],
+   "object_mentions": [
+    "denial of service"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Malware Characteristic:Capability"
+  },
+  {
+   "subject": "CVE-2021-44228",
+   "relation": "dubbed",
+   "object": "Log4Shell",
+   "subject_surface": "CVE-2021-44228",
+   "object_surface": "Log4Shell",
+   "subject_mentions": [
+    "CVE-2021-44228"
+   ],
+   "object_mentions": [
+    "Log4Shell"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Vulnerability"
+  },
+  {
+   "subject": "CVE-2021-44228",
+   "relation": "publicly disclosed on",
+   "object": "December 9",
+   "subject_surface": "CVE-2021-44228",
+   "object_surface": "December 9",
+   "subject_mentions": [
+    "CVE-2021-44228"
+   ],
+   "object_mentions": [
+    "December 9"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Time"
+  },
+  {
+   "subject": "CVE-2021-44228",
+   "relation": "exploited to deploy",
+   "object": "coin miners",
+   "subject_surface": "CVE-2021-44228",
+   "object_surface": "coin miners",
+   "subject_mentions": [
+    "CVE-2021-44228"
+   ],
+   "object_mentions": [
+    "coin miners"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Malware"
+  },
+  {
+   "subject": "CVE-2021-44228",
+   "relation": "exploited to deploy",
+   "object": "Dridex malware",
+   "subject_surface": "CVE-2021-44228",
+   "object_surface": "Dridex malware",
+   "subject_mentions": [
+    "CVE-2021-44228"
+   ],
+   "object_mentions": [
+    "Dridex malware"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Malware"
+  },
+  {
+   "subject": "CVE-2021-44228",
+   "relation": "exploited to deploy",
+   "object": "Conti",
+   "subject_surface": "CVE-2021-44228",
+   "object_surface": "Conti",
+   "subject_mentions": [
+    "CVE-2021-44228"
+   ],
+   "object_mentions": [
+    "Conti"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Malware"
+  }
+ ],
+ "merge_stats": {
+  "removed_by_cleaner": 0,
+  "similarity_backend": "basel/ATTACK-BERT"
+ },
+ "doc": "log4j-vulnerabilities-attacks",
+ "n_chunks": 1,
+ "parse_failures": 0,
+ "refusals": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "Log4j has been making headlines recently after the public disclosure of three critical vulnerabilities in the utility which can lead to remote code execution (CVE-2021-44228 and CVE-2021-45046) and denial of service (CVE-2021-45105). The initial remote code execution vulnerability (CVE-2021-44228) has been dubbed Log4Shell and has dominated cyber-security news ever since it was publicly disclosed on December 9. The vulnerability has been exploited to deploy a plethora of payloads like coin miners, Dridex malware, and even ransomware such as Conti.",
+   "raw": "<thinking>\n1. Entities and types:\n   - \"Log4j\" is the affected utility, typed Exploit Target.\n   - \"CVE-2021-44228\", \"CVE-2021-45046\" and \"CVE-2021-45105\" are Vulnerability.\n   - \"Log4Shell\" is also a Vulnerability; it is the name given to CVE-2021-44228.\n   - \"remote code execution\" and \"denial of service\" are Malware Characteristic:Capability, describing what the flaws can lead to.\n   - \"December 9\" is Time.\n   - \"coin miners\", \"Dridex malware\" and \"Conti\" are Malware.\n\n2. Facts stated by the text:\n   - The three vulnerabilities are in Log4j.\n   - CVE-2021-44228 and CVE-2021-45046 can lead to remote code execution.\n   - CVE-2021-45105 can lead to denial of service.\n   - CVE-2021-44228 is dubbed Log4Shell.\n   - It was publicly disclosed on December 9.\n   - It has been exploited to deploy coin miners, Dridex and Conti.\n\n3. Check: each relation follows a predicate from the text, runs from subject to object, and uses exact-substring mentions; no fact is invented.\n</thinking>\n<json>\n{\"entities\":[\n{\"id\":\"C0_E1\",\"type\":\"Exploit Target\",\"mention\":\"Log4j\"},\n{\"id\":\"C0_E2\",\"type\":\"Vulnerability\",\"mention\":\"CVE-2021-44228\"},\n{\"id\":\"C0_E3\",\"type\":\"Vulnerability\",\"mention\":\"CVE-2021-45046\"},\n{\"id\":\"C0_E4\",\"type\":\"Vulnerability\",\"mention\":\"CVE-2021-45105\"},\n{\"id\":\"C0_E5\",\"type\":\"Malware Characteristic:Capability\",\"mention\":\"remote code execution\"},\n{\"id\":\"C0_E6\",\"type\":\"Malware Characteristic:Capability\",\"mention\":\"denial of service\"},\n{\"id\":\"C0_E7\",\"type\":\"Vulnerability\",\"mention\":\"Log4Shell\"},\n{\"id\":\"C0_E8\",\"type\":\"Time\",\"mention\":\"December 9\"},\n{\"id\":\"C0_E9\",\"type\":\"Malware\",\"mention\":\"coin miners\"},\n{\"id\":\"C0_E10\",\"type\":\"Malware\",\"mention\":\"Dridex malware\"},\n{\"id\":\"C0_E11\",\"type\":\"Malware\",\"mention\":\"Conti\"}\n],\n\"relations\":[\n{\"source\":\"C0_E2\",\"target\":\"C0_E1\",\"relation_type\":\"is in\"},\n{\"source\":\"C0_E3\",\"target\":\"C0_E1\",\"relation_type\":\"is in\"},\n{\"source\":\"C0_E4\",\"target\":\"C0_E1\",\"relation_type\":\"is in\"},\n{\"source\":\"C0_E2\",\"target\":\"C0_E5\",\"relation_type\":\"can lead to\"},\n{\"source\":\"C0_E3\",\"target\":\"C0_E5\",\"relation_type\":\"can lead to\"},\n{\"source\":\"C0_E4\",\"target\":\"C0_E6\",\"relation_type\":\"can lead to\"},\n{\"source\":\"C0_E2\",\"target\":\"C0_E7\",\"relation_type\":\"dubbed\"},\n{\"source\":\"C0_E2\",\"target\":\"C0_E8\",\"relation_type\":\"publicly disclosed on\"},\n{\"source\":\"C0_E2\",\"target\":\"C0_E9\",\"relation_type\":\"exploited to deploy\"},\n{\"source\":\"C0_E2\",\"target\":\"C0_E10\",\"relation_type\":\"exploited to deploy\"},\n{\"source\":\"C0_E2\",\"target\":\"C0_E11\",\"relation_type\":\"exploited to deploy\"}\n]}\n</json>",
+   "parse_error": null
+  }
+ ]
+}

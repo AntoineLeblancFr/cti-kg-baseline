@@ -1,0 +1,821 @@
+{
+ "nodes": [
+  {
+   "id": "T1204",
+   "mentions": [
+    "Word successfully opens this RTF file",
+    "run ... these self-extracting RAR files"
+   ]
+  },
+  {
+   "id": "T1203",
+   "mentions": [
+    "triggers the vulnerability",
+    "buffer is filled with shellcode"
+   ]
+  },
+  {
+   "id": "T1059",
+   "mentions": [
+    "buffer is filled with shellcode",
+    "execute a second piece of shellcode"
+   ]
+  },
+  {
+   "id": "T1057",
+   "mentions": [
+    "find the handle of the open document file",
+    "iterating through all the system’s handles",
+    "checking if the handle’s PID matches"
+   ]
+  },
+  {
+   "id": "T1106",
+   "mentions": [
+    "NtQuerySystemInformation",
+    "mapped with the CreateFileMapping function",
+    "invoked using the CreateThread function",
+    "GetWindowsDirectoryW",
+    "changes its protection to PAGE_EXECUTE_READWRITE",
+    "uses CreateThread to execute its content",
+    "executes the function at that address",
+    "calls its only export, DllEntry"
+   ]
+  },
+  {
+   "id": "T1083",
+   "mentions": [
+    "document is copied to a temporary folder",
+    "randomly chooses a folder name"
+   ]
+  },
+  {
+   "id": "T1005",
+   "mentions": [
+    "last 12 bytes of the document are read",
+    "reads the dropped file",
+    "drops ... 2018 thich thong lac.jpg",
+    "SFX archive dumping a legitimate, decoy document"
+   ]
+  },
+  {
+   "id": "T1082",
+   "mentions": [
+    "query its resources",
+    "extract the FileDescription field"
+   ]
+  },
+  {
+   "id": "T1140",
+   "mentions": [
+    "stage’s 0x102 resource is parsed",
+    "unpacked its payload",
+    "decrypts (AES-256-CBC) and decompresses it (LZMA)",
+    "decrypts its only resource"
+   ]
+  },
+  {
+   "id": "T1105",
+   "mentions": [
+    "files are dropped",
+    "drop the legitimate AcroTranscoder binary",
+    "drop and execute DLL files",
+    "malware drops {9ec60ada-a200-4159-b310-8071892ed0c3}.ocx",
+    "drops db293b825dcc419ba7dc2c49fa2757ee.dll",
+    "malicious OCX file"
+   ]
+  },
+  {
+   "id": "T1564",
+   "mentions": [
+    "creation times are changed",
+    "creates a hidden task",
+    "removing the names from the helper DLLs"
+   ]
+  },
+  {
+   "id": "T1036",
+   "mentions": [
+    "dropped as TCPSVCS.exe",
+    "dropped as TCPSVCS.exe which is in fact Adobe’s legitimate AcroTranscoder.exe",
+    "use common document icons",
+    "description (Version Info) states it’s a “JPEG Image”",
+    "application name of the task is %windir%\\System32\\control.exe"
+   ]
+  },
+  {
+   "id": "T1027",
+   "mentions": [
+    "large contiguous buffer of random data is placed inside the executable",
+    "overwrites it with do-nothing instructions",
+    "NOP sled",
+    "filling executables with random data",
+    "self-extracting (SFX) archives"
+   ]
+  },
+  {
+   "id": "T1480",
+   "mentions": [
+    "resource 0x101 of the dropper contains two 32-bit integers that dictate how the persistence should be implemented",
+    "creates a mutex"
+   ]
+  },
+  {
+   "id": "T1543",
+   "mentions": [
+    "persistence through the service"
+   ]
+  },
+  {
+   "id": "T1112",
+   "mentions": [
+    "registry value WOW64 of the new service key is set to 4",
+    "sets the registry value",
+    "the “AppX” registry key changed"
+   ]
+  },
+  {
+   "id": "T1053",
+   "mentions": [
+    "scheduled task is created",
+    "daily task",
+    "creating a task named BackgroundUploadTask[junk].job",
+    "creating a task named BackgroundUploadTask"
+   ]
+  },
+  {
+   "id": "T1098",
+   "mentions": [
+    "sets the account information"
+   ]
+  },
+  {
+   "id": "T1574",
+   "mentions": [
+    "side-loading the DLLs",
+    "DLL side-loading"
+   ]
+  },
+  {
+   "id": "T1559",
+   "mentions": [
+    "creates a mutex"
+   ]
+  },
+  {
+   "id": "T1033",
+   "mentions": [
+    "current username"
+   ]
+  },
+  {
+   "id": "T1001",
+   "mentions": [
+    "configuration of the malware is still encrypted in a PE resource",
+    "encrypted configuration embedded",
+    "mutex encoding string"
+   ]
+  },
+  {
+   "id": "T1218",
+   "mentions": [
+    "regsvr32.exe"
+   ]
+  },
+  {
+   "id": "T1012",
+   "mentions": [
+    "reads this very same value"
+   ]
+  },
+  {
+   "id": "T1620",
+   "mentions": [
+    "resource is read and executed",
+    "loads it into memory and executes DllEntry"
+   ]
+  },
+  {
+   "id": "T1074",
+   "mentions": [
+    "binary data will be written to either %appdata%\\Intel\\logs\\BackgroundUploadTask.cpl or %windir%\\System32\\BackgroundUploadTask.cpl"
+   ]
+  },
+  {
+   "id": "T1129",
+   "mentions": [
+    "loads that DLL"
+   ]
+  },
+  {
+   "id": "T1566",
+   "mentions": [
+    "infection vector used was an SFX archive"
+   ]
+  },
+  {
+   "id": "T1070",
+   "mentions": [
+    "OceanLotus uses fake timestamps",
+    "uses fake timestamps"
+   ]
+  },
+  {
+   "id": "T1221",
+   "mentions": [
+    "builder that reuses the same templates"
+   ]
+  },
+  {
+   "id": "T1608",
+   "mentions": [
+    "stopped packaging the third DLL"
+   ]
+  },
+  {
+   "id": "T1583",
+   "mentions": [
+    "new C&C servers"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "T1204",
+   "target": "T1203",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1203",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    0,
+    1
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1057",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1057",
+   "target": "T1106",
+   "label": "OVERLAP",
+   "votes": 2,
+   "chunks": [
+    1,
+    2
+   ]
+  },
+  {
+   "source": "T1057",
+   "target": "T1083",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1083",
+   "target": "T1005",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1005",
+   "target": "T1106",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1082",
+   "target": "T1083",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1083",
+   "target": "T1106",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1140",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1564",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1105",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1027",
+   "target": "T1036",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1480",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1027",
+   "target": "T1480",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1543",
+   "target": "T1112",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1053",
+   "target": "T1564",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1564",
+   "target": "T1098",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1053",
+   "target": "T1574",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1574",
+   "target": "T1106",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1106",
+   "target": "T1027",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1027",
+   "target": "T1559",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1033",
+   "target": "T1559",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1480",
+   "target": "T1005",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1005",
+   "target": "T1140",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1106",
+   "target": "T1140",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1027",
+   "target": "T1574",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1574",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1027",
+   "target": "T1036",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1204",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1204",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1005",
+   "target": "T1105",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1218",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  },
+  {
+   "source": "T1112",
+   "target": "T1218",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  },
+  {
+   "source": "T1112",
+   "target": "T1012",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  },
+  {
+   "source": "T1012",
+   "target": "T1106",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  },
+  {
+   "source": "T1106",
+   "target": "T1620",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1620",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    12
+   ]
+  },
+  {
+   "source": "T1620",
+   "target": "T1140",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    12
+   ]
+  },
+  {
+   "source": "T1140",
+   "target": "T1074",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    12
+   ]
+  },
+  {
+   "source": "T1074",
+   "target": "T1053",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    12
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1053",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    13
+   ]
+  },
+  {
+   "source": "T1140",
+   "target": "T1129",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    13
+   ]
+  },
+  {
+   "source": "T1129",
+   "target": "T1106",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    13
+   ]
+  },
+  {
+   "source": "T1566",
+   "target": "T1005",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    14
+   ]
+  },
+  {
+   "source": "T1005",
+   "target": "T1105",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    14
+   ]
+  },
+  {
+   "source": "T1005",
+   "target": "T1070",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    14
+   ]
+  },
+  {
+   "source": "T1070",
+   "target": "T1105",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    14
+   ]
+  },
+  {
+   "source": "T1564",
+   "target": "T1608",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    15
+   ]
+  },
+  {
+   "source": "T1608",
+   "target": "T1112",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    15
+   ]
+  },
+  {
+   "source": "T1001",
+   "target": "T1112",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    15
+   ]
+  },
+  {
+   "source": "T1112",
+   "target": "T1583",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    15
+   ]
+  }
+ ],
+ "merge_stats": {
+  "invalid_technique": 0,
+  "invalid_relation": 0,
+  "self_pair": 3,
+  "dangling": 0
+ },
+ "doc": "r-1040",
+ "n_chunks": 16,
+ "parse_failures": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "This document FW Report on demonstration of former CNRP in Republic of Korea.doc (SHA-1: D1357B284C951470066AAA7A8228190B88A5C7C3) is similar to the one mentioned in the article above, and also interesting as it really targets people interested in Cambodian politics (the CNRP – Cambodia National Rescue Party – political party was dissolved in late 2017). Despite its .doc extension, the document is actually in RTF format (see Figure 1), contains many garbage groups, and is also malformed. Despite the presence of malformed elements, Word successfully opens this RTF file. As seen in (Figure 2), at offset 0xC00 there is an EQNOLEFILEHDR structure, followed by the MTEF header and then an MTEF record (Figure 3) for a font. An overflow in the name field is possible because its size isn’t checked before being copied. A name that is too long triggers the vulnerability. As seen in the RTF file content (offset 0xC26 in Figure 2), the buffer is filled with shellcode followed by a NOP (0x90) sled and the return address 0x402114.",
+   "raw": "<thinking>\n1.  **Actions and their techniques:**\n    *   \"Word successfully opens this RTF file\": The user opens a malicious document -> T1204 (User Execution).\n    *   \"An overflow in the name field is possible... A name that is too long triggers the vulnerability\": Exploitation of the RTF parser -> T1203 (Exploitation for Client Execution).\n    *   \"the buffer is filled with shellcode\": The shellcode is present in the file to be executed upon exploitation -> T1059 (Command and Scripting Interpreter - as shellcode is the payload for execution).\n\n2.  **Temporal relations:**\n    *   The user opens the file (T1204) which then triggers the vulnerability (T1203): C0_A1 NEXT C0_A2.\n    *   The exploitation (T1203) allows the execution of the shellcode (T1059): C0_A2 NEXT C0_A3.\n\n3.  **Check:**\n    *   T1204: User Execution (Matches \"Word successfully opens\").\n    *   T1203: Exploitation for Client Execution (Matches \"triggers the vulnerability\").\n    *   T1059: Command and Scripting Interpreter (Matches \"shellcode\").\n    *   Relations are logical and follow the flow of the exploit chain described.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C0_A1\",\n      \"type\": \"T1204\",\n      \"mention\": \"Word successfully opens this RTF file\"\n    },\n    {\n      \"id\": \"C0_A2\",\n      \"type\": \"T1203\",\n      \"mention\": \"triggers the vulnerability\"\n    },\n    {\n      \"id\": \"C0_A3\",\n      \"type\": \"T1059\",\n      \"mention\": \"buffer is filled with shellcode\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C0_A1\",\n      \"target\": \"C0_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A2\",\n      \"target\": \"C0_A3\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 1,
+   "text": "As seen in the RTF file content (offset 0xC26 in Figure 2), the buffer is filled with shellcode followed by a NOP (0x90) sled and the return address 0x402114. That address is a gadget in EQNEDT32.exe pointing to a RET instruction. This results in EIP pointing at the beginning of the name field which contains the shellcode. The address 0x45BD3C stores a variable that is dereferenced until it reaches a pointer to the currently loaded MTEFData structure. That is where the rest of the shellcode resides. The purpose of the shellcode is to execute a second piece of shellcode, embedded inside the open document. First, the initial shellcode tries to find the handle of the open document file by iterating through all the system’s handles (NtQuerySystemInformation with the SystemExtendedHandleInformation argument) and checking if the handle’s PID matches the PID of a WinWord process and if the document was opened with the following access mask: 0x12019F.",
+   "raw": "<thinking>\n1.  **Actions and their techniques:**\n    *   \"buffer is filled with shellcode\": This is the delivery of the exploit payload -> T1203 (Exploitation for Client Execution).\n    *   \"execute a second piece of shellcode\": Execution of the payload -> T1059 (Command and Scripting Interpreter - shellcode execution).\n    *   \"find the handle of the open document file\": Discovery of system handles -> T1057 (Process Discovery) or T1082 (System Information Discovery). Given the context of iterating handles to find a specific file/process, T1057 is the most appropriate fit for identifying the WinWord process.\n    *   \"iterating through all the system’s handles (NtQuerySystemInformation...)\": This is a direct call to a native API to perform the discovery -> T1106 (Native API).\n\n2.  **Temporal relations:**\n    *   The shellcode is delivered (C1_A1) before it is executed (C1_A2).\n    *   The execution of the shellcode (C1_A2) is the trigger for the discovery process (C1_A3).\n    *   The discovery process (C1_A3) is performed *using* the Native API (C1_A4). Therefore, C1_A3 and C1_A4 overlap.\n\n3.  **Refining techniques:**\n    *   C1_A1: T1203 (Exploitation for Client Execution)\n    *   C1_A2: T1059 (Command and Scripting Interpreter)\n    *   C1_A3: T1057 (Process Discovery)\n    *   C1_A4: T1106 (Native API)\n\n4.  **Check:**\n    *   C1_A1 NEXT C1_A2\n    *   C1_A2 NEXT C1_A3\n    *   C1_A3 OVERLAP C1_A4\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C1_A1\",\n      \"type\": \"T1203\",\n      \"mention\": \"buffer is filled with shellcode\"\n    },\n    {\n      \"id\": \"C1_A2\",\n      \"type\": \"T1059\",\n      \"mention\": \"execute a second piece of shellcode\"\n    },\n    {\n      \"id\": \"C1_A3\",\n      \"type\": \"T1057\",\n      \"mention\": \"find the handle of the open document file\"\n    },\n    {\n      \"id\": \"C1_A4\",\n      \"type\": \"T1106\",\n      \"mention\": \"NtQuerySystemInformation\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C1_A1\",\n      \"target\": \"C1_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A2\",\n      \"target\": \"C1_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A3\",\n      \"target\": \"C1_A4\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 2,
+   "text": "First, the initial shellcode tries to find the handle of the open document file by iterating through all the system’s handles (NtQuerySystemInformation with the SystemExtendedHandleInformation argument) and checking if the handle’s PID matches the PID of a WinWord process and if the document was opened with the following access mask: 0x12019F. To confirm it found the right handle and not the handle of another open document, the content of the file is mapped with the CreateFileMapping function and the shellcode checks if the last four bytes of the document are “yyyy“; this technique is called “Egg Hunting”. Once it finds a match, the document is copied to a temporary folder (GetTempPath) as ole.dll. Then the last 12 bytes of the document are read. The 32-bit value between the AABBCCDD and yyyy markers is the offset to the next shellcode. It is invoked using the CreateThread function. The extracted shellcode is the same that the OceanLotus group has been using for a while now.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"iterating through all the system’s handles\": System discovery/Process discovery -> T1057.\n   - \"checking if the handle’s PID matches the PID of a WinWord process\": Process discovery -> T1057.\n   - \"content of the file is mapped with the CreateFileMapping function\": Native API usage -> T1106.\n   - \"document is copied to a temporary folder\": File discovery/collection -> T1083.\n   - \"last 12 bytes of the document are read\": Data from local system -> T1005.\n   - \"invoked using the CreateThread function\": Native API/Process execution -> T1106.\n\n2. Temporal relations:\n   - \"iterating through all the system’s handles\" and \"checking if the handle’s PID matches\": These are part of the same discovery process, occurring concurrently -> C2_A1 CONCURRENT C2_A2.\n   - \"Once it finds a match, the document is copied\": C2_A2 NEXT C2_A4.\n   - \"Then the last 12 bytes of the document are read\": C2_A4 NEXT C2_A5.\n   - \"It is invoked using the CreateThread function\": C2_A5 NEXT C2_A6.\n   - \"content of the file is mapped\": This is used to confirm the handle, so it overlaps with the discovery/check process -> C2_A2 OVERLAP C2_A3.\n\n3. Refinement:\n   - C2_A1: T1057 (iterating handles)\n   - C2_A2: T1057 (checking PID)\n   - C2_A3: T1106 (CreateFileMapping)\n   - C2_A4: T1083 (copying document)\n   - C2_A5: T1005 (reading bytes)\n   - C2_A6: T1106 (CreateThread)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C2_A1\",\n      \"type\": \"T1057\",\n      \"mention\": \"iterating through all the system’s handles\"\n    },\n    {\n      \"id\": \"C2_A2\",\n      \"type\": \"T1057\",\n      \"mention\": \"checking if the handle’s PID matches\"\n    },\n    {\n      \"id\": \"C2_A3\",\n      \"type\": \"T1106\",\n      \"mention\": \"mapped with the CreateFileMapping function\"\n    },\n    {\n      \"id\": \"C2_A4\",\n      \"type\": \"T1083\",\n      \"mention\": \"document is copied to a temporary folder\"\n    },\n    {\n      \"id\": \"C2_A5\",\n      \"type\": \"T1005\",\n      \"mention\": \"last 12 bytes of the document are read\"\n    },\n    {\n      \"id\": \"C2_A6\",\n      \"type\": \"T1106\",\n      \"mention\": \"invoked using the CreateThread function\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C2_A1\",\n      \"target\": \"C2_A2\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C2_A2\",\n      \"target\": \"C2_A3\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C2_A2\",\n      \"target\": \"C2_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A4\",\n      \"target\": \"C2_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A5\",\n      \"target\": \"C2_A6\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 3,
+   "text": "The extracted shellcode is the same that the OceanLotus group has been using for a while now. The Python emulator script we released in March 2018 still works to dump the next stage. The filenames and directories are chosen dynamically. The code randomly selects the filename of an executable or DLL file located in C:\\Windows\\system32. It will then query its resources and extract the FileDescription field to use as a folder name. If this does not work, the code randomly chooses a folder name from the %ProgramFiles% or C:\\Windows (from GetWindowsDirectoryW) directories. It avoids using a name that may clash with existing files by making sure it does not contain: windows, Microsoft, desktop, system, system32 or syswow64.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"query its resources\": The malware queries the resources of files in system32 -> T1082 (System Information Discovery).\n   - \"extract the FileDescription field\": The malware reads metadata from files -> T1082 (System Information Discovery).\n   - \"randomly chooses a folder name from the %ProgramFiles% or C:\\Windows\": The malware discovers directories -> T1083 (File and Directory Discovery).\n   - \"GetWindowsDirectoryW\": The malware calls a native API to find the Windows directory -> T1106 (Native API).\n\n2. Temporal relations:\n   - \"query its resources and extract the FileDescription field\": These are part of the same discovery process, occurring concurrently.\n   - \"If this does not work, the code randomly chooses a folder name\": The directory discovery happens after the resource query fails.\n   - \"GetWindowsDirectoryW\": This is used to support the directory discovery process.\n\n3. Refinement:\n   - C3_A1: \"query its resources\" (T1082)\n   - C3_A2: \"extract the FileDescription field\" (T1082)\n   - C3_A3: \"randomly chooses a folder name\" (T1083)\n   - C3_A4: \"GetWindowsDirectoryW\" (T1106)\n   - C3_A1 CONCURRENT C3_A2 (Part of the same resource inspection logic).\n   - C3_A1 NEXT C3_A3 (Fallback logic).\n   - C3_A4 OVERLAP C3_A3 (The API call is used to perform the directory discovery).\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C3_A1\",\n      \"type\": \"T1082\",\n      \"mention\": \"query its resources\"\n    },\n    {\n      \"id\": \"C3_A2\",\n      \"type\": \"T1082\",\n      \"mention\": \"extract the FileDescription field\"\n    },\n    {\n      \"id\": \"C3_A3\",\n      \"type\": \"T1083\",\n      \"mention\": \"randomly chooses a folder name\"\n    },\n    {\n      \"id\": \"C3_A4\",\n      \"type\": \"T1106\",\n      \"mention\": \"GetWindowsDirectoryW\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C3_A1\",\n      \"target\": \"C3_A2\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C3_A1\",\n      \"target\": \"C3_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A4\",\n      \"target\": \"C3_A3\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 4,
+   "text": "It avoids using a name that may clash with existing files by making sure it does not contain: windows, Microsoft, desktop, system, system32 or syswow64. If the directory already exists, the directory name is appended with “NLS_{6 digits}”. The stage’s 0x102 resource is parsed and the files are dropped in either %ProgramFiles% or %AppData% in the randomly chosen folder. The creation times are changed to have the same values as kernel32.dll. For example, here is a folder and a list of files created by picking the C:\\Windows\\system32\\TCPSVCS.exe executable as a source of data. The structure of the resource 0x102 in the dropper is quite complex. In a nutshell, it contains: - filenames - files’ size and content - compression format ( COMPRESSION_FORMAT_LZNT1 used by RtlDecompressBuffer function) The first file is dropped as TCPSVCS.exe which is in fact Adobe’s legitimate AcroTranscoder.exe (according to its FileDescription, SHA-1: 2896738693A8F36CC7AD83EF1FA46F82F32BE5A3).",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"The stage’s 0x102 resource is parsed\": The malware processes its internal resource to extract data -> T1140 (Deobfuscate/Decode Files or Information).\n   - \"the files are dropped in either %ProgramFiles% or %AppData%\": Writing files to the system -> T1105 (Ingress Tool Transfer).\n   - \"The creation times are changed to have the same values as kernel32.dll\": Modifying file metadata to hide artifacts -> T1564 (Hide Artifacts).\n   - \"The first file is dropped as TCPSVCS.exe which is in fact Adobe’s legitimate AcroTranscoder.exe\": Using a legitimate name for a malicious file -> T1036 (Masquerading).\n\n2. Temporal relations:\n   - \"The stage’s 0x102 resource is parsed and the files are dropped\": Parsing leads to dropping -> C4_A1 NEXT C4_A2.\n   - \"the files are dropped... The creation times are changed\": Modification happens after the file is dropped -> C4_A2 NEXT C4_A3.\n   - \"The first file is dropped as TCPSVCS.exe\": The masquerading happens at the moment of dropping -> C4_A2 OVERLAP C4_A4.\n\n3. Check:\n   - C4_A1 (T1140) -> C4_A2 (T1105)\n   - C4_A2 (T1105) -> C4_A3 (T1564)\n   - C4_A2 (T1105) OVERLAP C4_A4 (T1036)\n   - All techniques are from the provided list.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C4_A1\",\n      \"type\": \"T1140\",\n      \"mention\": \"stage’s 0x102 resource is parsed\"\n    },\n    {\n      \"id\": \"C4_A2\",\n      \"type\": \"T1105\",\n      \"mention\": \"files are dropped\"\n    },\n    {\n      \"id\": \"C4_A3\",\n      \"type\": \"T1564\",\n      \"mention\": \"creation times are changed\"\n    },\n    {\n      \"id\": \"C4_A4\",\n      \"type\": \"T1036\",\n      \"mention\": \"dropped as TCPSVCS.exe\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C4_A1\",\n      \"target\": \"C4_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A2\",\n      \"target\": \"C4_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A2\",\n      \"target\": \"C4_A4\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 5,
+   "text": "In a nutshell, it contains: - filenames - files’ size and content - compression format ( COMPRESSION_FORMAT_LZNT1 used by RtlDecompressBuffer function) The first file is dropped as TCPSVCS.exe which is in fact Adobe’s legitimate AcroTranscoder.exe (according to its FileDescription, SHA-1: 2896738693A8F36CC7AD83EF1FA46F82F32BE5A3). You may have noticed that the file size of some DLLs exceeds 11MB. This is because a large contiguous buffer of random data is placed inside the executable. It is possibly a way to evade detection by some security products. The resource 0x101 of the dropper contains two 32-bit integers that dictate how the persistence should be implemented. The value of the first one specifies how the malware will achieve persistence without administrator privileges. The value of the second integer specifies how the malware should try to achieve persistence if it runs with elevated privileges.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"The first file is dropped as TCPSVCS.exe which is in fact Adobe’s legitimate AcroTranscoder.exe\": The adversary is using a legitimate file name to hide the malicious file -> T1036 (Masquerading).\n   - \"a large contiguous buffer of random data is placed inside the executable\": This is done to evade detection -> T1027 (Obfuscated Files or Information).\n   - \"The resource 0x101 of the dropper contains two 32-bit integers that dictate how the persistence should be implemented\": The malware is determining its persistence method based on privileges -> T1480 (Execution Guardrails).\n\n2. Temporal/Logical relations:\n   - The masquerading (T1036) is the act of dropping the file as a legitimate name.\n   - The obfuscation (T1027) is applied to the file to evade detection.\n   - The execution guardrails (T1480) are used to determine the persistence logic.\n   - The text implies the dropper (containing the obfuscated data and the guardrails) is the mechanism used to perform the masquerading. Therefore, these actions are occurring in the same phase of the attack (preparation/deployment).\n\n3. Check:\n   - C5_A1 (T1036): Masquerading.\n   - C5_A2 (T1027): Obfuscated Files or Information.\n   - C5_A3 (T1480): Execution Guardrails.\n   - Relations: Since these are all components of the dropper's logic/execution, they are CONCURRENT.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C5_A1\",\n      \"type\": \"T1036\",\n      \"mention\": \"dropped as TCPSVCS.exe which is in fact Adobe’s legitimate AcroTranscoder.exe\"\n    },\n    {\n      \"id\": \"C5_A2\",\n      \"type\": \"T1027\",\n      \"mention\": \"large contiguous buffer of random data is placed inside the executable\"\n    },\n    {\n      \"id\": \"C5_A3\",\n      \"type\": \"T1480\",\n      \"mention\": \"resource 0x101 of the dropper contains two 32-bit integers that dictate how the persistence should be implemented\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C5_A1\",\n      \"target\": \"C5_A2\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C5_A1\",\n      \"target\": \"C5_A3\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C5_A2\",\n      \"target\": \"C5_A3\",\n      \"relation_type\": \"CONCURRENT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 6,
+   "text": "The value of the second integer specifies how the malware should try to achieve persistence if it runs with elevated privileges. The service name is the filename without extension; the display name is the folder name but if it already exists then the string “Revision 1” is appended (the number is incremented until it finds an unused name). The operators made sure the persistence through the service would be resilient: on service failure, the service should restart after 1 second. Then, the registry value WOW64 of the new service key is set to 4 which indicates that it’s a 32-bit service. The scheduled task is created via several COM interfaces: ITaskScheduler, ITask, ITaskTrigger, IPersistFile and ITaskScheduler. Essentially, the malware creates a hidden task, sets the account information with the current user or the administrator information and sets the trigger. This is a daily task with a duration of 24 hours and the interval between two executions is set to 10 minutes, which means it will run all the time.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"persistence through the service\": Creating a service for persistence -> T1543.\n   - \"service should restart after 1 second\": Modifying service configuration/behavior -> T1543 (already covered by service creation, but let's focus on the registry modification).\n   - \"registry value WOW64 of the new service key is set to 4\": Modifying registry -> T1112.\n   - \"scheduled task is created\": Creating a scheduled task -> T1053.\n   - \"creates a hidden task\": Hiding artifacts -> T1564.\n   - \"sets the account information\": Account manipulation/configuration -> T1098.\n   - \"sets the trigger\": Configuring the task trigger -> T1053 (part of the task creation process).\n\n2. Temporal relations:\n   - \"persistence through the service... Then, the registry value... is set\": C6_A1 NEXT C6_A2.\n   - \"The scheduled task is created... the malware creates a hidden task\": These are part of the same process, the task creation involves hiding it -> C6_A3 OVERLAP C6_A4.\n   - \"creates a hidden task... sets the account information\": C6_A4 NEXT C6_A5.\n\n3. Refinement:\n   - C6_A1: T1543 (Create or Modify System Process - Service)\n   - C6_A2: T1112 (Modify Registry)\n   - C6_A3: T1053 (Scheduled Task/Job)\n   - C6_A4: T1564 (Hide Artifacts)\n   - C6_A5: T1098 (Account Manipulation)\n\n4. Check:\n   - C6_A1 NEXT C6_A2 (Service creation then registry modification).\n   - C6_A3 OVERLAP C6_A4 (Creating the task and hiding it are concurrent/overlapping steps in the task setup).\n   - C6_A4 NEXT C6_A5 (Hiding the task then setting account info).\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C6_A1\",\n      \"type\": \"T1543\",\n      \"mention\": \"persistence through the service\"\n    },\n    {\n      \"id\": \"C6_A2\",\n      \"type\": \"T1112\",\n      \"mention\": \"registry value WOW64 of the new service key is set to 4\"\n    },\n    {\n      \"id\": \"C6_A3\",\n      \"type\": \"T1053\",\n      \"mention\": \"scheduled task is created\"\n    },\n    {\n      \"id\": \"C6_A4\",\n      \"type\": \"T1564\",\n      \"mention\": \"creates a hidden task\"\n    },\n    {\n      \"id\": \"C6_A5\",\n      \"type\": \"T1098\",\n      \"mention\": \"sets the account information\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C6_A1\",\n      \"target\": \"C6_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C6_A3\",\n      \"target\": \"C6_A4\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C6_A4\",\n      \"target\": \"C6_A5\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 7,
+   "text": "This is a daily task with a duration of 24 hours and the interval between two executions is set to 10 minutes, which means it will run all the time. In our example, the executable TCPSVCS.exe (AcroTranscoder.exe) is legitimate software side-loading the DLLs that were dropped with it. In this case, the Flash Video Extension.dll is the interesting one. Its DLLMain function just calls a single function. Some opaque predicates are present: After these deceptive checks, the code gets the .text section of TCPSVCS.exe, changes its protection to PAGE_EXECUTE_READWRITE and overwrites it with do-nothing instructions that have no side effects: At the end, a CALL instruction to the address of the function FLVCore::Uninitialize(void) exported by Flash Video Extension.dll is appended. This means that, after loading the malicious DLL, when the runtime calls WinMain in TCPSVCS.exe, the instruction pointer will point to the NOP sled, which will eventually call FLVCore::Uninitialize(void), the next stage. This function simply creates a mutex starting with{181C8480-A975-411C-AB0A-630DB8B0A221}and followed by the current username.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"daily task with a duration of 24 hours... interval... 10 minutes\": Scheduled task/job -> T1053.\n   - \"side-loading the DLLs\": Hijack Execution Flow -> T1574.\n   - \"changes its protection to PAGE_EXECUTE_READWRITE\": Native API (VirtualProtect) -> T1106.\n   - \"overwrites it with do-nothing instructions\": Obfuscated Files or Information (NOP sled) -> T1027.\n   - \"creates a mutex\": Inter-Process Communication -> T1559.\n   - \"followed by the current username\": System Owner/User Discovery -> T1033.\n\n2. Temporal relations:\n   - The task is scheduled to run the executable: C7_A1 NEXT C7_A2.\n   - The side-loading leads to the execution of the DLL code: C7_A2 NEXT C7_A3.\n   - The memory protection change is performed to facilitate the overwrite: C7_A3 NEXT C7_A4.\n   - The NOP sled (T1027) is used to redirect execution to the next stage: C7_A4 NEXT C7_A5.\n   - The mutex creation (T1559) uses the username (T1033) as part of its name: C7_A6 OVERLAP C7_A7.\n   - The final stage (mutex creation) happens after the NOP sled execution: C7_A5 NEXT C7_A6.\n\n3. Check:\n   - T1053 (Scheduled Task), T1574 (Hijack Execution Flow), T1106 (Native API), T1027 (Obfuscated Files), T1559 (IPC), T1033 (System Owner/User Discovery). All valid.\n   - Relations follow the logical flow described in the text.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C7_A1\",\n      \"type\": \"T1053\",\n      \"mention\": \"daily task\"\n    },\n    {\n      \"id\": \"C7_A2\",\n      \"type\": \"T1574\",\n      \"mention\": \"side-loading the DLLs\"\n    },\n    {\n      \"id\": \"C7_A3\",\n      \"type\": \"T1106\",\n      \"mention\": \"changes its protection to PAGE_EXECUTE_READWRITE\"\n    },\n    {\n      \"id\": \"C7_A4\",\n      \"type\": \"T1027\",\n      \"mention\": \"overwrites it with do-nothing instructions\"\n    },\n    {\n      \"id\": \"C7_A5\",\n      \"type\": \"T1027\",\n      \"mention\": \"NOP sled\"\n    },\n    {\n      \"id\": \"C7_A6\",\n      \"type\": \"T1559\",\n      \"mention\": \"creates a mutex\"\n    },\n    {\n      \"id\": \"C7_A7\",\n      \"type\": \"T1033\",\n      \"mention\": \"current username\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C7_A1\",\n      \"target\": \"C7_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C7_A2\",\n      \"target\": \"C7_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C7_A3\",\n      \"target\": \"C7_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C7_A4\",\n      \"target\": \"C7_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C7_A5\",\n      \"target\": \"C7_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C7_A6\",\n      \"target\": \"C7_A7\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 8,
+   "text": "This function simply creates a mutex starting with{181C8480-A975-411C-AB0A-630DB8B0A221}and followed by the current username. Then, it reads the dropped file with the .db3 extension, which contains position-independent code, and uses CreateThread to execute its content. The content of the .db3 file is shellcode commonly used by OceanLotus. Again, we successfully unpacked its payload using the emulator script we published on GitHub. The script extracts the final stage. This component is the backdoor that we already analysed in this white paper: OceanLotus: Old techniques, new backdoor. It is recognizable as such from the GUID {A96B020F-0000-466F-A96D-A91BBF8EAC96} that is present in the binary.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"creates a mutex\": This is a common technique for persistence or execution guardrails/evasion. In the context of malware, it is often used to ensure only one instance runs or to check for sandbox environments. T1480 (Execution Guardrails) fits best for mutex-based checks.\n   - \"reads the dropped file with the .db3 extension\": Accessing a file on the local system -> T1005.\n   - \"uses CreateThread to execute its content\": This is a native API call used to execute code (shellcode) within a process -> T1106.\n   - \"unpacked its payload\": Deobfuscating/decoding the file content -> T1140.\n\n2. Temporal relations:\n   - \"creates a mutex... Then, it reads the dropped file\": C8_A1 NEXT C8_A2.\n   - \"reads the dropped file... and uses CreateThread to execute its content\": C8_A2 NEXT C8_A3.\n   - \"unpacked its payload\": This happens before the execution of the final stage/backdoor. The text implies the unpacking is a prerequisite for the backdoor component. Since the text describes the process of the malware, the unpacking (T1140) is a prerequisite for the execution (T1106).\n\n3. Refinement:\n   - C8_A1 (T1480): \"creates a mutex\"\n   - C8_A2 (T1005): \"reads the dropped file\"\n   - C8_A3 (T1140): \"unpacked its payload\"\n   - C8_A4 (T1106): \"uses CreateThread to execute its content\"\n\n   Relations:\n   - C8_A1 NEXT C8_A2\n   - C8_A2 NEXT C8_A3\n   - C8_A3 OVERLAP C8_A4 (The unpacking is the process of preparing the code that is then executed via CreateThread).\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C8_A1\",\n      \"type\": \"T1480\",\n      \"mention\": \"creates a mutex\"\n    },\n    {\n      \"id\": \"C8_A2\",\n      \"type\": \"T1005\",\n      \"mention\": \"reads the dropped file\"\n    },\n    {\n      \"id\": \"C8_A3\",\n      \"type\": \"T1140\",\n      \"mention\": \"unpacked its payload\"\n    },\n    {\n      \"id\": \"C8_A4\",\n      \"type\": \"T1106\",\n      \"mention\": \"uses CreateThread to execute its content\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C8_A1\",\n      \"target\": \"C8_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C8_A2\",\n      \"target\": \"C8_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C8_A3\",\n      \"target\": \"C8_A4\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 9,
+   "text": "It is recognizable as such from the GUID {A96B020F-0000-466F-A96D-A91BBF8EAC96} that is present in the binary. The configuration of the malware is still encrypted in a PE resource. It contains almost the same configuration but the C&C servers are different from the ones that were already published: Once again OceanLotus showcases a large combination of techniques to stay under the radar. They came back with a “better” version of the infection process. By choosing random names and filling executables with random data, they reduce the number of reliable IoCs (hash-based and filename-based). Moreover, since they’re using DLL side-loading, the attackers only have to drop the legitimate AcroTranscoder binary as-is. After using RTF files, the group started using self-extracting (SFX) archives that use common document icons in an attempt to further mislead their victims.",
+   "raw": "<thinking>\n1.  **Analyze Actions and Techniques:**\n    *   \"configuration of the malware is still encrypted in a PE resource\": Data Obfuscation -> T1001.\n    *   \"filling executables with random data\": Obfuscated Files or Information -> T1027.\n    *   \"using DLL side-loading\": Hijack Execution Flow -> T1574.\n    *   \"drop the legitimate AcroTranscoder binary\": Ingress Tool Transfer -> T1105.\n    *   \"using self-extracting (SFX) archives\": Obfuscated Files or Information -> T1027.\n    *   \"use common document icons\": Masquerading -> T1036.\n\n2.  **Temporal Relations:**\n    *   \"By choosing random names and filling executables with random data... Moreover, since they’re using DLL side-loading, the attackers only have to drop...\": These are concurrent strategies used to facilitate the infection.\n    *   \"After using RTF files, the group started using self-extracting (SFX) archives\": NEXT (RTF usage is implied as a previous step, but since RTF isn't explicitly mapped to a technique in the text, I will focus on the SFX archive action).\n    *   \"SFX archives that use common document icons\": The use of icons is part of the SFX archive delivery/execution process -> OVERLAP.\n    *   \"DLL side-loading\" (T1574) requires \"drop the legitimate AcroTranscoder binary\" (T1105) -> OVERLAP.\n\n3.  **Refining Relations:**\n    *   C9_A2 (T1027) and C9_A3 (T1574) are concurrent strategies.\n    *   C9_A3 (T1574) and C9_A4 (T1105) overlap (side-loading requires the binary).\n    *   C9_A5 (T1027) and C9_A6 (T1036) overlap (the icon is part of the SFX archive).\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C9_A1\",\n      \"type\": \"T1001\",\n      \"mention\": \"configuration of the malware is still encrypted in a PE resource\"\n    },\n    {\n      \"id\": \"C9_A2\",\n      \"type\": \"T1027\",\n      \"mention\": \"filling executables with random data\"\n    },\n    {\n      \"id\": \"C9_A3\",\n      \"type\": \"T1574\",\n      \"mention\": \"DLL side-loading\"\n    },\n    {\n      \"id\": \"C9_A4\",\n      \"type\": \"T1105\",\n      \"mention\": \"drop the legitimate AcroTranscoder binary\"\n    },\n    {\n      \"id\": \"C9_A5\",\n      \"type\": \"T1027\",\n      \"mention\": \"self-extracting (SFX) archives\"\n    },\n    {\n      \"id\": \"C9_A6\",\n      \"type\": \"T1036\",\n      \"mention\": \"use common document icons\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C9_A2\",\n      \"target\": \"C9_A3\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C9_A3\",\n      \"target\": \"C9_A4\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C9_A5\",\n      \"target\": \"C9_A6\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 10,
+   "text": "After using RTF files, the group started using self-extracting (SFX) archives that use common document icons in an attempt to further mislead their victims. It was briefly documented by Threatbook (in Chinese). When run, these self-extracting RAR files drop and execute DLL files (with a .ocx extension) with the final payload being the previously documented {A96B020F-0000-466F-A96D-A91BBF8EAC96}.dll. Since the middle of January 2019, OceanLotus began reusing the technique but changed some configuration over time. This section will describe the technique and what they have altered to achieve their goal. The document THICH-THONG-LAC-HANH-THAP-THIEN-VIET-NAM (1).EXE (meaning “FAVORITE RELATIONSHIP OF VIETNAMESE PERFORMANCE” according to Google Translate, SHA-1: AC10F5B1D5ECAB22B7B418D6E98FA18E32BBDEAB) was first seen in 2018. This SFX file is cleverly crafted, as the description (Version Info) states it’s a “JPEG Image”.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"using self-extracting (SFX) archives\": The use of SFX archives to deliver payloads -> T1204 (User Execution).\n   - \"use common document icons\": Masquerading as a document -> T1036 (Masquerading).\n   - \"drop and execute DLL files\": Dropping and executing a payload -> T1105 (Ingress Tool Transfer).\n   - \"The document ... .EXE\": The file itself is an executable masquerading as a document -> T1036 (Masquerading).\n\n2. Temporal relations:\n   - The SFX archive uses icons to mislead (T1036) while it is being run (T1204): OVERLAP.\n   - The SFX archive (T1204) drops and executes the DLL (T1105): NEXT.\n   - The file name/description (T1036) is a property of the SFX archive (T1204): OVERLAP.\n\n3. Refinement:\n   - C10_A1: T1204 (run self-extracting RAR files)\n   - C10_A2: T1036 (use common document icons)\n   - C10_A3: T1105 (drop and execute DLL files)\n   - C10_A4: T1036 (SFX file description states it’s a “JPEG Image”)\n\n4. Relations:\n   - C10_A1 OVERLAP C10_A2 (The icon is part of the archive execution)\n   - C10_A1 NEXT C10_A3 (Execution leads to dropping/executing DLL)\n   - C10_A1 OVERLAP C10_A4 (The description is part of the file's masquerading)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C10_A1\",\n      \"type\": \"T1204\",\n      \"mention\": \"run ... these self-extracting RAR files\"\n    },\n    {\n      \"id\": \"C10_A2\",\n      \"type\": \"T1036\",\n      \"mention\": \"use common document icons\"\n    },\n    {\n      \"id\": \"C10_A3\",\n      \"type\": \"T1105\",\n      \"mention\": \"drop and execute DLL files\"\n    },\n    {\n      \"id\": \"C10_A4\",\n      \"type\": \"T1036\",\n      \"mention\": \"description (Version Info) states it’s a “JPEG Image”\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C10_A1\",\n      \"target\": \"C10_A2\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C10_A1\",\n      \"target\": \"C10_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C10_A1\",\n      \"target\": \"C10_A4\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 11,
+   "text": "This SFX file is cleverly crafted, as the description (Version Info) states it’s a “JPEG Image”. The script of the SFX is the following: The malware drops {9ec60ada-a200-4159-b310-8071892ed0c3}.ocx (SHA-1: EFAC23B0E6395B1178BCF7086F72344B24C04DCC) as well as the image 2018 thich thong lac.jpg. The decoy image is the following: You may have noticed the first two lines in the SFX script invoke the OCX file twice, but it is not a mistake… The OCX file’s control flow is very similar to other OceanLotus components: there are a lot of JZ/JNZ and PUSH/RET instruction sequences interleaved with junk code. After filtering the junk code, the export DllRegisterServer called by regsvr32.exe looks like this: Basically, the first time the DllRegisterServer is called, it sets the registry value HKCU\\SOFTWARE\\Classes\\CLSID\\{E08A0F4B-1F65-4D4D-9A09-BD4625B9C5A1}\\Model to an encoded offset in the DLL (0x10001DE0). The second time the function is called, it reads this very same value and executes the function at that address. From there, the resource is read and executed and many in-memory operations are executed. The shellcode is the same PE loader used in the earlier OceanLotus campaigns.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"malware drops {9ec60ada...}.ocx\": Ingress Tool Transfer -> T1105.\n   - \"drops ... 2018 thich thong lac.jpg\": Data from Local System (decoy image) -> T1005.\n   - \"regsvr32.exe\": System Binary Proxy Execution -> T1218.\n   - \"sets the registry value HKCU\\SOFTWARE\\Classes\\CLSID\\...\": Modify Registry -> T1112.\n   - \"reads this very same value\": Query Registry -> T1012.\n   - \"executes the function at that address\": Native API (execution of code) -> T1106.\n   - \"resource is read and executed\": Reflective Code Loading -> T1620.\n\n2. Temporal relations:\n   - The SFX script drops the files: C11_A1 and C11_A2 are concurrent.\n   - The script invokes regsvr32.exe to run the OCX: C11_A1 NEXT C11_A3.\n   - regsvr32.exe calls DllRegisterServer (the first time): C11_A3 OVERLAP C11_A4.\n   - The second call to DllRegisterServer reads the registry: C11_A4 NEXT C11_A5.\n   - Reading the registry leads to execution: C11_A5 NEXT C11_A6.\n   - The execution of the function triggers the resource loading: C11_A6 NEXT C11_A7.\n\n3. Check:\n   - T1105 (Drop), T1005 (Drop decoy), T1218 (regsvr32), T1112 (Modify Reg), T1012 (Query Reg), T1106 (Native API/Execute), T1620 (Reflective Load). All valid.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C11_A1\",\n      \"type\": \"T1105\",\n      \"mention\": \"malware drops {9ec60ada-a200-4159-b310-8071892ed0c3}.ocx\"\n    },\n    {\n      \"id\": \"C11_A2\",\n      \"type\": \"T1005\",\n      \"mention\": \"drops ... 2018 thich thong lac.jpg\"\n    },\n    {\n      \"id\": \"C11_A3\",\n      \"type\": \"T1218\",\n      \"mention\": \"regsvr32.exe\"\n    },\n    {\n      \"id\": \"C11_A4\",\n      \"type\": \"T1112\",\n      \"mention\": \"sets the registry value\"\n    },\n    {\n      \"id\": \"C11_A5\",\n      \"type\": \"T1012\",\n      \"mention\": \"reads this very same value\"\n    },\n    {\n      \"id\": \"C11_A6\",\n      \"type\": \"T1106\",\n      \"mention\": \"executes the function at that address\"\n    },\n    {\n      \"id\": \"C11_A7\",\n      \"type\": \"T1620\",\n      \"mention\": \"resource is read and executed\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C11_A1\",\n      \"target\": \"C11_A2\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C11_A1\",\n      \"target\": \"C11_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C11_A3\",\n      \"target\": \"C11_A4\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C11_A4\",\n      \"target\": \"C11_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C11_A5\",\n      \"target\": \"C11_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C11_A6\",\n      \"target\": \"C11_A7\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 12,
+   "text": "The shellcode is the same PE loader used in the earlier OceanLotus campaigns. It can be emulated with our miasm emulation script. Ultimately, it drops db293b825dcc419ba7dc2c49fa2757ee.dll, loads it into memory and executes DllEntry. The DLL retrieves the content of its resource, decrypts (AES-256-CBC) and decompresses it (LZMA). The resource has a specific format that is quite easy to reverse engineer. The configuration is explicit: depending on the privilege level, the binary data will be written to either %appdata%\\Intel\\logs\\BackgroundUploadTask.cpl or %windir%\\System32\\BackgroundUploadTask.cpl (or SysWOW64 for 64-bit systems). Next, persistence is achieved by creating a task named BackgroundUploadTask[junk].job where a [junk]is a collection of 0x9D and 0xA0 bytes.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"drops db293b825dcc419ba7dc2c49fa2757ee.dll\": Ingress Tool Transfer -> T1105.\n   - \"loads it into memory and executes DllEntry\": Reflective Code Loading -> T1620.\n   - \"decrypts (AES-256-CBC) and decompresses it (LZMA)\": Deobfuscate/Decode Files or Information -> T1140.\n   - \"binary data will be written to either %appdata%\\Intel\\logs\\BackgroundUploadTask.cpl or %windir%\\System32\\BackgroundUploadTask.cpl\": File and Directory Discovery (implied by writing to specific paths) or Data Staged -> T1074.\n   - \"creating a task named BackgroundUploadTask[junk].job\": Scheduled Task/Job -> T1053.\n\n2. Temporal relations:\n   - \"drops... loads it into memory\": C12_A1 NEXT C12_A2.\n   - \"loads it... The DLL retrieves... decrypts...\": C12_A2 NEXT C12_A3.\n   - \"decrypts... binary data will be written\": C12_A3 NEXT C12_A4.\n   - \"written to... Next, persistence is achieved by creating a task\": C12_A4 NEXT C12_A5.\n\n3. Check:\n   - T1105 (Ingress Tool Transfer)\n   - T1620 (Reflective Code Loading)\n   - T1140 (Deobfuscate/Decode Files or Information)\n   - T1074 (Data Staged)\n   - T1053 (Scheduled Task/Job)\n   - All techniques are in the provided list.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C12_A1\",\n      \"type\": \"T1105\",\n      \"mention\": \"drops db293b825dcc419ba7dc2c49fa2757ee.dll\"\n    },\n    {\n      \"id\": \"C12_A2\",\n      \"type\": \"T1620\",\n      \"mention\": \"loads it into memory and executes DllEntry\"\n    },\n    {\n      \"id\": \"C12_A3\",\n      \"type\": \"T1140\",\n      \"mention\": \"decrypts (AES-256-CBC) and decompresses it (LZMA)\"\n    },\n    {\n      \"id\": \"C12_A4\",\n      \"type\": \"T1074\",\n      \"mention\": \"binary data will be written to either %appdata%\\\\Intel\\\\logs\\\\BackgroundUploadTask.cpl or %windir%\\\\System32\\\\BackgroundUploadTask.cpl\"\n    },\n    {\n      \"id\": \"C12_A5\",\n      \"type\": \"T1053\",\n      \"mention\": \"creating a task named BackgroundUploadTask[junk].job\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C12_A1\",\n      \"target\": \"C12_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C12_A2\",\n      \"target\": \"C12_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C12_A3\",\n      \"target\": \"C12_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C12_A4\",\n      \"target\": \"C12_A5\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 13,
+   "text": "Next, persistence is achieved by creating a task named BackgroundUploadTask[junk].job where a [junk]is a collection of 0x9D and 0xA0 bytes. The application name of the task is %windir%\\System32\\control.exe and the parameter value is the path of the dumped binary. The hidden task is set to run every day. Structurally, the CPL file is a DLL whose internal name is ac8e06de0a6c4483af9837d96504127e.dll and that exports a CPlApplet function. This file decrypts its only resource {A96B020F-0000-466F-A96D-A91BBF8EAC96}.dll, then loads that DLL and calls its only export, DllEntry. The backdoor has an encrypted configuration embedded in its resources. The structure of the configuration file is quite similar to the previous one.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"creating a task named BackgroundUploadTask\": Persistence via scheduled task -> T1053.\n   - \"The application name of the task is %windir%\\System32\\control.exe\": Masquerading/Execution via system binary -> T1036.\n   - \"The hidden task is set to run every day\": Persistence/Task configuration -> T1053 (already identified, but this is the configuration step).\n   - \"This file decrypts its only resource\": Deobfuscation of a file -> T1140.\n   - \"then loads that DLL\": Loading a library -> T1129.\n   - \"calls its only export, DllEntry\": Execution of code -> T1059 (or T1106, but T1059 is the standard for script/code execution flow). Let's use T1106 for Native API calls.\n   - \"The backdoor has an encrypted configuration embedded\": Data Obfuscation -> T1001.\n\n2. Temporal relations:\n   - \"creating a task... The application name... is...\": The task creation and the setting of the application path are part of the same process: C13_A1 OVERLAP C13_A2.\n   - \"This file decrypts its only resource... then loads that DLL\": C13_A3 NEXT C13_A4.\n   - \"loads that DLL and calls its only export\": C13_A4 NEXT C13_A5.\n\n3. Refinement:\n   - C13_A1: T1053 (creating a task)\n   - C13_A2: T1036 (masquerading via control.exe)\n   - C13_A3: T1140 (decrypts resource)\n   - C13_A4: T1129 (loads DLL)\n   - C13_A5: T1106 (calls export)\n   - C13_A6: T1001 (encrypted configuration)\n\n4. Check:\n   - C13_A1 OVERLAP C13_A2 (Task creation involves setting the binary path).\n   - C13_A3 NEXT C13_A4 (Decrypt then load).\n   - C13_A4 NEXT C13_A5 (Load then call export).\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C13_A1\",\n      \"type\": \"T1053\",\n      \"mention\": \"creating a task named BackgroundUploadTask\"\n    },\n    {\n      \"id\": \"C13_A2\",\n      \"type\": \"T1036\",\n      \"mention\": \"application name of the task is %windir%\\\\System32\\\\control.exe\"\n    },\n    {\n      \"id\": \"C13_A3\",\n      \"type\": \"T1140\",\n      \"mention\": \"decrypts its only resource\"\n    },\n    {\n      \"id\": \"C13_A4\",\n      \"type\": \"T1129\",\n      \"mention\": \"loads that DLL\"\n    },\n    {\n      \"id\": \"C13_A5\",\n      \"type\": \"T1106\",\n      \"mention\": \"calls its only export, DllEntry\"\n    },\n    {\n      \"id\": \"C13_A6\",\n      \"type\": \"T1001\",\n      \"mention\": \"encrypted configuration embedded\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C13_A1\",\n      \"target\": \"C13_A2\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C13_A3\",\n      \"target\": \"C13_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C13_A4\",\n      \"target\": \"C13_A5\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 14,
+   "text": "The structure of the configuration file is quite similar to the previous one. Despite the structural similarity, of the values in many of these fields have been updated comparing this to that in our white paper from March 2018. The first element of the binaries array contains a DLL (HttpProv.dll MD5: 2559738D1BD4A999126F900C7357B759) identified by Tencent but as the export name has been removed from the binary, the hashes don’t match. While hunting for samples, a few characteristics stood out. The sample just analysed appeared around July 2018 and other similar were found very recently in mid-January through early-February 2019. The infection vector used was an SFX archive dumping a legitimate, decoy document and a malicious OCX file. Even though OceanLotus uses fake timestamps, it has been observed that the timestamp of the SFX and OCX files are always the same (0x57B0C36A (08/14/2016 @ 7:15pm UTC) and 0x498BE80F (02/06/2009 @ 7:34am UTC) respectively).",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"SFX archive dumping a legitimate, decoy document\": The SFX archive extracts files to the system -> T1005 (Data from Local System).\n   - \"malicious OCX file\": The OCX file is a malicious component/payload -> T1105 (Ingress Tool Transfer).\n   - \"OceanLotus uses fake timestamps\": Modifying file metadata to hide/masquerade -> T1070 (Indicator Removal - specifically file timestamp manipulation).\n   - \"infection vector used was an SFX archive\": The delivery mechanism -> T1566 (Phishing - implied as the vector for the archive).\n\n2. Temporal relations:\n   - The SFX archive is the delivery mechanism that contains the files: C14_A1 (Phishing) NEXT C14_A2 (Data from Local System).\n   - The OCX file is part of the payload transferred via the archive: C14_A2 OVERLAP C14_A3 (Ingress Tool Transfer).\n   - The fake timestamps are applied to the files (SFX and OCX) to hide their true nature: C14_A2 OVERLAP C14_A4 (Indicator Removal), C14_A3 OVERLAP C14_A4 (Indicator Removal).\n\n3. Refinement:\n   - C14_A1: T1566 (Phishing - infection vector)\n   - C14_A2: T1005 (Data from Local System - SFX dumping files)\n   - C14_A3: T1105 (Ingress Tool Transfer - malicious OCX)\n   - C14_A4: T1070 (Indicator Removal - fake timestamps)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C14_A1\",\n      \"type\": \"T1566\",\n      \"mention\": \"infection vector used was an SFX archive\"\n    },\n    {\n      \"id\": \"C14_A2\",\n      \"type\": \"T1005\",\n      \"mention\": \"SFX archive dumping a legitimate, decoy document\"\n    },\n    {\n      \"id\": \"C14_A3\",\n      \"type\": \"T1105\",\n      \"mention\": \"malicious OCX file\"\n    },\n    {\n      \"id\": \"C14_A4\",\n      \"type\": \"T1070\",\n      \"mention\": \"OceanLotus uses fake timestamps\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C14_A1\",\n      \"target\": \"C14_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C14_A2\",\n      \"target\": \"C14_A3\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C14_A2\",\n      \"target\": \"C14_A4\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C14_A3\",\n      \"target\": \"C14_A4\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 15,
+   "text": "Even though OceanLotus uses fake timestamps, it has been observed that the timestamp of the SFX and OCX files are always the same (0x57B0C36A (08/14/2016 @ 7:15pm UTC) and 0x498BE80F (02/06/2009 @ 7:34am UTC) respectively). This probably means that they have some kind of “builder” that reuses the same templates and just changes some characteristics. Among the documents we analysed since early-2018, we saw different document names suggesting country-related targeting: Since the discovery of the {A96B020F-0000-466F-A96D-A91BBF8EAC96}.dll backdoor and its public analysis by multiple researchers, we observed some changes in the malware’s configuration data. First, the authors started removing the names from the helper DLLs (DNSprov.dll and the two versions of HttpProv.dll). Then the operators stopped packaging the third DLL (second version of HttpProv.dll), choosing to embed just one. Second, a lot of the backdoor configuration fields have been changed, perhaps to avoid detection, since many IoCs became available. The important fields that changed are the following: - the “AppX” registry key changed (see IoCs) - the mutex encoding string (“def”, “abc”, “ghi”) - the port number Finally, all the new variants analysed have new C&C servers, which are listed in the IoCs section.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"uses fake timestamps\": modifying file metadata/characteristics -> T1070 (Indicator Removal - specifically modifying file timestamps to hide/obfuscate).\n   - \"builder that reuses the same templates\": template injection/creation -> T1221.\n   - \"removing the names from the helper DLLs\": modifying file/artifact names -> T1564 (Hide Artifacts).\n   - \"embed just one [DLL]\": staging/packaging capabilities -> T1608.\n   - \"backdoor configuration fields have been changed\": modifying configuration -> T1112 (Modify Registry - specifically mentioned \"AppX\" registry key).\n   - \"mutex encoding string\": data obfuscation -> T1001.\n   - \"new C&C servers\": infrastructure acquisition/setup -> T1583.\n\n2. Temporal relations:\n   - \"First, the authors started removing the names... Then the operators stopped packaging...\": C15_A3 NEXT C15_A4.\n   - \"Second, a lot of the backdoor configuration fields have been changed...\": C15_A4 NEXT C15_A5.\n   - \"Finally, all the new variants analysed have new C&C servers\": C15_A5 NEXT C15_A7.\n   - \"the “AppX” registry key changed... the mutex encoding string...\": These are part of the configuration change process, occurring concurrently or as part of the same modification phase: C15_A5 CONCURRENT C15_A6.\n\n3. Check:\n   - T1070 (Indicator Removal) for fake timestamps.\n   - T1221 (Template Injection) for builder/templates.\n   - T1564 (Hide Artifacts) for removing names.\n   - T1608 (Stage Capabilities) for embedding DLLs.\n   - T1112 (Modify Registry) for AppX key.\n   - T1001 (Data Obfuscation) for mutex encoding.\n   - T1583 (Acquire Infrastructure) for new C&C servers.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C15_A1\",\n      \"type\": \"T1070\",\n      \"mention\": \"uses fake timestamps\"\n    },\n    {\n      \"id\": \"C15_A2\",\n      \"type\": \"T1221\",\n      \"mention\": \"builder that reuses the same templates\"\n    },\n    {\n      \"id\": \"C15_A3\",\n      \"type\": \"T1564\",\n      \"mention\": \"removing the names from the helper DLLs\"\n    },\n    {\n      \"id\": \"C15_A4\",\n      \"type\": \"T1608\",\n      \"mention\": \"stopped packaging the third DLL\"\n    },\n    {\n      \"id\": \"C15_A5\",\n      \"type\": \"T1112\",\n      \"mention\": \"the “AppX” registry key changed\"\n    },\n    {\n      \"id\": \"C15_A6\",\n      \"type\": \"T1001\",\n      \"mention\": \"mutex encoding string\"\n    },\n    {\n      \"id\": \"C15_A7\",\n      \"type\": \"T1583\",\n      \"mention\": \"new C&C servers\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C15_A3\",\n      \"target\": \"C15_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C15_A4\",\n      \"target\": \"C15_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C15_A5\",\n      \"target\": \"C15_A6\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C15_A5\",\n      \"target\": \"C15_A7\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  }
+ ]
+}

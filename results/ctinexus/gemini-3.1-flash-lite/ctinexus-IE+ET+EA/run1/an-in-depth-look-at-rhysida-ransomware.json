@@ -1,0 +1,336 @@
+{
+ "doc": "an-in-depth-look-at-rhysida-ransomware",
+ "triples": [
+  {
+   "subject": "Rhysida",
+   "relation": "came to public attention in",
+   "object": "May 2023",
+   "subject_mentions": [
+    "Rhysida"
+   ],
+   "object_mentions": [
+    "May 2023"
+   ],
+   "subject_surface": "Rhysida",
+   "object_surface": "May 2023",
+   "subject_type": "Attacker",
+   "object_type": "Time",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "attacked",
+   "object": "Chilean Army",
+   "subject_mentions": [
+    "Rhysida"
+   ],
+   "object_mentions": [
+    "Chilean Army"
+   ],
+   "subject_surface": "Rhysida",
+   "object_surface": "Chilean Army",
+   "subject_type": "Attacker",
+   "object_type": "Organization",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "leaked stolen documents on",
+   "object": "data leak site",
+   "subject_mentions": [
+    "Rhysida"
+   ],
+   "object_mentions": [
+    "data leak site"
+   ],
+   "subject_surface": "Rhysida",
+   "object_surface": "data leak site",
+   "subject_type": "Attacker",
+   "object_type": "Infrastructure",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "attacked",
+   "object": "Prospect Medical Holdings",
+   "subject_mentions": [
+    "Rhysida"
+   ],
+   "object_mentions": [
+    "Prospect Medical Holdings"
+   ],
+   "subject_surface": "Rhysida",
+   "object_surface": "Prospect Medical Holdings",
+   "subject_type": "Attacker",
+   "object_type": "Organization",
+   "stage": "EA"
+  },
+  {
+   "subject": "HC3",
+   "relation": "classified as a substantial threat to",
+   "object": "healthcare sector",
+   "subject_mentions": [
+    "HC3"
+   ],
+   "object_mentions": [
+    "healthcare sector"
+   ],
+   "subject_surface": "HC3",
+   "object_surface": "healthcare sector",
+   "subject_type": "Organization",
+   "object_type": "Organization",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "gains access through",
+   "object": "phishing tactics",
+   "subject_mentions": [
+    "Rhysida"
+   ],
+   "object_mentions": [
+    "phishing tactics"
+   ],
+   "subject_surface": "Rhysida",
+   "object_surface": "phishing tactics",
+   "subject_type": "Attacker",
+   "object_type": "Malware Characteristic:Behavior",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "uses",
+   "object": "PsExec",
+   "subject_mentions": [
+    "Rhysida"
+   ],
+   "object_mentions": [
+    "PsExec",
+    "Cobalt Strike"
+   ],
+   "subject_surface": "Rhysida",
+   "object_surface": "Cobalt Strike",
+   "subject_type": "Attacker",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "PsExec",
+   "relation": "enables",
+   "object": "lateral movement",
+   "subject_mentions": [
+    "PsExec",
+    "Cobalt Strike"
+   ],
+   "object_mentions": [
+    "lateral movement"
+   ],
+   "subject_surface": "Cobalt Strike",
+   "object_surface": "lateral movement",
+   "subject_type": "Tool",
+   "object_type": "Malware Characteristic:Behavior",
+   "stage": "EA"
+  },
+  {
+   "subject": "Threat Actor",
+   "relation": "uses",
+   "object": "PsExec",
+   "subject_mentions": [
+    "Threat Actor"
+   ],
+   "object_mentions": [
+    "PsExec",
+    "Cobalt Strike"
+   ],
+   "subject_surface": "Threat Actor",
+   "object_surface": "PsExec",
+   "subject_type": "Attacker",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "PsExec",
+   "relation": "deploys",
+   "object": "g.ps1",
+   "subject_mentions": [
+    "PsExec",
+    "Cobalt Strike"
+   ],
+   "object_mentions": [
+    "g.ps1",
+    "PowerShell scripts"
+   ],
+   "subject_surface": "PsExec",
+   "object_surface": "PowerShell scripts",
+   "subject_type": "Tool",
+   "object_type": "Indicator:File",
+   "stage": "EA"
+  },
+  {
+   "subject": "PsExec",
+   "relation": "deploys",
+   "object": "Rhysida ransomware payload",
+   "subject_mentions": [
+    "PsExec",
+    "Cobalt Strike"
+   ],
+   "object_mentions": [
+    "Rhysida ransomware payload"
+   ],
+   "subject_surface": "PsExec",
+   "object_surface": "Rhysida ransomware payload",
+   "subject_type": "Tool",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "g.ps1",
+   "relation": "is identified as",
+   "object": "Trojan.PS1.SILENTKILL.A",
+   "subject_mentions": [
+    "g.ps1",
+    "PowerShell scripts"
+   ],
+   "object_mentions": [
+    "Trojan.PS1.SILENTKILL.A"
+   ],
+   "subject_surface": "g.ps1",
+   "object_surface": "Trojan.PS1.SILENTKILL.A",
+   "subject_type": "Indicator:File",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "g.ps1",
+   "relation": "terminates",
+   "object": "antivirus processes and services",
+   "subject_mentions": [
+    "g.ps1",
+    "PowerShell scripts"
+   ],
+   "object_mentions": [
+    "antivirus processes and services"
+   ],
+   "subject_surface": "g.ps1",
+   "object_surface": "antivirus processes and services",
+   "subject_type": "Indicator:File",
+   "object_type": "Malware Characteristic:Behavior",
+   "stage": "EA"
+  },
+  {
+   "subject": "g.ps1",
+   "relation": "erases",
+   "object": "shadow copies",
+   "subject_mentions": [
+    "g.ps1",
+    "PowerShell scripts"
+   ],
+   "object_mentions": [
+    "shadow copies"
+   ],
+   "subject_surface": "g.ps1",
+   "object_surface": "shadow copies",
+   "subject_type": "Indicator:File",
+   "object_type": "Malware Characteristic:Behavior",
+   "stage": "EA"
+  },
+  {
+   "subject": "g.ps1",
+   "relation": "alters",
+   "object": "RDP configurations",
+   "subject_mentions": [
+    "g.ps1",
+    "PowerShell scripts"
+   ],
+   "object_mentions": [
+    "RDP configurations"
+   ],
+   "subject_surface": "g.ps1",
+   "object_surface": "RDP configurations",
+   "subject_type": "Indicator:File",
+   "object_type": "Malware Characteristic:Behavior",
+   "stage": "EA"
+  },
+  {
+   "subject": "g.ps1",
+   "relation": "modifies",
+   "object": "AD password",
+   "subject_mentions": [
+    "g.ps1",
+    "PowerShell scripts"
+   ],
+   "object_mentions": [
+    "AD password"
+   ],
+   "subject_surface": "g.ps1",
+   "object_surface": "AD password",
+   "subject_type": "Indicator:File",
+   "object_type": "Credential",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "uses",
+   "object": "4096-bit RSA key",
+   "subject_mentions": [
+    "Rhysida"
+   ],
+   "object_mentions": [
+    "4096-bit RSA key"
+   ],
+   "subject_surface": "Rhysida",
+   "object_surface": "4096-bit RSA key",
+   "subject_type": "Attacker",
+   "object_type": "Credential",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "uses",
+   "object": "AES-CTR",
+   "subject_mentions": [
+    "Rhysida"
+   ],
+   "object_mentions": [
+    "AES-CTR"
+   ],
+   "subject_surface": "Rhysida",
+   "object_surface": "AES-CTR",
+   "subject_type": "Attacker",
+   "object_type": "Malware Characteristic:Feature",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "appends",
+   "object": ".rhysida extension",
+   "subject_mentions": [
+    "Rhysida"
+   ],
+   "object_mentions": [
+    ".rhysida extension"
+   ],
+   "subject_surface": "Rhysida",
+   "object_surface": ".rhysida extension",
+   "subject_type": "Attacker",
+   "object_type": "Malware Characteristic:Feature",
+   "stage": "EA"
+  },
+  {
+   "subject": "Rhysida",
+   "relation": "deposits",
+   "object": "CriticalBreachDetected.pdf",
+   "subject_mentions": [
+    "Rhysida"
+   ],
+   "object_mentions": [
+    "CriticalBreachDetected.pdf"
+   ],
+   "subject_surface": "Rhysida",
+   "object_surface": "CriticalBreachDetected.pdf",
+   "subject_type": "Attacker",
+   "object_type": "Indicator:File",
+   "stage": "EA"
+  }
+ ]
+}

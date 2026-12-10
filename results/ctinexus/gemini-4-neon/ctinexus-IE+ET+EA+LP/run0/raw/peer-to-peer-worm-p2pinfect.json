@@ -1,0 +1,311 @@
+{
+ "text": "On July 11, 2023, Unit 42 cloud researchers discovered a new peer-to-peer (P2P) worm we call P2PInfect. Written in Rust, a highly scalable and cloud-friendly programming language, this worm is capable of cross-platform infections and targets Redis, a popular open-source database application that is heavily used within cloud environments. Redis instances can be run on both Linux and Windows operating systems. Unit 42 researchers have identified over 307,000 unique Redis systems communicating publicly over the last two weeks, of which 934 may be vulnerable to this P2P worm variant. While not all of the 307,000 Redis instances will be vulnerable, the worm will still target these systems and attempt the compromise. The P2PInfect worm infects vulnerable Redis instances by exploiting the Lua sandbox escape vulnerability, CVE-2022-0543. While the vulnerability was disclosed in 2022, its scope is not fully known at this point. However, it is rated in the NIST National Vulnerability Database with a Critical CVSS score of 10.0. Additionally, the fact that P2PInfect exploits Redis servers running on both Linux and Windows operating systems makes it more scalable and potent than other worms. The P2P worm observed by Unit 42 researchers serves as an example of a serious attack threat actors could conduct using this vulnerability.",
+ "IE": {
+  "triplets": [
+   {
+    "subject": "Unit 42 (Orginzation)",
+    "relation": "discovered",
+    "object": "P2PInfect (Malware)"
+   },
+   {
+    "subject": "P2PInfect (Malware)",
+    "relation": "is a",
+    "object": "peer-to-peer worm (Malware Type)"
+   },
+   {
+    "subject": "P2PInfect (Malware)",
+    "relation": "targets",
+    "object": "Redis (Application)"
+   },
+   {
+    "subject": "P2PInfect (Malware)",
+    "relation": "exploits",
+    "object": "CVE-2022-0543 (Vulnerability)"
+   },
+   {
+    "subject": "CVE-2022-0543 (Vulnerability)",
+    "relation": "is a",
+    "object": "Lua sandbox escape (Vulnerability Type)"
+   }
+  ],
+  "triples_count": 5,
+  "model_usage": {
+   "model": "gemini-4-neon",
+   "input": {
+    "tokens": 2662,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 1874,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 4536,
+    "cost": 0
+   }
+  },
+  "response_time": 53.963797092437744,
+  "Prompt": {
+   "prompt_template": "ie.jinja",
+   "demo_retriever": "kNN",
+   "demos": [
+    [
+     "public-exploits-atlassian-confluence-flaw.json",
+     0.0988768343968623
+    ],
+    [
+     "equation-cyberespionage-group_1.json",
+     0.12093975329811985
+    ],
+    [
+     "defending-new-vectors-threat-actors-attempt-sql-server-to-cloud-lateral-movement.json",
+     0.1332838260566854
+    ]
+   ],
+   "demo_number": 3,
+   "permutation": "asc"
+  }
+ },
+ "ET": {
+  "typed_triplets": [
+   {
+    "subject": {
+     "text": "Unit 42 (Orginzation)",
+     "class": "Organization"
+    },
+    "relation": "discovered",
+    "object": {
+     "text": "P2PInfect (Malware)",
+     "class": "Malware"
+    }
+   },
+   {
+    "subject": {
+     "text": "P2PInfect (Malware)",
+     "class": "Malware"
+    },
+    "relation": "is a",
+    "object": {
+     "text": "peer-to-peer worm (Malware Type)",
+     "class": "Malware"
+    }
+   },
+   {
+    "subject": {
+     "text": "P2PInfect (Malware)",
+     "class": "Malware"
+    },
+    "relation": "targets",
+    "object": {
+     "text": "Redis (Application)",
+     "class": "Exploit Target"
+    }
+   },
+   {
+    "subject": {
+     "text": "P2PInfect (Malware)",
+     "class": "Malware"
+    },
+    "relation": "exploits",
+    "object": {
+     "text": "CVE-2022-0543 (Vulnerability)",
+     "class": "Vulnerability"
+    }
+   },
+   {
+    "subject": {
+     "text": "CVE-2022-0543 (Vulnerability)",
+     "class": "Vulnerability"
+    },
+    "relation": "is a",
+    "object": {
+     "text": "Lua sandbox escape (Vulnerability Type)",
+     "class": "Vulnerability"
+    }
+   }
+  ],
+  "response_time": 12.845763921737671,
+  "model_usage": {
+   "model": "gemini-4-neon",
+   "input": {
+    "tokens": 1340,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 1516,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 2856,
+    "cost": 0
+   }
+  }
+ },
+ "EA": {
+  "aligned_triplets": [
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Unit 42 (Orginzation)",
+     "mention_class": "Organization",
+     "entity_id": 0,
+     "mention_merged": [],
+     "entity_text": "Unit 42 (Orginzation)"
+    },
+    "relation": "discovered",
+    "object": {
+     "mention_id": 1,
+     "mention_text": "P2PInfect (Malware)",
+     "mention_class": "Malware",
+     "entity_id": 1,
+     "mention_merged": [
+      "peer-to-peer worm (Malware Type)"
+     ],
+     "entity_text": "P2PInfect (Malware)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 1,
+     "mention_text": "P2PInfect (Malware)",
+     "mention_class": "Malware",
+     "entity_id": 1,
+     "mention_merged": [
+      "peer-to-peer worm (Malware Type)"
+     ],
+     "entity_text": "P2PInfect (Malware)"
+    },
+    "relation": "is a",
+    "object": {
+     "mention_id": 2,
+     "mention_text": "peer-to-peer worm (Malware Type)",
+     "mention_class": "Malware",
+     "entity_id": 1,
+     "mention_merged": [
+      "P2PInfect (Malware)"
+     ],
+     "entity_text": "P2PInfect (Malware)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 1,
+     "mention_text": "P2PInfect (Malware)",
+     "mention_class": "Malware",
+     "entity_id": 1,
+     "mention_merged": [
+      "peer-to-peer worm (Malware Type)"
+     ],
+     "entity_text": "P2PInfect (Malware)"
+    },
+    "relation": "targets",
+    "object": {
+     "mention_id": 3,
+     "mention_text": "Redis (Application)",
+     "mention_class": "Exploit Target",
+     "entity_id": 2,
+     "mention_merged": [],
+     "entity_text": "Redis (Application)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 1,
+     "mention_text": "P2PInfect (Malware)",
+     "mention_class": "Malware",
+     "entity_id": 1,
+     "mention_merged": [
+      "peer-to-peer worm (Malware Type)"
+     ],
+     "entity_text": "P2PInfect (Malware)"
+    },
+    "relation": "exploits",
+    "object": {
+     "mention_id": 4,
+     "mention_text": "CVE-2022-0543 (Vulnerability)",
+     "mention_class": "Vulnerability",
+     "entity_id": 3,
+     "mention_merged": [],
+     "entity_text": "CVE-2022-0543 (Vulnerability)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 4,
+     "mention_text": "CVE-2022-0543 (Vulnerability)",
+     "mention_class": "Vulnerability",
+     "entity_id": 3,
+     "mention_merged": [],
+     "entity_text": "CVE-2022-0543 (Vulnerability)"
+    },
+    "relation": "is a",
+    "object": {
+     "mention_id": 5,
+     "mention_text": "Lua sandbox escape (Vulnerability Type)",
+     "mention_class": "Vulnerability",
+     "entity_id": 4,
+     "mention_merged": [],
+     "entity_text": "Lua sandbox escape (Vulnerability Type)"
+    }
+   }
+  ],
+  "mentions_num": 6,
+  "entity_num": 5,
+  "model_usage": {
+   "model": "gpt-4.1",
+   "input": {
+    "tokens": 51,
+    "cost": 0.000102
+   },
+   "output": {
+    "tokens": 0,
+    "cost": 0.0
+   },
+   "total": {
+    "tokens": 51,
+    "cost": 0.000102
+   }
+  },
+  "response_time": 0.41319799423217773
+ },
+ "LP": {
+  "predicted_links": [],
+  "response_time": 0,
+  "model_usage": {
+   "model": "gemini-4-neon",
+   "input": {
+    "tokens": 0,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 0,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 0,
+    "cost": 0
+   }
+  },
+  "topic_node": {
+   "mention_id": 1,
+   "mention_text": "P2PInfect (Malware)",
+   "mention_class": "Malware",
+   "entity_id": 1,
+   "mention_merged": [
+    "peer-to-peer worm (Malware Type)"
+   ],
+   "entity_text": "P2PInfect (Malware)"
+  },
+  "main_nodes": [],
+  "subgraphs": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  ],
+  "subgraph_num": 1
+ }
+}

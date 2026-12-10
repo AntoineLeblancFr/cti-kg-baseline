@@ -1,0 +1,115 @@
+{
+ "nodes": [
+  {
+   "id": "T1087",
+   "mentions": [
+    "uses tools for reconnaissance such as Adfind and Sharphound"
+   ]
+  },
+  {
+   "id": "T1078",
+   "mentions": [
+    "Egregor compromises Active Directory in order to become domain admin"
+   ]
+  },
+  {
+   "id": "T1105",
+   "mentions": [
+    "starts communications to the C2 in order to download additional components",
+    "to download and execute the Egregor payload"
+   ]
+  },
+  {
+   "id": "T1059",
+   "mentions": [
+    "A batch file that is used to run Bitsadmin and Rundll",
+    "runs an encoded PowerShell command"
+   ]
+  },
+  {
+   "id": "T1036",
+   "mentions": [
+    "renamed svchost"
+   ]
+  },
+  {
+   "id": "T1567",
+   "mentions": [
+    "RClone config files (webdav, ftp and dropbox) used later for exfiltration"
+   ]
+  },
+  {
+   "id": "T1543",
+   "mentions": [
+    "CobaltStrike creates a service"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "T1087",
+   "target": "T1078",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1105",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1543",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  }
+ ],
+ "merge_stats": {
+  "invalid_technique": 0,
+  "invalid_relation": 0,
+  "self_pair": 0,
+  "dangling": 0
+ },
+ "doc": "r-1074",
+ "n_chunks": 3,
+ "parse_failures": 2,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "Since Egregor is a relatively new player in the game, not many incidents involving it are covered and detailed here, including information about the infection chain. The information available so far suggests that the initial infection starts with a phishing email that contains a malicious macro embedded in an attached document. The macro code downloads a commodity malware, either Qbot icedID or Ursnif, which provides capabilities for stealing sensitive information that will later be used for lateral movement. This technique, which involves using a commodity malware as initial infection and to eventually deliver ransomware, was observed before with Ryuk ransomware and Maze. Later in the attack, a CobaltStrike beacon is installed on the infected machine and the attack shifts to an interactive hacking operation. The attacker uses tools for reconnaissance such as Adfind and Sharphound to gather information about users, groups, computers and so on.",
+   "raw": "",
+   "parse_error": "empty answer"
+  },
+  {
+   "chunk": 1,
+   "text": "The attacker uses tools for reconnaissance such as Adfind and Sharphound to gather information about users, groups, computers and so on. This information will assist in the lateral movement phase and also in performing privilege escalation, as Egregor compromises Active Directory in order to become domain admin. In this stage, after the malware settles on the victim’s machine, it starts communications to the C2 in order to download additional components including scripts, DLLs and other files that will be used eventually to exfiltrate data and encrypt files. Among the dropped files observed: - A batch file that is used to run Bitsadmin and Rundll to download and execute the Egregor payload. - A Zip file contains a binary file that is an RClone client, renamed svchost, and RClone config files (webdav, ftp and dropbox) used later for exfiltration. CobaltStrike creates a service that runs an encoded PowerShell command that executes shellcode that creates connection to amajai-technologies[.",
+   "raw": "<thinking>\n1. Actions and techniques:\n   - \"uses tools for reconnaissance such as Adfind and Sharphound\": account/group/computer enumeration -> T1087 (C1_A1).\n   - \"Egregor compromises Active Directory in order to become domain admin\": privilege escalation via valid domain credentials -> T1078 (C1_A2).\n   - \"starts communications to the C2 in order to download additional components including scripts, DLLs and other files\": ingress transfer -> T1105 (C1_A3).\n   - \"A batch file that is used to run Bitsadmin and Rundll\": script execution -> T1059 (C1_A4).\n   - \"to download and execute the Egregor payload\" via Bitsadmin/Rundll: transfer -> T1105 (C1_A5).\n   - \"renamed svchost\" (RClone binary disguised as a system process) -> T1036 (C1_A6).\n   - \"RClone config files (webdav, ftp and dropbox) used later for exfiltration\" -> T1567 (C1_A7).\n   - \"CobaltStrike creates a service\": -> T1543 (C1_A8).\n   - \"runs an encoded PowerShell command\": -> T1059 (C1_A9).\n   - Shellcode connection and the truncated C2 domain are not clearly mapped to a listed technique, so they are skipped.\n\n2. Temporal cues and relations:\n   - Reconnaissance \"will assist in\" lateral movement and privilege escalation: C1_A1 NEXT C1_A2.\n   - \"after the malware settles on the victim’s machine, it starts communications\": C1_A3 is the first action after settling, and it precedes the batch file: C1_A3 NEXT C1_A4.\n   - The batch file is \"used to run Bitsadmin and Rundll to download\": the batch file carries out the download, so C1_A4 OVERLAP C1_A5.\n   - The service \"runs an encoded PowerShell command\": the service requires the command, so C1_A8 OVERLAP C1_A9.\n   - Dropped-file list items (RClone binary, config files) have no explicit ordering, so no relations are added between them.\n\n3. Check: all types are parent IDs from the list; NEXT goes earlier to later; OVERLAP pairs are symmetric and listed once; no chaining of merely listed items.\n</thinking>\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C1_A1\",\n      \"type\": \"T1087\",\n      \"mention\": \"uses tools for reconnaissance such as Adfind and Sharphound\"\n    },\n    {\n      \"id\": \"C1_A2\",\n      \"type\": \"T1078\",\n      \"mention\": \"Egregor compromises Active Directory in order to become domain admin\"\n    },\n    {\n      \"id\": \"C1_A3\",\n      \"type\": \"T1105\",\n      \"mention\": \"starts communications to the C2 in order to download additional components\"\n    },\n    {\n      \"id\": \"C1_A4\",\n      \"type\": \"T1059\",\n      \"mention\": \"A batch file that is used to run Bitsadmin and Rundll\"\n    },\n    {\n      \"id\": \"C1_A5\",\n      \"type\": \"T1105\",\n      \"mention\": \"to download and execute the Egregor payload\"\n    },\n    {\n      \"id\": \"C1_A6\",\n      \"type\": \"T1036\",\n      \"mention\": \"renamed svchost\"\n    },\n    {\n      \"id\": \"C1_A7\",\n      \"type\": \"T1567\",\n      \"mention\": \"RClone config files (webdav, ftp and dropbox) used later for exfiltration\"\n    },\n    {\n      \"id\": \"C1_A8\",\n      \"type\": \"T1543\",\n      \"mention\": \"CobaltStrike creates a service\"\n    },\n    {\n      \"id\": \"C1_A9\",\n      \"type\": \"T1059\",\n      \"mention\": \"runs an encoded PowerShell command\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C1_A1\",\n      \"target\": \"C1_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A3\",\n      \"target\": \"C1_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A4\",\n      \"target\": \"C1_A5\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C1_A8\",\n      \"target\": \"C1_A9\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 2,
+   "text": "CobaltStrike creates a service that runs an encoded PowerShell command that executes shellcode that creates connection to amajai-technologies[. ]industries: After dropping the files needed for the attack, the attackers “prepare the ground” and undertake a final procedure meant to avoid detection and prevention. The attacker creates a Group Policy Object (GPO) to disable Windows Defender and tries to take down any anti-virus products. As described above, the operators of Egregor deploy the ransomware payload after collecting the sensitive information and setting the GPO to evade detection and prevention. To deploy the ransomware, they execute the dropped batch file that, as mentioned, is used to download and execute the ransomware payload from a remote server: The Egregor payload can only be decrypted if the correct key is provided via command line argument to the Rundll32 process, which means that the file cannot be analyzed, either manually or using a sandbox, if the exact same command line that the attackers used to run the ransomware isn’t provided. In order to execute the ransomware and decrypt the blob of code inside of it, the operators provide the batch file with the key “-passegregor10” which resolves in the ransomware running and encrypting files: The encrypted file names are appended with a string of random characters as the new extension. For example, it renames a file named “My_files.zip” to “My_files.zip.IAsnM”, “My_files2.zip” to “My_files2.zip.WZlF” and so on. Also, the threat actor creates the “RECOVER-FILES.txt” with ransom note in all folders that contain encrypted files, as shown in the figure below:",
+   "raw": "",
+   "parse_error": "empty answer"
+  }
+ ]
+}

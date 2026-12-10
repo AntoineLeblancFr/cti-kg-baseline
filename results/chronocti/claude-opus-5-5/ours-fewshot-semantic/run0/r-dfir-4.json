@@ -1,0 +1,978 @@
+{
+ "nodes": [
+  {
+   "id": "T1566",
+   "mentions": [
+    "a Word document containing a malicious VBA macro",
+    "a Word document. The document was themed as a job application",
+    "delivered through spearphishing attachments in emails",
+    "spearphishing attachments in emails"
+   ]
+  },
+  {
+   "id": "T1059",
+   "mentions": [
+    "malicious VBA macro",
+    "used AutoHotkey to launch a keylogger",
+    "execution of a malicious macro",
+    "created a VBS script (Updater.vbs)",
+    "two PowerShell scripts (temp.ps1 and Script.ps1)",
+    "the PowerShell script, Script.ps1",
+    "executed through the temp.ps1 PowerShell script",
+    "run the AutoHotkey script module.ahk",
+    "a PowerShell script called readKey.ps1 would execute",
+    "PowerShell script called readKey.ps1 would execute",
+    "the initial implant was fully implemented using PowerShell",
+    "PowerShell frameworks to perform their intrusions",
+    "created two PowerShell scripts and one VBScript file",
+    "executed a VBS script",
+    "executed a PowerShell script named Script.ps1",
+    "executed the base64 commands using temp.ps1",
+    "a PowerShell script named readKey.ps1",
+    "Each command was executed via the temp.ps1 file",
+    "execution of this PowerShell script",
+    "execute an AutoHotkey (AHK) script",
+    "The readkey.ps1 file",
+    "execution of the Script.ps1 and temp.ps1 files"
+   ]
+  },
+  {
+   "id": "T1547",
+   "mentions": [
+    "established persistence"
+   ]
+  },
+  {
+   "id": "T1071",
+   "mentions": [
+    "communication to a command and control server (C2)",
+    "C2 traffic – ET MALWARE TA452 Related Backdoor Activity (GET)/(POST)",
+    "Script.ps1 contacts the C2 server",
+    "Activity to the C2 is established",
+    "Activity to the C2"
+   ]
+  },
+  {
+   "id": "T1082",
+   "mentions": [
+    "initial discovery",
+    "some additional host data",
+    "Multiple discovery commands were executed",
+    "List disk information"
+   ]
+  },
+  {
+   "id": "T1087",
+   "mentions": [
+    "user enumeration",
+    "net",
+    "Convert-LDAPProperty, to enumerate domain accounts",
+    "Enumerate local accounts",
+    "retrieve information on domain accounts",
+    "domain user account information"
+   ]
+  },
+  {
+   "id": "T1056",
+   "mentions": [
+    "keylogger",
+    "collected the data compiled by the keylogger",
+    "collect the keylogger data",
+    "The program executed by this task was a keylogger",
+    "capturing pressed keys",
+    "keylogger collected data"
+   ]
+  },
+  {
+   "id": "T1036",
+   "mentions": [
+    "renamed version of AutoHotkey.exe (module.exe)",
+    "a renamed AutoHotkey binary",
+    "module.exe, is a renamed binary of AutoHotkey"
+   ]
+  },
+  {
+   "id": "T1204",
+   "mentions": [
+    "execution of a malicious macro within a Word document",
+    "the user was prompted to enable macros",
+    "execution of the VBA embedded macros",
+    "malicious word document dubbed “Apply Form.docm“",
+    "execution of a malicious VBA macro embedded in a word document"
+   ]
+  },
+  {
+   "id": "T1053",
+   "mentions": [
+    "installed persistence through a scheduled task",
+    "A scheduled task was then created",
+    "a new scheduled task was registered",
+    "Another scheduled task named MicrosoftEdgeUpdateTaskMachineUC was registered using schtasks.exe",
+    "The scheduled task was then started manually",
+    "A scheduled task named MicrosoftEdgeUpdateTaskMachineUC was created"
+   ]
+  },
+  {
+   "id": "T1573",
+   "mentions": [
+    "connect to the C2 server through an encrypted channel",
+    "encrypted using AES-CBC"
+   ]
+  },
+  {
+   "id": "T1033",
+   "mentions": [
+    "whoami",
+    "gets the name of the user executing the Word document",
+    "Get information on current user"
+   ]
+  },
+  {
+   "id": "T1124",
+   "mentions": [
+    "time, tzutil",
+    "Get current time on the victim’s workstation",
+    "Get time zone"
+   ]
+  },
+  {
+   "id": "T1016",
+   "mentions": [
+    "tracert",
+    "tracert 8.8.8.8",
+    "Get public IP address"
+   ]
+  },
+  {
+   "id": "T1041",
+   "mentions": [
+    "exfiltrated over the existing C2 channel",
+    "exfiltrating them to the C2 server",
+    "this data was exfiltrated",
+    "exfiltrated to the C2 server via POST requests"
+   ]
+  },
+  {
+   "id": "T1105",
+   "mentions": [
+    "dropping of a set of files that performed keylogger functions",
+    "dropped another PowerShell script",
+    "dropped and executed a PowerShell script"
+   ]
+  },
+  {
+   "id": "T1560",
+   "mentions": [
+    "makecab.exe Windows utility to compress the keylogger files",
+    "made a cab file out of the collected keystrokes"
+   ]
+  },
+  {
+   "id": "T1113",
+   "mentions": [
+    "take a screenshot of the desktop",
+    "capture a screenshot of the system",
+    "The screenshots were taken"
+   ]
+  },
+  {
+   "id": "T1518",
+   "mentions": [
+    "reviewed the antivirus service status",
+    "Gets the status of antimalware software on the computer"
+   ]
+  },
+  {
+   "id": "T1587",
+   "mentions": [
+    "creating and utilizing various home grown PowerShell frameworks"
+   ]
+  },
+  {
+   "id": "T1140",
+   "mentions": [
+    "executed the base64 commands using temp.ps1"
+   ]
+  },
+  {
+   "id": "T1132",
+   "mentions": [
+    "base64 commands",
+    "base64 command line arguments"
+   ]
+  },
+  {
+   "id": "T1027",
+   "mentions": [
+    "implemented a XOR operation to encode the contents of data written to logFileuyovaqv.bin",
+    "XOR’s the data"
+   ]
+  },
+  {
+   "id": "T1070",
+   "mentions": [
+    "removed various files created by the discovery actions"
+   ]
+  },
+  {
+   "id": "T1057",
+   "mentions": [
+    "List process"
+   ]
+  },
+  {
+   "id": "T1007",
+   "mentions": [
+    "sc query WinDefend"
+   ]
+  },
+  {
+   "id": "T1074",
+   "mentions": [
+    "data collected from LDAP discovery was written out to an XML file",
+    "saved in the same directory as sc.png files",
+    "saves it to a log (logFileuyovaqv.bin) file"
+   ]
+  },
+  {
+   "id": "T1083",
+   "mentions": [
+    "Enumerate files"
+   ]
+  },
+  {
+   "id": "T1614",
+   "mentions": [
+    "acquiring the keyboard layout"
+   ]
+  },
+  {
+   "id": "T1112",
+   "mentions": [
+    "the keylogger saved captured keystrokes"
+   ]
+  },
+  {
+   "id": "T1012",
+   "mentions": [
+    "grabbed the keystrokes from the KeypressValue registry key"
+   ]
+  },
+  {
+   "id": "T1029",
+   "mentions": [
+    "beaconed in roughly 10-minute increments"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "T1059",
+   "target": "T1566",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1547",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1071",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    0,
+    8
+   ]
+  },
+  {
+   "source": "T1071",
+   "target": "T1547",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1082",
+   "target": "T1087",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1087",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1082",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1056",
+   "target": "T1059",
+   "label": "OVERLAP",
+   "votes": 4,
+   "chunks": [
+    0,
+    3,
+    9,
+    11
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1059",
+   "label": "OVERLAP",
+   "votes": 3,
+   "chunks": [
+    0,
+    3,
+    11
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1204",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1071",
+   "target": "T1082",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1566",
+   "target": "T1204",
+   "label": "NEXT",
+   "votes": 3,
+   "chunks": [
+    1,
+    7,
+    8
+   ]
+  },
+  {
+   "source": "T1204",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    1,
+    2
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1053",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    1,
+    8
+   ]
+  },
+  {
+   "source": "T1053",
+   "target": "T1059",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1573",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1573",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1033",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1033",
+   "target": "T1087",
+   "label": "CONCURRENT",
+   "votes": 2,
+   "chunks": [
+    2,
+    10
+   ]
+  },
+  {
+   "source": "T1033",
+   "target": "T1124",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1016",
+   "target": "T1033",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1033",
+   "target": "T1041",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1087",
+   "target": "T1041",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    2,
+    13
+   ]
+  },
+  {
+   "source": "T1041",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    3,
+    4
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1053",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1053",
+   "target": "T1059",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1056",
+   "target": "T1560",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1560",
+   "target": "T1041",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1113",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    4,
+    10
+   ]
+  },
+  {
+   "source": "T1113",
+   "target": "T1041",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1041",
+   "target": "T1518",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1082",
+   "target": "T1518",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1518",
+   "target": "T1056",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1071",
+   "label": "OVERLAP",
+   "votes": 3,
+   "chunks": [
+    5,
+    12,
+    13
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1056",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1587",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1204",
+   "target": "T1033",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1033",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1053",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    8,
+    9
+   ]
+  },
+  {
+   "source": "T1071",
+   "target": "T1140",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1071",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1132",
+   "label": "OVERLAP",
+   "votes": 2,
+   "chunks": [
+    9,
+    10
+   ]
+  },
+  {
+   "source": "T1027",
+   "target": "T1056",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1082",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1082",
+   "target": "T1070",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1057",
+   "target": "T1082",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1007",
+   "target": "T1057",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1007",
+   "target": "T1124",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1016",
+   "target": "T1124",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1016",
+   "target": "T1087",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1087",
+   "target": "T1074",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1105",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1113",
+   "target": "T1074",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    10,
+    11
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1113",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  },
+  {
+   "source": "T1053",
+   "target": "T1056",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  },
+  {
+   "source": "T1614",
+   "target": "T1056",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  },
+  {
+   "source": "T1056",
+   "target": "T1112",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    12
+   ]
+  },
+  {
+   "source": "T1112",
+   "target": "T1012",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    12
+   ]
+  },
+  {
+   "source": "T1012",
+   "target": "T1059",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    12
+   ]
+  },
+  {
+   "source": "T1012",
+   "target": "T1027",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    12
+   ]
+  },
+  {
+   "source": "T1027",
+   "target": "T1074",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    12
+   ]
+  },
+  {
+   "source": "T1074",
+   "target": "T1560",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    12
+   ]
+  },
+  {
+   "source": "T1071",
+   "target": "T1573",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    13
+   ]
+  },
+  {
+   "source": "T1029",
+   "target": "T1071",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    13
+   ]
+  },
+  {
+   "source": "T1056",
+   "target": "T1041",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    13
+   ]
+  },
+  {
+   "source": "T1087",
+   "target": "T1056",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    13
+   ]
+  }
+ ],
+ "merge_stats": {
+  "invalid_technique": 0,
+  "invalid_relation": 0,
+  "self_pair": 7,
+  "dangling": 0
+ },
+ "doc": "r-dfir-4",
+ "n_chunks": 14,
+ "parse_failures": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "In this intrusion from August 2022, we observed a compromise that was initiated with a Word document containing a malicious VBA macro, which established persistence and communication to a command and control server (C2). Upon performing initial discovery and user enumeration, the threat actor used AutoHotkey to launch a keylogger. AutoHotkey is an open-source scripting language for Microsoft Windows machines that was introduced to provide easy keyboard shortcuts and automation. As described in AutoHotkey documentation, the AHK script can be executed in a number of ways. As observed in this intrusion, the adversary executed the AHK keylogger script by calling a renamed version of AutoHotkey.exe (module.exe) and passing the script’s filename (module.ahk) as a command-line parameter. The intrusion began with the execution of a malicious macro within a Word document.",
+   "raw": "{\"entities\":[{\"id\":\"C0_A1\",\"type\":\"T1566\",\"mention\":\"a Word document containing a malicious VBA macro\"},{\"id\":\"C0_A2\",\"type\":\"T1059\",\"mention\":\"malicious VBA macro\"},{\"id\":\"C0_A3\",\"type\":\"T1547\",\"mention\":\"established persistence\"},{\"id\":\"C0_A4\",\"type\":\"T1071\",\"mention\":\"communication to a command and control server (C2)\"},{\"id\":\"C0_A5\",\"type\":\"T1082\",\"mention\":\"initial discovery\"},{\"id\":\"C0_A6\",\"type\":\"T1087\",\"mention\":\"user enumeration\"},{\"id\":\"C0_A7\",\"type\":\"T1059\",\"mention\":\"used AutoHotkey to launch a keylogger\"},{\"id\":\"C0_A8\",\"type\":\"T1056\",\"mention\":\"keylogger\"},{\"id\":\"C0_A9\",\"type\":\"T1036\",\"mention\":\"renamed version of AutoHotkey.exe (module.exe)\"},{\"id\":\"C0_A10\",\"type\":\"T1204\",\"mention\":\"execution of a malicious macro within a Word document\"}],\"relations\":[{\"source\":\"C0_A1\",\"target\":\"C0_A2\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C0_A2\",\"target\":\"C0_A3\",\"relation_type\":\"NEXT\"},{\"source\":\"C0_A2\",\"target\":\"C0_A4\",\"relation_type\":\"NEXT\"},{\"source\":\"C0_A3\",\"target\":\"C0_A4\",\"relation_type\":\"CONCURRENT\"},{\"source\":\"C0_A5\",\"target\":\"C0_A6\",\"relation_type\":\"CONCURRENT\"},{\"source\":\"C0_A6\",\"target\":\"C0_A7\",\"relation_type\":\"NEXT\"},{\"source\":\"C0_A5\",\"target\":\"C0_A7\",\"relation_type\":\"NEXT\"},{\"source\":\"C0_A7\",\"target\":\"C0_A8\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C0_A7\",\"target\":\"C0_A9\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C0_A10\",\"target\":\"C0_A2\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C0_A4\",\"target\":\"C0_A5\",\"relation_type\":\"NEXT\"}]}",
+   "parse_error": null
+  },
+  {
+   "chunk": 1,
+   "text": "The intrusion began with the execution of a malicious macro within a Word document. The document was themed as a job application for the firm Lumen. This tactic has been observed by many threat actor groups, including state sponsored actors in North Korea and Iran. Upon opening the file, the user was prompted to enable macros to complete the form, which began execution of the malware. Once executed, the macro created a VBS script (Updater.vbs), two PowerShell scripts (temp.ps1 and Script.ps1), and installed persistence through a scheduled task. The implant was fully implemented in PowerShell, which is uncommon compared to many initial access tools today.",
+   "raw": "{\"entities\":[{\"id\":\"C1_A1\",\"type\":\"T1566\",\"mention\":\"a Word document. The document was themed as a job application\"},{\"id\":\"C1_A2\",\"type\":\"T1204\",\"mention\":\"the user was prompted to enable macros\"},{\"id\":\"C1_A3\",\"type\":\"T1059\",\"mention\":\"execution of a malicious macro\"},{\"id\":\"C1_A4\",\"type\":\"T1059\",\"mention\":\"created a VBS script (Updater.vbs)\"},{\"id\":\"C1_A5\",\"type\":\"T1059\",\"mention\":\"two PowerShell scripts (temp.ps1 and Script.ps1)\"},{\"id\":\"C1_A6\",\"type\":\"T1053\",\"mention\":\"installed persistence through a scheduled task\"}],\"relations\":[{\"source\":\"C1_A1\",\"target\":\"C1_A2\",\"relation_type\":\"NEXT\"},{\"source\":\"C1_A2\",\"target\":\"C1_A3\",\"relation_type\":\"NEXT\"},{\"source\":\"C1_A3\",\"target\":\"C1_A4\",\"relation_type\":\"NEXT\"},{\"source\":\"C1_A3\",\"target\":\"C1_A5\",\"relation_type\":\"NEXT\"},{\"source\":\"C1_A3\",\"target\":\"C1_A6\",\"relation_type\":\"NEXT\"},{\"source\":\"C1_A4\",\"target\":\"C1_A5\",\"relation_type\":\"CONCURRENT\"},{\"source\":\"C1_A5\",\"target\":\"C1_A6\",\"relation_type\":\"CONCURRENT\"}]}",
+   "parse_error": null
+  },
+  {
+   "chunk": 2,
+   "text": "The implant was fully implemented in PowerShell, which is uncommon compared to many initial access tools today. Following the execution of the VBA embedded macros, the PowerShell script, Script.ps1, began to connect to the C2 server through an encrypted channel. Around a day after execution, the server became live and began sending instructions to the implant. The instructions obtained from the server were then executed through the temp.ps1 PowerShell script. The threat actors began executing basic discovery commands, all of which were executed via PowerShell cmdlets or built-in Windows utilities like whoami, net, time, tzutil and tracert; one exception to this was when the threat actors extracted a specific function from the PowerSploit framework, Convert-LDAPProperty, to enumerate domain accounts in the environment. All data collected was then exfiltrated over the existing C2 channel.",
+   "raw": "{\"entities\":[{\"id\":\"C2_A1\",\"type\":\"T1204\",\"mention\":\"execution of the VBA embedded macros\"},{\"id\":\"C2_A2\",\"type\":\"T1059\",\"mention\":\"the PowerShell script, Script.ps1\"},{\"id\":\"C2_A3\",\"type\":\"T1573\",\"mention\":\"connect to the C2 server through an encrypted channel\"},{\"id\":\"C2_A4\",\"type\":\"T1059\",\"mention\":\"executed through the temp.ps1 PowerShell script\"},{\"id\":\"C2_A5\",\"type\":\"T1033\",\"mention\":\"whoami\"},{\"id\":\"C2_A6\",\"type\":\"T1087\",\"mention\":\"net\"},{\"id\":\"C2_A7\",\"type\":\"T1124\",\"mention\":\"time, tzutil\"},{\"id\":\"C2_A8\",\"type\":\"T1016\",\"mention\":\"tracert\"},{\"id\":\"C2_A9\",\"type\":\"T1087\",\"mention\":\"Convert-LDAPProperty, to enumerate domain accounts\"},{\"id\":\"C2_A10\",\"type\":\"T1041\",\"mention\":\"exfiltrated over the existing C2 channel\"}],\"relations\":[{\"source\":\"C2_A1\",\"target\":\"C2_A2\",\"relation_type\":\"NEXT\"},{\"source\":\"C2_A2\",\"target\":\"C2_A3\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C2_A3\",\"target\":\"C2_A4\",\"relation_type\":\"NEXT\"},{\"source\":\"C2_A4\",\"target\":\"C2_A5\",\"relation_type\":\"NEXT\"},{\"source\":\"C2_A5\",\"target\":\"C2_A6\",\"relation_type\":\"CONCURRENT\"},{\"source\":\"C2_A5\",\"target\":\"C2_A7\",\"relation_type\":\"CONCURRENT\"},{\"source\":\"C2_A5\",\"target\":\"C2_A8\",\"relation_type\":\"CONCURRENT\"},{\"source\":\"C2_A5\",\"target\":\"C2_A9\",\"relation_type\":\"CONCURRENT\"},{\"source\":\"C2_A5\",\"target\":\"C2_A10\",\"relation_type\":\"NEXT\"},{\"source\":\"C2_A9\",\"target\":\"C2_A10\",\"relation_type\":\"NEXT\"}]}",
+   "parse_error": null
+  },
+  {
+   "chunk": 3,
+   "text": "All data collected was then exfiltrated over the existing C2 channel. On the fourth day of the intrusion, the threat actors became active again by dropping of a set of files that performed keylogger functions. A scheduled task was then created to assist in execution of the keylogger. The keylogger itself was comprised of an executable, module.exe, which was a renamed AutoHotkey binary. This would run the AutoHotkey script module.ahk. Additionally, a PowerShell script called readKey.ps1 would execute in the same task.",
+   "raw": "{\"entities\":[{\"id\":\"C3_A1\",\"type\":\"T1041\",\"mention\":\"exfiltrated over the existing C2 channel\"},{\"id\":\"C3_A2\",\"type\":\"T1105\",\"mention\":\"dropping of a set of files that performed keylogger functions\"},{\"id\":\"C3_A3\",\"type\":\"T1053\",\"mention\":\"A scheduled task was then created\"},{\"id\":\"C3_A4\",\"type\":\"T1056\",\"mention\":\"keylogger\"},{\"id\":\"C3_A5\",\"type\":\"T1036\",\"mention\":\"a renamed AutoHotkey binary\"},{\"id\":\"C3_A6\",\"type\":\"T1059\",\"mention\":\"run the AutoHotkey script module.ahk\"},{\"id\":\"C3_A7\",\"type\":\"T1059\",\"mention\":\"a PowerShell script called readKey.ps1 would execute\"}],\"relations\":[{\"source\":\"C3_A1\",\"target\":\"C3_A2\",\"relation_type\":\"NEXT\"},{\"source\":\"C3_A2\",\"target\":\"C3_A3\",\"relation_type\":\"NEXT\"},{\"source\":\"C3_A3\",\"target\":\"C3_A6\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C3_A3\",\"target\":\"C3_A7\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C3_A6\",\"target\":\"C3_A7\",\"relation_type\":\"CONCURRENT\"},{\"source\":\"C3_A6\",\"target\":\"C3_A4\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C3_A5\",\"target\":\"C3_A6\",\"relation_type\":\"OVERLAP\"}]}",
+   "parse_error": null
+  },
+  {
+   "chunk": 4,
+   "text": "Additionally, a PowerShell script called readKey.ps1 would execute in the same task. On the sixth day of the intrusion, the threat actors returned and collected the data compiled by the keylogger. This was performed using the makecab.exe Windows utility to compress the keylogger files before exfiltrating them to the C2 server. They then dropped another PowerShell script. This script would take a screenshot of the desktop of the infected host. After this data was exfiltrated, the threat actors reviewed the antivirus service status and some additional host data. The threat actors returned again on the seventh and ninth days to collect the keylogger data.",
+   "raw": "{\"entities\":[{\"id\":\"C4_A1\",\"type\":\"T1059\",\"mention\":\"PowerShell script called readKey.ps1 would execute\"},{\"id\":\"C4_A2\",\"type\":\"T1056\",\"mention\":\"collected the data compiled by the keylogger\"},{\"id\":\"C4_A3\",\"type\":\"T1560\",\"mention\":\"makecab.exe Windows utility to compress the keylogger files\"},{\"id\":\"C4_A4\",\"type\":\"T1041\",\"mention\":\"exfiltrating them to the C2 server\"},{\"id\":\"C4_A5\",\"type\":\"T1105\",\"mention\":\"dropped another PowerShell script\"},{\"id\":\"C4_A6\",\"type\":\"T1113\",\"mention\":\"take a screenshot of the desktop\"},{\"id\":\"C4_A7\",\"type\":\"T1041\",\"mention\":\"this data was exfiltrated\"},{\"id\":\"C4_A8\",\"type\":\"T1518\",\"mention\":\"reviewed the antivirus service status\"},{\"id\":\"C4_A9\",\"type\":\"T1082\",\"mention\":\"some additional host data\"},{\"id\":\"C4_A10\",\"type\":\"T1056\",\"mention\":\"collect the keylogger data\"}],\"relations\":[{\"source\":\"C4_A2\",\"target\":\"C4_A3\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C4_A3\",\"target\":\"C4_A4\",\"relation_type\":\"NEXT\"},{\"source\":\"C4_A4\",\"target\":\"C4_A5\",\"relation_type\":\"NEXT\"},{\"source\":\"C4_A5\",\"target\":\"C4_A6\",\"relation_type\":\"NEXT\"},{\"source\":\"C4_A6\",\"target\":\"C4_A7\",\"relation_type\":\"NEXT\"},{\"source\":\"C4_A7\",\"target\":\"C4_A8\",\"relation_type\":\"NEXT\"},{\"source\":\"C4_A8\",\"target\":\"C4_A9\",\"relation_type\":\"CONCURRENT\"},{\"source\":\"C4_A8\",\"target\":\"C4_A10\",\"relation_type\":\"NEXT\"}]}",
+   "parse_error": null
+  },
+  {
+   "chunk": 5,
+   "text": "The threat actors returned again on the seventh and ninth days to collect the keylogger data. The threat actors were not observed performing any further actions before being evicted from the environment. One interesting fact about this case is that the initial implant was fully implemented using PowerShell, and no executables were dropped to the victim’s workstation for the implant. It’s also interesting to note that the PowerShell implant was and stayed fully undetectable for a significant period of time. This is contrary to many of our reported cases where the initial access relies on initial access brokers and common malware used by those groups such as Emotet, IcedID, or Qbot. The use of custom tailored malware points to a more targeted or discerning organization compared to the spray-and-pray approach performed by many access brokers. Reviewing the network traffic, we observed two signatures fire on the C2 traffic – ET MALWARE TA452 Related Backdoor Activity (GET)/(POST). TA452 is an activity group tracked by Proofpoint that translates to the OilRig group.",
+   "raw": "{\"entities\":[{\"id\":\"C5_A1\",\"type\":\"T1056\",\"mention\":\"collect the keylogger data\"},{\"id\":\"C5_A2\",\"type\":\"T1059\",\"mention\":\"the initial implant was fully implemented using PowerShell\"},{\"id\":\"C5_A3\",\"type\":\"T1071\",\"mention\":\"C2 traffic – ET MALWARE TA452 Related Backdoor Activity (GET)/(POST)\"}],\"relations\":[{\"source\":\"C5_A2\",\"target\":\"C5_A3\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C5_A2\",\"target\":\"C5_A1\",\"relation_type\":\"NEXT\"}]}",
+   "parse_error": null
+  },
+  {
+   "chunk": 6,
+   "text": "TA452 is an activity group tracked by Proofpoint that translates to the OilRig group. Under other classifications there is overlap with COBALT GYPSY, IRN2, APT34, and Helix Kitten. Oilrig is suspected of being an Iran based and state sponsored group. This group is widely credited with creating and utilizing various home grown PowerShell frameworks to perform their intrusions. Finally, analyzing the time of the threat actor hands on keyboard actions, the threat actors operated between Saturday and Thursday and no activity on Friday. All activity took place place between 0300-1600 UTC which aligns with 0630-1930 (GMT +3:30) Tehran local time.",
+   "raw": "{\"entities\":[{\"id\":\"C6_A1\",\"type\":\"T1587\",\"mention\":\"creating and utilizing various home grown PowerShell frameworks\"},{\"id\":\"C6_A2\",\"type\":\"T1059\",\"mention\":\"PowerShell frameworks to perform their intrusions\"}],\"relations\":[{\"source\":\"C6_A1\",\"target\":\"C6_A2\",\"relation_type\":\"NEXT\"}]}",
+   "parse_error": null
+  },
+  {
+   "chunk": 7,
+   "text": "All activity took place place between 0300-1600 UTC which aligns with 0630-1930 (GMT +3:30) Tehran local time. All of these factors together align to point to the Iranian Oilrig group as the likely threat actors behind this intrusion. The initial access used in this intrusion was a malicious word document dubbed “Apply Form.docm“. This document purported to be an application form for the technology and telecommunications company Lumen. This was originally found and shared by @StopMalvertisin in a tweet detailing the lure and the payload. The precise delivery method remains unknown as we do not have direct evidence on how this malicious document was delivered. We assert with a medium level of confidence, based on the previous similar reports, that those documents were likely delivered through spearphishing attachments in emails (T1566).",
+   "raw": "{\"entities\":[{\"id\":\"C7_A1\",\"type\":\"T1204\",\"mention\":\"malicious word document dubbed “Apply Form.docm“\"},{\"id\":\"C7_A2\",\"type\":\"T1566\",\"mention\":\"delivered through spearphishing attachments in emails\"}],\"relations\":[{\"source\":\"C7_A2\",\"target\":\"C7_A1\",\"relation_type\":\"NEXT\"}]}",
+   "parse_error": null
+  },
+  {
+   "chunk": 8,
+   "text": "We assert with a medium level of confidence, based on the previous similar reports, that those documents were likely delivered through spearphishing attachments in emails (T1566). This intrusion began with the execution of a malicious VBA macro embedded in a word document. A first look at “Apply Form.docm” with olevba.py, immediately highlights some suspicious behaviors. First off, the macro gets the name of the user executing the Word document and creates a directory in AppData, if it doesn’t exist: The malicious VBA macro then created two PowerShell scripts and one VBScript file in “C:\\Users\\<USER>\\AppData\\Local\\Microsoft\\Windows\\Update\\” With Sysmon and FileCreate event 11, we can see that WINWORD.EXE successfully created these files: Then, in order to execute the script and install persistence, a new scheduled task was registered: The XML above describing the scheduled task was directly embedded in the VBA macro. The first scheduled task installed using the malicious VBA macro, executed a VBS script, which in turn executed a PowerShell script named Script.ps1. Script.ps1 contacts the C2 server and executed the base64 commands using temp.ps1.",
+   "raw": "{\"entities\":[{\"id\":\"C8_A1\",\"type\":\"T1566\",\"mention\":\"spearphishing attachments in emails\"},{\"id\":\"C8_A2\",\"type\":\"T1204\",\"mention\":\"execution of a malicious VBA macro embedded in a word document\"},{\"id\":\"C8_A3\",\"type\":\"T1033\",\"mention\":\"gets the name of the user executing the Word document\"},{\"id\":\"C8_A4\",\"type\":\"T1059\",\"mention\":\"created two PowerShell scripts and one VBScript file\"},{\"id\":\"C8_A5\",\"type\":\"T1053\",\"mention\":\"a new scheduled task was registered\"},{\"id\":\"C8_A6\",\"type\":\"T1059\",\"mention\":\"executed a VBS script\"},{\"id\":\"C8_A7\",\"type\":\"T1059\",\"mention\":\"executed a PowerShell script named Script.ps1\"},{\"id\":\"C8_A8\",\"type\":\"T1071\",\"mention\":\"Script.ps1 contacts the C2 server\"},{\"id\":\"C8_A9\",\"type\":\"T1140\",\"mention\":\"executed the base64 commands using temp.ps1\"}],\"relations\":[{\"source\":\"C8_A1\",\"target\":\"C8_A2\",\"relation_type\":\"NEXT\"},{\"source\":\"C8_A2\",\"target\":\"C8_A3\",\"relation_type\":\"NEXT\"},{\"source\":\"C8_A3\",\"target\":\"C8_A4\",\"relation_type\":\"NEXT\"},{\"source\":\"C8_A4\",\"target\":\"C8_A5\",\"relation_type\":\"NEXT\"},{\"source\":\"C8_A5\",\"target\":\"C8_A6\",\"relation_type\":\"NEXT\"},{\"source\":\"C8_A6\",\"target\":\"C8_A7\",\"relation_type\":\"NEXT\"},{\"source\":\"C8_A7\",\"target\":\"C8_A8\",\"relation_type\":\"NEXT\"},{\"source\":\"C8_A8\",\"target\":\"C8_A9\",\"relation_type\":\"NEXT\"}]}",
+   "parse_error": null
+  },
+  {
+   "chunk": 9,
+   "text": "Script.ps1 contacts the C2 server and executed the base64 commands using temp.ps1. Event 201 from Microsoft-Windows-TaskScheduler/Operational highlights the successful execution of this scheduled task. Another scheduled task named MicrosoftEdgeUpdateTaskMachineUC was registered using schtasks.exe on the command line: The scheduled task was then started manually: The scheduled task was designed to execute module.exe and a PowerShell script named readKey.ps1. These components will be explained later in the collection section of this report. The threat actor’s keylogger used in the intrusion implemented a XOR operation to encode the contents of data written to logFileuyovaqv.bin. The threat actor removed various files created by the discovery actions during the intrusion. Multiple discovery commands were executed by the threat actors. Each command was executed via the temp.ps1 file with the input commands via base64 command line arguments.",
+   "raw": "{\"entities\":[{\"id\":\"C9_A1\",\"type\":\"T1071\",\"mention\":\"Script.ps1 contacts the C2 server\"},{\"id\":\"C9_A2\",\"type\":\"T1059\",\"mention\":\"executed the base64 commands using temp.ps1\"},{\"id\":\"C9_A3\",\"type\":\"T1132\",\"mention\":\"base64 commands\"},{\"id\":\"C9_A4\",\"type\":\"T1053\",\"mention\":\"Another scheduled task named MicrosoftEdgeUpdateTaskMachineUC was registered using schtasks.exe\"},{\"id\":\"C9_A5\",\"type\":\"T1053\",\"mention\":\"The scheduled task was then started manually\"},{\"id\":\"C9_A6\",\"type\":\"T1059\",\"mention\":\"a PowerShell script named readKey.ps1\"},{\"id\":\"C9_A7\",\"type\":\"T1056\",\"mention\":\"keylogger\"},{\"id\":\"C9_A8\",\"type\":\"T1027\",\"mention\":\"implemented a XOR operation to encode the contents of data written to logFileuyovaqv.bin\"},{\"id\":\"C9_A9\",\"type\":\"T1070\",\"mention\":\"removed various files created by the discovery actions\"},{\"id\":\"C9_A10\",\"type\":\"T1082\",\"mention\":\"Multiple discovery commands were executed\"},{\"id\":\"C9_A11\",\"type\":\"T1059\",\"mention\":\"Each command was executed via the temp.ps1 file\"}],\"relations\":[{\"source\":\"C9_A1\",\"target\":\"C9_A2\",\"relation_type\":\"NEXT\"},{\"source\":\"C9_A2\",\"target\":\"C9_A3\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C9_A4\",\"target\":\"C9_A5\",\"relation_type\":\"NEXT\"},{\"source\":\"C9_A5\",\"target\":\"C9_A6\",\"relation_type\":\"NEXT\"},{\"source\":\"C9_A6\",\"target\":\"C9_A7\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C9_A7\",\"target\":\"C9_A8\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C9_A10\",\"target\":\"C9_A11\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C9_A10\",\"target\":\"C9_A9\",\"relation_type\":\"NEXT\"}]}",
+   "parse_error": null
+  },
+  {
+   "chunk": 10,
+   "text": "Each command was executed via the temp.ps1 file with the input commands via base64 command line arguments. During the intrusion, the threat actors executed the following for discovery tasks. - List disk information: \"C:\\Windows\\System32\\Wbem\\WMIC.exe\" logicaldisk - List process: \"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" -command Get-Process - Get information about Windows Defender service: \"C:\\Windows\\system32\\cmd.exe\" /c sc query WinDefend - Get current time on the victim’s workstation: \"C:\\Windows\\system32\\cmd.exe\" /c time - Get time zone: \"C:\\Windows\\system32\\cmd.exe\" /c tzutil /g - Use TRACERT in order to discover network infrastructure: \"C:\\Windows\\system32\\cmd.exe\" /c tracert 8.8.8.8 - Enumerate local accounts: \"C:\\Windows\\system32\\net.exe\" accounts - Get information on current user: \"C:\\Windows\\system32\\whoami.exe\" /all Enumerate files A PowerShell function based on the PowerSploit Convert-LDAPProperty code was used in order to retrieve information on domain accounts: Query AD & SAM account name Computer and network information discovery Get the account information for logged-on user of a Windows machine Gets the status of antimalware software on the computer. List environment variables: ls $env:temp get-childitem $env:temp | out-string Get public IP address: Invoke-WebRequest -UseBasicParsing -Uri http://ident.me | out-string Before exfiltration, the data collected from LDAP discovery was written out to an XML file. Threat actors also dropped and executed a PowerShell script using their temp.ps1 C2 script: The sc.ps1 file contained PowerShell code to capture a screenshot of the system. The screenshots were taken upon the execution of this PowerShell script and then they were saved in the same directory as sc.png files.",
+   "raw": "{\"entities\":[{\"id\":\"C10_A1\",\"type\":\"T1059\",\"mention\":\"Each command was executed via the temp.ps1 file\"},{\"id\":\"C10_A2\",\"type\":\"T1132\",\"mention\":\"base64 command line arguments\"},{\"id\":\"C10_A3\",\"type\":\"T1082\",\"mention\":\"List disk information\"},{\"id\":\"C10_A4\",\"type\":\"T1057\",\"mention\":\"List process\"},{\"id\":\"C10_A5\",\"type\":\"T1007\",\"mention\":\"sc query WinDefend\"},{\"id\":\"C10_A6\",\"type\":\"T1124\",\"mention\":\"Get current time on the victim’s workstation\"},{\"id\":\"C10_A7\",\"type\":\"T1124\",\"mention\":\"Get time zone\"},{\"id\":\"C10_A8\",\"type\":\"T1016\",\"mention\":\"tracert 8.8.8.8\"},{\"id\":\"C10_A9\",\"type\":\"T1087\",\"mention\":\"Enumerate local accounts\"},{\"id\":\"C10_A10\",\"type\":\"T1033\",\"mention\":\"Get information on current user\"},{\"id\":\"C10_A11\",\"type\":\"T1087\",\"mention\":\"retrieve information on domain accounts\"},{\"id\":\"C10_A12\",\"type\":\"T1518\",\"mention\":\"Gets the status of antimalware software on the computer\"},{\"id\":\"C10_A13\",\"type\":\"T1016\",\"mention\":\"Get public IP address\"},{\"id\":\"C10_A14\",\"type\":\"T1074\",\"mention\":\"data collected from LDAP discovery was written out to an XML file\"},{\"id\":\"C10_A15\",\"type\":\"T1105\",\"mention\":\"dropped and executed a PowerShell script\"},{\"id\":\"C10_A16\",\"type\":\"T1113\",\"mention\":\"capture a screenshot of the system\"},{\"id\":\"C10_A17\",\"type\":\"T1074\",\"mention\":\"saved in the same directory as sc.png files\"},{\"id\":\"C10_A18\",\"type\":\"T1083\",\"mention\":\"Enumerate files\"}],\"relations\":[{\"source\":\"C10_A1\",\"target\":\"C10_A2\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C10_A3\",\"target\":\"C10_A4\",\"relation_type\":\"CONCURRENT\"},{\"source\":\"C10_A4\",\"target\":\"C10_A5\",\"relation_type\":\"CONCURRENT\"},{\"source\":\"C10_A5\",\"target\":\"C10_A6\",\"relation_type\":\"CONCURRENT\"},{\"source\":\"C10_A6\",\"target\":\"C10_A7\",\"relation_type\":\"CONCURRENT\"},{\"source\":\"C10_A7\",\"target\":\"C10_A8\",\"relation_type\":\"CONCURRENT\"},{\"source\":\"C10_A8\",\"target\":\"C10_A9\",\"relation_type\":\"CONCURRENT\"},{\"source\":\"C10_A9\",\"target\":\"C10_A10\",\"relation_type\":\"CONCURRENT\"},{\"source\":\"C10_A11\",\"target\":\"C10_A14\",\"relation_type\":\"NEXT\"},{\"source\":\"C10_A1\",\"target\":\"C10_A15\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C10_A15\",\"target\":\"C10_A16\",\"relation_type\":\"NEXT\"},{\"source\":\"C10_A16\",\"target\":\"C10_A17\",\"relation_type\":\"NEXT\"}]}",
+   "parse_error": null
+  },
+  {
+   "chunk": 11,
+   "text": "The screenshots were taken upon the execution of this PowerShell script and then they were saved in the same directory as sc.png files. A scheduled task named MicrosoftEdgeUpdateTaskMachineUC was created by the threat actors. The program executed by this task was a keylogger. This keylogger relied on the files module.exe, module.ahk, and readkey.ps1. The file t.xml contained the task used to execute these files. The executable, module.exe, is a renamed binary of AutoHotkey. This is one of the ways in which you can execute an AutoHotkey (AHK) script. The actual keylogger is the AHK script, module.ahk. Navigating through the AHK script, we discovered artifacts of acquiring the keyboard layout and capturing pressed keys.",
+   "raw": "{\"entities\":[{\"id\":\"C11_A1\",\"type\":\"T1113\",\"mention\":\"The screenshots were taken\"},{\"id\":\"C11_A2\",\"type\":\"T1059\",\"mention\":\"execution of this PowerShell script\"},{\"id\":\"C11_A3\",\"type\":\"T1074\",\"mention\":\"saved in the same directory as sc.png files\"},{\"id\":\"C11_A4\",\"type\":\"T1053\",\"mention\":\"A scheduled task named MicrosoftEdgeUpdateTaskMachineUC was created\"},{\"id\":\"C11_A5\",\"type\":\"T1056\",\"mention\":\"The program executed by this task was a keylogger\"},{\"id\":\"C11_A6\",\"type\":\"T1036\",\"mention\":\"module.exe, is a renamed binary of AutoHotkey\"},{\"id\":\"C11_A7\",\"type\":\"T1059\",\"mention\":\"execute an AutoHotkey (AHK) script\"},{\"id\":\"C11_A8\",\"type\":\"T1614\",\"mention\":\"acquiring the keyboard layout\"},{\"id\":\"C11_A9\",\"type\":\"T1056\",\"mention\":\"capturing pressed keys\"}],\"relations\":[{\"source\":\"C11_A1\",\"target\":\"C11_A2\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C11_A1\",\"target\":\"C11_A3\",\"relation_type\":\"NEXT\"},{\"source\":\"C11_A4\",\"target\":\"C11_A5\",\"relation_type\":\"NEXT\"},{\"source\":\"C11_A6\",\"target\":\"C11_A7\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C11_A5\",\"target\":\"C11_A7\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C11_A8\",\"target\":\"C11_A9\",\"relation_type\":\"NEXT\"},{\"source\":\"C11_A7\",\"target\":\"C11_A9\",\"relation_type\":\"OVERLAP\"}]}",
+   "parse_error": null
+  },
+  {
+   "chunk": 12,
+   "text": "Navigating through the AHK script, we discovered artifacts of acquiring the keyboard layout and capturing pressed keys. In addition, we notice there is a function named UpdateReg that accepts a text parameter. This registry key is also found within the readkey.ps1 script and turns out to be where the keylogger saved captured keystrokes. The readkey.ps1 file grabbed the keystrokes from the KeypressValue registry key, XOR’s the data, and saves it to a log (logFileuyovaqv.bin) file. The threat actors then made a cab file out of the collected keystrokes in preparation for exfiltration. Activity to the C2 is established via execution of the Script.ps1 and temp.ps1 files.",
+   "raw": "{\"entities\":[{\"id\":\"C12_A1\",\"type\":\"T1614\",\"mention\":\"acquiring the keyboard layout\"},{\"id\":\"C12_A2\",\"type\":\"T1056\",\"mention\":\"capturing pressed keys\"},{\"id\":\"C12_A3\",\"type\":\"T1112\",\"mention\":\"the keylogger saved captured keystrokes\"},{\"id\":\"C12_A4\",\"type\":\"T1012\",\"mention\":\"grabbed the keystrokes from the KeypressValue registry key\"},{\"id\":\"C12_A5\",\"type\":\"T1059\",\"mention\":\"The readkey.ps1 file\"},{\"id\":\"C12_A6\",\"type\":\"T1027\",\"mention\":\"XOR’s the data\"},{\"id\":\"C12_A7\",\"type\":\"T1074\",\"mention\":\"saves it to a log (logFileuyovaqv.bin) file\"},{\"id\":\"C12_A8\",\"type\":\"T1560\",\"mention\":\"made a cab file out of the collected keystrokes\"},{\"id\":\"C12_A9\",\"type\":\"T1059\",\"mention\":\"execution of the Script.ps1 and temp.ps1 files\"},{\"id\":\"C12_A10\",\"type\":\"T1071\",\"mention\":\"Activity to the C2 is established\"}],\"relations\":[{\"source\":\"C12_A2\",\"target\":\"C12_A3\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C12_A3\",\"target\":\"C12_A4\",\"relation_type\":\"NEXT\"},{\"source\":\"C12_A5\",\"target\":\"C12_A4\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C12_A4\",\"target\":\"C12_A6\",\"relation_type\":\"NEXT\"},{\"source\":\"C12_A6\",\"target\":\"C12_A7\",\"relation_type\":\"NEXT\"},{\"source\":\"C12_A7\",\"target\":\"C12_A8\",\"relation_type\":\"NEXT\"},{\"source\":\"C12_A9\",\"target\":\"C12_A10\",\"relation_type\":\"OVERLAP\"}]}",
+   "parse_error": null
+  },
+  {
+   "chunk": 13,
+   "text": "Activity to the C2 is established via execution of the Script.ps1 and temp.ps1 files. Communication between the victim and C2 is encrypted using AES-CBC with the following Key and IV: First communication to the C2 (hxxp[:]//45[.]89[.]125[. ]189/get) began on day one and beaconed in roughly 10-minute increments. All requests return a 502 Bad Gateway error until day two. First C2 communication breakdown: AES encrypted PowerShell command example: SafeBreach published similar findings from this C2 infrastructure, where they described the format in detail. You can review their research here. Several files collected during discovery tasks, such as domain user account information and later the keylogger collected data, were exfiltrated to the C2 server via POST requests. During the intrusion, no final actions beyond data collection and discovery tasks were observed.",
+   "raw": "{\"entities\":[{\"id\":\"C13_A1\",\"type\":\"T1059\",\"mention\":\"execution of the Script.ps1 and temp.ps1 files\"},{\"id\":\"C13_A2\",\"type\":\"T1071\",\"mention\":\"Activity to the C2\"},{\"id\":\"C13_A3\",\"type\":\"T1573\",\"mention\":\"encrypted using AES-CBC\"},{\"id\":\"C13_A4\",\"type\":\"T1029\",\"mention\":\"beaconed in roughly 10-minute increments\"},{\"id\":\"C13_A5\",\"type\":\"T1087\",\"mention\":\"domain user account information\"},{\"id\":\"C13_A6\",\"type\":\"T1056\",\"mention\":\"keylogger collected data\"},{\"id\":\"C13_A7\",\"type\":\"T1041\",\"mention\":\"exfiltrated to the C2 server via POST requests\"}],\"relations\":[{\"source\":\"C13_A1\",\"target\":\"C13_A2\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C13_A2\",\"target\":\"C13_A3\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C13_A2\",\"target\":\"C13_A4\",\"relation_type\":\"OVERLAP\"},{\"source\":\"C13_A5\",\"target\":\"C13_A7\",\"relation_type\":\"NEXT\"},{\"source\":\"C13_A6\",\"target\":\"C13_A7\",\"relation_type\":\"NEXT\"},{\"source\":\"C13_A5\",\"target\":\"C13_A6\",\"relation_type\":\"NEXT\"}]}",
+   "parse_error": null
+  }
+ ]
+}

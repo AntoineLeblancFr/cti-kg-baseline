@@ -1,0 +1,90 @@
+{
+ "doc": "peer-to-peer-worm-p2pinfect",
+ "triples": [
+  {
+   "subject": "Unit 42",
+   "relation": "discovered",
+   "object": "P2PInfect",
+   "subject_mentions": [
+    "Unit 42"
+   ],
+   "object_mentions": [
+    "P2PInfect",
+    "peer-to-peer worm"
+   ],
+   "subject_surface": "Unit 42",
+   "object_surface": "P2PInfect",
+   "subject_type": "Organization",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "P2PInfect",
+   "relation": "is a",
+   "object": "P2PInfect",
+   "subject_mentions": [
+    "P2PInfect",
+    "peer-to-peer worm"
+   ],
+   "object_mentions": [
+    "P2PInfect",
+    "peer-to-peer worm"
+   ],
+   "subject_surface": "P2PInfect",
+   "object_surface": "peer-to-peer worm",
+   "subject_type": "Malware",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "P2PInfect",
+   "relation": "targets",
+   "object": "Redis",
+   "subject_mentions": [
+    "P2PInfect",
+    "peer-to-peer worm"
+   ],
+   "object_mentions": [
+    "Redis"
+   ],
+   "subject_surface": "P2PInfect",
+   "object_surface": "Redis",
+   "subject_type": "Malware",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "P2PInfect",
+   "relation": "exploits",
+   "object": "CVE-2022-0543",
+   "subject_mentions": [
+    "P2PInfect",
+    "peer-to-peer worm"
+   ],
+   "object_mentions": [
+    "CVE-2022-0543"
+   ],
+   "subject_surface": "P2PInfect",
+   "object_surface": "CVE-2022-0543",
+   "subject_type": "Malware",
+   "object_type": "Vulnerability",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2022-0543",
+   "relation": "is a",
+   "object": "Lua sandbox escape",
+   "subject_mentions": [
+    "CVE-2022-0543"
+   ],
+   "object_mentions": [
+    "Lua sandbox escape"
+   ],
+   "subject_surface": "CVE-2022-0543",
+   "object_surface": "Lua sandbox escape",
+   "subject_type": "Vulnerability",
+   "object_type": "Vulnerability",
+   "stage": "EA"
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "doc": "ransomware-spotlight-targetcompany",
+ "triples": [
+  {
+   "subject": "TargetCompany",
+   "relation": "updates",
+   "object": "Chacha20",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    "Chacha20",
+    "encryption algorithm",
+    "AES-128",
+    "Curve 25519"
+   ],
+   "subject_surface": "TargetCompany",
+   "object_surface": "encryption algorithm",
+   "subject_type": "Organization",
+   "object_type": "Malware Characteristic:Capability",
+   "stage": "EA"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "updates",
+   "object": "decryptor characteristics",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    "decryptor characteristics"
+   ],
+   "subject_surface": "TargetCompany",
+   "object_surface": "decryptor characteristics",
+   "subject_type": "Organization",
+   "object_type": "Malware Characteristic:Feature",
+   "stage": "EA"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "uses",
+   "object": ".onion contact site",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    ".onion contact site"
+   ],
+   "subject_surface": "TargetCompany",
+   "object_surface": ".onion contact site",
+   "subject_type": "Organization",
+   "object_type": "Infrastructure",
+   "stage": "EA"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "drops",
+   "object": "HOW TO RECOVER!!.txt",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    "HOW TO RECOVER!!.txt",
+    "How to decrypt files.txt"
+   ],
+   "subject_surface": "TargetCompany",
+   "object_surface": "How to decrypt files.txt",
+   "subject_type": "Organization",
+   "object_type": "Indicator:File",
+   "stage": "EA"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "uses extension",
+   "object": "Fargo",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    "Fargo"
+   ],
+   "subject_surface": "TargetCompany",
+   "object_surface": "Fargo",
+   "subject_type": "Organization",
+   "object_type": "Malware Characteristic:Variants",
+   "stage": "EA"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "uses extension",
+   "object": ".mallox",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    ".mallox",
+    ".xollam"
+   ],
+   "subject_surface": "TargetCompany",
+   "object_surface": ".mallox",
+   "subject_type": "Organization",
+   "object_type": "Malware Characteristic:Feature",
+   "stage": "EA"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "uses extension",
+   "object": ".mallox",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    ".mallox",
+    ".xollam"
+   ],
+   "subject_surface": "TargetCompany",
+   "object_surface": ".xollam",
+   "subject_type": "Organization",
+   "object_type": "Malware Characteristic:Feature",
+   "stage": "EA"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "uses algorithm",
+   "object": "Chacha20",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    "Chacha20",
+    "encryption algorithm",
+    "AES-128",
+    "Curve 25519"
+   ],
+   "subject_surface": "TargetCompany",
+   "object_surface": "Chacha20",
+   "subject_type": "Organization",
+   "object_type": "Malware Characteristic:Capability",
+   "stage": "EA"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "uses algorithm",
+   "object": "Chacha20",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    "Chacha20",
+    "Curve 25519",
+    "encryption algorithm",
+    "AES-128"
+   ],
+   "subject_surface": "TargetCompany",
+   "object_surface": "Curve 25519",
+   "subject_type": "Organization",
+   "object_type": "Malware Characteristic:Capability",
+   "stage": "EA"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "uses algorithm",
+   "object": "Chacha20",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    "Chacha20",
+    "AES-128",
+    "encryption algorithm",
+    "Curve 25519"
+   ],
+   "subject_surface": "TargetCompany",
+   "object_surface": "AES-128",
+   "subject_type": "Organization",
+   "object_type": "Malware Characteristic:Capability",
+   "stage": "EA"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "established",
+   "object": "Mallox",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    "Mallox"
+   ],
+   "subject_surface": "TargetCompany",
+   "object_surface": "Mallox",
+   "subject_type": "Organization",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "drops",
+   "object": "HOW TO RECOVER!!.txt",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    "HOW TO RECOVER!!.txt",
+    "How to decrypt files.txt"
+   ],
+   "subject_surface": "TargetCompany",
+   "object_surface": "HOW TO RECOVER!!.txt",
+   "subject_type": "Organization",
+   "object_type": "Indicator:File",
+   "stage": "EA"
+  }
+ ]
+}

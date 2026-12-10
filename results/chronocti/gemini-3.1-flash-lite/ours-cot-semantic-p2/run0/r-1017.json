@@ -1,0 +1,131 @@
+{
+ "nodes": [
+  {
+   "id": "T1204",
+   "mentions": [
+    "opens the document",
+    "enable the content"
+   ]
+  },
+  {
+   "id": "T1059",
+   "mentions": [
+    "launches the code hidden in the macros",
+    "Interaction.Shell method runs an executable program",
+    "cmd.exe",
+    "executes the downloaded file by using the Invoke-Item cmdlet"
+   ]
+  },
+  {
+   "id": "T1027",
+   "mentions": [
+    "obfuscated VBA codes",
+    "heavily obfuscated code"
+   ]
+  },
+  {
+   "id": "T1105",
+   "mentions": [
+    "download 150.exe",
+    "downloaded archivesymbol.exe"
+   ]
+  },
+  {
+   "id": "T1036",
+   "mentions": [
+    "mimic the names of known executables"
+   ]
+  },
+  {
+   "id": "T1112",
+   "mentions": [
+    "adds its full path to the HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Run key"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "T1204",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1027",
+   "target": "T1059",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1105",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1112",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  }
+ ],
+ "merge_stats": {
+  "invalid_technique": 0,
+  "invalid_relation": 0,
+  "self_pair": 3,
+  "dangling": 0
+ },
+ "doc": "r-1017",
+ "n_chunks": 3,
+ "parse_failures": 1,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "The specific sample analyzed below is the ChristmasCard.doc (SHA256: 1D751C9AA079CC2D42D07D7964D5FAE375127EFA6CA1AC2DFECFD481FE796FBC). When a victim opens the document, Microsoft Word asks to enable/disable macros. It reveals that a macro is embedded in the document. When a user opens the document, it claims that it was created in an earlier version of Microsoft Office and asks the victim to enable the content, which launches the code hidden in the macros. VBA (Visual Basic for Applications) codes in the embedded macro are given below: The macro includes obfuscated VBA codes to evade security controls. The most interesting part of the macro is: Interaction.Shell(CleanString(nvTFDMcQuDSt.TextBox1), 15 - 15) In this malicious macro, Interaction.Shell method runs an executable program written in TextBox1. However, TextBox1 is not seen by the victim, it is hidden in the document. We used the Debug.Print method to see the content of the Textbox1, and accessed the following code that is executed by the Interaction.Shell method: We see a heavily obfuscated code to make detection difficult, the only clear part of the code is c:\\SzCTnucwEfW\\SbuaBlErrzYpl\\RdPspAGt\\..\\..\\..\\windows\\system32\\cmd.exe.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"opens the document\": User interaction required for execution -> T1204.\n   - \"enable the content\": User interaction to trigger macro -> T1204.\n   - \"launches the code hidden in the macros\": Execution of VBA macro -> T1059.\n   - \"macro includes obfuscated VBA codes\": Obfuscation of the script -> T1027.\n   - \"Interaction.Shell method runs an executable program\": Execution of a command/program -> T1059.\n   - \"heavily obfuscated code\": Obfuscation of the payload -> T1027.\n   - \"cmd.exe\": Execution of system command interpreter -> T1059.\n\n2. Temporal relations:\n   - \"When a victim opens the document... asks the victim to enable the content\": C0_A1 NEXT C0_A2.\n   - \"enable the content, which launches the code\": C0_A2 NEXT C0_A3.\n   - \"macro includes obfuscated VBA codes\": The obfuscation is part of the macro execution: C0_A3 OVERLAP C0_A4.\n   - \"Interaction.Shell method runs an executable program\": C0_A3 NEXT C0_A5.\n   - \"heavily obfuscated code\": The obfuscation is part of the shell execution: C0_A5 OVERLAP C0_A6.\n   - \"cmd.exe\": The shell executes the command: C0_A5 NEXT C0_A7.\n\n3. Check: All techniques are in the list. Relations follow the temporal flow.\n</thinking>\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C0_A1\",\n      \"type\": \"T1204\",\n      \"mention\": \"opens the document\"\n    },\n    {\n      \"id\": \"C0_A2\",\n      \"type\": \"T1204\",\n      \"mention\": \"enable the content\"\n    },\n    {\n      \"id\": \"C0_A3\",\n      \"type\": \"T1059\",\n      \"mention\": \"launches the code hidden in the macros\"\n    },\n    {\n      \"id\": \"C0_A4\",\n      \"type\": \"T1027\",\n      \"mention\": \"obfuscated VBA codes\"\n    },\n    {\n      \"id\": \"C0_A5\",\n      \"type\": \"T1059\",\n      \"mention\": \"Interaction.Shell method runs an executable program\"\n    },\n    {\n      \"id\": \"C0_A6\",\n      \"type\": \"T1027\",\n      \"mention\": \"heavily obfuscated code\"\n    },\n    {\n      \"id\": \"C0_A7\",\n      \"type\": \"T1059\",\n      \"mention\": \"cmd.exe\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C0_A1\",\n      \"target\": \"C0_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A2\",\n      \"target\": \"C0_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A3\",\n      \"target\": \"C0_A4\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C0_A3\",\n      \"target\": \"C0_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A5\",\n      \"target\": \"C0_A6\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C0_A5\",\n      \"target\": \"C0_A7\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 1,
+   "text": "We used the Debug.Print method to see the content of the Textbox1, and accessed the following code that is executed by the Interaction.Shell method: We see a heavily obfuscated code to make detection difficult, the only clear part of the code is c:\\SzCTnucwEfW\\SbuaBlErrzYpl\\RdPspAGt\\..\\..\\..\\windows\\system32\\cmd.exe. As seen on this part of the code, three random directories are added after c:\\ to bypass weak security controls, then three \\.. are added to traverse back to c:\\. Therefore, the obtained path is c:\\windows\\system32\\cmd.exe that runs the subsequent commands. However, those commands are also obfuscated: The second and third commands are interesting: Briefly, these commands print 497 characters long XhOY variable in reverse order. Let’s look at XhOY variable: And, XhOY variable in reverse order: Now, we can see it is a PowerShell command, but it is obfuscated by using variable substitution and garbage variable assignments. Even so, we can reveal the following command by removing the garbage variables, and putting the values ​​of the variables where they exist.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"heavily obfuscated code to make detection difficult\": T1027 (Obfuscated Files or Information).\n   - \"c:\\SzCTnucwEfW\\SbuaBlErrzYpl\\RdPspAGt\\..\\..\\..\\windows\\system32\\cmd.exe\": T1036 (Masquerading - using path traversal to hide the true path).\n   - \"cmd.exe that runs the subsequent commands\": T1059 (Command and Scripting Interpreter).\n   - \"commands are also obfuscated\": T1027 (Obfuscated Files or Information - second occurrence).\n   - \"PowerShell command, but it is obfuscated by using variable substitution and garbage variable assignments\": T1059 (Command and Scripting Interpreter - second occurrence).\n\n2. Temporal relations:\n   - The obfuscated code (C1_A1) is the container for the path traversal (C1_A2).\n   - The path traversal (C1_A2) leads to the execution of cmd.exe (C1_A3).\n   - The commands run by cmd.exe (C1_A3) are obfuscated (C1_A4).\n   - The PowerShell command (C1_A5) is the result of the obfuscated commands (C1_A4).\n\n3. Refinement:\n   - C1_A1 OVERLAP C1_A2 (The obfuscation is applied to the path).\n   - C1_A2 NEXT C1_A3 (Traversal leads to execution).\n   - C1_A3 NEXT C1_A4 (Execution leads to the commands).\n   - C1_A4 NEXT C1_A5 (Obfuscated commands are revealed as PowerShell).\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C1_A1\",\n      \"type\": \"T1027\",\n      \"mention\": \"heavily obfuscated code\"\n    },\n    {\n      \"id\": \"C1_A2\",\n      \"type\": \"T1036\",\n      \"mention\": \"three random directories are added after c:\\ to bypass weak security controls, then three \\.. are added to traverse back to c:\\\"\n    },\n    {\n      \"id\": \"C1_A3\",\n      \"type\": \"T1059\",\n      \"mention\": \"cmd.exe that runs the subsequent commands\"\n    },\n    {\n      \"id\": \"C1_A4\",\n      \"type\": \"T1027\",\n      \"mention\": \"those commands are also obfuscated\"\n    },\n    {\n      \"id\": \"C1_A5\",\n      \"type\": \"T1059\",\n      \"mention\": \"PowerShell command\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C1_A1\",\n      \"target\": \"C1_A2\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C1_A2\",\n      \"target\": \"C1_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A3\",\n      \"target\": \"C1_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A4\",\n      \"target\": \"C1_A5\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": "json error: Invalid \\escape: line 11 column 62 (char 229)"
+  },
+  {
+   "chunk": 2,
+   "text": "Even so, we can reveal the following command by removing the garbage variables, and putting the values ​​of the variables where they exist. Briefly, this command tries to download 150.exe from the following addresses in given order via the Net.WebClient.DownloadFile method. Then, if the file is downloaded successfully it executes the downloaded file by using the Invoke-Item cmdlet, and exits the loop. It differentiates a successful file download by comparing the length of the file with -ge 80000 (ge: greater or equal than). When we started to examine the 150.exe file (SHA256: 5456471B260E664E9485D2CB8321D8E3B3033F700A5BDAAFC94E4BA8046FB87D), we realized that it is the infamous Emotet trojan. As expected from an Emotet sample, it tries to download a file from the following locations: After a few failed attempts, it downloaded archivesymbol.exe (SHA256: 5DA7A92311FDA255EFAC52C6BFEBCED31BD584453F6BB4F8DE6CDD1B2505B00F) file from 201.190.150.60:443 to C:\\Users\\admin\\AppData\\Local\\archivesymbol\\ folder. Emotet artifacts usually mimic the names of known executables. In order to become persistent on the victim system, Archivesymbol.exe adds its full path to the HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Run key in the Registry.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"download 150.exe ... via the Net.WebClient.DownloadFile method\": Ingress Tool Transfer -> T1105.\n   - \"executes the downloaded file by using the Invoke-Item cmdlet\": Command and Scripting Interpreter -> T1059.\n   - \"downloaded archivesymbol.exe ... from 201.190.150.60:443\": Ingress Tool Transfer -> T1105.\n   - \"mimic the names of known executables\": Masquerading -> T1036.\n   - \"adds its full path to the HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Run key\": Modify Registry -> T1112.\n\n2. Temporal relations:\n   - The script downloads 150.exe, then executes it: C2_A1 NEXT C2_A2.\n   - The malware (Emotet) downloads archivesymbol.exe: C2_A2 NEXT C2_A3.\n   - The file mimics names (Masquerading) while it is being placed/used: C2_A3 OVERLAP C2_A4.\n   - The persistence mechanism (Registry modification) happens after the file is placed: C2_A3 NEXT C2_A5.\n\n3. Check:\n   - C2_A1 (T1105) NEXT C2_A2 (T1059)\n   - C2_A2 (T1059) NEXT C2_A3 (T1105)\n   - C2_A3 (T1105) OVERLAP C2_A4 (T1036)\n   - C2_A3 (T1105) NEXT C2_A5 (T1112)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C2_A1\",\n      \"type\": \"T1105\",\n      \"mention\": \"download 150.exe\"\n    },\n    {\n      \"id\": \"C2_A2\",\n      \"type\": \"T1059\",\n      \"mention\": \"executes the downloaded file by using the Invoke-Item cmdlet\"\n    },\n    {\n      \"id\": \"C2_A3\",\n      \"type\": \"T1105\",\n      \"mention\": \"downloaded archivesymbol.exe\"\n    },\n    {\n      \"id\": \"C2_A4\",\n      \"type\": \"T1036\",\n      \"mention\": \"mimic the names of known executables\"\n    },\n    {\n      \"id\": \"C2_A5\",\n      \"type\": \"T1112\",\n      \"mention\": \"adds its full path to the HKEY_CURRENT_USER\\\\Software\\\\Microsoft\\\\Windows\\\\CurrentVersion\\\\Run key\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C2_A1\",\n      \"target\": \"C2_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A2\",\n      \"target\": \"C2_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A3\",\n      \"target\": \"C2_A4\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C2_A3\",\n      \"target\": \"C2_A5\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  }
+ ]
+}

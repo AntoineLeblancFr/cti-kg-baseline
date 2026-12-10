@@ -1,0 +1,285 @@
+{
+ "doc": "ransomware-spotlight-targetcompany",
+ "triples": [
+  {
+   "subject": "TargetCompany",
+   "relation": "is operated by",
+   "object": "threat actors",
+   "subject_mentions": [
+    "TargetCompany",
+    "TargetCompany later variants",
+    "TargetCompany earlier variants"
+   ],
+   "object_mentions": [
+    "threat actors"
+   ],
+   "subject_surface": "TargetCompany",
+   "object_surface": "threat actors",
+   "subject_type": "Malware",
+   "object_type": "Attacker",
+   "stage": "EA"
+  },
+  {
+   "subject": "threat actors",
+   "relation": "clarified in",
+   "object": "January 2023",
+   "subject_mentions": [
+    "threat actors"
+   ],
+   "object_mentions": [
+    "January 2023",
+    "mid- to late 2022"
+   ],
+   "subject_surface": "threat actors",
+   "object_surface": "January 2023",
+   "subject_type": "Attacker",
+   "object_type": "Time",
+   "stage": "EA"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "changed encryption algorithm with each major update",
+   "object": "Chacha20, Curve 25519, and AES-128 algorithms",
+   "subject_mentions": [
+    "TargetCompany",
+    "TargetCompany later variants",
+    "TargetCompany earlier variants"
+   ],
+   "object_mentions": [
+    "Chacha20, Curve 25519, and AES-128 algorithms",
+    "encryption algorithm"
+   ],
+   "subject_surface": "TargetCompany",
+   "object_surface": "encryption algorithm",
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic:Capability",
+   "stage": "EA"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "changed file name extensions with each major update",
+   "object": "targeted enterprise name as file name extension",
+   "subject_mentions": [
+    "TargetCompany",
+    "TargetCompany later variants",
+    "TargetCompany earlier variants"
+   ],
+   "object_mentions": [
+    "targeted enterprise name as file name extension",
+    "file name extensions",
+    "file name extension changes"
+   ],
+   "subject_surface": "TargetCompany",
+   "object_surface": "file name extensions",
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic:Feature",
+   "stage": "EA"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "was known by different names due to",
+   "object": "targeted enterprise name as file name extension",
+   "subject_mentions": [
+    "TargetCompany",
+    "TargetCompany later variants",
+    "TargetCompany earlier variants"
+   ],
+   "object_mentions": [
+    "targeted enterprise name as file name extension",
+    "file name extension changes",
+    "file name extensions"
+   ],
+   "subject_surface": "TargetCompany",
+   "object_surface": "file name extension changes",
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic:Feature",
+   "stage": "EA"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "provided",
+   "object": ".onion contact site",
+   "subject_mentions": [
+    "TargetCompany",
+    "TargetCompany earlier variants",
+    "TargetCompany later variants"
+   ],
+   "object_mentions": [
+    ".onion contact site"
+   ],
+   "subject_surface": "TargetCompany earlier variants",
+   "object_surface": ".onion contact site",
+   "subject_type": "Malware",
+   "object_type": "Indicator:URL",
+   "stage": "EA"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "dropped ransom note",
+   "object": "How to decrypt files.txt",
+   "subject_mentions": [
+    "TargetCompany",
+    "TargetCompany earlier variants",
+    "TargetCompany later variants"
+   ],
+   "object_mentions": [
+    "How to decrypt files.txt",
+    "HOW TO RECOVER!!.txt"
+   ],
+   "subject_surface": "TargetCompany earlier variants",
+   "object_surface": "How to decrypt files.txt",
+   "subject_type": "Malware",
+   "object_type": "Indicator:File",
+   "stage": "EA"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "no longer use",
+   "object": "targeted enterprise name as file name extension",
+   "subject_mentions": [
+    "TargetCompany",
+    "TargetCompany later variants",
+    "TargetCompany earlier variants"
+   ],
+   "object_mentions": [
+    "targeted enterprise name as file name extension",
+    "file name extensions",
+    "file name extension changes"
+   ],
+   "subject_surface": "TargetCompany later variants",
+   "object_surface": "targeted enterprise name as file name extension",
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic:Feature",
+   "stage": "EA"
+  },
+  {
+   "subject": "threat actors",
+   "relation": "were given the name Fargo in",
+   "object": "January 2023",
+   "subject_mentions": [
+    "threat actors"
+   ],
+   "object_mentions": [
+    "January 2023",
+    "mid- to late 2022"
+   ],
+   "subject_surface": "threat actors",
+   "object_surface": "mid- to late 2022",
+   "subject_type": "Attacker",
+   "object_type": "Time",
+   "stage": "EA"
+  },
+  {
+   "subject": "Fargo",
+   "relation": "was named due to",
+   "object": ".fargo extension",
+   "subject_mentions": [
+    "Fargo"
+   ],
+   "object_mentions": [
+    ".fargo extension",
+    ".mallox",
+    ".xollam"
+   ],
+   "subject_surface": "Fargo",
+   "object_surface": ".fargo extension",
+   "subject_type": "Malware",
+   "object_type": "Indicator:File",
+   "stage": "EA"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "uses extension",
+   "object": ".fargo extension",
+   "subject_mentions": [
+    "TargetCompany",
+    "TargetCompany later variants",
+    "TargetCompany earlier variants"
+   ],
+   "object_mentions": [
+    ".fargo extension",
+    ".mallox",
+    ".xollam"
+   ],
+   "subject_surface": "TargetCompany",
+   "object_surface": ".mallox",
+   "subject_type": "Malware",
+   "object_type": "Indicator:File",
+   "stage": "EA"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "uses extension",
+   "object": ".fargo extension",
+   "subject_mentions": [
+    "TargetCompany",
+    "TargetCompany later variants",
+    "TargetCompany earlier variants"
+   ],
+   "object_mentions": [
+    ".fargo extension",
+    ".xollam",
+    ".mallox"
+   ],
+   "subject_surface": "TargetCompany",
+   "object_surface": ".xollam",
+   "subject_type": "Malware",
+   "object_type": "Indicator:File",
+   "stage": "EA"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "use encryption combining",
+   "object": "Chacha20, Curve 25519, and AES-128 algorithms",
+   "subject_mentions": [
+    "TargetCompany",
+    "TargetCompany later variants",
+    "TargetCompany earlier variants"
+   ],
+   "object_mentions": [
+    "Chacha20, Curve 25519, and AES-128 algorithms",
+    "encryption algorithm"
+   ],
+   "subject_surface": "TargetCompany later variants",
+   "object_surface": "Chacha20, Curve 25519, and AES-128 algorithms",
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic:Capability",
+   "stage": "EA"
+  },
+  {
+   "subject": "threat actors",
+   "relation": "established data leak site named",
+   "object": "Mallox",
+   "subject_mentions": [
+    "threat actors"
+   ],
+   "object_mentions": [
+    "Mallox"
+   ],
+   "subject_surface": "threat actors",
+   "object_surface": "Mallox",
+   "subject_type": "Attacker",
+   "object_type": "Infrastructure",
+   "stage": "EA"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "dropped ransom note",
+   "object": "How to decrypt files.txt",
+   "subject_mentions": [
+    "TargetCompany",
+    "TargetCompany later variants",
+    "TargetCompany earlier variants"
+   ],
+   "object_mentions": [
+    "How to decrypt files.txt",
+    "HOW TO RECOVER!!.txt"
+   ],
+   "subject_surface": "TargetCompany later variants",
+   "object_surface": "HOW TO RECOVER!!.txt",
+   "subject_type": "Malware",
+   "object_type": "Indicator:File",
+   "stage": "EA"
+  }
+ ]
+}

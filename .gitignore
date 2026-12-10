@@ -1,0 +1,16 @@
+# secrets
+.env
+*.key
+# environments and caches of tools
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+poetry.lock.bak
+# third-party code and data fetched by scripts/fetch_external.sh
+external/
+# run logs and local files
+logs/
+.DS_Store
+.idea/
+.vscode/

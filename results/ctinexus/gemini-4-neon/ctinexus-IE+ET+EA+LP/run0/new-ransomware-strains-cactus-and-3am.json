@@ -1,0 +1,145 @@
+{
+ "doc": "new-ransomware-strains-cactus-and-3am",
+ "triples": [
+  {
+   "subject": "Kroll Cyber Threat Intelligence",
+   "relation": "published report on",
+   "object": "CACTUS",
+   "subject_mentions": [
+    "Kroll Cyber Threat Intelligence"
+   ],
+   "object_mentions": [
+    "CACTUS",
+    "Cobalt Strike"
+   ],
+   "subject_surface": "Kroll Cyber Threat Intelligence",
+   "object_surface": "CACTUS",
+   "subject_type": "Organization",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "Kroll Cyber Threat Intelligence",
+   "relation": "published report in",
+   "object": "May 2023",
+   "subject_mentions": [
+    "Kroll Cyber Threat Intelligence"
+   ],
+   "object_mentions": [
+    "May 2023",
+    "March 2023"
+   ],
+   "subject_surface": "Kroll Cyber Threat Intelligence",
+   "object_surface": "May 2023",
+   "subject_type": "Organization",
+   "object_type": "Time",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "is a",
+   "object": "ransomware",
+   "subject_mentions": [
+    "CACTUS",
+    "Cobalt Strike"
+   ],
+   "object_mentions": [
+    "ransomware"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": "ransomware",
+   "subject_type": "Malware",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "has been active since",
+   "object": "May 2023",
+   "subject_mentions": [
+    "CACTUS",
+    "Cobalt Strike"
+   ],
+   "object_mentions": [
+    "May 2023",
+    "March 2023"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": "March 2023",
+   "subject_type": "Malware",
+   "object_type": "Time",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "gains initial access through",
+   "object": "exploitation of vulnerable VPN appliances",
+   "subject_mentions": [
+    "CACTUS",
+    "Cobalt Strike"
+   ],
+   "object_mentions": [
+    "exploitation of vulnerable VPN appliances",
+    "data exfiltration"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": "exploitation of vulnerable VPN appliances",
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "conducts",
+   "object": "exploitation of vulnerable VPN appliances",
+   "subject_mentions": [
+    "CACTUS",
+    "Cobalt Strike"
+   ],
+   "object_mentions": [
+    "exploitation of vulnerable VPN appliances",
+    "data exfiltration"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": "data exfiltration",
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "conducts extortion over",
+   "object": "Tox",
+   "subject_mentions": [
+    "CACTUS",
+    "Cobalt Strike"
+   ],
+   "object_mentions": [
+    "Tox"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": "Tox",
+   "subject_type": "Malware",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "maintains persistence with",
+   "object": "CACTUS",
+   "subject_mentions": [
+    "CACTUS",
+    "Cobalt Strike"
+   ],
+   "object_mentions": [
+    "CACTUS",
+    "Cobalt Strike"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": "Cobalt Strike",
+   "subject_type": "Malware",
+   "object_type": "Malware",
+   "stage": "EA"
+  }
+ ]
+}

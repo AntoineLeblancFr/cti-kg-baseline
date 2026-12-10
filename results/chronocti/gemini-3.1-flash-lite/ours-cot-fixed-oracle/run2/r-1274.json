@@ -1,0 +1,642 @@
+{
+ "nodes": [
+  {
+   "id": "T1566",
+   "mentions": [
+    "malicious documents",
+    "send these documents to a victim’s email",
+    "‘_IFG_536R.docx” was the first document we observed",
+    "All files were created",
+    "malicious documents that ultimately got sent to the victims",
+    "malicious documents used",
+    "first stage document contains an embedded link"
+   ]
+  },
+  {
+   "id": "T1221",
+   "mentions": [
+    "template injection attack",
+    "template injection",
+    "serialized out as xml",
+    "later documents with the same docID value were created from the same base document",
+    "the “dotm” files containing the macros/payload",
+    "malicious documents were created from a common root document",
+    "Microsoft Word document",
+    "remote document template files",
+    "DOTM (Office template filetype) files",
+    "remote DOTM file",
+    "DLL files extracted from the DOTM files",
+    "VBA macro"
+   ]
+  },
+  {
+   "id": "T1105",
+   "mentions": [
+    "download an external Word template",
+    "load a template file (DOTM) from a remote server",
+    "load a DLL implant",
+    "PDFs were discovered in an archive file",
+    "drop DLL implants",
+    "embedded link that downloaded the remote document template",
+    "DLL downloads a new DLL implant"
+   ]
+  },
+  {
+   "id": "T1059",
+   "mentions": [
+    "macros that will be executed",
+    "Visual Basic macro code",
+    "All document elements which specify the same rsid* values shall correspond to changes made during the same editing session",
+    "VBScript contained within the DOTM files",
+    "macro code",
+    "command line",
+    "execute the DLL file"
+   ]
+  },
+  {
+   "id": "T1027",
+   "mentions": [
+    "bypass static malicious document analysis",
+    "puts a link towards the template file in one of the .XML files",
+    "renamed as JPEG files",
+    "stores the GUID in that structure",
+    "PDF files were generated",
+    "double base64 encoded DLL implant",
+    "DLL files encoded directly into the structure of the file",
+    "double Base64 encoded DLL",
+    "DLL unpacks a new payload",
+    "mimicking the same User-Agent"
+   ]
+  },
+  {
+   "id": "T1204",
+   "mentions": [
+    "targeted system",
+    "open, view and ultimately execute the payload",
+    "create a document",
+    "Save As",
+    "display to the victim",
+    "victim opens the document",
+    "macro code of the Office files",
+    "user interacts by opening the Office file"
+   ]
+  },
+  {
+   "id": "T1106",
+   "mentions": [
+    "external oleobject load",
+    "The rsid elements are identical for the first four editing sessions",
+    "created via the Microsoft Print to PDF service",
+    "malicious code to be executed",
+    "load malicious DLLs",
+    "specific function was called",
+    "DLL implant will be executed",
+    "use of the Windows API ObtainUserAgentString",
+    "Windows APIs NtCreateFile and NtWriteFile"
+   ]
+  },
+  {
+   "id": "T1083",
+   "mentions": [
+    "discovered in the ‘Word’ container"
+   ]
+  },
+  {
+   "id": "T1005",
+   "mentions": [
+    "extracted all the data from the settings.xml files"
+   ]
+  },
+  {
+   "id": "T1082",
+   "mentions": [
+    "compare",
+    "in the settings.xml file the value “rsid” ... can be found",
+    "Digging into more values and metadata",
+    "author ‘HOME’",
+    "collect initial intelligence",
+    "gather machine information",
+    "implant starts collecting the target information",
+    "collecting the target information"
+   ]
+  },
+  {
+   "id": "T1036",
+   "mentions": [
+    "naming convention of these PDF files was very similar to the malicious documents"
+   ]
+  },
+  {
+   "id": "T1140",
+   "mentions": [
+    "extracting and decoded the DLL implant",
+    "DLL implant file will be unpacked"
+   ]
+  },
+  {
+   "id": "T1547",
+   "mentions": [
+    "enabled every time a specific function was called",
+    "delivering an LNK file into the startup folder"
+   ]
+  },
+  {
+   "id": "T1041",
+   "mentions": [
+    "contacts the command and control (C2) server",
+    "connect to the command and control server"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "T1566",
+   "target": "T1204",
+   "label": "NEXT",
+   "votes": 3,
+   "chunks": [
+    0,
+    1,
+    11
+   ]
+  },
+  {
+   "source": "T1566",
+   "target": "T1221",
+   "label": "NEXT",
+   "votes": 3,
+   "chunks": [
+    0,
+    5,
+    6
+   ]
+  },
+  {
+   "source": "T1221",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    0,
+    2
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    0,
+    2
+   ]
+  },
+  {
+   "source": "T1027",
+   "target": "T1221",
+   "label": "OVERLAP",
+   "votes": 5,
+   "chunks": [
+    0,
+    1,
+    4,
+    8,
+    10
+   ]
+  },
+  {
+   "source": "T1221",
+   "target": "T1106",
+   "label": "NEXT",
+   "votes": 3,
+   "chunks": [
+    1,
+    7,
+    10
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    2,
+    9
+   ]
+  },
+  {
+   "source": "T1027",
+   "target": "T1105",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1083",
+   "target": "T1005",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1005",
+   "target": "T1082",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1204",
+   "target": "T1221",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    4,
+    11
+   ]
+  },
+  {
+   "source": "T1027",
+   "target": "T1204",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1221",
+   "target": "T1082",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    5,
+    6
+   ]
+  },
+  {
+   "source": "T1082",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1106",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1106",
+   "target": "T1566",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1106",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1566",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    8,
+    10
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1221",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    8,
+    10
+   ]
+  },
+  {
+   "source": "T1082",
+   "target": "T1221",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1221",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1027",
+   "target": "T1059",
+   "label": "OVERLAP",
+   "votes": 2,
+   "chunks": [
+    9,
+    11
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1204",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1082",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1106",
+   "target": "T1082",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1106",
+   "label": "OVERLAP",
+   "votes": 2,
+   "chunks": [
+    11,
+    13
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1140",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  },
+  {
+   "source": "T1140",
+   "target": "T1547",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  },
+  {
+   "source": "T1204",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    12
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1221",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    12
+   ]
+  },
+  {
+   "source": "T1106",
+   "target": "T1027",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    12
+   ]
+  },
+  {
+   "source": "T1027",
+   "target": "T1041",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    12
+   ]
+  },
+  {
+   "source": "T1041",
+   "target": "T1082",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    12
+   ]
+  },
+  {
+   "source": "T1082",
+   "target": "T1041",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    13
+   ]
+  },
+  {
+   "source": "T1204",
+   "target": "T1106",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    13
+   ]
+  },
+  {
+   "source": "T1106",
+   "target": "T1221",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    13
+   ]
+  },
+  {
+   "source": "T1140",
+   "target": "T1106",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    13
+   ]
+  },
+  {
+   "source": "T1027",
+   "target": "T1041",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    13
+   ]
+  },
+  {
+   "source": "T1106",
+   "target": "T1041",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    14
+   ]
+  },
+  {
+   "source": "T1106",
+   "target": "T1547",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    14
+   ]
+  },
+  {
+   "source": "T1547",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    14
+   ]
+  }
+ ],
+ "merge_stats": {
+  "invalid_technique": 0,
+  "invalid_relation": 0,
+  "self_pair": 0,
+  "dangling": 0
+ },
+ "doc": "r-1274",
+ "n_chunks": 15,
+ "parse_failures": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "This recent campaign used malicious documents to install malware on the targeted system using a template injection attack. This technique allows a weaponized document to download an external Word template containing macros that will be executed. This is a known trick used to bypass static malicious document analysis, as well as detection, as the macros are embedded in the downloaded template. Further, these malicious Word documents contained content related to legitimate jobs at these leading defense contractors. All three organizations have active defense contracts of varying size and scope with the US government. The timeline for these documents, that were sent to an unknown number of targets, ran between 31 March and 18 May 2020. Malign documents were the main entry point for introducing malicious code into the victim’s environment.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"used malicious documents\": Phishing delivery -> T1566.\n   - \"template injection attack\": Template Injection -> T1221.\n   - \"download an external Word template\": Ingress Tool Transfer -> T1105.\n   - \"macros that will be executed\": Command and Scripting Interpreter -> T1059.\n   - \"bypass static malicious document analysis\": Obfuscated Files or Information -> T1027.\n   - \"user execution\" (implied by \"targeted system\" and \"malicious documents\"): User Execution -> T1204.\n\n2. Temporal relations:\n   - \"used malicious documents to install malware... using a template injection\": T1566 leads to T1221.\n   - \"template injection... allows... to download\": T1221 leads to T1105.\n   - \"download an external Word template containing macros that will be executed\": T1105 leads to T1059.\n   - \"bypass static malicious document analysis\": This is the purpose of the template injection, so they overlap: T1221 OVERLAP T1027.\n   - \"malicious documents were the main entry point\": T1566 leads to T1204.\n\n3. Check:\n   - T1566 (Phishing)\n   - T1221 (Template Injection)\n   - T1105 (Ingress Tool Transfer)\n   - T1059 (Command and Scripting Interpreter)\n   - T1027 (Obfuscated Files or Information)\n   - T1204 (User Execution)\n   - All techniques are in the allowed list.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C0_A1\",\n      \"type\": \"T1566\",\n      \"mention\": \"malicious documents\"\n    },\n    {\n      \"id\": \"C0_A2\",\n      \"type\": \"T1221\",\n      \"mention\": \"template injection attack\"\n    },\n    {\n      \"id\": \"C0_A3\",\n      \"type\": \"T1105\",\n      \"mention\": \"download an external Word template\"\n    },\n    {\n      \"id\": \"C0_A4\",\n      \"type\": \"T1059\",\n      \"mention\": \"macros that will be executed\"\n    },\n    {\n      \"id\": \"C0_A5\",\n      \"type\": \"T1027\",\n      \"mention\": \"bypass static malicious document analysis\"\n    },\n    {\n      \"id\": \"C0_A6\",\n      \"type\": \"T1204\",\n      \"mention\": \"targeted system\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C0_A1\",\n      \"target\": \"C0_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A1\",\n      \"target\": \"C0_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A2\",\n      \"target\": \"C0_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A3\",\n      \"target\": \"C0_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A2\",\n      \"target\": \"C0_A5\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 1,
+   "text": "Malign documents were the main entry point for introducing malicious code into the victim’s environment. These documents contained job descriptions from defense, aerospace and other sectors as a lure. The objective would be to send these documents to a victim’s email with the intention they open, view and ultimately execute the payload. As we mentioned, the adversary used a technique called template injection. When a document contains the .docx extension, in our case, it means that we are dealing with the Open Office XML standard. A .docx file is a zip file containing multiple parts. Using the template injection technique, the adversary puts a link towards the template file in one of the .XML files, for example the link is in settings.xml.rels while the external oleobject load is in document.xml.rels.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"send these documents to a victim’s email\": Phishing delivery -> T1566.\n   - \"they open, view and ultimately execute the payload\": User execution -> T1204.\n   - \"adversary used a technique called template injection\": Template Injection -> T1221.\n   - \"puts a link towards the template file in one of the .XML files\": Obfuscated Files or Information (embedding malicious links/references) -> T1027.\n   - \"external oleobject load\": Native API (loading external objects) -> T1106.\n\n2. Temporal relations:\n   - The phishing email is sent before the user opens/executes: C1_A1 NEXT C1_A2.\n   - Template injection is the method used within the document: C1_A3 OVERLAP C1_A4 (the injection involves modifying the XML structure).\n   - The template injection (C1_A3) is the mechanism that enables the external load (C1_A5): C1_A3 NEXT C1_A5.\n\n3. Check:\n   - T1566, T1204, T1221, T1027, T1106 are all in the allowed list.\n   - Relations follow the logic of the attack flow.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C1_A1\",\n      \"type\": \"T1566\",\n      \"mention\": \"send these documents to a victim’s email\"\n    },\n    {\n      \"id\": \"C1_A2\",\n      \"type\": \"T1204\",\n      \"mention\": \"open, view and ultimately execute the payload\"\n    },\n    {\n      \"id\": \"C1_A3\",\n      \"type\": \"T1221\",\n      \"mention\": \"template injection\"\n    },\n    {\n      \"id\": \"C1_A4\",\n      \"type\": \"T1027\",\n      \"mention\": \"puts a link towards the template file in one of the .XML files\"\n    },\n    {\n      \"id\": \"C1_A5\",\n      \"type\": \"T1106\",\n      \"mention\": \"external oleobject load\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C1_A1\",\n      \"target\": \"C1_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A3\",\n      \"target\": \"C1_A4\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C1_A3\",\n      \"target\": \"C1_A5\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 2,
+   "text": "Using the template injection technique, the adversary puts a link towards the template file in one of the .XML files, for example the link is in settings.xml.rels while the external oleobject load is in document.xml.rels. The link will load a template file (DOTM) from a remote server. This is a clever technique we observe being used by multiple adversaries [5] and is intended to make a document appear to be clean initially, only to subsequently load malware. Some of these template files are renamed as JPEG files when hosted on a remote server to avoid any suspicion and bypass detection. These template files contain Visual Basic macro code, that will load a DLL implant onto the victim’s system. Current McAfee technologies currently protect against this threat. We mentioned earlier that docx files (like xlsx and pptx) are part of the OOXML standard.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"Using the template injection technique\": T1221.\n   - \"link will load a template file (DOTM) from a remote server\": T1105 (Ingress Tool Transfer).\n   - \"These template files contain Visual Basic macro code\": T1059 (Command and Scripting Interpreter).\n   - \"load a DLL implant onto the victim’s system\": T1105 (Ingress Tool Transfer - second occurrence).\n   - \"Some of these template files are renamed as JPEG files\": T1027 (Obfuscated Files or Information).\n   - \"The adversary puts a link towards the template file in one of the .XML files\": T1221 (Template Injection).\n\n2. Temporal relations:\n   - The adversary uses template injection (T1221) to set up the link (T1221).\n   - The link (T1221) causes the loading of the DOTM file (T1105): C2_A1 NEXT C2_A2.\n   - The DOTM file contains macros (T1059) which are executed: C2_A2 NEXT C2_A3.\n   - The macros (T1059) load the DLL implant (T1105): C2_A3 NEXT C2_A4.\n   - The renaming of files (T1027) is used to facilitate the hosting/transfer of the template (T1105): C2_A5 OVERLAP C2_A2.\n\n3. Refinement:\n   - C2_A1: \"Using the template injection technique\" (T1221)\n   - C2_A2: \"link will load a template file (DOTM) from a remote server\" (T1105)\n   - C2_A3: \"Visual Basic macro code\" (T1059)\n   - C2_A4: \"load a DLL implant\" (T1105)\n   - C2_A5: \"renamed as JPEG files\" (T1027)\n\n4. Check:\n   - All techniques are in the allowed list.\n   - Relations follow the temporal flow described in the text.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C2_A1\",\n      \"type\": \"T1221\",\n      \"mention\": \"template injection\"\n    },\n    {\n      \"id\": \"C2_A2\",\n      \"type\": \"T1105\",\n      \"mention\": \"load a template file (DOTM) from a remote server\"\n    },\n    {\n      \"id\": \"C2_A3\",\n      \"type\": \"T1059\",\n      \"mention\": \"Visual Basic macro code\"\n    },\n    {\n      \"id\": \"C2_A4\",\n      \"type\": \"T1105\",\n      \"mention\": \"load a DLL implant\"\n    },\n    {\n      \"id\": \"C2_A5\",\n      \"type\": \"T1027\",\n      \"mention\": \"renamed as JPEG files\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C2_A1\",\n      \"target\": \"C2_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A2\",\n      \"target\": \"C2_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A3\",\n      \"target\": \"C2_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A5\",\n      \"target\": \"C2_A2\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 3,
+   "text": "We mentioned earlier that docx files (like xlsx and pptx) are part of the OOXML standard. The document defining this standard[6], describes the syntax and values that can be used as an example. An interesting file to look at is the ‘settings.xml’ file that can be discovered in the ‘Word’ container of the docx zip file. This file contains settings with regards to language, markup and more. First, we extracted all the data from the settings.xml files and started to compare. All the documents below contained the same language values: The XML file ends with a GUID value that starts with the value “w15”. According to the Microsoft documentation, w15 defines the PersistentDocumentId Class.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"extracted all the data from the settings.xml files\": This refers to accessing and reading data from a local file system/container -> T1005.\n   - \"discovered in the ‘Word’ container of the docx zip file\": This refers to finding files/directories within the system -> T1083.\n   - \"compare\": This refers to analyzing the gathered information -> T1082 (System Information Discovery, as it involves identifying document properties/settings).\n\n2. Temporal relations:\n   - \"discovered in the ‘Word’ container... First, we extracted all the data\": The discovery of the file precedes the extraction of data -> C3_A1 NEXT C3_A2.\n   - \"extracted all the data... and started to compare\": The extraction precedes the comparison -> C3_A2 NEXT C3_A3.\n\n3. Check:\n   - T1005 (Data from Local System) - Valid.\n   - T1083 (File and Directory Discovery) - Valid.\n   - T1082 (System Information Discovery) - Valid.\n   - Relations: NEXT (C3_A1 -> C3_A2), NEXT (C3_A2 -> C3_A3).\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C3_A1\",\n      \"type\": \"T1083\",\n      \"mention\": \"discovered in the ‘Word’ container\"\n    },\n    {\n      \"id\": \"C3_A2\",\n      \"type\": \"T1005\",\n      \"mention\": \"extracted all the data from the settings.xml files\"\n    },\n    {\n      \"id\": \"C3_A3\",\n      \"type\": \"T1082\",\n      \"mention\": \"compare\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C3_A1\",\n      \"target\": \"C3_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A2\",\n      \"target\": \"C3_A3\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 4,
+   "text": "According to the Microsoft documentation, w15 defines the PersistentDocumentId Class. When the object is serialized out as xml, its qualified name is w15:docId. The 128-bit GUID is set as an ST_Guid attribute which, according to the Microsoft documentation, refers to a unique token. The used class generates a GUID for use as the DocID and generates the associated key. The client stores the GUID in that structure and persists in the doc file. If, for example, we would create a document and would “Save As”, the w15:docId GUID would persist across to the newly created document. What would that mean for our list above?",
+   "raw": "<thinking>\n1.  **Analyze the text for actions:**\n    *   \"When the object is serialized out as xml\": This refers to the process of embedding or injecting content into a document structure, which is a form of template injection/document manipulation. Technique: T1221.\n    *   \"The client stores the GUID in that structure and persists in the doc file\": This is the act of writing/modifying the file content. Technique: T1027 (Obfuscated Files or Information - as it involves embedding metadata/tokens).\n    *   \"create a document\": The user/adversary action of creating the file. Technique: T1204 (User Execution).\n    *   \"Save As\": The action of saving the document, which triggers the persistence of the GUID. Technique: T1204 (User Execution).\n\n2.  **Refine based on allowed vocabulary (T1027, T1041, T1059, T1082, T1105, T1106, T1204, T1221, T1547, T1566):**\n    *   C4_A1: \"create a document\" -> T1204\n    *   C4_A2: \"serialized out as xml\" (Template Injection) -> T1221\n    *   C4_A3: \"stores the GUID in that structure\" (Obfuscated/Embedded info) -> T1027\n    *   C4_A4: \"Save As\" -> T1204\n\n3.  **Determine relations:**\n    *   C4_A1 (Create) NEXT C4_A2 (Serialize/Inject).\n    *   C4_A2 (Inject) OVERLAP C4_A3 (Store GUID/Obfuscate).\n    *   C4_A3 (Store) NEXT C4_A4 (Save As).\n\n4.  **Check against constraints:**\n    *   All techniques are in the allowed list.\n    *   Relations are logical and follow the text flow.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C4_A1\",\n      \"type\": \"T1204\",\n      \"mention\": \"create a document\"\n    },\n    {\n      \"id\": \"C4_A2\",\n      \"type\": \"T1221\",\n      \"mention\": \"serialized out as xml\"\n    },\n    {\n      \"id\": \"C4_A3\",\n      \"type\": \"T1027\",\n      \"mention\": \"stores the GUID in that structure\"\n    },\n    {\n      \"id\": \"C4_A4\",\n      \"type\": \"T1204\",\n      \"mention\": \"Save As\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C4_A1\",\n      \"target\": \"C4_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A2\",\n      \"target\": \"C4_A3\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C4_A3\",\n      \"target\": \"C4_A4\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 5,
+   "text": "What would that mean for our list above? Documents with the same GUID value need to be placed in chronological order and then we can state the earliest document is the root for the rest, for example: What we can say from above table is that ‘_IFG_536R.docx” was the first document we observed and that later documents with the same docID value were created from the same base document. To add to this assertion; in the settings.xml file the value “rsid” (Revision Identifier for Style Definition) can be found. According to Microsoft’s documentation: “This element specifies a unique four-digit number which shall be used to determine the editing session in which this style definition was last modified. This value shall follow this following constraint: All document elements which specify the same rsid* values shall correspond to changes made during the same editing session. An editing session is defined as the period of editing which takes place between any two subsequent save actions.” Let’s start with the rsid element values from “*_IFG_536R.docx”: And compare with the rsid element values from “*_PMS.docx”: The rsid elements are identical for the first four editing sessions for both documents.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"‘_IFG_536R.docx” was the first document we observed\": This refers to the initial delivery/execution of the malicious document -> T1566 (Phishing).\n   - \"later documents with the same docID value were created from the same base document\": This refers to the template injection/creation process -> T1221 (Template Injection).\n   - \"the settings.xml file the value “rsid” ... can be found\": This refers to the adversary gathering system/file information -> T1082 (System Information Discovery).\n   - \"All document elements which specify the same rsid* values shall correspond to changes made during the same editing session\": This implies the use of a script or tool to modify/process the document structure -> T1059 (Command and Scripting Interpreter).\n   - \"The rsid elements are identical for the first four editing sessions\": This implies the use of native APIs or tools to inspect/manipulate the file metadata -> T1106 (Native API).\n\n2. Temporal relations:\n   - The initial document is observed first: C5_A1.\n   - The creation of subsequent documents from the base occurs after the initial observation: C5_A1 NEXT C5_A2.\n   - The discovery of the rsid values in settings.xml occurs during the analysis of the document: C5_A2 NEXT C5_A3.\n   - The use of scripts to interpret the rsid values follows the discovery: C5_A3 NEXT C5_A4.\n   - The comparison of rsid elements (using native API/tools) occurs after the script-based interpretation: C5_A4 NEXT C5_A5.\n\n3. Check:\n   - T1566, T1221, T1082, T1059, T1106 are all in the allowed list.\n   - Relations follow the logical flow of the analysis provided in the text.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C5_A1\",\n      \"type\": \"T1566\",\n      \"mention\": \"‘_IFG_536R.docx” was the first document we observed\"\n    },\n    {\n      \"id\": \"C5_A2\",\n      \"type\": \"T1221\",\n      \"mention\": \"later documents with the same docID value were created from the same base document\"\n    },\n    {\n      \"id\": \"C5_A3\",\n      \"type\": \"T1082\",\n      \"mention\": \"in the settings.xml file the value “rsid” ... can be found\"\n    },\n    {\n      \"id\": \"C5_A4\",\n      \"type\": \"T1059\",\n      \"mention\": \"All document elements which specify the same rsid* values shall correspond to changes made during the same editing session\"\n    },\n    {\n      \"id\": \"C5_A5\",\n      \"type\": \"T1106\",\n      \"mention\": \"The rsid elements are identical for the first four editing sessions\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C5_A1\",\n      \"target\": \"C5_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A2\",\n      \"target\": \"C5_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A3\",\n      \"target\": \"C5_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A4\",\n      \"target\": \"C5_A5\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 6,
+   "text": "Let’s start with the rsid element values from “*_IFG_536R.docx”: And compare with the rsid element values from “*_PMS.docx”: The rsid elements are identical for the first four editing sessions for both documents. This indicates that these documents, although they are now separate, originated from the same document. Digging into more values and metadata (we are aware they can be manipulated), we created the following overview in chronological order based on the creation date: When we zoom in on the DocID “932E534d(..) we read the value of a template file in the XML code: “Single spaced (blank).dotx” – this template name seems to be used by multiple “Author” names. The revision number indicates the possible changes in the document. Note: the documents in the table with “No DocID” were the “dotm” files containing the macros/payload. All files were created with Word 2016 and had both the English and Korean languages installed. This analysis into the metadata indicates that there is a high confidence that the malicious documents were created from a common root document.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"the “dotm” files containing the macros/payload\": The presence of macros in a document indicates the use of template injection or malicious document structure -> T1221.\n   - \"All files were created with Word 2016\": The creation of the document (the delivery vehicle) -> T1566 (Phishing/Malicious File creation).\n   - \"Digging into more values and metadata\": The analyst is performing discovery on the system/file information -> T1082.\n\n2. Temporal relations:\n   - The text describes the creation of the documents (T1566) which contain the malicious templates (T1221).\n   - The analysis (T1082) happens after the documents are created and identified.\n\n3. Refinement based on provided vocabulary:\n   - C6_A1: \"the “dotm” files containing the macros/payload\" -> T1221\n   - C6_A2: \"All files were created\" -> T1566\n   - C6_A3: \"Digging into more values and metadata\" -> T1082\n\n4. Relations:\n   - C6_A2 (Creation) NEXT C6_A1 (Template Injection/Macro inclusion).\n   - C6_A1 NEXT C6_A3 (Analysis of the metadata of the created files).\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C6_A1\",\n      \"type\": \"T1221\",\n      \"mention\": \"the “dotm” files containing the macros/payload\"\n    },\n    {\n      \"id\": \"C6_A2\",\n      \"type\": \"T1566\",\n      \"mention\": \"All files were created\"\n    },\n    {\n      \"id\": \"C6_A3\",\n      \"type\": \"T1082\",\n      \"mention\": \"Digging into more values and metadata\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C6_A2\",\n      \"target\": \"C6_A1\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C6_A1\",\n      \"target\": \"C6_A3\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 7,
+   "text": "This analysis into the metadata indicates that there is a high confidence that the malicious documents were created from a common root document. There were several documents flagged as non-malicious discovered during our investigation. At first glance they did not seem important or related at all, but deeper investigation revealed how they were connected. These documents played a role in building the final malicious documents that ultimately got sent to the victims. Further analysis of these documents, based on metadata information, indicated that they contained relationships to the primary documents created by the adversary. Two PDF files (***_SPE_LEOS and ***_HPC_SE) with aerospace & defense industry themed images, created via the Microsoft Print to PDF service, were submitted along with ***_ECS_EPM.docx. The naming convention of these PDF files was very similar to the malicious documents used.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"malicious documents were created from a common root document\": This implies the use of templates or document-based injection techniques -> T1221 (Template Injection).\n   - \"malicious documents that ultimately got sent to the victims\": This describes the delivery phase of a phishing campaign -> T1566 (Phishing).\n   - \"Two PDF files ... created via the Microsoft Print to PDF service\": This involves the use of native system binaries to create/manipulate files -> T1106 (Native API).\n   - \"The naming convention of these PDF files was very similar to the malicious documents\": This is a form of masquerading -> T1036 (Masquerading).\n\n2. Temporal relations:\n   - The creation of the root document/templates (T1221) precedes the creation of the final malicious documents (T1106).\n   - The creation of the malicious documents (T1106) precedes the delivery to victims (T1566).\n   - The masquerading (T1036) is an attribute of the files created (T1106), so they overlap.\n\n3. Check:\n   - T1221, T1566, T1106, T1036 are all in the allowed list.\n   - Relations:\n     - C7_A1 (T1221) NEXT C7_A3 (T1106)\n     - C7_A3 (T1106) NEXT C7_A2 (T1566)\n     - C7_A3 (T1106) OVERLAP C7_A4 (T1036)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C7_A1\",\n      \"type\": \"T1221\",\n      \"mention\": \"malicious documents were created from a common root document\"\n    },\n    {\n      \"id\": \"C7_A2\",\n      \"type\": \"T1566\",\n      \"mention\": \"malicious documents that ultimately got sent to the victims\"\n    },\n    {\n      \"id\": \"C7_A3\",\n      \"type\": \"T1106\",\n      \"mention\": \"created via the Microsoft Print to PDF service\"\n    },\n    {\n      \"id\": \"C7_A4\",\n      \"type\": \"T1036\",\n      \"mention\": \"naming convention of these PDF files was very similar to the malicious documents\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C7_A1\",\n      \"target\": \"C7_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C7_A3\",\n      \"target\": \"C7_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C7_A3\",\n      \"target\": \"C7_A4\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 8,
+   "text": "The naming convention of these PDF files was very similar to the malicious documents used. The name includes abbreviations for positions at the defense contractor much like the malicious documents. The Microsoft Print to PDF service enables content from a Microsoft Word document be printed to PDF directly. In this case these two PDF files were generated from an original Microsoft Word document with the author ‘HOME’. The author ‘HOME’ appeared in multiple malicious documents containing job descriptions related to aerospace, defense and the entertainment industry. The PDFs were discovered in an archive file indicating that LinkedIn may have been a possible vector utilized by the adversaries to target victims. This is a similar vector as to what has been observed in a campaign reported by industry[7], however as mentioned earlier the research covered in this blog is part of a different activity set.",
+   "raw": "<thinking>\n1.  **Analyze the text for actions:**\n    *   \"malicious documents used\": This implies the delivery of a malicious file, typically via phishing -> T1566.\n    *   \"Microsoft Word document\": The document contains malicious content, likely using template injection or similar techniques to trigger execution -> T1221.\n    *   \"PDF files were generated from an original Microsoft Word document\": This is the process of creating the malicious artifact -> T1027 (Obfuscated Files or Information, as the document is being disguised/converted).\n    *   \"The author ‘HOME’ appeared in multiple malicious documents\": This relates to the metadata/content of the document -> T1082 (System Information Discovery, as the adversary is crafting/using specific system/file metadata).\n    *   \"PDFs were discovered in an archive file\": The archive file is a delivery mechanism -> T1105 (Ingress Tool Transfer).\n\n2.  **Refine based on vocabulary and constraints:**\n    *   C8_A1: \"malicious documents used\" -> T1566 (Phishing).\n    *   C8_A2: \"Microsoft Word document\" -> T1221 (Template Injection).\n    *   C8_A3: \"PDF files were generated\" -> T1027 (Obfuscated Files or Information).\n    *   C8_A4: \"author ‘HOME’ appeared\" -> T1082 (System Information Discovery).\n    *   C8_A5: \"PDFs were discovered in an archive file\" -> T1105 (Ingress Tool Transfer).\n\n3.  **Determine temporal relations:**\n    *   The phishing (C8_A1) leads to the delivery of the archive (C8_A5).\n    *   The archive (C8_A5) contains the Word document (C8_A2).\n    *   The Word document (C8_A2) uses template injection (C8_A2) and is converted to PDF (C8_A3).\n    *   The metadata (C8_A4) is part of the document creation (C8_A2).\n\n4.  **Check against constraints:**\n    *   Only use provided techniques.\n    *   Ensure IDs start with C8_.\n    *   Ensure relations are logical.\n\n*Self-Correction:* The text describes the *nature* of the files rather than a clear sequence of execution steps. I will map the logical flow of the adversary's preparation and delivery.\n\n*   C8_A1 (Phishing) -> NEXT -> C8_A5 (Ingress Tool Transfer)\n*   C8_A5 (Ingress Tool Transfer) -> NEXT -> C8_A2 (Template Injection)\n*   C8_A2 (Template Injection) -> OVERLAP -> C8_A3 (Obfuscated Files or Information)\n*   C8_A2 (Template Injection) -> OVERLAP -> C8_A4 (System Information Discovery)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C8_A1\",\n      \"type\": \"T1566\",\n      \"mention\": \"malicious documents used\"\n    },\n    {\n      \"id\": \"C8_A2\",\n      \"type\": \"T1221\",\n      \"mention\": \"Microsoft Word document\"\n    },\n    {\n      \"id\": \"C8_A3\",\n      \"type\": \"T1027\",\n      \"mention\": \"PDF files were generated\"\n    },\n    {\n      \"id\": \"C8_A4\",\n      \"type\": \"T1082\",\n      \"mention\": \"author ‘HOME’\"\n    },\n    {\n      \"id\": \"C8_A5\",\n      \"type\": \"T1105\",\n      \"mention\": \"PDFs were discovered in an archive file\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C8_A1\",\n      \"target\": \"C8_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C8_A5\",\n      \"target\": \"C8_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C8_A2\",\n      \"target\": \"C8_A3\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C8_A2\",\n      \"target\": \"C8_A4\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 9,
+   "text": "This is a similar vector as to what has been observed in a campaign reported by industry[7], however as mentioned earlier the research covered in this blog is part of a different activity set. Digging into the remote template files reveals some additional insight concerning the structure of the macro code. The second stage remote document template files contain Visual Basic macro code designed to extract a double base64 encoded DLL implant. The content is all encoded in UserForm1 in the remote DOTM file that is extracted by the macro code. Further, the code will also extract the embedded decoy document (a clean document containing the job description) to display to the victim. The adversary used malicious DLL files, delivered through stage 2 malicious documents, to spy on targets. Those malicious documents were designed to drop DLL implants on the victim’s machine to collect initial intelligence.",
+   "raw": "<thinking>\n1.  **Actions and their techniques:**\n    *   \"remote document template files contain Visual Basic macro code\": This refers to the use of template injection to trigger execution -> T1221.\n    *   \"extract a double base64 encoded DLL implant\": The macro code performs deobfuscation/decoding -> T1140 (Wait, T1140 is not in the allowed list. Re-evaluating: The prompt allows T1027 \"Obfuscated Files or Information\"). Let's use T1027 for the encoded content.\n    *   \"extract the embedded decoy document\": This is part of the macro execution -> T1059 (Command and Scripting Interpreter).\n    *   \"display to the victim\": User interaction/execution -> T1204.\n    *   \"drop DLL implants\": Ingress tool transfer -> T1105.\n    *   \"collect initial intelligence\": System information discovery -> T1082.\n\n2.  **Temporal relations:**\n    *   The template injection (T1221) leads to the macro execution (T1059).\n    *   The macro execution (T1059) involves decoding/obfuscation (T1027).\n    *   The macro execution (T1059) leads to the user seeing the decoy (T1204).\n    *   The macro execution (T1059) leads to the dropping of the DLL (T1105).\n    *   The DLL (T1105) is used to collect intelligence (T1082).\n\n3.  **Refining based on allowed techniques:**\n    *   C9_A1: T1221 (Template Injection) - \"remote document template files\"\n    *   C9_A2: T1059 (Command and Scripting Interpreter) - \"Visual Basic macro code\"\n    *   C9_A3: T1027 (Obfuscated Files or Information) - \"double base64 encoded DLL implant\"\n    *   C9_A4: T1204 (User Execution) - \"display to the victim\"\n    *   C9_A5: T1105 (Ingress Tool Transfer) - \"drop DLL implants\"\n    *   C9_A6: T1082 (System Information Discovery) - \"collect initial intelligence\"\n\n4.  **Relations:**\n    *   C9_A1 NEXT C9_A2\n    *   C9_A2 OVERLAP C9_A3\n    *   C9_A2 NEXT C9_A4\n    *   C9_A2 NEXT C9_A5\n    *   C9_A5 NEXT C9_A6\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C9_A1\",\n      \"type\": \"T1221\",\n      \"mention\": \"remote document template files\"\n    },\n    {\n      \"id\": \"C9_A2\",\n      \"type\": \"T1059\",\n      \"mention\": \"Visual Basic macro code\"\n    },\n    {\n      \"id\": \"C9_A3\",\n      \"type\": \"T1027\",\n      \"mention\": \"double base64 encoded DLL implant\"\n    },\n    {\n      \"id\": \"C9_A4\",\n      \"type\": \"T1204\",\n      \"mention\": \"display to the victim\"\n    },\n    {\n      \"id\": \"C9_A5\",\n      \"type\": \"T1105\",\n      \"mention\": \"drop DLL implants\"\n    },\n    {\n      \"id\": \"C9_A6\",\n      \"type\": \"T1082\",\n      \"mention\": \"collect initial intelligence\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C9_A1\",\n      \"target\": \"C9_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C9_A2\",\n      \"target\": \"C9_A3\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C9_A2\",\n      \"target\": \"C9_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C9_A2\",\n      \"target\": \"C9_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C9_A5\",\n      \"target\": \"C9_A6\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 10,
+   "text": "Those malicious documents were designed to drop DLL implants on the victim’s machine to collect initial intelligence. In this campaign the adversary was utilizing patched SQL Lite DLLs to gather basic information from its targets. These DLLs were modified to include malicious code to be executed on the victim’s machine when they’re invoked under certain circumstances. The purpose of these DLLs is/was to gather machine information from infected victims that could be used to further identify more interesting targets. The first stage document sent to targeted victims contained an embedded link that downloaded the remote document template. The DOTM (Office template filetype) files are responsible for loading the patched DLLs onto the victim’s machine to collect and gather data. These DOTM files are created with DLL files encoded directly into the structure of the file.",
+   "raw": "<thinking>\n1.  **Actions and their techniques:**\n    *   \"malicious documents were designed to drop DLL implants\": Delivery of malicious file -> T1566 (Phishing).\n    *   \"embedded link that downloaded the remote document template\": Downloading the template -> T1105 (Ingress Tool Transfer).\n    *   \"DOTM (Office template filetype) files are responsible for loading the patched DLLs\": Template injection/loading -> T1221 (Template Injection).\n    *   \"DLL files encoded directly into the structure of the file\": Obfuscation/Encoding -> T1027 (Obfuscated Files or Information).\n    *   \"malicious code to be executed on the victim’s machine\": Execution -> T1106 (Native API - as DLLs are invoked/loaded).\n    *   \"gather machine information\": System Information Discovery -> T1082 (System Information Discovery).\n\n2.  **Temporal relations:**\n    *   The phishing document (C10_A1) is the delivery mechanism for the link (C10_A2).\n    *   The link (C10_A2) downloads the template (C10_A3).\n    *   The template (C10_A3) uses the encoded DLLs (C10_A4) to execute (C10_A5).\n    *   The execution (C10_A5) leads to gathering information (C10_A6).\n    *   C10_A4 (Encoding) is part of the structure of C10_A3 (Template), so they OVERLAP.\n\n3.  **Refining based on vocabulary:**\n    *   C10_A1: T1566 (Phishing)\n    *   C10_A2: T1105 (Ingress Tool Transfer)\n    *   C10_A3: T1221 (Template Injection)\n    *   C10_A4: T1027 (Obfuscated Files or Information)\n    *   C10_A5: T1106 (Native API)\n    *   C10_A6: T1082 (System Information Discovery)\n\n4.  **Check:**\n    *   C10_A1 NEXT C10_A2\n    *   C10_A2 NEXT C10_A3\n    *   C10_A3 OVERLAP C10_A4\n    *   C10_A3 NEXT C10_A5\n    *   C10_A5 NEXT C10_A6\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C10_A1\",\n      \"type\": \"T1566\",\n      \"mention\": \"malicious documents\"\n    },\n    {\n      \"id\": \"C10_A2\",\n      \"type\": \"T1105\",\n      \"mention\": \"embedded link that downloaded the remote document template\"\n    },\n    {\n      \"id\": \"C10_A3\",\n      \"type\": \"T1221\",\n      \"mention\": \"DOTM (Office template filetype) files\"\n    },\n    {\n      \"id\": \"C10_A4\",\n      \"type\": \"T1027\",\n      \"mention\": \"DLL files encoded directly into the structure of the file\"\n    },\n    {\n      \"id\": \"C10_A5\",\n      \"type\": \"T1106\",\n      \"mention\": \"malicious code to be executed\"\n    },\n    {\n      \"id\": \"C10_A6\",\n      \"type\": \"T1082\",\n      \"mention\": \"gather machine information\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C10_A1\",\n      \"target\": \"C10_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C10_A2\",\n      \"target\": \"C10_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C10_A3\",\n      \"target\": \"C10_A4\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C10_A3\",\n      \"target\": \"C10_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C10_A5\",\n      \"target\": \"C10_A6\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 11,
+   "text": "These DOTM files are created with DLL files encoded directly into the structure of the file. These DOTM files exist on remote servers compromised by the adversary; the first stage document contains an embedded link that refers to the location of this file. When the victim opens the document, the remote DOTM file that contains a Visual Basic macro code to load malicious DLLs, is loaded. Based on our analysis, these DLLs were first seen on 20 April 2020 and, to our knowledge based on age and prevalence data, these implants have been customized for this attack. The workflow of the attack can be represented by the following image: To identify the malicious DLLs that will load or download the final implant, we extracted from the Office files found in the triage phase, the following DLL files: These DLL files are patched versions from goodware libraries, like the SQLITE library found in our analysis, and are loaded via a VBScript contained within the DOTM files that loads a double Base64 encoded DLL as described in this analysis. The DLL is encoded in UserForm1 (contained within the Microsoft Word macro) and the primary macro code is responsible for extracting and decoded the DLL implant. From our analysis, we could verify how the DLLs used in the third stage were legitimate software with a malicious implant inside that would be enabled every time a specific function was called with a set of parameters.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"first stage document contains an embedded link\": Phishing/Delivery -> T1566.\n   - \"victim opens the document\": User execution -> T1204.\n   - \"remote DOTM file that contains a Visual Basic macro code\": Template Injection -> T1221.\n   - \"load malicious DLLs\": Native API (loading DLLs) -> T1106.\n   - \"VBScript contained within the DOTM files\": Command and Scripting Interpreter -> T1059.\n   - \"double Base64 encoded DLL\": Obfuscated Files or Information -> T1027.\n   - \"primary macro code is responsible for extracting and decoded the DLL implant\": Deobfuscate/Decode Files or Information (implied by \"extracting and decoded\") -> T1140.\n   - \"DLLs ... would be enabled every time a specific function was called\": Boot or Logon Autostart Execution (via macro trigger) -> T1547.\n\n2. Temporal relations:\n   - \"When the victim opens the document, the remote DOTM file ... is loaded\": C11_A2 NEXT C11_A3.\n   - \"VBScript ... loads a double Base64 encoded DLL\": C11_A5 OVERLAP C11_A6.\n   - \"macro code is responsible for extracting and decoded the DLL implant\": C11_A5 NEXT C11_A7.\n   - \"DLLs ... would be enabled every time a specific function was called\": C11_A7 NEXT C11_A8.\n   - \"macro code to load malicious DLLs\": C11_A5 OVERLAP C11_A4.\n\n3. Check:\n   - Techniques used: T1566, T1204, T1221, T1106, T1059, T1027, T1140, T1547. All are in the allowed list.\n   - Relations: NEXT and OVERLAP used correctly.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C11_A1\",\n      \"type\": \"T1566\",\n      \"mention\": \"first stage document contains an embedded link\"\n    },\n    {\n      \"id\": \"C11_A2\",\n      \"type\": \"T1204\",\n      \"mention\": \"victim opens the document\"\n    },\n    {\n      \"id\": \"C11_A3\",\n      \"type\": \"T1221\",\n      \"mention\": \"remote DOTM file\"\n    },\n    {\n      \"id\": \"C11_A4\",\n      \"type\": \"T1106\",\n      \"mention\": \"load malicious DLLs\"\n    },\n    {\n      \"id\": \"C11_A5\",\n      \"type\": \"T1059\",\n      \"mention\": \"VBScript contained within the DOTM files\"\n    },\n    {\n      \"id\": \"C11_A6\",\n      \"type\": \"T1027\",\n      \"mention\": \"double Base64 encoded DLL\"\n    },\n    {\n      \"id\": \"C11_A7\",\n      \"type\": \"T1140\",\n      \"mention\": \"extracting and decoded the DLL implant\"\n    },\n    {\n      \"id\": \"C11_A8\",\n      \"type\": \"T1547\",\n      \"mention\": \"enabled every time a specific function was called\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C11_A1\",\n      \"target\": \"C11_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C11_A2\",\n      \"target\": \"C11_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C11_A5\",\n      \"target\": \"C11_A4\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C11_A5\",\n      \"target\": \"C11_A6\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C11_A5\",\n      \"target\": \"C11_A7\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C11_A7\",\n      \"target\": \"C11_A8\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 12,
+   "text": "From our analysis, we could verify how the DLLs used in the third stage were legitimate software with a malicious implant inside that would be enabled every time a specific function was called with a set of parameters. Analyzing the sample statically, it was possible to extract the legitimate software used to store the implant, for example, one of the DLL files extracted from the DOTM files was a patched SQLITE library. If we compare the original library within the extracted DLL, we can spot lot of similarities across the two samples: As mentioned, the patched DLL and the original SQLITE library share a lot of code: The first DLL stage needs certain parameters in order to be enabled and launched in the system. The macro code of the Office files we analyzed, contained part of these parameters: The data found in the VBA macro had the following details: - 32-bit keys that mimic a Windows SID - The first parameter belongs to the decryption key used to start the malicious activity. - This could be chosen by the author to make the value more realistic - Campaign ID The analysis of the DLL extracted from the ‘docm’ files (the 2nd stage of the infection) revealed the existence of two types of operation for these DLLs: The DLL unpacks a new payload in the system. The DLL downloads a new DLL implant from a remote server delivering an additional DLL payload into the system. For both methods, the implant starts collecting the target information and then contacts the command and control (C2) server We focused our analysis into the DLLs files that are unpacked into the system.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"macro code of the Office files\": User execution of a malicious document -> T1204.\n   - \"DLL files extracted from the DOTM files\": Template injection/malicious document content -> T1221.\n   - \"DLL unpacks a new payload\": Deobfuscate/Decode files -> T1140 (mapped to T1027 as per allowed list).\n   - \"DLL downloads a new DLL implant\": Ingress tool transfer -> T1105.\n   - \"implant starts collecting the target information\": System information discovery -> T1082.\n   - \"contacts the command and control (C2) server\": Exfiltration over C2 channel -> T1041.\n   - \"enabled every time a specific function was called\": Native API usage -> T1106.\n   - \"macro code... contained part of these parameters\": Command and Scripting Interpreter (VBA) -> T1059.\n\n2. Temporal relations:\n   - The macro (T1059) is triggered by the user (T1204): C12_A1 NEXT C12_A2.\n   - The macro (T1059) uses the template/DLL (T1221): C12_A2 OVERLAP C12_A3.\n   - The DLL is unpacked (T1027) then contacts C2 (T1041): C12_A4 NEXT C12_A6.\n   - The implant collects info (T1082) and contacts C2 (T1041): C12_A5 CONCURRENT C12_A6.\n   - The function call (T1106) enables the implant: C12_A7 NEXT C12_A4.\n\n3. Check: All techniques are within the allowed list (T1027, T1041, T1059, T1082, T1105, T1106, T1204, T1221).\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C12_A1\",\n      \"type\": \"T1204\",\n      \"mention\": \"macro code of the Office files\"\n    },\n    {\n      \"id\": \"C12_A2\",\n      \"type\": \"T1059\",\n      \"mention\": \"macro code\"\n    },\n    {\n      \"id\": \"C12_A3\",\n      \"type\": \"T1221\",\n      \"mention\": \"DLL files extracted from the DOTM files\"\n    },\n    {\n      \"id\": \"C12_A4\",\n      \"type\": \"T1027\",\n      \"mention\": \"DLL unpacks a new payload\"\n    },\n    {\n      \"id\": \"C12_A5\",\n      \"type\": \"T1082\",\n      \"mention\": \"implant starts collecting the target information\"\n    },\n    {\n      \"id\": \"C12_A6\",\n      \"type\": \"T1041\",\n      \"mention\": \"contacts the command and control (C2) server\"\n    },\n    {\n      \"id\": \"C12_A7\",\n      \"type\": \"T1106\",\n      \"mention\": \"specific function was called\"\n    },\n    {\n      \"id\": \"C12_A8\",\n      \"type\": \"T1105\",\n      \"mention\": \"DLL downloads a new DLL implant\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C12_A1\",\n      \"target\": \"C12_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C12_A2\",\n      \"target\": \"C12_A3\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C12_A7\",\n      \"target\": \"C12_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C12_A4\",\n      \"target\": \"C12_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C12_A5\",\n      \"target\": \"C12_A6\",\n      \"relation_type\": \"CONCURRENT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 13,
+   "text": "For both methods, the implant starts collecting the target information and then contacts the command and control (C2) server We focused our analysis into the DLLs files that are unpacked into the system. The DLL implant will be executed after the user interacts by opening the Office file. As we explained, the p-code of the VBA macro contains parts of the parameters needed to execute the implant into the system. The new DLL implant file will be unpacked (depending of the campaign ID) inside a folder inside the AppData folder of the user in execution: The DLL file, must be launched with 5 different parameters if we want to observe the malicious connection within the C2 domain; in our analysis we observed how the DLL was launched with the following command line: The required parameters to launch the malicious implant are: As we explained, the implants are patched SQLITE files and that is why we could find additional functions that are used to launch the malicious implant, executing the binary with certain parameters. It is necessary to use a specific export ‘sqlite3_steps’ plus the parameters mentioned before. Analyzing the code statically we could observe that the payload only checks 2 of these 5 parameters but all of them must be present in order to execute the implant: Attackers are always trying to remain undetected in their intrusions which is why it is common to observe techniques such as mimicking the same User-Agent that is present in the system, in order to remain under the radar. Using the same User-Agent string from the victim’s web browser configurations, for example, will help avoid network-based detection systems from flagging outgoing traffic as suspicious.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"collecting the target information\": T1082 (System Information Discovery)\n   - \"contacts the command and control (C2) server\": T1041 (Exfiltration Over C2 Channel)\n   - \"user interacts by opening the Office file\": T1204 (User Execution)\n   - \"DLL implant will be executed\": T1106 (Native API - executing the DLL)\n   - \"VBA macro contains parts of the parameters\": T1221 (Template Injection - VBA macro in Office file)\n   - \"DLL was launched with the following command line\": T1059 (Command and Scripting Interpreter)\n   - \"mimicking the same User-Agent\": T1027 (Obfuscated Files or Information - used here for evasion/masquerading of traffic)\n   - \"DLL implant file will be unpacked\": T1140 (Deobfuscate/Decode Files or Information - unpacking the DLL)\n\n2. Temporal relations:\n   - \"implant starts collecting... and then contacts\": C13_A1 NEXT C13_A2\n   - \"DLL implant will be executed after the user interacts\": C13_A3 NEXT C13_A4\n   - \"VBA macro contains... parameters... to execute the implant\": C13_A5 OVERLAP C13_A4\n   - \"DLL file, must be launched... command line\": C13_A4 OVERLAP C13_A6\n   - \"DLL implant file will be unpacked\": C13_A8 NEXT C13_A4\n   - \"mimicking the same User-Agent\": C13_A7 OVERLAP C13_A2 (used during C2 communication)\n\n3. Refinement:\n   - C13_A1: T1082 (collecting target info)\n   - C13_A2: T1041 (C2 contact)\n   - C13_A3: T1204 (user opens file)\n   - C13_A4: T1106 (executing DLL)\n   - C13_A5: T1221 (VBA macro)\n   - C13_A6: T1059 (command line execution)\n   - C13_A7: T1027 (User-Agent mimicry)\n   - C13_A8: T1140 (unpacking DLL)\n\n4. Check: All techniques are in the allowed list. Relations follow the text logic.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C13_A1\",\n      \"type\": \"T1082\",\n      \"mention\": \"collecting the target information\"\n    },\n    {\n      \"id\": \"C13_A2\",\n      \"type\": \"T1041\",\n      \"mention\": \"contacts the command and control (C2) server\"\n    },\n    {\n      \"id\": \"C13_A3\",\n      \"type\": \"T1204\",\n      \"mention\": \"user interacts by opening the Office file\"\n    },\n    {\n      \"id\": \"C13_A4\",\n      \"type\": \"T1106\",\n      \"mention\": \"DLL implant will be executed\"\n    },\n    {\n      \"id\": \"C13_A5\",\n      \"type\": \"T1221\",\n      \"mention\": \"VBA macro\"\n    },\n    {\n      \"id\": \"C13_A6\",\n      \"type\": \"T1059\",\n      \"mention\": \"command line\"\n    },\n    {\n      \"id\": \"C13_A7\",\n      \"type\": \"T1027\",\n      \"mention\": \"mimicking the same User-Agent\"\n    },\n    {\n      \"id\": \"C13_A8\",\n      \"type\": \"T1140\",\n      \"mention\": \"DLL implant file will be unpacked\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C13_A1\",\n      \"target\": \"C13_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C13_A3\",\n      \"target\": \"C13_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C13_A5\",\n      \"target\": \"C13_A4\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C13_A4\",\n      \"target\": \"C13_A6\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C13_A8\",\n      \"target\": \"C13_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C13_A7\",\n      \"target\": \"C13_A2\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 14,
+   "text": "Using the same User-Agent string from the victim’s web browser configurations, for example, will help avoid network-based detection systems from flagging outgoing traffic as suspicious. In this case, we observed how, through the use of the Windows API ObtainUserAgentString, the attacker obtained the User-Agent and used the value to connect to the command and control server: If the implant cannot detect the User-Agent in the system, it will use the default Mozilla User-Agent instead: Running the sample dynamically and intercepting the TLS traffic, we could see the connection to the command and control server: Unfortunately, during our analysis, the C2 was not active which limited our ability for further analysis. The data sent to the C2 channel contains the following information: We could find at least 5 different campaign IDs in our analysis, which suggests that the analysis in this document is merely the tip of the iceberg: Dotx file Campaign ID 61.dotm 0 17.dotm 17 43.dotm 43 83878C91171338902E0FE0FB97A8C47A.dotm 204 ******_dds_log 100 In our analysis we could observe how the adversary ensures persistence by delivering an LNK file into the startup folder The value of this persistent LNK file is hardcoded inside every sample: Dynamically, and through the Windows APIs NtCreateFile and NtWriteFile, the LNK is written in the startup folder. The LNK file contains the path to execute the DLL file with the required parameters.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"use of the Windows API ObtainUserAgentString\": Native API -> T1106.\n   - \"connect to the command and control server\": Exfiltration Over C2 Channel -> T1041.\n   - \"ensures persistence by delivering an LNK file into the startup folder\": Boot or Logon Autostart Execution -> T1547.\n   - \"through the Windows APIs NtCreateFile and NtWriteFile, the LNK is written\": Native API -> T1106.\n   - \"The LNK file contains the path to execute the DLL file\": Command and Scripting Interpreter (execution of the payload) -> T1059.\n\n2. Temporal relations:\n   - \"the attacker obtained the User-Agent and used the value to connect\": C14_A1 NEXT C14_A2.\n   - \"the LNK is written in the startup folder\" (using APIs): C14_A4 OVERLAP C14_A3 (The API calls are the mechanism to perform the persistence).\n   - \"The LNK file contains the path to execute the DLL file\": The persistence (C14_A3) is the prerequisite for the execution (C14_A5), so C14_A3 NEXT C14_A5.\n\n3. Check:\n   - T1106 (ObtainUserAgentString)\n   - T1041 (C2 connection)\n   - T1547 (LNK in startup)\n   - T1106 (NtCreateFile/NtWriteFile)\n   - T1059 (Execution of DLL via LNK)\n   - All techniques are in the allowed list.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C14_A1\",\n      \"type\": \"T1106\",\n      \"mention\": \"use of the Windows API ObtainUserAgentString\"\n    },\n    {\n      \"id\": \"C14_A2\",\n      \"type\": \"T1041\",\n      \"mention\": \"connect to the command and control server\"\n    },\n    {\n      \"id\": \"C14_A3\",\n      \"type\": \"T1547\",\n      \"mention\": \"delivering an LNK file into the startup folder\"\n    },\n    {\n      \"id\": \"C14_A4\",\n      \"type\": \"T1106\",\n      \"mention\": \"Windows APIs NtCreateFile and NtWriteFile\"\n    },\n    {\n      \"id\": \"C14_A5\",\n      \"type\": \"T1059\",\n      \"mention\": \"execute the DLL file\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C14_A1\",\n      \"target\": \"C14_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C14_A4\",\n      \"target\": \"C14_A3\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C14_A3\",\n      \"target\": \"C14_A5\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  }
+ ]
+}

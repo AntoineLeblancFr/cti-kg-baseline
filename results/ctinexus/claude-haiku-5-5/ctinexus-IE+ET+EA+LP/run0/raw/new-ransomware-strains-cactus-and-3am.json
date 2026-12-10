@@ -1,0 +1,1196 @@
+{
+ "text": "In May 2023, Kroll Cyber Threat Intelligence analysts published their discoveries of a new ransomware variant referred to as CACTUS, which has been actively targeting large commercial entities since March 2023. The name CACTUS is derived from the filename found within the ransom note, cAcTuS.readme.txt, and is also self-declared within the note. Encrypted files carry the extension .cts1, although variations in the appended number have been observed across different incidents and victims. CACTUS uses a unique tactic by requiring a key for decrypting the binary, likely implemented to evade antivirus detection. This key is embedded within a file named ntuser.dat, loaded through a scheduled task. Kroll's research noted instances of data exfiltration and victim extortion over Tox, a peer-to-peer messaging service, but no known victim leak site was identified.In its operations, CACTUS demonstrates a consistent set of tactics, techniques, and procedures (TTPs). The initial exploit involves the exploitation of vulnerable VPN appliances, a prevalent method observed across multiple CACTUS incidents. Once inside the network, the threat actor conducts internal scouting using tools like SoftPerfect Network Scanner and PowerShell commands to enumerate endpoints, identify user accounts, and ping remote endpoints. To maintain persistence, CACTUS deploys various remote access methods, including legitimate tools like Splashtop, AnyDesk, and SuperOps RMM, along with malicious tools like Cobalt Strike and Chisel. The threat actor attempts to disable security software using custom scripts, such as TotalExec, and uninstall common antivirus software.",
+ "IE": {
+  "triplets": [
+   {
+    "subject": "Kroll Cyber Threat Intelligence",
+    "relation": "published discoveries in",
+    "object": "May 2023"
+   },
+   {
+    "subject": "Kroll Cyber Threat Intelligence",
+    "relation": "published discoveries of",
+    "object": "CACTUS"
+   },
+   {
+    "subject": "CACTUS",
+    "relation": "is a",
+    "object": "ransomware"
+   },
+   {
+    "subject": "CACTUS",
+    "relation": "has been targeting since",
+    "object": "March 2023"
+   },
+   {
+    "subject": "CACTUS",
+    "relation": "targets",
+    "object": "large commercial entities"
+   },
+   {
+    "subject": "CACTUS",
+    "relation": "name derived from",
+    "object": "cAcTuS.readme.txt"
+   },
+   {
+    "subject": "cAcTuS.readme.txt",
+    "relation": "is the filename of",
+    "object": "ransom note"
+   },
+   {
+    "subject": "CACTUS",
+    "relation": "appends extension to encrypted files",
+    "object": ".cts1"
+   },
+   {
+    "subject": "CACTUS",
+    "relation": "requires key for decrypting",
+    "object": "binary"
+   },
+   {
+    "subject": "key",
+    "relation": "is embedded within",
+    "object": "ntuser.dat"
+   },
+   {
+    "subject": "ntuser.dat",
+    "relation": "is loaded through",
+    "object": "scheduled task"
+   },
+   {
+    "subject": "CACTUS",
+    "relation": "performs",
+    "object": "data exfiltration"
+   },
+   {
+    "subject": "CACTUS",
+    "relation": "performs",
+    "object": "victim extortion"
+   },
+   {
+    "subject": "CACTUS",
+    "relation": "conducts extortion over",
+    "object": "Tox"
+   },
+   {
+    "subject": "Tox",
+    "relation": "is a",
+    "object": "peer-to-peer messaging service"
+   },
+   {
+    "subject": "CACTUS",
+    "relation": "exploits",
+    "object": "vulnerable VPN appliances"
+   },
+   {
+    "subject": "CACTUS",
+    "relation": "uses",
+    "object": "SoftPerfect Network Scanner"
+   },
+   {
+    "subject": "CACTUS",
+    "relation": "uses",
+    "object": "PowerShell commands"
+   },
+   {
+    "subject": "PowerShell commands",
+    "relation": "enumerate",
+    "object": "endpoints"
+   },
+   {
+    "subject": "PowerShell commands",
+    "relation": "identify",
+    "object": "user accounts"
+   },
+   {
+    "subject": "PowerShell commands",
+    "relation": "ping",
+    "object": "remote endpoints"
+   },
+   {
+    "subject": "CACTUS",
+    "relation": "deploys remote access tool",
+    "object": "Splashtop"
+   },
+   {
+    "subject": "CACTUS",
+    "relation": "deploys remote access tool",
+    "object": "AnyDesk"
+   },
+   {
+    "subject": "CACTUS",
+    "relation": "deploys remote access tool",
+    "object": "SuperOps RMM"
+   },
+   {
+    "subject": "CACTUS",
+    "relation": "deploys",
+    "object": "Cobalt Strike"
+   },
+   {
+    "subject": "CACTUS",
+    "relation": "deploys",
+    "object": "Chisel"
+   },
+   {
+    "subject": "CACTUS",
+    "relation": "uses custom script to disable security software",
+    "object": "TotalExec"
+   },
+   {
+    "subject": "CACTUS",
+    "relation": "uninstalls",
+    "object": "antivirus software"
+   }
+  ],
+  "triples_count": 28,
+  "model_usage": {
+   "model": "anthropic/claude-haiku-5-5",
+   "input": {
+    "tokens": 4462,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 1863,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 6325,
+    "cost": 0
+   }
+  },
+  "response_time": 6.945709943771362,
+  "Prompt": {
+   "prompt_template": "ie.jinja",
+   "demo_retriever": "kNN",
+   "demos": [
+    [
+     "ransomware-spotlight-akira.json",
+     0.11107466668015062
+    ],
+    [
+     "grayfly-china-sidewalk-malware.json",
+     0.1145590952654318
+    ],
+    [
+     "fivehands-ransomware-overview.json",
+     0.12399393396154604
+    ]
+   ],
+   "demo_number": 3,
+   "permutation": "asc"
+  }
+ },
+ "ET": {
+  "typed_triplets": [
+   {
+    "subject": {
+     "text": "Kroll Cyber Threat Intelligence",
+     "class": "Organization"
+    },
+    "relation": "published discoveries in",
+    "object": {
+     "text": "May 2023",
+     "class": "Time"
+    }
+   },
+   {
+    "subject": {
+     "text": "Kroll Cyber Threat Intelligence",
+     "class": "Organization"
+    },
+    "relation": "published discoveries of",
+    "object": {
+     "text": "CACTUS",
+     "class": "Malware"
+    }
+   },
+   {
+    "subject": {
+     "text": "CACTUS",
+     "class": "Malware"
+    },
+    "relation": "is a",
+    "object": {
+     "text": "ransomware",
+     "class": "Malware"
+    }
+   },
+   {
+    "subject": {
+     "text": "CACTUS",
+     "class": "Malware"
+    },
+    "relation": "has been targeting since",
+    "object": {
+     "text": "March 2023",
+     "class": "Time"
+    }
+   },
+   {
+    "subject": {
+     "text": "CACTUS",
+     "class": "Malware"
+    },
+    "relation": "targets",
+    "object": {
+     "text": "large commercial entities",
+     "class": "Organization"
+    }
+   },
+   {
+    "subject": {
+     "text": "CACTUS",
+     "class": "Malware"
+    },
+    "relation": "name derived from",
+    "object": {
+     "text": "cAcTuS.readme.txt",
+     "class": "Indicator:File"
+    }
+   },
+   {
+    "subject": {
+     "text": "cAcTuS.readme.txt",
+     "class": "Indicator:File"
+    },
+    "relation": "is the filename of",
+    "object": {
+     "text": "ransom note",
+     "class": "Information"
+    }
+   },
+   {
+    "subject": {
+     "text": "CACTUS",
+     "class": "Malware"
+    },
+    "relation": "appends extension to encrypted files",
+    "object": {
+     "text": ".cts1",
+     "class": "Indicator:File"
+    }
+   },
+   {
+    "subject": {
+     "text": "CACTUS",
+     "class": "Malware"
+    },
+    "relation": "requires key for decrypting",
+    "object": {
+     "text": "binary",
+     "class": "Tool"
+    }
+   },
+   {
+    "subject": {
+     "text": "key",
+     "class": "Credential"
+    },
+    "relation": "is embedded within",
+    "object": {
+     "text": "ntuser.dat",
+     "class": "Indicator:File"
+    }
+   },
+   {
+    "subject": {
+     "text": "ntuser.dat",
+     "class": "Indicator:File"
+    },
+    "relation": "is loaded through",
+    "object": {
+     "text": "scheduled task",
+     "class": "Malware Characteristic:Behavior"
+    }
+   },
+   {
+    "subject": {
+     "text": "CACTUS",
+     "class": "Malware"
+    },
+    "relation": "performs",
+    "object": {
+     "text": "data exfiltration",
+     "class": "Malware Characteristic:Capability"
+    }
+   },
+   {
+    "subject": {
+     "text": "CACTUS",
+     "class": "Malware"
+    },
+    "relation": "performs",
+    "object": {
+     "text": "victim extortion",
+     "class": "Malware Characteristic:Capability"
+    }
+   },
+   {
+    "subject": {
+     "text": "CACTUS",
+     "class": "Malware"
+    },
+    "relation": "conducts extortion over",
+    "object": {
+     "text": "Tox",
+     "class": "Tool"
+    }
+   },
+   {
+    "subject": {
+     "text": "Tox",
+     "class": "Tool"
+    },
+    "relation": "is a",
+    "object": {
+     "text": "peer-to-peer messaging service",
+     "class": "Infrastructure"
+    }
+   },
+   {
+    "subject": {
+     "text": "CACTUS",
+     "class": "Malware"
+    },
+    "relation": "exploits",
+    "object": {
+     "text": "vulnerable VPN appliances",
+     "class": "Exploit Target"
+    }
+   },
+   {
+    "subject": {
+     "text": "CACTUS",
+     "class": "Malware"
+    },
+    "relation": "uses",
+    "object": {
+     "text": "SoftPerfect Network Scanner",
+     "class": "Tool"
+    }
+   },
+   {
+    "subject": {
+     "text": "CACTUS",
+     "class": "Malware"
+    },
+    "relation": "uses",
+    "object": {
+     "text": "PowerShell commands",
+     "class": "Tool"
+    }
+   },
+   {
+    "subject": {
+     "text": "PowerShell commands",
+     "class": "Tool"
+    },
+    "relation": "enumerate",
+    "object": {
+     "text": "endpoints",
+     "class": "Infrastructure"
+    }
+   },
+   {
+    "subject": {
+     "text": "PowerShell commands",
+     "class": "Tool"
+    },
+    "relation": "identify",
+    "object": {
+     "text": "user accounts",
+     "class": "Account"
+    }
+   },
+   {
+    "subject": {
+     "text": "PowerShell commands",
+     "class": "Tool"
+    },
+    "relation": "ping",
+    "object": {
+     "text": "remote endpoints",
+     "class": "Infrastructure"
+    }
+   },
+   {
+    "subject": {
+     "text": "CACTUS",
+     "class": "Malware"
+    },
+    "relation": "deploys remote access tool",
+    "object": {
+     "text": "Splashtop",
+     "class": "Tool"
+    }
+   },
+   {
+    "subject": {
+     "text": "CACTUS",
+     "class": "Malware"
+    },
+    "relation": "deploys remote access tool",
+    "object": {
+     "text": "AnyDesk",
+     "class": "Tool"
+    }
+   },
+   {
+    "subject": {
+     "text": "CACTUS",
+     "class": "Malware"
+    },
+    "relation": "deploys remote access tool",
+    "object": {
+     "text": "SuperOps RMM",
+     "class": "Tool"
+    }
+   },
+   {
+    "subject": {
+     "text": "CACTUS",
+     "class": "Malware"
+    },
+    "relation": "deploys",
+    "object": {
+     "text": "Cobalt Strike",
+     "class": "Tool"
+    }
+   },
+   {
+    "subject": {
+     "text": "CACTUS",
+     "class": "Malware"
+    },
+    "relation": "deploys",
+    "object": {
+     "text": "Chisel",
+     "class": "Tool"
+    }
+   },
+   {
+    "subject": {
+     "text": "CACTUS",
+     "class": "Malware"
+    },
+    "relation": "uses custom script to disable security software",
+    "object": {
+     "text": "TotalExec",
+     "class": "Tool"
+    }
+   },
+   {
+    "subject": {
+     "text": "CACTUS",
+     "class": "Malware"
+    },
+    "relation": "uninstalls",
+    "object": {
+     "text": "antivirus software",
+     "class": "Exploit Target"
+    }
+   }
+  ],
+  "response_time": 9.910280227661133,
+  "model_usage": {
+   "model": "anthropic/claude-haiku-5-5",
+   "input": {
+    "tokens": 3401,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 3082,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 6483,
+    "cost": 0
+   }
+  }
+ },
+ "EA": {
+  "aligned_triplets": [
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Kroll Cyber Threat Intelligence",
+     "mention_class": "Organization",
+     "entity_id": 0,
+     "mention_merged": [],
+     "entity_text": "Kroll Cyber Threat Intelligence"
+    },
+    "relation": "published discoveries in",
+    "object": {
+     "mention_id": 1,
+     "mention_text": "May 2023",
+     "mention_class": "Time",
+     "entity_id": 2,
+     "mention_merged": [],
+     "entity_text": "May 2023"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Kroll Cyber Threat Intelligence",
+     "mention_class": "Organization",
+     "entity_id": 0,
+     "mention_merged": [],
+     "entity_text": "Kroll Cyber Threat Intelligence"
+    },
+    "relation": "published discoveries of",
+    "object": {
+     "mention_id": 2,
+     "mention_text": "CACTUS",
+     "mention_class": "Malware",
+     "entity_id": 3,
+     "mention_merged": [],
+     "entity_text": "CACTUS"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 2,
+     "mention_text": "CACTUS",
+     "mention_class": "Malware",
+     "entity_id": 3,
+     "mention_merged": [],
+     "entity_text": "CACTUS"
+    },
+    "relation": "is a",
+    "object": {
+     "mention_id": 3,
+     "mention_text": "ransomware",
+     "mention_class": "Malware",
+     "entity_id": 4,
+     "mention_merged": [],
+     "entity_text": "ransomware"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 2,
+     "mention_text": "CACTUS",
+     "mention_class": "Malware",
+     "entity_id": 3,
+     "mention_merged": [],
+     "entity_text": "CACTUS"
+    },
+    "relation": "has been targeting since",
+    "object": {
+     "mention_id": 4,
+     "mention_text": "March 2023",
+     "mention_class": "Time",
+     "entity_id": 24,
+     "mention_merged": [],
+     "entity_text": "March 2023"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 2,
+     "mention_text": "CACTUS",
+     "mention_class": "Malware",
+     "entity_id": 3,
+     "mention_merged": [],
+     "entity_text": "CACTUS"
+    },
+    "relation": "targets",
+    "object": {
+     "mention_id": 5,
+     "mention_text": "large commercial entities",
+     "mention_class": "Organization",
+     "entity_id": 1,
+     "mention_merged": [],
+     "entity_text": "large commercial entities"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 2,
+     "mention_text": "CACTUS",
+     "mention_class": "Malware",
+     "entity_id": 3,
+     "mention_merged": [],
+     "entity_text": "CACTUS"
+    },
+    "relation": "name derived from",
+    "object": {
+     "mention_id": 6,
+     "mention_text": "cAcTuS.readme.txt",
+     "mention_class": "Indicator:File",
+     "entity_id": 5,
+     "mention_merged": [
+      ".cts1"
+     ],
+     "entity_text": "cAcTuS.readme.txt"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 6,
+     "mention_text": "cAcTuS.readme.txt",
+     "mention_class": "Indicator:File",
+     "entity_id": 5,
+     "mention_merged": [
+      ".cts1"
+     ],
+     "entity_text": "cAcTuS.readme.txt"
+    },
+    "relation": "is the filename of",
+    "object": {
+     "mention_id": 7,
+     "mention_text": "ransom note",
+     "mention_class": "Information",
+     "entity_id": 7,
+     "mention_merged": [],
+     "entity_text": "ransom note"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 2,
+     "mention_text": "CACTUS",
+     "mention_class": "Malware",
+     "entity_id": 3,
+     "mention_merged": [],
+     "entity_text": "CACTUS"
+    },
+    "relation": "appends extension to encrypted files",
+    "object": {
+     "mention_id": 8,
+     "mention_text": ".cts1",
+     "mention_class": "Indicator:File",
+     "entity_id": 5,
+     "mention_merged": [
+      "cAcTuS.readme.txt"
+     ],
+     "entity_text": "cAcTuS.readme.txt"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 2,
+     "mention_text": "CACTUS",
+     "mention_class": "Malware",
+     "entity_id": 3,
+     "mention_merged": [],
+     "entity_text": "CACTUS"
+    },
+    "relation": "requires key for decrypting",
+    "object": {
+     "mention_id": 9,
+     "mention_text": "binary",
+     "mention_class": "Tool",
+     "entity_id": 9,
+     "mention_merged": [
+      "TotalExec",
+      "Tox"
+     ],
+     "entity_text": "Tox"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 10,
+     "mention_text": "key",
+     "mention_class": "Credential",
+     "entity_id": 16,
+     "mention_merged": [],
+     "entity_text": "key"
+    },
+    "relation": "is embedded within",
+    "object": {
+     "mention_id": 11,
+     "mention_text": "ntuser.dat",
+     "mention_class": "Indicator:File",
+     "entity_id": 6,
+     "mention_merged": [],
+     "entity_text": "ntuser.dat"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 11,
+     "mention_text": "ntuser.dat",
+     "mention_class": "Indicator:File",
+     "entity_id": 6,
+     "mention_merged": [],
+     "entity_text": "ntuser.dat"
+    },
+    "relation": "is loaded through",
+    "object": {
+     "mention_id": 12,
+     "mention_text": "scheduled task",
+     "mention_class": "Malware Characteristic:Behavior",
+     "entity_id": 17,
+     "mention_merged": [],
+     "entity_text": "scheduled task"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 2,
+     "mention_text": "CACTUS",
+     "mention_class": "Malware",
+     "entity_id": 3,
+     "mention_merged": [],
+     "entity_text": "CACTUS"
+    },
+    "relation": "performs",
+    "object": {
+     "mention_id": 13,
+     "mention_text": "data exfiltration",
+     "mention_class": "Malware Characteristic:Capability",
+     "entity_id": 18,
+     "mention_merged": [
+      "victim extortion"
+     ],
+     "entity_text": "data exfiltration"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 2,
+     "mention_text": "CACTUS",
+     "mention_class": "Malware",
+     "entity_id": 3,
+     "mention_merged": [],
+     "entity_text": "CACTUS"
+    },
+    "relation": "performs",
+    "object": {
+     "mention_id": 14,
+     "mention_text": "victim extortion",
+     "mention_class": "Malware Characteristic:Capability",
+     "entity_id": 18,
+     "mention_merged": [
+      "data exfiltration"
+     ],
+     "entity_text": "data exfiltration"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 2,
+     "mention_text": "CACTUS",
+     "mention_class": "Malware",
+     "entity_id": 3,
+     "mention_merged": [],
+     "entity_text": "CACTUS"
+    },
+    "relation": "conducts extortion over",
+    "object": {
+     "mention_id": 15,
+     "mention_text": "Tox",
+     "mention_class": "Tool",
+     "entity_id": 15,
+     "mention_merged": [
+      "TotalExec"
+     ],
+     "entity_text": "Tox"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 15,
+     "mention_text": "Tox",
+     "mention_class": "Tool",
+     "entity_id": 15,
+     "mention_merged": [
+      "TotalExec"
+     ],
+     "entity_text": "Tox"
+    },
+    "relation": "is a",
+    "object": {
+     "mention_id": 16,
+     "mention_text": "peer-to-peer messaging service",
+     "mention_class": "Infrastructure",
+     "entity_id": 19,
+     "mention_merged": [],
+     "entity_text": "peer-to-peer messaging service"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 2,
+     "mention_text": "CACTUS",
+     "mention_class": "Malware",
+     "entity_id": 3,
+     "mention_merged": [],
+     "entity_text": "CACTUS"
+    },
+    "relation": "exploits",
+    "object": {
+     "mention_id": 17,
+     "mention_text": "vulnerable VPN appliances",
+     "mention_class": "Exploit Target",
+     "entity_id": 21,
+     "mention_merged": [],
+     "entity_text": "vulnerable VPN appliances"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 2,
+     "mention_text": "CACTUS",
+     "mention_class": "Malware",
+     "entity_id": 3,
+     "mention_merged": [],
+     "entity_text": "CACTUS"
+    },
+    "relation": "uses",
+    "object": {
+     "mention_id": 18,
+     "mention_text": "SoftPerfect Network Scanner",
+     "mention_class": "Tool",
+     "entity_id": 13,
+     "mention_merged": [
+      "Splashtop",
+      "AnyDesk",
+      "SuperOps RMM",
+      "Cobalt Strike"
+     ],
+     "entity_text": "SoftPerfect Network Scanner"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 2,
+     "mention_text": "CACTUS",
+     "mention_class": "Malware",
+     "entity_id": 3,
+     "mention_merged": [],
+     "entity_text": "CACTUS"
+    },
+    "relation": "uses",
+    "object": {
+     "mention_id": 19,
+     "mention_text": "PowerShell commands",
+     "mention_class": "Tool",
+     "entity_id": 11,
+     "mention_merged": [],
+     "entity_text": "PowerShell commands"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 19,
+     "mention_text": "PowerShell commands",
+     "mention_class": "Tool",
+     "entity_id": 11,
+     "mention_merged": [],
+     "entity_text": "PowerShell commands"
+    },
+    "relation": "enumerate",
+    "object": {
+     "mention_id": 20,
+     "mention_text": "endpoints",
+     "mention_class": "Infrastructure",
+     "entity_id": 20,
+     "mention_merged": [
+      "remote endpoints"
+     ],
+     "entity_text": "endpoints"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 19,
+     "mention_text": "PowerShell commands",
+     "mention_class": "Tool",
+     "entity_id": 11,
+     "mention_merged": [],
+     "entity_text": "PowerShell commands"
+    },
+    "relation": "identify",
+    "object": {
+     "mention_id": 21,
+     "mention_text": "user accounts",
+     "mention_class": "Account",
+     "entity_id": 23,
+     "mention_merged": [],
+     "entity_text": "user accounts"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 19,
+     "mention_text": "PowerShell commands",
+     "mention_class": "Tool",
+     "entity_id": 11,
+     "mention_merged": [],
+     "entity_text": "PowerShell commands"
+    },
+    "relation": "ping",
+    "object": {
+     "mention_id": 22,
+     "mention_text": "remote endpoints",
+     "mention_class": "Infrastructure",
+     "entity_id": 20,
+     "mention_merged": [
+      "endpoints"
+     ],
+     "entity_text": "endpoints"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 2,
+     "mention_text": "CACTUS",
+     "mention_class": "Malware",
+     "entity_id": 3,
+     "mention_merged": [],
+     "entity_text": "CACTUS"
+    },
+    "relation": "deploys remote access tool",
+    "object": {
+     "mention_id": 23,
+     "mention_text": "Splashtop",
+     "mention_class": "Tool",
+     "entity_id": 13,
+     "mention_merged": [
+      "SoftPerfect Network Scanner",
+      "AnyDesk",
+      "SuperOps RMM",
+      "Cobalt Strike"
+     ],
+     "entity_text": "SoftPerfect Network Scanner"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 2,
+     "mention_text": "CACTUS",
+     "mention_class": "Malware",
+     "entity_id": 3,
+     "mention_merged": [],
+     "entity_text": "CACTUS"
+    },
+    "relation": "deploys remote access tool",
+    "object": {
+     "mention_id": 24,
+     "mention_text": "AnyDesk",
+     "mention_class": "Tool",
+     "entity_id": 13,
+     "mention_merged": [
+      "SoftPerfect Network Scanner",
+      "Splashtop",
+      "SuperOps RMM",
+      "Cobalt Strike"
+     ],
+     "entity_text": "SoftPerfect Network Scanner"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 2,
+     "mention_text": "CACTUS",
+     "mention_class": "Malware",
+     "entity_id": 3,
+     "mention_merged": [],
+     "entity_text": "CACTUS"
+    },
+    "relation": "deploys remote access tool",
+    "object": {
+     "mention_id": 25,
+     "mention_text": "SuperOps RMM",
+     "mention_class": "Tool",
+     "entity_id": 13,
+     "mention_merged": [
+      "SoftPerfect Network Scanner",
+      "Splashtop",
+      "AnyDesk",
+      "Cobalt Strike"
+     ],
+     "entity_text": "SoftPerfect Network Scanner"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 2,
+     "mention_text": "CACTUS",
+     "mention_class": "Malware",
+     "entity_id": 3,
+     "mention_merged": [],
+     "entity_text": "CACTUS"
+    },
+    "relation": "deploys",
+    "object": {
+     "mention_id": 26,
+     "mention_text": "Cobalt Strike",
+     "mention_class": "Tool",
+     "entity_id": 13,
+     "mention_merged": [
+      "SoftPerfect Network Scanner",
+      "Splashtop",
+      "AnyDesk",
+      "SuperOps RMM"
+     ],
+     "entity_text": "SoftPerfect Network Scanner"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 2,
+     "mention_text": "CACTUS",
+     "mention_class": "Malware",
+     "entity_id": 3,
+     "mention_merged": [],
+     "entity_text": "CACTUS"
+    },
+    "relation": "deploys",
+    "object": {
+     "mention_id": 27,
+     "mention_text": "Chisel",
+     "mention_class": "Tool",
+     "entity_id": 14,
+     "mention_merged": [],
+     "entity_text": "Chisel"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 2,
+     "mention_text": "CACTUS",
+     "mention_class": "Malware",
+     "entity_id": 3,
+     "mention_merged": [],
+     "entity_text": "CACTUS"
+    },
+    "relation": "uses custom script to disable security software",
+    "object": {
+     "mention_id": 28,
+     "mention_text": "TotalExec",
+     "mention_class": "Tool",
+     "entity_id": 15,
+     "mention_merged": [
+      "Tox"
+     ],
+     "entity_text": "Tox"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 2,
+     "mention_text": "CACTUS",
+     "mention_class": "Malware",
+     "entity_id": 3,
+     "mention_merged": [],
+     "entity_text": "CACTUS"
+    },
+    "relation": "uninstalls",
+    "object": {
+     "mention_id": 29,
+     "mention_text": "antivirus software",
+     "mention_class": "Exploit Target",
+     "entity_id": 22,
+     "mention_merged": [],
+     "entity_text": "antivirus software"
+    }
+   }
+  ],
+  "mentions_num": 30,
+  "entity_num": 25,
+  "model_usage": {
+   "model": "gpt-4.1",
+   "input": {
+    "tokens": 93,
+    "cost": 0.000186
+   },
+   "output": {
+    "tokens": 0,
+    "cost": 0.0
+   },
+   "total": {
+    "tokens": 93,
+    "cost": 0.000186
+   }
+  },
+  "response_time": 1.0934851169586182
+ },
+ "LP": {
+  "predicted_links": [
+   {
+    "subject": {
+     "entity_id": 6,
+     "mention_text": "ntuser.dat"
+    },
+    "relation": "is used by",
+    "object": {
+     "mention_id": 2,
+     "mention_text": "CACTUS",
+     "mention_class": "Malware",
+     "entity_id": 3,
+     "mention_merged": [],
+     "entity_text": "CACTUS"
+    }
+   }
+  ],
+  "response_time": 2.3563098907470703,
+  "model_usage": {
+   "model": "anthropic/claude-haiku-5-5",
+   "input": {
+    "tokens": 2132,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 468,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 2600,
+    "cost": 0
+   }
+  },
+  "topic_node": {
+   "mention_id": 2,
+   "mention_text": "CACTUS",
+   "mention_class": "Malware",
+   "entity_id": 3,
+   "mention_merged": [],
+   "entity_text": "CACTUS"
+  },
+  "main_nodes": [
+   {
+    "mention_id": 11,
+    "mention_text": "ntuser.dat",
+    "mention_class": "Indicator:File",
+    "entity_id": 6,
+    "mention_merged": [],
+    "entity_text": "ntuser.dat"
+   }
+  ],
+  "subgraphs": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    9,
+    11,
+    13,
+    14,
+    15,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ],
+   [
+    16,
+    17,
+    6
+   ]
+  ],
+  "subgraph_num": 2
+ }
+}

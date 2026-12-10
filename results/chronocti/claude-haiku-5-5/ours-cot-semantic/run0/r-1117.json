@@ -1,0 +1,122 @@
+{
+ "nodes": [
+  {
+   "id": "T1204",
+   "mentions": [
+    "relies on user interaction"
+   ]
+  },
+  {
+   "id": "T1570",
+   "mentions": [
+    "Executables transferred over SMB during lateral movement"
+   ]
+  },
+  {
+   "id": "T1569",
+   "mentions": [
+    "executed via a service"
+   ]
+  },
+  {
+   "id": "T1053",
+   "mentions": [
+    "Firefox.exe created these scheduled tasks"
+   ]
+  },
+  {
+   "id": "T1547",
+   "mentions": [
+    "the run key"
+   ]
+  },
+  {
+   "id": "T1068",
+   "mentions": [
+    "The Zerologon vulnerability CVE 2020-1472 was again exploited"
+   ]
+  },
+  {
+   "id": "T1558",
+   "mentions": [
+    "Rubeus was used to kerberoast the environment"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "T1570",
+   "target": "T1569",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1053",
+   "target": "T1547",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1068",
+   "target": "T1558",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  }
+ ],
+ "merge_stats": {
+  "invalid_technique": 0,
+  "invalid_relation": 0,
+  "self_pair": 0,
+  "dangling": 0
+ },
+ "doc": "r-1117",
+ "n_chunks": 6,
+ "parse_failures": 5,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "Like in our prior two reports of Ryuk campaigns, the initial access came from phishing emails containing links to google drive that when clicked, downloaded a Bazar Loader backdoor executable. In our prior cases we generally saw a lag time, ranging hours to days, from the initial click to Ryuk. In this case, the time from initial Bazar execution to domain recon was 5 minutes, and deployment of Cobalt Strike beacons was within 10 minutes. This is by far the quickest we have seen them act. After bringing in Cobalt Strike, we saw familiar TTP’s with using AdFind to continue domain discovery activity.",
+   "raw": "",
+   "parse_error": "empty answer"
+  },
+  {
+   "chunk": 1,
+   "text": "After bringing in Cobalt Strike, we saw familiar TTP’s with using AdFind to continue domain discovery activity. In this case, we saw them deploy persistence on the beachhead host, an action we had not previously seen in our other cases. After establishing another C2 for an additional Cobalt Strike beacon, they employed the Zerologon exploit (CVE 2020-1472) and obtained domain admin level privileges. We also saw host process injection on the beachhead used for obfuscation and privilege escalation. With domain administrator privileges obtained, the threat actors then moved laterally throughout the network using SMB and RDP to deploy Cobalt Strike beacons on the domain controllers around 1 hour after the initial execution of Bazar. On the domain controllers, some additional discovery was done using the PowerShell Active Directory module.",
+   "raw": "",
+   "parse_error": "empty answer"
+  },
+  {
+   "chunk": 2,
+   "text": "On the domain controllers, some additional discovery was done using the PowerShell Active Directory module. From there, they targeted other severs in the environment; specifically, back up systems, file servers, and software deployment servers. After establishing Cobalt Strike beacons on those they felt ready to proceed to their final objectives. At the 2 hour mark the threat actors made the move to deploy Ryuk ransomware by establishing RDP connections from the domain controllers to servers. This continued for the next hour until the entire domain had been encrypted, with that work completing just 3 hours after the first Bazar Loader was executed. Initial access via a phishing email that linked to a google docs page that enticed the user to download a report, which was a Bazar Loader executable file instead Report-Review20-10.exe. Execution of the initial Bazar Loader malware relies on user interaction.",
+   "raw": "",
+   "parse_error": "empty answer"
+  },
+  {
+   "chunk": 3,
+   "text": "Execution of the initial Bazar Loader malware relies on user interaction. Executables transferred over SMB during lateral movement were commonly executed via a service. This time, unlike prior investigations, clear persistence was found setup on the beachhead host. Firefox.exe created these scheduled tasks as well as the run key. The Zerologon vulnerability CVE 2020-1472 was again exploited to obtain domain admin level privileges. Rubeus was used to kerberoast the environment.",
+   "raw": "<thinking>\n1. Actions and techniques:\n   - \"relies on user interaction\": the initial Bazar Loader needs user execution -> T1204.\n   - \"Executables transferred over SMB during lateral movement\": lateral tool transfer -> T1570.\n   - \"executed via a service\": execution through a Windows service -> T1569.\n   - \"Firefox.exe created these scheduled tasks\": scheduled task creation -> T1053.\n   - \"the run key\": a registry Run key for persistence -> T1547.\n   - \"The Zerologon vulnerability CVE 2020-1472 was again exploited to obtain domain admin level privileges\": privilege escalation exploit -> T1068.\n   - \"Rubeus was used to kerberoast the environment\": Kerberos ticket theft -> T1558.\n   - \"clear persistence was found setup\" is a general statement with no specific technique, so it is skipped.\n2. Temporal relations:\n   - Transferred executables are \"executed via a service\" after transfer: C3_A2 NEXT C3_A3.\n   - The Zerologon exploit gives domain admin privileges, and Rubeus is then used against the environment: C3_A6 NEXT C3_A7.\n   - \"Firefox.exe created these scheduled tasks as well as the run key\" describes two persistence actions in one step: C3_A4 CONCURRENT C3_A5.\n   - No ordering is stated between the initial execution and the lateral movement, so no relation is added there.\n3. Check: all techniques are in the list, NEXT goes from earlier to later, and only stated or clearly implied relations are included.\n</thinking>\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C3_A1\",\n      \"type\": \"T1204\",\n      \"mention\": \"relies on user interaction\"\n    },\n    {\n      \"id\": \"C3_A2\",\n      \"type\": \"T1570\",\n      \"mention\": \"Executables transferred over SMB during lateral movement\"\n    },\n    {\n      \"id\": \"C3_A3\",\n      \"type\": \"T1569\",\n      \"mention\": \"executed via a service\"\n    },\n    {\n      \"id\": \"C3_A4\",\n      \"type\": \"T1053\",\n      \"mention\": \"Firefox.exe created these scheduled tasks\"\n    },\n    {\n      \"id\": \"C3_A5\",\n      \"type\": \"T1547\",\n      \"mention\": \"the run key\"\n    },\n    {\n      \"id\": \"C3_A6\",\n      \"type\": \"T1068\",\n      \"mention\": \"The Zerologon vulnerability CVE 2020-1472 was again exploited\"\n    },\n    {\n      \"id\": \"C3_A7\",\n      \"type\": \"T1558\",\n      \"mention\": \"Rubeus was used to kerberoast the environment\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C3_A2\",\n      \"target\": \"C3_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A4\",\n      \"target\": \"C3_A5\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C3_A6\",\n      \"target\": \"C3_A7\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 4,
+   "text": "Rubeus was used to kerberoast the environment. Process injection was used on the beachhead host to to inject into svchost.exe The Bazar Loader malware was using a code signing certificate signed by Digicert under the organization NOSOV SP Z O O At the time of delivery, the executable had a detection rate of 1/69 in Virustotal. The Cobalt Strike beacons used in the environment used similar code signing certificates. In previous cases, we generally saw some lag time between infection and further actions but this time things moved much quicker, starting with initial discovery executed by Bazar less than 5 minutes after initial execution. Discovery command run by Bazar: net view /all net view /all /domain nltest /domain_trusts /all_trusts net localgroup \"administrator\" net group \"domain admins\" /dom Seven minutes later, after launching a Cobalt Strike beacon, AdFind was used– running the same discovery pattern seen in previous reporting. This was started via a bat script. It appears that the threat actors are now piping these commands into a batch file one at a time instead of dropping adf.bat to disk.",
+   "raw": "",
+   "parse_error": "empty answer"
+  },
+  {
+   "chunk": 5,
+   "text": "It appears that the threat actors are now piping these commands into a batch file one at a time instead of dropping adf.bat to disk. Once on the domain controller the PowerShell Active Directory module was loaded. RDP connections were initiated from Cobalt Strike Beacons running on the beachhead host to two domain controllers and then Cobalt Strike executables were dropped by these connections. In addition to using RDP to move around the environment execuatables were also transferred over SMB to ADMIN$ shares and executed as a service. Discovery data (AdFind and Rubeus outputs ) was exfiltrated out of the network via FTP. At roughly the 2 hour mark, we saw the threat actors begin to act on their final objectives. RDP connections were initiated from one of the domain controllers and the Ryuk executables were deployed and executed over these RDP connections. Servers such as the backup systems, file servers, and automation tools were targeted first, followed by workstations. Commands ran prior to ransom execution: While encryption was started 2 hours into the attack, by the 3 hour mark the actors had completed ransom of the entire environment.",
+   "raw": "",
+   "parse_error": "empty answer"
+  }
+ ]
+}

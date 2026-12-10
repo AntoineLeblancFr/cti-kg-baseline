@@ -1,0 +1,236 @@
+{
+ "doc": "ransomware-spotlight-conti",
+ "triples": [
+  {
+   "subject": "Conti group",
+   "relation": "arrives via",
+   "object": "BazarLoader",
+   "subject_mentions": [
+    "Conti group",
+    "Conti"
+   ],
+   "object_mentions": [
+    "BazarLoader"
+   ],
+   "subject_surface": "Conti",
+   "object_surface": "BazarLoader",
+   "subject_type": "Attacker",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "BazarLoader",
+   "relation": "is delivered via",
+   "object": "phishing emails",
+   "subject_mentions": [
+    "BazarLoader"
+   ],
+   "object_mentions": [
+    "phishing emails"
+   ],
+   "subject_surface": "BazarLoader",
+   "object_surface": "phishing emails",
+   "subject_type": "Malware",
+   "object_type": "Indicator:Email",
+   "stage": "EA"
+  },
+  {
+   "subject": "Conti group",
+   "relation": "exploits",
+   "object": "CVE-2018-13379",
+   "subject_mentions": [
+    "Conti group",
+    "Conti"
+   ],
+   "object_mentions": [
+    "CVE-2018-13379"
+   ],
+   "subject_surface": "Conti",
+   "object_surface": "CVE-2018-13379",
+   "subject_type": "Attacker",
+   "object_type": "Vulnerability",
+   "stage": "EA"
+  },
+  {
+   "subject": "Conti group",
+   "relation": "exploits",
+   "object": "CVE-2018-13374",
+   "subject_mentions": [
+    "Conti group",
+    "Conti"
+   ],
+   "object_mentions": [
+    "CVE-2018-13374"
+   ],
+   "subject_surface": "Conti",
+   "object_surface": "CVE-2018-13374",
+   "subject_type": "Attacker",
+   "object_type": "Vulnerability",
+   "stage": "EA"
+  },
+  {
+   "subject": "Conti group",
+   "relation": "deploys",
+   "object": "Cobalt Strike",
+   "subject_mentions": [
+    "Conti group",
+    "Conti"
+   ],
+   "object_mentions": [
+    "Cobalt Strike"
+   ],
+   "subject_surface": "Conti",
+   "object_surface": "Cobalt Strike",
+   "subject_type": "Attacker",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "Conti group",
+   "relation": "exploits",
+   "object": "CVE-2018-13374",
+   "subject_mentions": [
+    "Conti group",
+    "Conti"
+   ],
+   "object_mentions": [
+    "CVE-2018-13374",
+    "ProxyShell",
+    "Zerologon",
+    "PrintNightmare"
+   ],
+   "subject_surface": "Conti",
+   "object_surface": "ProxyShell",
+   "subject_type": "Attacker",
+   "object_type": "Vulnerability",
+   "stage": "EA"
+  },
+  {
+   "subject": "Conti group",
+   "relation": "uses",
+   "object": "Whoami",
+   "subject_mentions": [
+    "Conti group",
+    "Conti"
+   ],
+   "object_mentions": [
+    "Whoami"
+   ],
+   "subject_surface": "Conti group",
+   "object_surface": "Whoami",
+   "subject_type": "Attacker",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "Conti group",
+   "relation": "uses",
+   "object": "Nltest",
+   "subject_mentions": [
+    "Conti group",
+    "Conti"
+   ],
+   "object_mentions": [
+    "Nltest",
+    "Net"
+   ],
+   "subject_surface": "Conti group",
+   "object_surface": "Nltest",
+   "subject_type": "Attacker",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "Conti group",
+   "relation": "uses",
+   "object": "Nltest",
+   "subject_mentions": [
+    "Conti group",
+    "Conti"
+   ],
+   "object_mentions": [
+    "Nltest",
+    "Net"
+   ],
+   "subject_surface": "Conti group",
+   "object_surface": "Net",
+   "subject_type": "Attacker",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "Conti group",
+   "relation": "uses",
+   "object": "double extortion",
+   "subject_mentions": [
+    "Conti group",
+    "Conti"
+   ],
+   "object_mentions": [
+    "double extortion"
+   ],
+   "subject_surface": "Conti group",
+   "object_surface": "double extortion",
+   "subject_type": "Attacker",
+   "object_type": "Malware Characteristic:Behavior",
+   "stage": "EA"
+  },
+  {
+   "subject": "Conti group",
+   "relation": "uses",
+   "object": "ShareFinder",
+   "subject_mentions": [
+    "Conti group",
+    "Conti"
+   ],
+   "object_mentions": [
+    "ShareFinder"
+   ],
+   "subject_surface": "Conti group",
+   "object_surface": "ShareFinder",
+   "subject_type": "Attacker",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "Conti group",
+   "relation": "exploits",
+   "object": "CVE-2018-13374",
+   "subject_mentions": [
+    "Conti group",
+    "Conti"
+   ],
+   "object_mentions": [
+    "CVE-2018-13374",
+    "Zerologon",
+    "ProxyShell",
+    "PrintNightmare"
+   ],
+   "subject_surface": "Conti group",
+   "object_surface": "Zerologon",
+   "subject_type": "Attacker",
+   "object_type": "Vulnerability",
+   "stage": "EA"
+  },
+  {
+   "subject": "Conti group",
+   "relation": "exploits",
+   "object": "CVE-2018-13374",
+   "subject_mentions": [
+    "Conti group",
+    "Conti"
+   ],
+   "object_mentions": [
+    "CVE-2018-13374",
+    "PrintNightmare",
+    "Zerologon",
+    "ProxyShell"
+   ],
+   "subject_surface": "Conti group",
+   "object_surface": "PrintNightmare",
+   "subject_type": "Attacker",
+   "object_type": "Vulnerability",
+   "stage": "EA"
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "doc": "budworm-tool-update-telecoms-govt",
+ "triples": [
+  {
+   "subject": "Budworm",
+   "relation": "is also known as",
+   "object": "LuckyMouse",
+   "subject_mentions": [
+    "Budworm"
+   ],
+   "object_mentions": [
+    "LuckyMouse"
+   ],
+   "subject_surface": "Budworm",
+   "object_surface": "LuckyMouse",
+   "subject_type": "Attacker",
+   "object_type": "Attacker",
+   "stage": "EA"
+  },
+  {
+   "subject": "Budworm",
+   "relation": "is also known as",
+   "object": "Emissary Panda",
+   "subject_mentions": [
+    "Budworm"
+   ],
+   "object_mentions": [
+    "Emissary Panda"
+   ],
+   "subject_surface": "Budworm",
+   "object_surface": "Emissary Panda",
+   "subject_type": "Attacker",
+   "object_type": "Attacker",
+   "stage": "EA"
+  },
+  {
+   "subject": "Budworm",
+   "relation": "is also known as",
+   "object": "APT27",
+   "subject_mentions": [
+    "Budworm"
+   ],
+   "object_mentions": [
+    "APT27"
+   ],
+   "subject_surface": "Budworm",
+   "object_surface": "APT27",
+   "subject_type": "Attacker",
+   "object_type": "Attacker",
+   "stage": "EA"
+  },
+  {
+   "subject": "Symantec Threat Hunter Team",
+   "relation": "discovered",
+   "object": "Budworm",
+   "subject_mentions": [
+    "Symantec Threat Hunter Team"
+   ],
+   "object_mentions": [
+    "Budworm"
+   ],
+   "subject_surface": "Symantec Threat Hunter Team",
+   "object_surface": "Budworm",
+   "subject_type": "Organization",
+   "object_type": "Attacker",
+   "stage": "EA"
+  },
+  {
+   "subject": "Budworm",
+   "relation": "targeted",
+   "object": "Middle Eastern telecommunications organization",
+   "subject_mentions": [
+    "Budworm"
+   ],
+   "object_mentions": [
+    "Middle Eastern telecommunications organization"
+   ],
+   "subject_surface": "Budworm",
+   "object_surface": "Middle Eastern telecommunications organization",
+   "subject_type": "Attacker",
+   "object_type": "Organization",
+   "stage": "EA"
+  },
+  {
+   "subject": "Budworm",
+   "relation": "targeted",
+   "object": "Asian government",
+   "subject_mentions": [
+    "Budworm"
+   ],
+   "object_mentions": [
+    "Asian government"
+   ],
+   "subject_surface": "Budworm",
+   "object_surface": "Asian government",
+   "subject_type": "Attacker",
+   "object_type": "Organization",
+   "stage": "EA"
+  },
+  {
+   "subject": "Budworm",
+   "relation": "conducted attacks during",
+   "object": "August 2023",
+   "subject_mentions": [
+    "Budworm"
+   ],
+   "object_mentions": [
+    "August 2023"
+   ],
+   "subject_surface": "Budworm",
+   "object_surface": "August 2023",
+   "subject_type": "Attacker",
+   "object_type": "Time",
+   "stage": "EA"
+  },
+  {
+   "subject": "Budworm",
+   "relation": "deployed",
+   "object": "SysUpdate",
+   "subject_mentions": [
+    "Budworm"
+   ],
+   "object_mentions": [
+    "SysUpdate",
+    "Malware"
+   ],
+   "subject_surface": "Budworm",
+   "object_surface": "SysUpdate",
+   "subject_type": "Attacker",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "SysUpdate",
+   "relation": "is",
+   "object": "SysUpdate",
+   "subject_mentions": [
+    "SysUpdate",
+    "Malware"
+   ],
+   "object_mentions": [
+    "SysUpdate",
+    "Malware"
+   ],
+   "subject_surface": "SysUpdate",
+   "object_surface": "Malware",
+   "subject_type": "Malware",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "SysUpdate DLL inicore_v2.3.30.dll",
+   "relation": "is a variant of",
+   "object": "SysUpdate",
+   "subject_mentions": [
+    "SysUpdate DLL inicore_v2.3.30.dll"
+   ],
+   "object_mentions": [
+    "SysUpdate",
+    "Malware"
+   ],
+   "subject_surface": "SysUpdate DLL inicore_v2.3.30.dll",
+   "object_surface": "SysUpdate",
+   "subject_type": "Indicator:File",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "SysUpdate",
+   "relation": "is used exclusively by",
+   "object": "Budworm",
+   "subject_mentions": [
+    "SysUpdate",
+    "Malware"
+   ],
+   "object_mentions": [
+    "Budworm"
+   ],
+   "subject_surface": "SysUpdate",
+   "object_surface": "Budworm",
+   "subject_type": "Malware",
+   "object_type": "Attacker",
+   "stage": "EA"
+  },
+  {
+   "subject": "Budworm",
+   "relation": "used",
+   "object": "living-off-the-land tools",
+   "subject_mentions": [
+    "Budworm"
+   ],
+   "object_mentions": [
+    "living-off-the-land tools",
+    "publicly available tools"
+   ],
+   "subject_surface": "Budworm",
+   "object_surface": "living-off-the-land tools",
+   "subject_type": "Attacker",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "Budworm",
+   "relation": "used",
+   "object": "living-off-the-land tools",
+   "subject_mentions": [
+    "Budworm"
+   ],
+   "object_mentions": [
+    "living-off-the-land tools",
+    "publicly available tools"
+   ],
+   "subject_surface": "Budworm",
+   "object_surface": "publicly available tools",
+   "subject_type": "Attacker",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "Budworm",
+   "relation": "performed",
+   "object": "credential harvesting",
+   "subject_mentions": [
+    "Budworm"
+   ],
+   "object_mentions": [
+    "credential harvesting"
+   ],
+   "subject_surface": "Budworm",
+   "object_surface": "credential harvesting",
+   "subject_type": "Attacker",
+   "object_type": "Malware Characteristic:Behavior",
+   "stage": "EA"
+  }
+ ]
+}

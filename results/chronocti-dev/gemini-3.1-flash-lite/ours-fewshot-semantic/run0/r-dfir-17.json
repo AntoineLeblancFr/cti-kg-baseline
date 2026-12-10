@@ -1,0 +1,652 @@
+{
+ "nodes": [
+  {
+   "id": "T1204",
+   "mentions": [
+    "execution of a malicious DLL"
+   ]
+  },
+  {
+   "id": "T1082",
+   "mentions": [
+    "automated discovery commands",
+    "collect information about the affected system"
+   ]
+  },
+  {
+   "id": "T1105",
+   "mentions": [
+    "dropped another malicious DLL",
+    "deploying Cobalt Strike Beacons",
+    "downloads the malicious DLL",
+    "Fetch the QBot payload remotely",
+    "Cobalt Strike Beacon was deployed"
+   ]
+  },
+  {
+   "id": "T1053",
+   "mentions": [
+    "created a scheduled task",
+    "scheduled task",
+    "scheduled task created"
+   ]
+  },
+  {
+   "id": "T1482",
+   "mentions": [
+    "mapping out the Active Directory environment"
+   ]
+  },
+  {
+   "id": "T1003",
+   "mentions": [
+    "retrieves the Domain Admin password Hash",
+    "dumped the Domain Admin hash",
+    "obtained the NTLM hash value of the administrator account"
+   ]
+  },
+  {
+   "id": "T1018",
+   "mentions": [
+    "identification of one of the domain controllers",
+    "gathered information about the active directory environment"
+   ]
+  },
+  {
+   "id": "T1210",
+   "mentions": [
+    "exploit the ZeroLogon vulnerability",
+    "exploit has completed successfully"
+   ]
+  },
+  {
+   "id": "T1550",
+   "mentions": [
+    "over-pass-the-hash attack",
+    "over-pass-the-hash",
+    "used over-pass-the-hash"
+   ]
+  },
+  {
+   "id": "T1566",
+   "mentions": [
+    "delivered via email using malicious documents"
+   ]
+  },
+  {
+   "id": "T1012",
+   "mentions": [
+    "queried by the scheduled task",
+    "verifies upon execution if the creation date key",
+    "retrieve the base64-encoded Qbot payload from the Windows Registry",
+    "registry keys contain eight-character long hex strings"
+   ]
+  },
+  {
+   "id": "T1112",
+   "mentions": [
+    "three keys were created",
+    "creates a new registry key entry",
+    "various registry keys were created",
+    "Increase the max RDP connections allowed",
+    "Makes sure the RDP listener is enabled",
+    "Makes sure the user is allowed to RDP to the terminal server",
+    "Makes sure the terminal server is set to enabled",
+    "Makes sure terminal services is set to remote admin mode",
+    "Makes sure that the terminal service will start idle sessions",
+    "Enables advertisement of the terminal server",
+    "Makes sure terminal server is set to allow connections",
+    "Makes sure terminal server is set to simultaneous sessions",
+    "Makes sure multiple sessions are allowed"
+   ]
+  },
+  {
+   "id": "T1140",
+   "mentions": [
+    "Decoding the values",
+    "decode it",
+    "base64 encoded payload can be decoded"
+   ]
+  },
+  {
+   "id": "T1059",
+   "mentions": [
+    "obfuscated PowerShell script",
+    "Invoke-WebRequest PowerShell module",
+    "executes a base64 encoded payload"
+   ]
+  },
+  {
+   "id": "T1480",
+   "mentions": [
+    "verifies upon execution if the creation date key of this registry key is older than 4 hours"
+   ]
+  },
+  {
+   "id": "T1218",
+   "mentions": [
+    "executed using regsvr32.exe"
+   ]
+  },
+  {
+   "id": "T1055",
+   "mentions": [
+    "injected into",
+    "process hollowing",
+    "injects itself into this process",
+    "injected a DLL into PID 4072"
+   ]
+  },
+  {
+   "id": "T1190",
+   "mentions": [
+    "exploit CVE-2020-1472",
+    "Zerologon exploit"
+   ]
+  },
+  {
+   "id": "T1098",
+   "mentions": [
+    "A computer account was changed",
+    "DC password was set",
+    "reset the DC password"
+   ]
+  },
+  {
+   "id": "T1110",
+   "mentions": [
+    "brute-force attack"
+   ]
+  },
+  {
+   "id": "T1078",
+   "mentions": [
+    "successfully authenticated",
+    "authenticating to the DC with the DC account"
+   ]
+  },
+  {
+   "id": "T1071",
+   "mentions": [
+    "Cobalt Strike C2 communication",
+    "SMB beacon",
+    "C2 channel was encrypted"
+   ]
+  },
+  {
+   "id": "T1558",
+   "mentions": [
+    "TGT for the administrator account was requested"
+   ]
+  },
+  {
+   "id": "T1046",
+   "mentions": [
+    "Ping was used to verify machines were online"
+   ]
+  },
+  {
+   "id": "T1543",
+   "mentions": [
+    "creation of Windows services"
+   ]
+  },
+  {
+   "id": "T1569",
+   "mentions": [
+    "starts it with StartServiceA function",
+    "create the service remotely",
+    "Starts the terminal services"
+   ]
+  },
+  {
+   "id": "T1547",
+   "mentions": [
+    "sets service to autostart"
+   ]
+  },
+  {
+   "id": "T1005",
+   "mentions": [
+    "opened canary documents"
+   ]
+  },
+  {
+   "id": "T1041",
+   "mentions": [
+    "data was indeed exfiltrated",
+    "command and control channel was used for the exfiltration"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "T1204",
+   "target": "T1082",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1082",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1053",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1053",
+   "target": "T1482",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1482",
+   "target": "T1003",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1018",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1018",
+   "target": "T1210",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1210",
+   "target": "T1550",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1550",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    1,
+    6
+   ]
+  },
+  {
+   "source": "T1566",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1012",
+   "target": "T1053",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1012",
+   "target": "T1112",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1112",
+   "target": "T1140",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1053",
+   "target": "T1059",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1112",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1112",
+   "target": "T1012",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1480",
+   "target": "T1012",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1480",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1012",
+   "target": "T1140",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1105",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1140",
+   "target": "T1218",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1218",
+   "target": "T1112",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1218",
+   "target": "T1055",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1053",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1190",
+   "target": "T1098",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1110",
+   "target": "T1210",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1210",
+   "target": "T1078",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1078",
+   "target": "T1098",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1078",
+   "target": "T1003",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    4,
+    5
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1098",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    4,
+    5
+   ]
+  },
+  {
+   "source": "T1055",
+   "target": "T1071",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1190",
+   "target": "T1550",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1550",
+   "target": "T1558",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1082",
+   "target": "T1018",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1018",
+   "target": "T1046",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1543",
+   "target": "T1569",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1569",
+   "target": "T1547",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1005",
+   "target": "T1041",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1041",
+   "target": "T1071",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1041",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  }
+ ],
+ "merge_stats": {
+  "invalid_technique": 0,
+  "invalid_relation": 0,
+  "self_pair": 11,
+  "dangling": 0
+ },
+ "doc": "r-dfir-17",
+ "n_chunks": 9,
+ "parse_failures": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "The threat actors gained initial access to a Windows workstation through the execution of a malicious DLL. The first activity of QBot was seen 5 minutes after the DLL was executed. Various automated discovery commands were used to Following the first discovery stage, Qbot dropped another malicious DLL and created a scheduled task to obtain persistence. Once the threat actors established persistence, they continued with enumerating the environment by mapping out the Active Directory environment using tools such as N The executable named cool.exe to an empty string, retrieves the Domain Admin password Hash, and Upon the identification of one of the domain controllers, the attackers proceeded to exploit the ZeroLogon vulnerability. The executable used bears striking similarity to the one used in a previous case cool.exe to an empty string, retrieves the Domain Admin password Hash, and The domain admin hash was then used on the beachhead through an over-pass-the-hash attack .",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C0_A1\",\n      \"type\": \"T1204\",\n      \"mention\": \"execution of a malicious DLL\"\n    },\n    {\n      \"id\": \"C0_A2\",\n      \"type\": \"T1082\",\n      \"mention\": \"automated discovery commands\"\n    },\n    {\n      \"id\": \"C0_A3\",\n      \"type\": \"T1105\",\n      \"mention\": \"dropped another malicious DLL\"\n    },\n    {\n      \"id\": \"C0_A4\",\n      \"type\": \"T1053\",\n      \"mention\": \"created a scheduled task\"\n    },\n    {\n      \"id\": \"C0_A5\",\n      \"type\": \"T1482\",\n      \"mention\": \"mapping out the Active Directory environment\"\n    },\n    {\n      \"id\": \"C0_A6\",\n      \"type\": \"T1003\",\n      \"mention\": \"retrieves the Domain Admin password Hash\"\n    },\n    {\n      \"id\": \"C0_A7\",\n      \"type\": \"T1018\",\n      \"mention\": \"identification of one of the domain controllers\"\n    },\n    {\n      \"id\": \"C0_A8\",\n      \"type\": \"T1210\",\n      \"mention\": \"exploit the ZeroLogon vulnerability\"\n    },\n    {\n      \"id\": \"C0_A9\",\n      \"type\": \"T1550\",\n      \"mention\": \"over-pass-the-hash attack\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C0_A1\",\n      \"target\": \"C0_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A2\",\n      \"target\": \"C0_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A3\",\n      \"target\": \"C0_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A4\",\n      \"target\": \"C0_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A5\",\n      \"target\": \"C0_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A6\",\n      \"target\": \"C0_A7\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A7\",\n      \"target\": \"C0_A8\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A8\",\n      \"target\": \"C0_A9\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 1,
+   "text": "The executable used bears striking similarity to the one used in a previous case cool.exe to an empty string, retrieves the Domain Admin password Hash, and The domain admin hash was then used on the beachhead through an over-pass-the-hash attack . After having domain admin privileges, they proceeded with deploying Cobalt Strike Beacons on a file server and another domain controller, which allowed them to pivot to those servers. . To conclude this case, the threat actors were evicted from the network before they completed any further objectives. . The threat actor gained their initial access through the execution of a malicious DLL. Traditionally Qbot is delivered via email using malicious documents that then downloads the malicious DLL. In this case, however, the execution started directly from the qbot DLL found here The execution chain for this QBot infection can be seen below: We analyzed the registry path and associated keys that were queried by the scheduled task HKCU:\\SOFTWARE\\Pvoeooxf and discovered that three keys were created containing base64 encoded values. Decoding the values resulted in: - Copy of QBot DLL - obfuscated PowerShell script that is referenced by the scheduled task. The PowerShell script (triggered by the scheduled task) starts off a chain of events which is illustrated below: When run for the first time, the script creates a new registry key entry in the same path, saving the date of execution. It then verifies upon execution if the creation date key of this registry key is older than 4 hours.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C1_A1\",\n      \"type\": \"T1003\",\n      \"mention\": \"retrieves the Domain Admin password Hash\"\n    },\n    {\n      \"id\": \"C1_A2\",\n      \"type\": \"T1550\",\n      \"mention\": \"over-pass-the-hash attack\"\n    },\n    {\n      \"id\": \"C1_A3\",\n      \"type\": \"T1105\",\n      \"mention\": \"deploying Cobalt Strike Beacons\"\n    },\n    {\n      \"id\": \"C1_A4\",\n      \"type\": \"T1566\",\n      \"mention\": \"delivered via email using malicious documents\"\n    },\n    {\n      \"id\": \"C1_A5\",\n      \"type\": \"T1105\",\n      \"mention\": \"downloads the malicious DLL\"\n    },\n    {\n      \"id\": \"C1_A6\",\n      \"type\": \"T1053\",\n      \"mention\": \"scheduled task\"\n    },\n    {\n      \"id\": \"C1_A7\",\n      \"type\": \"T1012\",\n      \"mention\": \"queried by the scheduled task\"\n    },\n    {\n      \"id\": \"C1_A8\",\n      \"type\": \"T1112\",\n      \"mention\": \"three keys were created\"\n    },\n    {\n      \"id\": \"C1_A9\",\n      \"type\": \"T1140\",\n      \"mention\": \"Decoding the values\"\n    },\n    {\n      \"id\": \"C1_A10\",\n      \"type\": \"T1059\",\n      \"mention\": \"obfuscated PowerShell script\"\n    },\n    {\n      \"id\": \"C1_A11\",\n      \"type\": \"T1112\",\n      \"mention\": \"creates a new registry key entry\"\n    },\n    {\n      \"id\": \"C1_A12\",\n      \"type\": \"T1012\",\n      \"mention\": \"verifies upon execution if the creation date key\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C1_A1\",\n      \"target\": \"C1_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A4\",\n      \"target\": \"C1_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A6\",\n      \"target\": \"C1_A7\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C1_A7\",\n      \"target\": \"C1_A8\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A8\",\n      \"target\": \"C1_A9\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A6\",\n      \"target\": \"C1_A10\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C1_A10\",\n      \"target\": \"C1_A11\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A11\",\n      \"target\": \"C1_A12\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 2,
+   "text": "It then verifies upon execution if the creation date key of this registry key is older than 4 hours. Based on the outcome, it will either: (1) retrieve the base64-encoded Qbot payload from the Windows Registry, decode it, save it on the file system and execute it. OR (2) Fetch the QBot payload remotely using one of the active C2 IPs using the Invoke-WebRequest PowerShell module: The PS script contains built-in logic to execute various types of payloads including batch and Visual Basic files. The encoded QBot DLL that was stored in the registry, was dropped in the directory %APPDATA%\\Roaming\\Microsoft\\Fdopitcu . The unsigned DLL, with descriptor Cancel Autoplay 2 was executed using regsvr32.exe Upon execution of this second-stage DLL, various registry keys were created in HKCU\\Software\\Microsoft\\Yerqbqokc. In addition, a new instance of explorer.exe (32-bit) was started and injected into.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C2_A1\",\n      \"type\": \"T1480\",\n      \"mention\": \"verifies upon execution if the creation date key of this registry key is older than 4 hours\"\n    },\n    {\n      \"id\": \"C2_A2\",\n      \"type\": \"T1012\",\n      \"mention\": \"retrieve the base64-encoded Qbot payload from the Windows Registry\"\n    },\n    {\n      \"id\": \"C2_A3\",\n      \"type\": \"T1140\",\n      \"mention\": \"decode it\"\n    },\n    {\n      \"id\": \"C2_A4\",\n      \"type\": \"T1105\",\n      \"mention\": \"Fetch the QBot payload remotely\"\n    },\n    {\n      \"id\": \"C2_A5\",\n      \"type\": \"T1059\",\n      \"mention\": \"Invoke-WebRequest PowerShell module\"\n    },\n    {\n      \"id\": \"C2_A6\",\n      \"type\": \"T1218\",\n      \"mention\": \"executed using regsvr32.exe\"\n    },\n    {\n      \"id\": \"C2_A7\",\n      \"type\": \"T1112\",\n      \"mention\": \"various registry keys were created\"\n    },\n    {\n      \"id\": \"C2_A8\",\n      \"type\": \"T1055\",\n      \"mention\": \"injected into\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C2_A1\",\n      \"target\": \"C2_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A1\",\n      \"target\": \"C2_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A2\",\n      \"target\": \"C2_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A4\",\n      \"target\": \"C2_A5\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C2_A3\",\n      \"target\": \"C2_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A6\",\n      \"target\": \"C2_A7\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A6\",\n      \"target\": \"C2_A8\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 3,
+   "text": "In addition, a new instance of explorer.exe (32-bit) was started and injected into. The registry keys contain eight-character long hex strings for which we believe is part of the malware’s encrypted config. The scheduled task created by Qbot was set to run every 30 minutes and executes a base64 encoded payload stored in the Windows Registry. Thirty minutes after gaining initial access, the threat actors ran an executable file on the beachhead to exploit CVE-2020-1472, Zerologon. Three milliseconds after the exploit, an event 4742 “A computer account was changed.” was generated on the targeted Domain Controller.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C3_A1\",\n      \"type\": \"T1055\",\n      \"mention\": \"injected into\"\n    },\n    {\n      \"id\": \"C3_A2\",\n      \"type\": \"T1012\",\n      \"mention\": \"registry keys contain eight-character long hex strings\"\n    },\n    {\n      \"id\": \"C3_A3\",\n      \"type\": \"T1053\",\n      \"mention\": \"scheduled task created\"\n    },\n    {\n      \"id\": \"C3_A4\",\n      \"type\": \"T1059\",\n      \"mention\": \"executes a base64 encoded payload\"\n    },\n    {\n      \"id\": \"C3_A5\",\n      \"type\": \"T1190\",\n      \"mention\": \"exploit CVE-2020-1472\"\n    },\n    {\n      \"id\": \"C3_A6\",\n      \"type\": \"T1098\",\n      \"mention\": \"A computer account was changed\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C3_A3\",\n      \"target\": \"C3_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A5\",\n      \"target\": \"C3_A6\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 4,
+   "text": "was generated on the targeted Domain Controller. As explained in a detailed blog from CrowdStrike, the ZeroLogon CVE relies on the AES-CFB8 algorithm used with a zero IV : “In order to use AES-CFB8 securely, a random initialization vector (IV) needs to be generated for every plaintext to be encrypted using the same key. However, the ComputeNetlogonCredential function sets the IV to a fixed value of 16 zero bytes. This results in a cryptographic flaw in which encryption of 8-bytes of zeros could yield a ciphertext of zeros with a probability of 1 in 256. Another implementation issue that allows this attack is that unencrypted Netlogon sessions aren’t rejected by servers (by default). The combination of these two flaws could allow an attacker to completely compromise the authentication, and thus to impersonate a server of their choice.” As we can see on the network captures, a brute-force attack was performed in order to spoof the identity of the domain controller : After the end of the brute force traffic, we can see a single instance where a the exploit has completed successfully. After being successfully authenticated, the DC password was set: We can also see that the SubjectUserName is ANONYMOUS LOGON. After authenticating to the DC with the DC account, the threat actors dumped the Domain Admin hash, and then reset the DC password in order to unbreak the Active Directory Domain.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C4_A1\",\n      \"type\": \"T1110\",\n      \"mention\": \"brute-force attack\"\n    },\n    {\n      \"id\": \"C4_A2\",\n      \"type\": \"T1210\",\n      \"mention\": \"exploit has completed successfully\"\n    },\n    {\n      \"id\": \"C4_A3\",\n      \"type\": \"T1078\",\n      \"mention\": \"successfully authenticated\"\n    },\n    {\n      \"id\": \"C4_A4\",\n      \"type\": \"T1098\",\n      \"mention\": \"DC password was set\"\n    },\n    {\n      \"id\": \"C4_A5\",\n      \"type\": \"T1003\",\n      \"mention\": \"dumped the Domain Admin hash\"\n    },\n    {\n      \"id\": \"C4_A6\",\n      \"type\": \"T1098\",\n      \"mention\": \"reset the DC password\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C4_A1\",\n      \"target\": \"C4_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A2\",\n      \"target\": \"C4_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A3\",\n      \"target\": \"C4_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A3\",\n      \"target\": \"C4_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A5\",\n      \"target\": \"C4_A6\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 5,
+   "text": "After authenticating to the DC with the DC account, the threat actors dumped the Domain Admin hash, and then reset the DC password in order to unbreak the Active Directory Domain. The explorer shell was also restarted by the threat actor: Upon execution of the initial DLL, QBot uses process hollowing to start a suspended instance of explorer.exe (32-bit) and then injects itself into this process. The injected explorer.exe process was used to spawn and inject into additional instances of explorer.exe (32-bit). An example event can be seen below. Source PID 10492 belonging to QBot, injected a DLL into PID 4072 which we discovered was part of Cobalt Strike C2 communication. The threat actor obtained the NTLM hash value of the administrator account through the Zerologon exploit and used over-pass-the-hash We have seen the use of over-pass-the-hash several times before.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C5_A1\",\n      \"type\": \"T1078\",\n      \"mention\": \"authenticating to the DC with the DC account\"\n    },\n    {\n      \"id\": \"C5_A2\",\n      \"type\": \"T1003\",\n      \"mention\": \"dumped the Domain Admin hash\"\n    },\n    {\n      \"id\": \"C5_A3\",\n      \"type\": \"T1098\",\n      \"mention\": \"reset the DC password\"\n    },\n    {\n      \"id\": \"C5_A4\",\n      \"type\": \"T1055\",\n      \"mention\": \"process hollowing\"\n    },\n    {\n      \"id\": \"C5_A5\",\n      \"type\": \"T1055\",\n      \"mention\": \"injects itself into this process\"\n    },\n    {\n      \"id\": \"C5_A6\",\n      \"type\": \"T1055\",\n      \"mention\": \"injected a DLL into PID 4072\"\n    },\n    {\n      \"id\": \"C5_A7\",\n      \"type\": \"T1071\",\n      \"mention\": \"Cobalt Strike C2 communication\"\n    },\n    {\n      \"id\": \"C5_A8\",\n      \"type\": \"T1190\",\n      \"mention\": \"Zerologon exploit\"\n    },\n    {\n      \"id\": \"C5_A9\",\n      \"type\": \"T1550\",\n      \"mention\": \"over-pass-the-hash\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C5_A1\",\n      \"target\": \"C5_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A2\",\n      \"target\": \"C5_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A4\",\n      \"target\": \"C5_A5\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C5_A6\",\n      \"target\": \"C5_A7\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A8\",\n      \"target\": \"C5_A9\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 6,
+   "text": "The threat actor obtained the NTLM hash value of the administrator account through the Zerologon exploit and used over-pass-the-hash We have seen the use of over-pass-the-hash several times before. For example, our Cobalt Strike Defender Guide covers detection of this technique in more detail. Soon after, a TGT for the administrator account was requested: QBot initially starts a number of processes to collect information about the affected system. This is part of the “SYSTEM INFO” bot request, as described in a recent article from SecureList. Later, more discovery commands were executed via the Cobalt Strike beacon, which gathered information about the active directory environment. Ping was used to verify machines were online Through the creation of Windows services, Cobalt Strike Beacons (psexec_psh function) were deployed on multiple hosts within the environment. Multiple services were installed by Cobalt Strike across the environment, here are a few examples: first calls to create the service remotely, then starts it with StartServiceA function: RDP/interactive Logins Increase the max RDP connections allowed, in this case a arbitrarily large number.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C6_A1\",\n      \"type\": \"T1003\",\n      \"mention\": \"obtained the NTLM hash value of the administrator account\"\n    },\n    {\n      \"id\": \"C6_A2\",\n      \"type\": \"T1550\",\n      \"mention\": \"used over-pass-the-hash\"\n    },\n    {\n      \"id\": \"C6_A3\",\n      \"type\": \"T1558\",\n      \"mention\": \"TGT for the administrator account was requested\"\n    },\n    {\n      \"id\": \"C6_A4\",\n      \"type\": \"T1082\",\n      \"mention\": \"collect information about the affected system\"\n    },\n    {\n      \"id\": \"C6_A5\",\n      \"type\": \"T1018\",\n      \"mention\": \"gathered information about the active directory environment\"\n    },\n    {\n      \"id\": \"C6_A6\",\n      \"type\": \"T1046\",\n      \"mention\": \"Ping was used to verify machines were online\"\n    },\n    {\n      \"id\": \"C6_A7\",\n      \"type\": \"T1543\",\n      \"mention\": \"creation of Windows services\"\n    },\n    {\n      \"id\": \"C6_A8\",\n      \"type\": \"T1569\",\n      \"mention\": \"starts it with StartServiceA function\"\n    },\n    {\n      \"id\": \"C6_A9\",\n      \"type\": \"T1112\",\n      \"mention\": \"Increase the max RDP connections allowed\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C6_A1\",\n      \"target\": \"C6_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C6_A2\",\n      \"target\": \"C6_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C6_A4\",\n      \"target\": \"C6_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C6_A5\",\n      \"target\": \"C6_A6\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C6_A7\",\n      \"target\": \"C6_A8\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 7,
+   "text": "Multiple services were installed by Cobalt Strike across the environment, here are a few examples: first calls to create the service remotely, then starts it with StartServiceA function: RDP/interactive Logins Increase the max RDP connections allowed, in this case a arbitrarily large number. Makes sure the RDP listener is enabled. Makes sure the user is allowed to RDP to the terminal server. Makes sure the terminal server is set to enabled. Makes sure terminal services is set to remote admin mode. Makes sure that the terminal service will start idle sessions. Enables advertisement of the terminal server. Makes sure terminal server is set to allow connections. Makes sure terminal server is set to simultaneous sessions. Makes sure multiple sessions are allowed.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C7_A1\",\n      \"type\": \"T1569\",\n      \"mention\": \"create the service remotely\"\n    },\n    {\n      \"id\": \"C7_A2\",\n      \"type\": \"T1569\",\n      \"mention\": \"starts it with StartServiceA function\"\n    },\n    {\n      \"id\": \"C7_A3\",\n      \"type\": \"T1112\",\n      \"mention\": \"Increase the max RDP connections allowed\"\n    },\n    {\n      \"id\": \"C7_A4\",\n      \"type\": \"T1112\",\n      \"mention\": \"Makes sure the RDP listener is enabled\"\n    },\n    {\n      \"id\": \"C7_A5\",\n      \"type\": \"T1112\",\n      \"mention\": \"Makes sure the user is allowed to RDP to the terminal server\"\n    },\n    {\n      \"id\": \"C7_A6\",\n      \"type\": \"T1112\",\n      \"mention\": \"Makes sure the terminal server is set to enabled\"\n    },\n    {\n      \"id\": \"C7_A7\",\n      \"type\": \"T1112\",\n      \"mention\": \"Makes sure terminal services is set to remote admin mode\"\n    },\n    {\n      \"id\": \"C7_A8\",\n      \"type\": \"T1112\",\n      \"mention\": \"Makes sure that the terminal service will start idle sessions\"\n    },\n    {\n      \"id\": \"C7_A9\",\n      \"type\": \"T1112\",\n      \"mention\": \"Enables advertisement of the terminal server\"\n    },\n    {\n      \"id\": \"C7_A10\",\n      \"type\": \"T1112\",\n      \"mention\": \"Makes sure terminal server is set to allow connections\"\n    },\n    {\n      \"id\": \"C7_A11\",\n      \"type\": \"T1112\",\n      \"mention\": \"Makes sure terminal server is set to simultaneous sessions\"\n    },\n    {\n      \"id\": \"C7_A12\",\n      \"type\": \"T1112\",\n      \"mention\": \"Makes sure multiple sessions are allowed\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C7_A1\",\n      \"target\": \"C7_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C7_A3\",\n      \"target\": \"C7_A4\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C7_A4\",\n      \"target\": \"C7_A5\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C7_A5\",\n      \"target\": \"C7_A6\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C7_A6\",\n      \"target\": \"C7_A7\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C7_A7\",\n      \"target\": \"C7_A8\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C7_A8\",\n      \"target\": \"C7_A9\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C7_A9\",\n      \"target\": \"C7_A10\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C7_A10\",\n      \"target\": \"C7_A11\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C7_A11\",\n      \"target\": \"C7_A12\",\n      \"relation_type\": \"CONCURRENT\"\n    }\n  ]\n}",
+   "parse_error": null
+  },
+  {
+   "chunk": 8,
+   "text": "Makes sure multiple sessions are allowed. Starts the terminal services and sets service to autostart. The base64 encoded payload can be decoded using this Cyberchef recipe (shout out @0xtornado) which represents a SMB beacon that creates the named pipe “dce_3d”. Here is the initial access DLL (Qbot) information from Tria.ge While the threat actors were active in the environment, we received 3 different alerts stating that someone had opened canary documents from the IP address 91.193.182[.]165. These alerts tell us that data was indeed exfiltrated from the environment. The threat actors were most interested in files concerning financial statements, ransomware reports, and salary data. The C2 channel was encrypted and multiple connections were established with the internal file server. No other traffic was observed for possible exfiltration leading us to the conclusion that the command and control channel was used for the exfiltration. At 17:35 UTC, the Cobalt Strike Beacon was deployed on the File Server. Spike in traffic from file share server to Cobalt Strike command and control server.",
+   "raw": "{\n  \"entities\": [\n    {\n      \"id\": \"C8_A1\",\n      \"type\": \"T1569\",\n      \"mention\": \"Starts the terminal services\"\n    },\n    {\n      \"id\": \"C8_A2\",\n      \"type\": \"T1547\",\n      \"mention\": \"sets service to autostart\"\n    },\n    {\n      \"id\": \"C8_A3\",\n      \"type\": \"T1140\",\n      \"mention\": \"base64 encoded payload can be decoded\"\n    },\n    {\n      \"id\": \"C8_A4\",\n      \"type\": \"T1071\",\n      \"mention\": \"SMB beacon\"\n    },\n    {\n      \"id\": \"C8_A5\",\n      \"type\": \"T1005\",\n      \"mention\": \"opened canary documents\"\n    },\n    {\n      \"id\": \"C8_A6\",\n      \"type\": \"T1041\",\n      \"mention\": \"data was indeed exfiltrated\"\n    },\n    {\n      \"id\": \"C8_A7\",\n      \"type\": \"T1071\",\n      \"mention\": \"C2 channel was encrypted\"\n    },\n    {\n      \"id\": \"C8_A8\",\n      \"type\": \"T1041\",\n      \"mention\": \"command and control channel was used for the exfiltration\"\n    },\n    {\n      \"id\": \"C8_A9\",\n      \"type\": \"T1105\",\n      \"mention\": \"Cobalt Strike Beacon was deployed\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C8_A1\",\n      \"target\": \"C8_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C8_A5\",\n      \"target\": \"C8_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C8_A7\",\n      \"target\": \"C8_A8\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C8_A9\",\n      \"target\": \"C8_A8\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}",
+   "parse_error": null
+  }
+ ]
+}

@@ -1,0 +1,441 @@
+{
+ "nodes": [
+  {
+   "id": "T1105",
+   "mentions": [
+    "downloaded from the domain",
+    "drop the DNS backdoor",
+    "upload/download files",
+    "initiates the download routine and downloads the file",
+    "downloaded file"
+   ]
+  },
+  {
+   "id": "T1204",
+   "mentions": [
+    "user enables the macro content"
+   ]
+  },
+  {
+   "id": "T1059",
+   "mentions": [
+    "AutoOpen() function is executed",
+    "AutoClose() function is executed",
+    "macro code",
+    "execute system commands remotely",
+    "executes the main DNS resolver function “DigIt.”",
+    "execute commands",
+    "Dig.net response is parsed using multiple pattern regex code routines",
+    "executed as a command"
+   ]
+  },
+  {
+   "id": "T1005",
+   "mentions": [
+    "reading a PE file from the text box"
+   ]
+  },
+  {
+   "id": "T1547",
+   "mentions": [
+    "written into the Startup folder",
+    "backdoor was dropped in the Startup folder"
+   ]
+  },
+  {
+   "id": "T1569",
+   "mentions": [
+    "DNS Backdoor is executed"
+   ]
+  },
+  {
+   "id": "T1041",
+   "mentions": [
+    "upload/download data"
+   ]
+  },
+  {
+   "id": "T1566",
+   "mentions": [
+    "Macro Enabled Word document"
+   ]
+  },
+  {
+   "id": "T1568",
+   "mentions": [
+    "acquiring the IP Address of the domain name",
+    "using Dns.GetHostAddresses() for the DIG Resolver function",
+    "attacker controlled DNS server responds with an incorrect response"
+   ]
+  },
+  {
+   "id": "T1071",
+   "mentions": [
+    "perform DNS queries",
+    "triggers an DNS request to cyberclub[.]one",
+    "sends across an initial DNS query",
+    "fetch the “TXT” records",
+    "performs initial DNS queries",
+    "fetch the TXT records",
+    "DNS query is performed"
+   ]
+  },
+  {
+   "id": "T1008",
+   "mentions": [
+    "this IP is associated as the custom attacker controlled DNS Server"
+   ]
+  },
+  {
+   "id": "T1033",
+   "mentions": [
+    "generates a unique BotID depending on the current Windows username",
+    "BotID generated based on the Windows user"
+   ]
+  },
+  {
+   "id": "T1001",
+   "mentions": [
+    "converts the username into its MD5 equivalent"
+   ]
+  },
+  {
+   "id": "T1132",
+   "mentions": [
+    "converts the username into its MD5 equivalent",
+    "encoded in Base64"
+   ]
+  },
+  {
+   "id": "T1082",
+   "mentions": [
+    "parses the first 8 bytes of the MD5 as the BotID"
+   ]
+  },
+  {
+   "id": "T1106",
+   "mentions": [
+    "passing three arguments to the BeginDigIt() function"
+   ]
+  },
+  {
+   "id": "T1587",
+   "mentions": [
+    "Dig.Net tool has been customized"
+   ]
+  },
+  {
+   "id": "T1048",
+   "mentions": [
+    "uploads the local file",
+    "sends across the output to the C2 server via DNS query"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "T1105",
+   "target": "T1204",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1204",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1105",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1005",
+   "target": "T1059",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1547",
+   "label": "OVERLAP",
+   "votes": 2,
+   "chunks": [
+    0,
+    1
+   ]
+  },
+  {
+   "source": "T1005",
+   "target": "T1547",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1547",
+   "target": "T1569",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1569",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1569",
+   "target": "T1041",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1566",
+   "target": "T1547",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1547",
+   "target": "T1568",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1568",
+   "target": "T1071",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    2,
+    3
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1071",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1071",
+   "target": "T1105",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1071",
+   "target": "T1008",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1008",
+   "target": "T1033",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1001",
+   "target": "T1033",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1132",
+   "target": "T1082",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1082",
+   "target": "T1071",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1106",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1587",
+   "target": "T1071",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1033",
+   "target": "T1071",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1071",
+   "target": "T1568",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1568",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1132",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1132",
+   "target": "T1048",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  }
+ ],
+ "merge_stats": {
+  "invalid_technique": 0,
+  "invalid_relation": 0,
+  "self_pair": 4,
+  "dangling": 0
+ },
+ "doc": "r-1025",
+ "n_chunks": 8,
+ "parse_failures": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "During this campaign, the macro-enabled Word document (File name: ir_drones.docm) shown below is downloaded from the domain “http[:]//news-spot.live” disguising itself as a news report related to military affairs in Iran. The text of the document is copied from the following original report here: https[:]//www[.]rferl[. ]org/a/iran-drone-program-threats-interests/31660048.html Once the user enables the macro content, the following AutoOpen() function is executed which increases picture brightness using “PictureFormat.Brightness = 0.5” revealing content with the headline, “Iran Deploys Drones To Target Internal Threat, Protect External Interests.” The threat actor then leverages the AutoClose() function to drop the DNS backdoor onto the system. Upon closing the document the AutoClose() function is executed, reading a PE file from the text box present on the 7th page of the word document and parsing it further into the required format as shown below with the “MZ” header as the initial two bytes of the byte stream. This PE file is then further written into the Startup folder in order to maintain persistence via the macro code as shown below in the screenshot.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"downloaded from the domain\": Ingress Tool Transfer -> T1105.\n   - \"enables the macro content\": User Execution -> T1204.\n   - \"AutoOpen() function is executed\": Execution via macro -> T1059.\n   - \"AutoClose() function is executed\": Execution via macro -> T1059.\n   - \"drop the DNS backdoor\": Ingress Tool Transfer (dropping the file) -> T1105.\n   - \"reading a PE file from the text box\": Data from Local System (reading from the document) -> T1005.\n   - \"written into the Startup folder\": Boot or Logon Autostart Execution -> T1547.\n\n2. Temporal relations:\n   - The document is downloaded before the user enables macros: C0_A1 NEXT C0_A2.\n   - User enables macros, which triggers AutoOpen: C0_A2 NEXT C0_A3.\n   - AutoOpen runs before AutoClose: C0_A3 NEXT C0_A4.\n   - AutoClose triggers the dropping of the backdoor: C0_A4 OVERLAP C0_A5.\n   - The backdoor is read from the document before being written to the Startup folder: C0_A6 NEXT C0_A7.\n   - The AutoClose function performs the reading and writing: C0_A4 OVERLAP C0_A6, C0_A4 OVERLAP C0_A7.\n\n3. Check:\n   - C0_A1 (T1105) NEXT C0_A2 (T1204)\n   - C0_A2 (T1204) NEXT C0_A3 (T1059)\n   - C0_A3 (T1059) NEXT C0_A4 (T1059)\n   - C0_A4 (T1059) OVERLAP C0_A5 (T1105)\n   - C0_A4 (T1059) OVERLAP C0_A6 (T1005)\n   - C0_A4 (T1059) OVERLAP C0_A7 (T1547)\n   - C0_A6 (T1005) NEXT C0_A7 (T1547)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C0_A1\",\n      \"type\": \"T1105\",\n      \"mention\": \"downloaded from the domain\"\n    },\n    {\n      \"id\": \"C0_A2\",\n      \"type\": \"T1204\",\n      \"mention\": \"user enables the macro content\"\n    },\n    {\n      \"id\": \"C0_A3\",\n      \"type\": \"T1059\",\n      \"mention\": \"AutoOpen() function is executed\"\n    },\n    {\n      \"id\": \"C0_A4\",\n      \"type\": \"T1059\",\n      \"mention\": \"AutoClose() function is executed\"\n    },\n    {\n      \"id\": \"C0_A5\",\n      \"type\": \"T1105\",\n      \"mention\": \"drop the DNS backdoor\"\n    },\n    {\n      \"id\": \"C0_A6\",\n      \"type\": \"T1005\",\n      \"mention\": \"reading a PE file from the text box\"\n    },\n    {\n      \"id\": \"C0_A7\",\n      \"type\": \"T1547\",\n      \"mention\": \"written into the Startup folder\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C0_A1\",\n      \"target\": \"C0_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A2\",\n      \"target\": \"C0_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A3\",\n      \"target\": \"C0_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A4\",\n      \"target\": \"C0_A5\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C0_A4\",\n      \"target\": \"C0_A6\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C0_A4\",\n      \"target\": \"C0_A7\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C0_A6\",\n      \"target\": \"C0_A7\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 1,
+   "text": "This PE file is then further written into the Startup folder in order to maintain persistence via the macro code as shown below in the screenshot. With this tactic, whenever the system is restarted, the DNS Backdoor is executed. The dropped binary is a .NET based DNS Backdoor named “DnsSystem” which allows the threat actors to execute system commands remotely and upload/download data on the infected machine. Below, we analyze the dropped .NET based DNS Backdoor and its inner workings. The Lyceum Group has developed a .NET based DNS Backdoor which has been widely used in the wild in their recent campaigns. As discussed earlier, the backdoor was dropped in the Startup folder of the infected system from a Macro Enabled Word document.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"written into the Startup folder\": Persistence via startup folder -> T1547.\n   - \"whenever the system is restarted, the DNS Backdoor is executed\": Execution of the backdoor -> T1569 (System Services/Execution).\n   - \"execute system commands remotely\": Remote command execution -> T1059.\n   - \"upload/download data\": Exfiltration/Ingress -> T1041 (Exfiltration Over C2 Channel) or T1105 (Ingress Tool Transfer). Given the context of a backdoor, these are C2-related.\n   - \"dropped in the Startup folder ... from a Macro Enabled Word document\": The macro execution -> T1059.\n\n2. Temporal relations:\n   - The macro (T1059) writes the file to the startup folder (T1547): C1_A1 OVERLAP C1_A2.\n   - The file in the startup folder (T1547) leads to the execution of the backdoor upon restart (T1569): C1_A2 NEXT C1_A3.\n   - The backdoor (T1569) is used to execute commands (T1059) and transfer data (T1041): C1_A3 NEXT C1_A4, C1_A3 NEXT C1_A5.\n\n3. Refinement:\n   - C1_A1: \"macro code\" -> T1059\n   - C1_A2: \"written into the Startup folder\" -> T1547\n   - C1_A3: \"DNS Backdoor is executed\" -> T1569\n   - C1_A4: \"execute system commands remotely\" -> T1059\n   - C1_A5: \"upload/download data\" -> T1041 (Exfiltration)\n\n4. Check:\n   - C1_A1 (Macro) OVERLAP C1_A2 (Writing to startup).\n   - C1_A2 (Startup persistence) NEXT C1_A3 (Execution on restart).\n   - C1_A3 (Backdoor running) NEXT C1_A4 (Command execution).\n   - C1_A3 (Backdoor running) NEXT C1_A5 (Data transfer).\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C1_A1\",\n      \"type\": \"T1059\",\n      \"mention\": \"macro code\"\n    },\n    {\n      \"id\": \"C1_A2\",\n      \"type\": \"T1547\",\n      \"mention\": \"written into the Startup folder\"\n    },\n    {\n      \"id\": \"C1_A3\",\n      \"type\": \"T1569\",\n      \"mention\": \"DNS Backdoor is executed\"\n    },\n    {\n      \"id\": \"C1_A4\",\n      \"type\": \"T1059\",\n      \"mention\": \"execute system commands remotely\"\n    },\n    {\n      \"id\": \"C1_A5\",\n      \"type\": \"T1041\",\n      \"mention\": \"upload/download data\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C1_A1\",\n      \"target\": \"C1_A2\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C1_A2\",\n      \"target\": \"C1_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A3\",\n      \"target\": \"C1_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A3\",\n      \"target\": \"C1_A5\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 2,
+   "text": "As discussed earlier, the backdoor was dropped in the Startup folder of the infected system from a Macro Enabled Word document. The .NET based DNS Backdoor is a customized version of the Open source tool DIG.net (DnsDig) found here: DNS.NET Resolver (C#) - CodeProject . DIG.net is an open source DNS Resolver which can be leveraged to perform DNS queries onto the DNS Server and then parse the response. The threat actors have customized and appended code that allows them to perform DNS queries for various records onto the custom DNS Server, parse the response of the query in order to execute system commands remotely, and upload/download files from the Command & Control server by leveraging the DNS protocol. Initially the malware sets up an attacker controlled DNS server by acquiring the IP Address of the domain name “cyberclub[. ]one” = 85[.]206[.]175[.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"backdoor was dropped in the Startup folder\": Persistence via startup folder -> T1547.\n   - \"Macro Enabled Word document\": Initial access/execution via phishing/document -> T1566.\n   - \"perform DNS queries\": DNS protocol used for C2 -> T1071.\n   - \"execute system commands remotely\": Remote command execution via C2 -> T1059.\n   - \"upload/download files\": Exfiltration/Ingress via C2 -> T1041 (Exfiltration) or T1105 (Ingress). Given the context of \"upload/download\", I will map to T1105 for the ingress/transfer aspect.\n   - \"acquiring the IP Address of the domain name\": Dynamic resolution for C2 infrastructure -> T1568.\n\n2. Temporal relations:\n   - \"backdoor was dropped... from a Macro Enabled Word document\": T1566 leads to T1547.\n   - \"customized and appended code that allows them to...\": The backdoor (T1547) enables the C2 functions (T1071, T1059, T1105).\n   - \"Initially the malware sets up an attacker controlled DNS server by acquiring the IP Address\": This is the setup phase for the C2 channel.\n\n3. Refinement:\n   - C2_A1 (T1566): Macro Enabled Word document.\n   - C2_A2 (T1547): Dropped in Startup folder.\n   - C2_A3 (T1568): Acquiring IP address (Dynamic Resolution).\n   - C2_A4 (T1071): DNS queries (C2).\n   - C2_A5 (T1059): Execute system commands.\n   - C2_A6 (T1105): Upload/download files.\n\n4. Relations:\n   - C2_A1 NEXT C2_A2.\n   - C2_A2 NEXT C2_A3.\n   - C2_A3 NEXT C2_A4.\n   - C2_A4 OVERLAP C2_A5 (Commands are executed via the DNS response).\n   - C2_A4 OVERLAP C2_A6 (Files are transferred via the DNS protocol).\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C2_A1\",\n      \"type\": \"T1566\",\n      \"mention\": \"Macro Enabled Word document\"\n    },\n    {\n      \"id\": \"C2_A2\",\n      \"type\": \"T1547\",\n      \"mention\": \"backdoor was dropped in the Startup folder\"\n    },\n    {\n      \"id\": \"C2_A3\",\n      \"type\": \"T1568\",\n      \"mention\": \"acquiring the IP Address of the domain name\"\n    },\n    {\n      \"id\": \"C2_A4\",\n      \"type\": \"T1071\",\n      \"mention\": \"perform DNS queries\"\n    },\n    {\n      \"id\": \"C2_A5\",\n      \"type\": \"T1059\",\n      \"mention\": \"execute system commands remotely\"\n    },\n    {\n      \"id\": \"C2_A6\",\n      \"type\": \"T1105\",\n      \"mention\": \"upload/download files\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C2_A1\",\n      \"target\": \"C2_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A2\",\n      \"target\": \"C2_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A3\",\n      \"target\": \"C2_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A4\",\n      \"target\": \"C2_A5\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C2_A4\",\n      \"target\": \"C2_A6\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 3,
+   "text": "]one” = 85[.]206[.]175[. ]199 using Dns.GetHostAddresses() for the DIG Resolver function, which in turn triggers an DNS request to cyberclub[. ]one for resolving the IP address. Now this IP is associated as the custom attacker controlled DNS Server for all the further DNS queries initiated by the malware. Next, the Form Load function generates a unique BotID depending on the current Windows username. It converts the username into its MD5 equivalent using the CreateMD5() function, and parses the first 8 bytes of the MD5 as the BotID for the identification of the user and system infected by the malware.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"using Dns.GetHostAddresses() for the DIG Resolver function\": The malware performs a DNS query to resolve a domain -> T1568 (Dynamic Resolution).\n   - \"triggers an DNS request to cyberclub[.]one\": The malware communicates with a C2/DNS server -> T1071 (Application Layer Protocol).\n   - \"Now this IP is associated as the custom attacker controlled DNS Server\": The malware modifies its configuration to use a specific C2/DNS server -> T1008 (Fallback Channels).\n   - \"generates a unique BotID depending on the current Windows username\": The malware performs system discovery to identify the user -> T1033 (System Owner/User Discovery).\n   - \"converts the username into its MD5 equivalent\": The malware obfuscates/processes the collected data -> T1001 (Data Obfuscation).\n\n2. Temporal relations:\n   - \"using Dns.GetHostAddresses() ... which in turn triggers an DNS request\": C3_A1 NEXT C3_A2.\n   - \"triggers an DNS request ... Now this IP is associated\": C3_A2 NEXT C3_A3.\n   - \"Next, the Form Load function generates a unique BotID\": C3_A3 NEXT C3_A4.\n   - \"generates a unique BotID ... It converts the username into its MD5 equivalent\": C3_A4 OVERLAP C3_A5 (The generation process involves the conversion).\n\n3. Check:\n   - C3_A1 (T1568)\n   - C3_A2 (T1071)\n   - C3_A3 (T1008)\n   - C3_A4 (T1033)\n   - C3_A5 (T1001)\n   - Relations follow the \"Next\" and \"Overlap\" logic provided in the text.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C3_A1\",\n      \"type\": \"T1568\",\n      \"mention\": \"using Dns.GetHostAddresses() for the DIG Resolver function\"\n    },\n    {\n      \"id\": \"C3_A2\",\n      \"type\": \"T1071\",\n      \"mention\": \"triggers an DNS request to cyberclub[.]one\"\n    },\n    {\n      \"id\": \"C3_A3\",\n      \"type\": \"T1008\",\n      \"mention\": \"this IP is associated as the custom attacker controlled DNS Server\"\n    },\n    {\n      \"id\": \"C3_A4\",\n      \"type\": \"T1033\",\n      \"mention\": \"generates a unique BotID depending on the current Windows username\"\n    },\n    {\n      \"id\": \"C3_A5\",\n      \"type\": \"T1001\",\n      \"mention\": \"converts the username into its MD5 equivalent\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C3_A1\",\n      \"target\": \"C3_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A2\",\n      \"target\": \"C3_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A3\",\n      \"target\": \"C3_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A4\",\n      \"target\": \"C3_A5\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 4,
+   "text": "It converts the username into its MD5 equivalent using the CreateMD5() function, and parses the first 8 bytes of the MD5 as the BotID for the identification of the user and system infected by the malware. Now, the backdoor needs to receive commands from the C2 server in order to perform tasks. The backdoor sends across an initial DNS query to “trailers.apple.com” wherein the domain name “trailers.apple.com” is concatenated with the previously generated BotID before initiation of the DNS request. The DNS query is then sent to the DNS server in order to fetch the “TXT” records for the provided domain name by passing three arguments to the BeginDigIt() function: The BeginDigIt function then executes the main DNS resolver function “DigIt.” This sends across the DNS query in order to fetch the DNS record for the provided target domain name to the DNS server, and parses the response as seen in the code snippet below. Comparing the Digit Resolver Code DigIt() function strings with the Dig.Net tool output from the screenshot shown below provides us further assurance that the Dig.Net tool has been customized by the Lyceum Group to develop the following .Net based DNS backdoor.",
+   "raw": "<thinking>\n1.  **Actions and their techniques:**\n    *   \"converts the username into its MD5 equivalent\": Data encoding/hashing -> T1132.\n    *   \"parses the first 8 bytes of the MD5 as the BotID\": System information discovery (identifying the infected system) -> T1082.\n    *   \"sends across an initial DNS query\": Exfiltration/C2 communication over DNS -> T1071.\n    *   \"fetch the 'TXT' records\": C2 communication/data retrieval -> T1071.\n    *   \"executes the main DNS resolver function 'DigIt'\": Command and Scripting Interpreter (or Native API usage for network resolution) -> T1059.\n    *   \"Dig.Net tool has been customized\": Develop Capabilities -> T1587.\n\n2.  **Temporal relations:**\n    *   The MD5 conversion happens before the BotID parsing: C4_A1 NEXT C4_A2.\n    *   The BotID is used to construct the DNS query: C4_A2 NEXT C4_A3.\n    *   The DNS query is sent to fetch records: C4_A3 NEXT C4_A4.\n    *   The BeginDigIt function executes the DigIt function: C4_A5 OVERLAP C4_A6 (The execution of the resolver is the mechanism for the DNS query).\n    *   The customization of the tool (T1587) is a prerequisite/context for the backdoor's operation: C4_A7 NEXT C4_A3.\n\n3.  **Refining based on vocabulary:**\n    *   C4_A1: T1132 (Data Encoding)\n    *   C4_A2: T1082 (System Information Discovery)\n    *   C4_A3: T1071 (Application Layer Protocol - DNS)\n    *   C4_A4: T1071 (Application Layer Protocol - DNS)\n    *   C4_A5: T1106 (Native API - BeginDigIt)\n    *   C4_A6: T1059 (Command and Scripting Interpreter - DigIt)\n    *   C4_A7: T1587 (Develop Capabilities)\n\n4.  **Check:**\n    *   C4_A1 -> C4_A2 (NEXT)\n    *   C4_A2 -> C4_A3 (NEXT)\n    *   C4_A3 -> C4_A4 (NEXT)\n    *   C4_A5 -> C4_A6 (OVERLAP - BeginDigIt triggers DigIt)\n    *   C4_A7 -> C4_A3 (NEXT - Tool development precedes usage)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C4_A1\",\n      \"type\": \"T1132\",\n      \"mention\": \"converts the username into its MD5 equivalent\"\n    },\n    {\n      \"id\": \"C4_A2\",\n      \"type\": \"T1082\",\n      \"mention\": \"parses the first 8 bytes of the MD5 as the BotID\"\n    },\n    {\n      \"id\": \"C4_A3\",\n      \"type\": \"T1071\",\n      \"mention\": \"sends across an initial DNS query\"\n    },\n    {\n      \"id\": \"C4_A4\",\n      \"type\": \"T1071\",\n      \"mention\": \"fetch the “TXT” records\"\n    },\n    {\n      \"id\": \"C4_A5\",\n      \"type\": \"T1106\",\n      \"mention\": \"passing three arguments to the BeginDigIt() function\"\n    },\n    {\n      \"id\": \"C4_A6\",\n      \"type\": \"T1059\",\n      \"mention\": \"executes the main DNS resolver function “DigIt.”\"\n    },\n    {\n      \"id\": \"C4_A7\",\n      \"type\": \"T1587\",\n      \"mention\": \"Dig.Net tool has been customized\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C4_A1\",\n      \"target\": \"C4_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A2\",\n      \"target\": \"C4_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A3\",\n      \"target\": \"C4_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A5\",\n      \"target\": \"C4_A6\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C4_A7\",\n      \"target\": \"C4_A3\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 5,
+   "text": "Comparing the Digit Resolver Code DigIt() function strings with the Dig.Net tool output from the screenshot shown below provides us further assurance that the Dig.Net tool has been customized by the Lyceum Group to develop the following .Net based DNS backdoor. . The malware utilizes a DNS attack technique known as “DNS Hijacking” where in the DNS server is being controlled by the attackers which would allow them to manipulate the response to the DNS queries. Now let's analyze the DNS Hijacking routine below. As discussed earlier, the backdoor performs initial DNS queries in order to fetch the TXT records for the domain EF58DF5trailers.apple.com. EF58DF5 is the BotID generated based on the Windows user to receive commands from the C2 server.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"performs initial DNS queries\": The malware is querying DNS to communicate with the C2 -> T1071 (Application Layer Protocol - DNS is an application layer protocol).\n   - \"fetch the TXT records\": The malware is retrieving data from the C2 via DNS -> T1071 (or T1041, but T1071 is more specific to the DNS protocol usage).\n   - \"BotID generated based on the Windows user\": The malware identifies the current user to create a unique identifier -> T1033 (System Owner/User Discovery).\n\n2. Temporal relations:\n   - \"performs initial DNS queries in order to fetch the TXT records\": The query is the mechanism to fetch the records. These are concurrent/overlapping in the context of the communication flow.\n   - \"BotID generated based on the Windows user\": This happens to facilitate the communication. The discovery of the user (T1033) is a prerequisite for the DNS query (T1071) to include the BotID.\n\n3. Refinement:\n   - C5_A1: T1033 (\"BotID generated based on the Windows user\")\n   - C5_A2: T1071 (\"performs initial DNS queries\")\n   - C5_A3: T1071 (\"fetch the TXT records\")\n   - Relation: C5_A1 NEXT C5_A2 (User discovery happens to generate the ID for the query).\n   - Relation: C5_A2 OVERLAP C5_A3 (The query is the action of fetching the records).\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C5_A1\",\n      \"type\": \"T1033\",\n      \"mention\": \"BotID generated based on the Windows user\"\n    },\n    {\n      \"id\": \"C5_A2\",\n      \"type\": \"T1071\",\n      \"mention\": \"performs initial DNS queries\"\n    },\n    {\n      \"id\": \"C5_A3\",\n      \"type\": \"T1071\",\n      \"mention\": \"fetch the TXT records\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C5_A1\",\n      \"target\": \"C5_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A2\",\n      \"target\": \"C5_A3\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 6,
+   "text": "EF58DF5 is the BotID generated based on the Windows user to receive commands from the C2 server. As can be seen in the above screenshot, a DNS query is performed to fetch the TXT records for the domain name: EF58DF5trailers.apple.com to the DNS Server: 85[.]206[.]175[. ]199 which is the attacker-controlled DNS server previously initialized. Here’s where the DNS hijacking happens: As the malware sends across a DNS query to fetch the TXT records to the attacker-controlled DNS server, the attacker controlled DNS server responds with an incorrect response consisting of the commands to be executed by the backdoor such as ipconfig,whoami,uploaddd etc as shown in the screenshot below. Following is the DIG.Net DNS response received by the backdoor and then further parsed in order to execute commands on the infected machine. The above screenshot consists of the DNS query performed to the attacker controlled DNS server along with the target domain name EF58DF5trailers.apple.com. The Answer section consists of the query response, which includes the target Domain name and the response to the TXT record with two values, “ipconfig” - command to be executed and “1291” - Communication ID Next, the Dig.net response is parsed using multiple pattern regex code routines which parse out the TXT record values—the aforementioned command and communication ID—from the complete response received by the malware. Next, depending on the command received in the TXT record from the C2 server, there are three functions which can be performed by the Lyceum backdoor: Download Files - If the command received from the DNS query consists of a string: “downloaddd” it initiates the download routine and downloads the file from the URL using DownloadFileAsync(). The URL would be the first 11 bytes of the TXT record response value, and stores that downloaded file in the Downloads folder as shown below in the code snippet.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"DNS query is performed to fetch the TXT records\": DNS-based C2 communication -> T1071.\n   - \"attacker controlled DNS server responds with an incorrect response\": DNS hijacking/manipulation -> T1568.\n   - \"execute commands on the infected machine\": Running commands like ipconfig/whoami -> T1059.\n   - \"Dig.net response is parsed using multiple pattern regex code routines\": Parsing the C2 response -> T1059 (Command and Scripting Interpreter used for parsing).\n   - \"initiates the download routine and downloads the file\": Ingress Tool Transfer -> T1105.\n\n2. Temporal relations:\n   - The DNS query is performed to get the response: C6_A1 NEXT C6_A2.\n   - The DNS response is received and then parsed: C6_A2 NEXT C6_A4.\n   - The parsed command is then executed: C6_A4 NEXT C6_A3.\n   - The download routine is initiated based on the command: C6_A3 NEXT C6_A5.\n   - The DNS query and the response are part of the same C2 exchange: C6_A1 OVERLAP C6_A2.\n\n3. Check:\n   - C6_A1 (T1071): DNS query.\n   - C6_A2 (T1568): DNS hijacking/response.\n   - C6_A3 (T1059): Command execution (ipconfig, etc).\n   - C6_A4 (T1059): Parsing logic.\n   - C6_A5 (T1105): Download file.\n   - Relations: C6_A1 NEXT C6_A2, C6_A2 NEXT C6_A4, C6_A4 NEXT C6_A3, C6_A3 NEXT C6_A5.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C6_A1\",\n      \"type\": \"T1071\",\n      \"mention\": \"DNS query is performed\"\n    },\n    {\n      \"id\": \"C6_A2\",\n      \"type\": \"T1568\",\n      \"mention\": \"attacker controlled DNS server responds with an incorrect response\"\n    },\n    {\n      \"id\": \"C6_A3\",\n      \"type\": \"T1059\",\n      \"mention\": \"execute commands\"\n    },\n    {\n      \"id\": \"C6_A4\",\n      \"type\": \"T1059\",\n      \"mention\": \"Dig.net response is parsed using multiple pattern regex code routines\"\n    },\n    {\n      \"id\": \"C6_A5\",\n      \"type\": \"T1105\",\n      \"mention\": \"initiates the download routine and downloads the file\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C6_A1\",\n      \"target\": \"C6_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C6_A2\",\n      \"target\": \"C6_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C6_A4\",\n      \"target\": \"C6_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C6_A3\",\n      \"target\": \"C6_A5\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 7,
+   "text": "The URL would be the first 11 bytes of the TXT record response value, and stores that downloaded file in the Downloads folder as shown below in the code snippet. This functionality can be leveraged to drop additional malware on the infected machine. Upload Files - If the command received from the DNS query consists of a string: “uploaddd”, it uploads the local file on the disk using UploadFileAsync() function to an External URL after parsing the TXT record response value into two variables: uriString (external URL) and filename (Local File). This functionality can be leveraged to exfiltrate data. Command Execution - If none of the above strings match the TXT record response then the response is passed on to the Command execution routine. There, the response to the txt record is executed as a command on the infected machine using “cmd.exe /c <txt_record_response_command>” and the command output is sent across to the C2 server in the form of DNS A Records. In this case, the TXT record response we received for the DNS query performed against the attacker controlled DNS server is “ipconfig”. This response initiates the Command execution routine of the backdoor and thus the command “ipconfig” would be executed on the infected machine - cmd.exe /c ipconfig Further, the command output is exfiltrated to the C2 server, encoded in Base64 and then concatenated with the Communication ID and the previously generated BotUID using “$” as the separator. Once the command output is encoded in the above mentioned pattern, the DNS backdoor then sends across the output to the C2 server via DNS query in the form of A records in multiple blocks of queries, where the A record values consists of the encoded command output. Once the command output is transmitted completely, an “Enddd” command is sent across in a Base64-encoded data exfil pattern to notify the end of the command output as shown below in the screenshot.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"downloaded file\": Ingress Tool Transfer -> T1105.\n   - \"uploads the local file on the disk\": Exfiltration Over Alternative Protocol (DNS is an alternative protocol to standard HTTP/S) -> T1048.\n   - \"executed as a command on the infected machine using 'cmd.exe /c'\": Command and Scripting Interpreter -> T1059.\n   - \"command output is sent across to the C2 server in the form of DNS A Records\": Exfiltration Over Alternative Protocol -> T1048.\n   - \"encoded in Base64\": Data Encoding -> T1132.\n   - \"sends across the output to the C2 server via DNS query\": Exfiltration Over Alternative Protocol -> T1048.\n\n2. Temporal relations:\n   - \"uploads the local file... using UploadFileAsync()\": The upload action uses the file on disk.\n   - \"response is passed on to the Command execution routine... executed as a command\": T1059 follows the receipt of the command.\n   - \"command output is encoded... Once the command output is encoded... the DNS backdoor then sends\": T1132 NEXT T1048.\n   - \"command output is sent across... in the form of DNS A Records\": T1059 NEXT T1048 (exfiltration of output).\n\n3. Refinement:\n   - C7_A1 (T1105): Download file.\n   - C7_A2 (T1048): Upload local file.\n   - C7_A3 (T1059): Execute command (cmd.exe).\n   - C7_A4 (T1132): Encode output.\n   - C7_A5 (T1048): Exfiltrate output via DNS A records.\n   - C7_A3 NEXT C7_A4 (Output is generated then encoded).\n   - C7_A4 NEXT C7_A5 (Encoded output is then sent).\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C7_A1\",\n      \"type\": \"T1105\",\n      \"mention\": \"downloaded file\"\n    },\n    {\n      \"id\": \"C7_A2\",\n      \"type\": \"T1048\",\n      \"mention\": \"uploads the local file\"\n    },\n    {\n      \"id\": \"C7_A3\",\n      \"type\": \"T1059\",\n      \"mention\": \"executed as a command\"\n    },\n    {\n      \"id\": \"C7_A4\",\n      \"type\": \"T1132\",\n      \"mention\": \"encoded in Base64\"\n    },\n    {\n      \"id\": \"C7_A5\",\n      \"type\": \"T1048\",\n      \"mention\": \"sends across the output to the C2 server via DNS query\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C7_A3\",\n      \"target\": \"C7_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C7_A4\",\n      \"target\": \"C7_A5\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  }
+ ]
+}

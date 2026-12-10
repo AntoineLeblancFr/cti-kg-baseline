@@ -1,0 +1,295 @@
+{
+ "doc": "new-ransomware-strains-cactus-and-3am",
+ "triples": [
+  {
+   "subject": "Kroll Cyber Threat Intelligence",
+   "relation": "published discoveries in",
+   "object": "May 2023",
+   "subject_mentions": [
+    "Kroll Cyber Threat Intelligence"
+   ],
+   "object_mentions": [
+    "May 2023"
+   ],
+   "subject_surface": "Kroll Cyber Threat Intelligence",
+   "object_surface": "May 2023",
+   "subject_type": "Organization",
+   "object_type": "Time",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "targeted",
+   "object": "large commercial entities",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "large commercial entities"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": "large commercial entities",
+   "subject_type": "Attacker",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "has been active since",
+   "object": "March 2023",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "March 2023"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": "March 2023",
+   "subject_type": "Attacker",
+   "object_type": "Time",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "encrypts files with extension",
+   "object": ".cts1",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    ".cts1"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": ".cts1",
+   "subject_type": "Attacker",
+   "object_type": "Indicator:File",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "requires key from",
+   "object": "ntuser.dat",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "ntuser.dat"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": "ntuser.dat",
+   "subject_type": "Attacker",
+   "object_type": "Indicator:File",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "uses",
+   "object": "scheduled task",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "scheduled task"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": "scheduled task",
+   "subject_type": "Attacker",
+   "object_type": "Malware Characteristic:Behavior",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "uses",
+   "object": "Tox",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "Tox",
+    "TotalExec"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": "Tox",
+   "subject_type": "Attacker",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "exploits",
+   "object": "vulnerable VPN appliances",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "vulnerable VPN appliances"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": "vulnerable VPN appliances",
+   "subject_type": "Attacker",
+   "object_type": "Infrastructure",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "uses",
+   "object": "SoftPerfect Network Scanner",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "SoftPerfect Network Scanner",
+    "Splashtop",
+    "AnyDesk",
+    "SuperOps RMM",
+    "Cobalt Strike"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": "SoftPerfect Network Scanner",
+   "subject_type": "Attacker",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "uses",
+   "object": "PowerShell",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "PowerShell"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": "PowerShell",
+   "subject_type": "Attacker",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "uses",
+   "object": "SoftPerfect Network Scanner",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "SoftPerfect Network Scanner",
+    "Splashtop",
+    "AnyDesk",
+    "SuperOps RMM",
+    "Cobalt Strike"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": "Splashtop",
+   "subject_type": "Attacker",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "uses",
+   "object": "SoftPerfect Network Scanner",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "SoftPerfect Network Scanner",
+    "AnyDesk",
+    "Splashtop",
+    "SuperOps RMM",
+    "Cobalt Strike"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": "AnyDesk",
+   "subject_type": "Attacker",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "uses",
+   "object": "SoftPerfect Network Scanner",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "SoftPerfect Network Scanner",
+    "SuperOps RMM",
+    "Splashtop",
+    "AnyDesk",
+    "Cobalt Strike"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": "SuperOps RMM",
+   "subject_type": "Attacker",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "uses",
+   "object": "SoftPerfect Network Scanner",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "SoftPerfect Network Scanner",
+    "Cobalt Strike",
+    "Splashtop",
+    "AnyDesk",
+    "SuperOps RMM"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": "Cobalt Strike",
+   "subject_type": "Attacker",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "uses",
+   "object": "Chisel",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "Chisel"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": "Chisel",
+   "subject_type": "Attacker",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "CACTUS",
+   "relation": "uses",
+   "object": "Tox",
+   "subject_mentions": [
+    "CACTUS"
+   ],
+   "object_mentions": [
+    "Tox",
+    "TotalExec"
+   ],
+   "subject_surface": "CACTUS",
+   "object_surface": "TotalExec",
+   "subject_type": "Attacker",
+   "object_type": "Tool",
+   "stage": "EA"
+  },
+  {
+   "subject": "Kroll Cyber Threat Intelligence",
+   "relation": "published discoveries of",
+   "object": "CACTUS",
+   "subject_mentions": [
+    "Kroll Cyber Threat Intelligence"
+   ],
+   "object_mentions": [
+    "CACTUS"
+   ],
+   "stage": "LP"
+  }
+ ]
+}

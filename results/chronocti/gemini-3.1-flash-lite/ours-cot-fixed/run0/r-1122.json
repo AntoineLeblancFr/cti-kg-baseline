@@ -1,0 +1,792 @@
+{
+ "nodes": [
+  {
+   "id": "T1583",
+   "mentions": [
+    "attacker controlled non-ASCII Punycode domain"
+   ]
+  },
+  {
+   "id": "T1584",
+   "mentions": [
+    "compromised by UNC3890"
+   ]
+  },
+  {
+   "id": "T1589",
+   "mentions": [
+    "sending a POST request with preliminary data about the logged user"
+   ]
+  },
+  {
+   "id": "T1036",
+   "mentions": [
+    "masquerading as legitimate services",
+    "3-Video-VLC.exe ... is a Windows installer"
+   ]
+  },
+  {
+   "id": "T1056",
+   "mentions": [
+    "harvest credentials"
+   ]
+  },
+  {
+   "id": "T1566",
+   "mentions": [
+    "send phishing lures",
+    "phishing",
+    "dropped by a .xls file which contains a fake job offer",
+    ".xls file which contains a fake job offer"
+   ]
+  },
+  {
+   "id": "T1074",
+   "mentions": [
+    "hosted several ZIP files containing scraped contents",
+    "saves the stolen credentials under in a .txt file",
+    "stored under: %<malware_execution_folder>%\\CrashLog.txt",
+    "data is saved in a new file"
+   ]
+  },
+  {
+   "id": "T1105",
+   "mentions": [
+    ".xls lure file",
+    "downloaded from a known UNC3890 C2",
+    "drops and executes two files"
+   ]
+  },
+  {
+   "id": "T1003",
+   "mentions": [
+    "SUGARDUMP",
+    "SUGARDUMP credential harvesting tool",
+    "prints the stolen credentials",
+    "CrashReporter.exe"
+   ]
+  },
+  {
+   "id": "T1555",
+   "mentions": [
+    "fake Outlook login page",
+    "harvesting credentials from Chrome, Opera and Edge Chromium browsers",
+    "extract all of the available usernames and passwords",
+    "browser credential harvesting tool",
+    "extract login credentials",
+    "harvest credentials",
+    "harvests credentials from Chromium-based browsers"
+   ]
+  },
+  {
+   "id": "T1090",
+   "mentions": [
+    "redirecting victims to an attacker controlled infrastructure"
+   ]
+  },
+  {
+   "id": "T1189",
+   "mentions": [
+    "redirecting victims to an attacker controlled infrastructure"
+   ]
+  },
+  {
+   "id": "T1608",
+   "mentions": [
+    "tools were available for download directly from UNC3890 controlled infrastructure"
+   ]
+  },
+  {
+   "id": "T1095",
+   "mentions": [
+    "SUGARUSH backdoor that establishes a reverse shell over TCP",
+    "establishes a reverse shell over TCP",
+    "establish a new TCP connection",
+    "establish a new TCP connection to an embedded C&C address"
+   ]
+  },
+  {
+   "id": "T1543",
+   "mentions": [
+    "create a new service called “Service1”"
+   ]
+  },
+  {
+   "id": "T1083",
+   "mentions": [
+    "creates a logging folder called “Logs”",
+    "new folder named “ServiceLog” is created",
+    "new log file is written",
+    "create a log file indicating the result",
+    "access the following paths",
+    "attempts to locate the folder",
+    "create it",
+    "copy itself",
+    "browsing history"
+   ]
+  },
+  {
+   "id": "T1016",
+   "mentions": [
+    "check for internet connectivity"
+   ]
+  },
+  {
+   "id": "T1059",
+   "mentions": [
+    "interpreted as a CMD command for execution",
+    "prints the stolen credentials as a CMD output",
+    "drops and executes two files",
+    "execute CrashReporter.exe",
+    "Macro"
+   ]
+  },
+  {
+   "id": "T1119",
+   "mentions": [
+    "collect specific folders",
+    "harvest bowser related information"
+   ]
+  },
+  {
+   "id": "T1021",
+   "mentions": [
+    "manually connect to the victim"
+   ]
+  },
+  {
+   "id": "T1041",
+   "mentions": [
+    "exfiltrate the stolen credentials",
+    "sends the stolen credentials to an UNC3890 C2 server",
+    "sent over HTTP to an UNC3890 C2 server"
+   ]
+  },
+  {
+   "id": "T1071",
+   "mentions": [
+    "SUGARDUMP using SMTP-based communication",
+    "using SMTP for C2 communication",
+    "connect to “smtp.yandex.com” and “smtp.mail.yahoo.com” via port 587",
+    "send the file “CrashLog.txt” via email"
+   ]
+  },
+  {
+   "id": "T1204",
+   "mentions": [
+    "execution",
+    "played using Windows Media Player"
+   ]
+  },
+  {
+   "id": "T1053",
+   "mentions": [
+    "scheduled task is created",
+    "scheduled task is configured to execute CrashReporter.exe"
+   ]
+  },
+  {
+   "id": "T1082",
+   "mentions": [
+    "extracts the browser’s version"
+   ]
+  },
+  {
+   "id": "T1005",
+   "mentions": [
+    "browsing history"
+   ]
+  },
+  {
+   "id": "T1217",
+   "mentions": [
+    "bookmarks"
+   ]
+  },
+  {
+   "id": "T1539",
+   "mentions": [
+    "cookies"
+   ]
+  },
+  {
+   "id": "T1518",
+   "mentions": [
+    "extracts the browser’s version"
+   ]
+  },
+  {
+   "id": "T1132",
+   "mentions": [
+    "encoded using base64",
+    "collected data is subsequently encrypted",
+    "encoded using Base64"
+   ]
+  },
+  {
+   "id": "T1218",
+   "mentions": [
+    "execute an embedded PE file using RunDLL"
+   ]
+  },
+  {
+   "id": "T1486",
+   "mentions": [
+    "encryption process"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "T1583",
+   "target": "T1584",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1584",
+   "target": "T1589",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1056",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1566",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1056",
+   "target": "T1074",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1566",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1003",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    2,
+    8
+   ]
+  },
+  {
+   "source": "T1090",
+   "target": "T1555",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1189",
+   "target": "T1608",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1608",
+   "target": "T1095",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1608",
+   "target": "T1003",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1095",
+   "target": "T1543",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1543",
+   "target": "T1083",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1083",
+   "target": "T1016",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1016",
+   "target": "T1083",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1016",
+   "target": "T1095",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1095",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1083",
+   "target": "T1119",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1119",
+   "target": "T1555",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1021",
+   "target": "T1041",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    6
+   ]
+  },
+  {
+   "source": "T1074",
+   "target": "T1071",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    6,
+    10
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1036",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1555",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1071",
+   "target": "T1555",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    7
+   ]
+  },
+  {
+   "source": "T1204",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1204",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1204",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1003",
+   "target": "T1083",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1083",
+   "target": "T1053",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1053",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1071",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1071",
+   "target": "T1119",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1082",
+   "target": "T1555",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1005",
+   "target": "T1082",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1005",
+   "target": "T1217",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1217",
+   "target": "T1539",
+   "label": "CONCURRENT",
+   "votes": 2,
+   "chunks": [
+    9,
+    10
+   ]
+  },
+  {
+   "source": "T1518",
+   "target": "T1555",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1083",
+   "target": "T1518",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1083",
+   "target": "T1217",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1539",
+   "target": "T1132",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1132",
+   "target": "T1074",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1074",
+   "target": "T1041",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1566",
+   "target": "T1555",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1566",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1218",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  },
+  {
+   "source": "T1218",
+   "target": "T1555",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  },
+  {
+   "source": "T1555",
+   "target": "T1074",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  },
+  {
+   "source": "T1074",
+   "target": "T1132",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  },
+  {
+   "source": "T1486",
+   "target": "T1132",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    12
+   ]
+  },
+  {
+   "source": "T1132",
+   "target": "T1041",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    12
+   ]
+  }
+ ],
+ "merge_stats": {
+  "invalid_technique": 0,
+  "invalid_relation": 0,
+  "self_pair": 4,
+  "dangling": 0
+ },
+ "doc": "r-1122",
+ "n_chunks": 13,
+ "parse_failures": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "While Mandiant primarily identified post-exploitation implants utilized by UNC3890, there are some findings that shed light about their initial access methodologies. Mandiant identified UNC3890 potentially used the following initial access vectors: Watering holes – Mandiant identified a potential watering hole hosted on a login page of a legitimate Israeli shipping company, which was likely compromised by UNC3890. The watering hole was active at least until November 2021, and upon entering the legitimate login page, the user would be sending a POST request with preliminary data about the logged user to an attacker controlled non-ASCII Punycode domain (lirıkedin[. ]com, interpreted as xn--lirkedin-vkb[.]com). The URL structure of the POST request: hxxps[:]//xn--lirkedin-vkb[.]com/object[. ]php?browser=<user_browser>&ip=<user_ip> When we inspected the watering hole, it was already inactive, but it was most likely used to target clients and users of that Israeli shipping company, in particular, one’s shipping or handling heat-sensitive cargo (based on the nature of the compromised website). We have an additional indication of an attempted targeting of another major Israeli shipping company by UNC3890, which is consistent with the watering hole.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"compromised by UNC3890\" (the watering hole): The actor compromised a legitimate website to host malicious content -> T1584 (Compromise Infrastructure).\n   - \"sending a POST request with preliminary data about the logged user\": The watering hole script collects victim information -> T1589 (Gather Victim Identity Information).\n   - \"attacker controlled non-ASCII Punycode domain\": The actor established the infrastructure for the watering hole -> T1583 (Acquire Infrastructure).\n\n2. Temporal relations:\n   - The actor must acquire the infrastructure (T1583) before compromising the website (T1584).\n   - The watering hole (T1584) is the mechanism that triggers the collection of victim data (T1589).\n\n3. Check:\n   - C0_A1 (T1583) NEXT C0_A2 (T1584)\n   - C0_A2 (T1584) NEXT C0_A3 (T1589)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C0_A1\",\n      \"type\": \"T1583\",\n      \"mention\": \"attacker controlled non-ASCII Punycode domain\"\n    },\n    {\n      \"id\": \"C0_A2\",\n      \"type\": \"T1584\",\n      \"mention\": \"compromised by UNC3890\"\n    },\n    {\n      \"id\": \"C0_A3\",\n      \"type\": \"T1589\",\n      \"mention\": \"sending a POST request with preliminary data about the logged user\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C0_A1\",\n      \"target\": \"C0_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A2\",\n      \"target\": \"C0_A3\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 1,
+   "text": "We have an additional indication of an attempted targeting of another major Israeli shipping company by UNC3890, which is consistent with the watering hole. Credentials harvesting by masquerading as legitimate services – we uncovered several domains resolving to UNC3890’s C2 servers. Some of the domains were masquerading as legitimate services and entities, as can be observed in the table below. UNC3890 may have used these domains to harvest credentials to legitimate services, to send phishing lures, or to overall mask their activity and blend in with expected network traffic. It should be noted that many of these domains were hosted on the same infrastructure used by UNC3890, but date back to late 2020, which is before we can corroborate UNC3890 has been active. In addition, we identified an UNC3890 server that hosted several ZIP files containing scraped contents of Facebook and Instagram accounts of legitimate individuals. It is possible they were targeted by UNC3890, or used as lures in a social engineering effort.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"masquerading as legitimate services\": The actor uses domains to mimic legitimate entities -> T1036.\n   - \"harvest credentials\": The actor uses the masqueraded domains to collect user credentials -> T1056 (Input Capture).\n   - \"send phishing lures\": The actor uses the infrastructure to distribute phishing content -> T1566.\n   - \"hosted several ZIP files containing scraped contents\": The actor stages collected data on their server -> T1074.\n\n2. Temporal relations:\n   - \"masquerading as legitimate services... used these domains to harvest credentials\": Masquerading enables the credential harvesting -> C1_A1 OVERLAP C1_A2.\n   - \"masquerading as legitimate services... to send phishing lures\": Masquerading enables the phishing -> C1_A1 OVERLAP C1_A3.\n   - The text implies the infrastructure (masquerading) was established before the harvesting and phishing activities occurred.\n   - The scraping of accounts (implied collection) leads to the staging of ZIP files: C1_A4 (implied collection/scraping) NEXT C1_A5 (staging).\n\n3. Refinement:\n   - C1_A1: T1036 (Masquerading)\n   - C1_A2: T1056 (Input Capture - credential harvesting)\n   - C1_A3: T1566 (Phishing)\n   - C1_A4: T1074 (Data Staged - ZIP files on server)\n\n4. Relations:\n   - C1_A1 OVERLAP C1_A2 (Masquerading used to harvest)\n   - C1_A1 OVERLAP C1_A3 (Masquerading used for phishing)\n   - C1_A2 NEXT C1_A4 (Harvesting leads to staging)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C1_A1\",\n      \"type\": \"T1036\",\n      \"mention\": \"masquerading as legitimate services\"\n    },\n    {\n      \"id\": \"C1_A2\",\n      \"type\": \"T1056\",\n      \"mention\": \"harvest credentials\"\n    },\n    {\n      \"id\": \"C1_A3\",\n      \"type\": \"T1566\",\n      \"mention\": \"send phishing lures\"\n    },\n    {\n      \"id\": \"C1_A4\",\n      \"type\": \"T1074\",\n      \"mention\": \"hosted several ZIP files containing scraped contents\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C1_A1\",\n      \"target\": \"C1_A2\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C1_A1\",\n      \"target\": \"C1_A3\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C1_A2\",\n      \"target\": \"C1_A4\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 2,
+   "text": "It is possible they were targeted by UNC3890, or used as lures in a social engineering effort. Fake job offers, potentially as part of a phishing or watering hole campaign – we observed UNC3890 utilize a .xls lure file designed as a fake job offer (MD5: 639f83fa4265ddbb43e85b763fe3dbac) which installs SUGARDUMP, a credential harvesting tool. The job offer was for a software developer position in LexisNexis, a company offering a data analytics solution. Fake commercials for AI-based robotic dolls – one of UNC3890’s most recent endeavor to target victims includes the usage of a video commercial for AI-based robotic dolls, used as a lure to deliver SUGARDUMP. In addition, we observed UNC3890 usage of domains with similar themes such as naturaldolls[. ]store (hosting a fake Outlook login page) and xxx-doll[.]com. In addition, UNC3890 infrastructure hosted a fake page for the alleged purchasing of robotic dolls, redirecting victims to an attacker controlled infrastructure.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"phishing or watering hole campaign\": The text mentions phishing as a delivery mechanism -> T1566.\n   - \"utilize a .xls lure file... which installs SUGARDUMP\": Delivery of a malicious file -> T1105.\n   - \"SUGARDUMP, a credential harvesting tool\": The tool performs credential harvesting -> T1003.\n   - \"hosting a fake Outlook login page\": This is a credential harvesting technique via a fake interface -> T1555 (Credentials from Password Stores/Web forms).\n   - \"redirecting victims to an attacker controlled infrastructure\": This is a form of redirection/proxying to malicious infrastructure -> T1090.\n\n2. Temporal relations:\n   - The phishing campaign (T1566) leads to the delivery of the lure file (T1105): C2_A1 NEXT C2_A2.\n   - The lure file installs the tool (T1105) which then performs credential harvesting (T1003): C2_A2 NEXT C2_A3.\n   - The fake Outlook page (T1555) is hosted on the infrastructure, and the redirection (T1090) occurs to lead victims to it: C2_A5 NEXT C2_A4.\n\n3. Check:\n   - C2_A1 (T1566): Phishing.\n   - C2_A2 (T1105): Ingress Tool Transfer (the .xls file).\n   - C2_A3 (T1003): OS Credential Dumping (SUGARDUMP).\n   - C2_A4 (T1555): Credentials from Password Stores (Fake Outlook login).\n   - C2_A5 (T1090): Proxy (Redirection to attacker infrastructure).\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C2_A1\",\n      \"type\": \"T1566\",\n      \"mention\": \"phishing\"\n    },\n    {\n      \"id\": \"C2_A2\",\n      \"type\": \"T1105\",\n      \"mention\": \".xls lure file\"\n    },\n    {\n      \"id\": \"C2_A3\",\n      \"type\": \"T1003\",\n      \"mention\": \"SUGARDUMP\"\n    },\n    {\n      \"id\": \"C2_A4\",\n      \"type\": \"T1555\",\n      \"mention\": \"fake Outlook login page\"\n    },\n    {\n      \"id\": \"C2_A5\",\n      \"type\": \"T1090\",\n      \"mention\": \"redirecting victims to an attacker controlled infrastructure\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C2_A1\",\n      \"target\": \"C2_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A2\",\n      \"target\": \"C2_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C2_A5\",\n      \"target\": \"C2_A4\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 3,
+   "text": "In addition, UNC3890 infrastructure hosted a fake page for the alleged purchasing of robotic dolls, redirecting victims to an attacker controlled infrastructure. After gaining initial access, UNC3890 utilizes a broad toolset to access and control the victim’s environment. In this sector we will focus on the analysis of two of UNC3890’s proprietary tools we identified in our investigation: the SUGARUSH backdoor, and the SUGARDUMP credential harvesting tool. We will also provide a brief analysis of the public tools utilized by UNC3890. Most of the tools were available for download directly from UNC3890 controlled infrastructure, indicating they may have been served as 1st stage implants. Alternatively, they may have been used as 2nd stages (or later), but UNC3890 may have misconfigured their infrastructure, making it publicly accessible. SUGARUSH is a small custom backdoor that establishes a reverse shell over TCP to a hardcoded C&C address.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"hosted a fake page for the alleged purchasing of robotic dolls, redirecting victims\": This is a drive-by compromise or phishing-related redirection. Given the context of redirecting victims to attacker infrastructure, it maps to T1189 (Drive-by Compromise).\n   - \"download directly from UNC3890 controlled infrastructure\": The adversary is staging tools for download, mapping to T1608 (Stage Capabilities).\n   - \"SUGARUSH backdoor... establishes a reverse shell over TCP\": This is a command and control communication, mapping to T1071 (Application Layer Protocol) or T1095 (Non-Application Layer Protocol). Since it's a reverse shell over TCP, T1095 is appropriate.\n   - \"SUGARDUMP credential harvesting tool\": This is credential access, mapping to T1003 (OS Credential Dumping).\n\n2. Temporal relations:\n   - \"redirecting victims to an attacker controlled infrastructure\" -> \"download directly from UNC3890 controlled infrastructure\": The redirection leads to the infrastructure where tools are staged. C3_A1 NEXT C3_A2.\n   - \"SUGARUSH backdoor... establishes a reverse shell\": The backdoor is one of the tools downloaded. C3_A2 NEXT C3_A3.\n   - \"SUGARDUMP credential harvesting tool\": This is another tool used after initial access/deployment. C3_A2 NEXT C3_A4.\n\n3. Check:\n   - C3_A1 (T1189): \"hosted a fake page... redirecting victims\"\n   - C3_A2 (T1608): \"tools were available for download directly from UNC3890 controlled infrastructure\"\n   - C3_A3 (T1095): \"SUGARUSH... establishes a reverse shell over TCP\"\n   - C3_A4 (T1003): \"SUGARDUMP credential harvesting tool\"\n   - Relations: C3_A1 NEXT C3_A2, C3_A2 NEXT C3_A3, C3_A2 NEXT C3_A4.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C3_A1\",\n      \"type\": \"T1189\",\n      \"mention\": \"redirecting victims to an attacker controlled infrastructure\"\n    },\n    {\n      \"id\": \"C3_A2\",\n      \"type\": \"T1608\",\n      \"mention\": \"tools were available for download directly from UNC3890 controlled infrastructure\"\n    },\n    {\n      \"id\": \"C3_A3\",\n      \"type\": \"T1095\",\n      \"mention\": \"SUGARUSH backdoor that establishes a reverse shell over TCP\"\n    },\n    {\n      \"id\": \"C3_A4\",\n      \"type\": \"T1003\",\n      \"mention\": \"SUGARDUMP credential harvesting tool\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C3_A1\",\n      \"target\": \"C3_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A2\",\n      \"target\": \"C3_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A2\",\n      \"target\": \"C3_A4\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 4,
+   "text": "SUGARUSH is a small custom backdoor that establishes a reverse shell over TCP to a hardcoded C&C address. Upon first execution, SUGARUSH will create a new service called “Service1”. Subsequently, SUGARUSH creates a logging folder called “Logs”, and stores it under its current execution path. A new folder named “ServiceLog” is created in the “Logs” folder, and a new log file is written with the message “Service is started at <current_date>”. The name of the log files is the current date of the infected machine. SUGARUSH will then check for internet connectivity of the host and will create a log file indicating the result with message “You are online at <current_date>” or “You are offline at <current_date>”. If the attempt for internet connection is successful, SUGARUSH will establish a new TCP connection to an embedded C&C address via port 4585.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"establishes a reverse shell over TCP\": C2 communication -> T1071 (Application Layer Protocol is not strictly TCP, but T1095 is Non-Application Layer Protocol, which fits TCP reverse shells).\n   - \"create a new service called 'Service1'\": Persistence/Execution -> T1543.\n   - \"creates a logging folder called 'Logs'\": File system activity -> T1083 (File and Directory Discovery/Creation).\n   - \"new folder named 'ServiceLog' is created\": File system activity -> T1083.\n   - \"new log file is written\": File system activity -> T1083.\n   - \"check for internet connectivity\": System discovery -> T1016 (System Network Configuration Discovery).\n   - \"create a log file indicating the result\": File system activity -> T1083.\n   - \"establish a new TCP connection to an embedded C&C address\": C2 communication -> T1095.\n\n2. Temporal relations:\n   - \"Upon first execution, SUGARUSH will create a new service\": C4_A2 (Execution) NEXT C4_A1 (Service creation).\n   - \"Subsequently, SUGARUSH creates a logging folder\": C4_A1 NEXT C4_A3.\n   - \"A new folder named 'ServiceLog' is created in the 'Logs' folder\": C4_A3 NEXT C4_A4.\n   - \"a new log file is written\": C4_A4 NEXT C4_A5.\n   - \"SUGARUSH will then check for internet connectivity\": C4_A5 NEXT C4_A6.\n   - \"create a log file indicating the result\": C4_A6 NEXT C4_A7.\n   - \"If the attempt... is successful, SUGARUSH will establish a new TCP connection\": C4_A6 NEXT C4_A8.\n\n3. Refinement:\n   - T1095 is used for the TCP reverse shell.\n   - T1543 is used for the service creation.\n   - T1083 is used for folder/file creation.\n   - T1016 is used for connectivity check.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C4_A1\",\n      \"type\": \"T1543\",\n      \"mention\": \"create a new service called “Service1”\"\n    },\n    {\n      \"id\": \"C4_A2\",\n      \"type\": \"T1095\",\n      \"mention\": \"establishes a reverse shell over TCP\"\n    },\n    {\n      \"id\": \"C4_A3\",\n      \"type\": \"T1083\",\n      \"mention\": \"creates a logging folder called “Logs”\"\n    },\n    {\n      \"id\": \"C4_A4\",\n      \"type\": \"T1083\",\n      \"mention\": \"new folder named “ServiceLog” is created\"\n    },\n    {\n      \"id\": \"C4_A5\",\n      \"type\": \"T1083\",\n      \"mention\": \"new log file is written\"\n    },\n    {\n      \"id\": \"C4_A6\",\n      \"type\": \"T1016\",\n      \"mention\": \"check for internet connectivity\"\n    },\n    {\n      \"id\": \"C4_A7\",\n      \"type\": \"T1083\",\n      \"mention\": \"create a log file indicating the result\"\n    },\n    {\n      \"id\": \"C4_A8\",\n      \"type\": \"T1095\",\n      \"mention\": \"establish a new TCP connection\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C4_A2\",\n      \"target\": \"C4_A1\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A1\",\n      \"target\": \"C4_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A3\",\n      \"target\": \"C4_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A4\",\n      \"target\": \"C4_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A5\",\n      \"target\": \"C4_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A6\",\n      \"target\": \"C4_A7\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A6\",\n      \"target\": \"C4_A8\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 5,
+   "text": "If the attempt for internet connection is successful, SUGARUSH will establish a new TCP connection to an embedded C&C address via port 4585. SUGARUSH then waits to receive an answer from the C2 which will be interpreted as a CMD command for execution. SUGARUSH Samples: SUGARDUMP is a small custom utility used for harvesting credentials from Chrome, Opera and Edge Chromium browsers. When executed SUGARDUMP will access the following paths: Out of each path SUGARDUMP will attempt collect specific folders: Afterwards, SUGARDUMP will extract all of the available usernames and passwords from these folders. The collected information is subsequently stored in the following format: We observed several versions of SUGARDUMP: - SUGARDUMP first known version, dated to early 2021. This early version stores the credentials without exfiltrating them. It is possible it was an unfinished version, or that UNC3890 used other tools and/or manually connect to the victim to exfiltrate the stolen credentials.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"establish a new TCP connection to an embedded C&C address via port 4585\": C2 communication -> T1071 (Application Layer Protocol) or T1095 (Non-Application Layer Protocol). Given it's a raw TCP connection, T1095 is appropriate.\n   - \"interpreted as a CMD command for execution\": Command execution -> T1059 (Command and Scripting Interpreter).\n   - \"harvesting credentials from Chrome, Opera and Edge Chromium browsers\": Credential access from password stores -> T1555 (Credentials from Password Stores).\n   - \"access the following paths\": File and directory discovery -> T1083 (File and Directory Discovery).\n   - \"collect specific folders\": Data collection -> T1119 (Automated Collection).\n   - \"extract all of the available usernames and passwords\": Credential access -> T1555 (Credentials from Password Stores).\n\n2. Temporal relations:\n   - \"SUGARUSH then waits to receive an answer... interpreted as a CMD command\": C5_A1 NEXT C5_A2.\n   - \"SUGARDUMP will access the following paths\": Discovery -> T1083.\n   - \"SUGARDUMP will attempt collect specific folders\": Collection -> T1119.\n   - \"Afterwards, SUGARDUMP will extract...\": Extraction -> T1555.\n   - Relation: C5_A4 (Discovery) NEXT C5_A5 (Collection) NEXT C5_A6 (Extraction).\n   - \"SUGARDUMP will access... [to] collect\": C5_A4 OVERLAP C5_A5.\n\n3. Check:\n   - C5_A1: T1095 (TCP connection)\n   - C5_A2: T1059 (CMD execution)\n   - C5_A3: T1555 (Harvesting credentials - general)\n   - C5_A4: T1083 (Access paths)\n   - C5_A5: T1119 (Collect folders)\n   - C5_A6: T1555 (Extract credentials)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C5_A1\",\n      \"type\": \"T1095\",\n      \"mention\": \"establish a new TCP connection to an embedded C&C address\"\n    },\n    {\n      \"id\": \"C5_A2\",\n      \"type\": \"T1059\",\n      \"mention\": \"interpreted as a CMD command for execution\"\n    },\n    {\n      \"id\": \"C5_A3\",\n      \"type\": \"T1555\",\n      \"mention\": \"harvesting credentials from Chrome, Opera and Edge Chromium browsers\"\n    },\n    {\n      \"id\": \"C5_A4\",\n      \"type\": \"T1083\",\n      \"mention\": \"access the following paths\"\n    },\n    {\n      \"id\": \"C5_A5\",\n      \"type\": \"T1119\",\n      \"mention\": \"collect specific folders\"\n    },\n    {\n      \"id\": \"C5_A6\",\n      \"type\": \"T1555\",\n      \"mention\": \"extract all of the available usernames and passwords\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C5_A1\",\n      \"target\": \"C5_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A4\",\n      \"target\": \"C5_A5\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C5_A5\",\n      \"target\": \"C5_A6\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 6,
+   "text": "It is possible it was an unfinished version, or that UNC3890 used other tools and/or manually connect to the victim to exfiltrate the stolen credentials. - SUGARDUMP using SMTP-based communication, dated to late 2021-early 2022. This version utilizes Yahoo, Yandex and Gmail addresses for exfiltration, and uses a commercial AI-driven robotic dolls as a lure. - SUGARDUMP using HTTPs-based communication, dated to April 2022. This version uses a fake NexisLexis job offer as a lure. SUGARDUMP first known version – dated to early 2021, we observed two variants of this version: the first one saves the stolen credentials under in a .txt file under the path: “C:\\\\Users\\\\User\\\\Desktop\\\\test2.txt”. The second variant prints the stolen credentials as a CMD output.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"manually connect to the victim\": Remote access/services -> T1021.\n   - \"exfiltrate the stolen credentials\": Exfiltration -> T1041.\n   - \"SUGARDUMP using SMTP-based communication\": Exfiltration over C2/Protocol -> T1071.\n   - \"saves the stolen credentials under in a .txt file\": Data Staged -> T1074.\n   - \"prints the stolen credentials as a CMD output\": Command and Scripting Interpreter (CMD) -> T1059.\n\n2. Temporal relations:\n   - \"manually connect to the victim to exfiltrate\": C6_A1 NEXT C6_A2.\n   - \"saves the stolen credentials... in a .txt file\": This is the staging process for the exfiltration.\n   - The text describes variants of SUGARDUMP. The actions are distinct implementations of the tool's behavior.\n\n3. Refinement:\n   - C6_A1: \"manually connect to the victim\" (T1021)\n   - C6_A2: \"exfiltrate the stolen credentials\" (T1041)\n   - C6_A3: \"SUGARDUMP using SMTP-based communication\" (T1071)\n   - C6_A4: \"saves the stolen credentials under in a .txt file\" (T1074)\n   - C6_A5: \"prints the stolen credentials as a CMD output\" (T1059)\n\n   Relations:\n   - C6_A1 NEXT C6_A2 (Connection leads to exfiltration)\n   - C6_A4 NEXT C6_A3 (Staging data in a file before exfiltration via SMTP)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C6_A1\",\n      \"type\": \"T1021\",\n      \"mention\": \"manually connect to the victim\"\n    },\n    {\n      \"id\": \"C6_A2\",\n      \"type\": \"T1041\",\n      \"mention\": \"exfiltrate the stolen credentials\"\n    },\n    {\n      \"id\": \"C6_A3\",\n      \"type\": \"T1071\",\n      \"mention\": \"SUGARDUMP using SMTP-based communication\"\n    },\n    {\n      \"id\": \"C6_A4\",\n      \"type\": \"T1074\",\n      \"mention\": \"saves the stolen credentials under in a .txt file\"\n    },\n    {\n      \"id\": \"C6_A5\",\n      \"type\": \"T1059\",\n      \"mention\": \"prints the stolen credentials as a CMD output\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C6_A1\",\n      \"target\": \"C6_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C6_A4\",\n      \"target\": \"C6_A3\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 7,
+   "text": "The second variant prints the stolen credentials as a CMD output. We observed two PDB paths contained in SUGARDUMP samples: - C:\\Users\\User\\source\\repos \\passrecover\\passrecover\\obj\\Release\\passrecover.pdb – we observed a similar PDB path (the part in bold ) used in a toolset (for example, MD5: 69b2ab3369823032991d4b306a170425) by UNC2448, an actor affiliated with Iran, which was mentioned in a U.S. government statement in November 17, 2021. Since this is a rather generic PDB path, this similarity may be circumstantial, and we consider it a weak link. - C:\\Users\\User\\Desktop\\sourc\\Chrome-Password-Recovery-master\\Chrome-Password-Recovery-master\\obj\\Debug\\ChromeRecovery.pdb SUGARDUMP using SMTP for C2 communication – dated to late 2021-early 2022. This variant was downloaded from a known UNC3890 C2 (URL: hxxp://128.199.6[. ]246/3-Video-VLC.exe), and is a slightly more advanced version with similar credential harvesting functionality. The downloaded file “3-Video-VLC.exe” (MD5: ae0a16b6feddd53d1d52ff50d85a42d5) is a Windows installer which, upon execution, drops and executes two files under the path %AppData%\\\\Roaming\\\\: - CrashReporter.exe (MD5: 084ad50044d6650f9ed314e99351a608) – a browser credential harvesting tool (SUGARDUMP).",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"prints the stolen credentials as a CMD output\": Credential harvesting/dumping -> T1003.\n   - \"SUGARDUMP using SMTP for C2 communication\": C2 communication via SMTP -> T1071.\n   - \"downloaded from a known UNC3890 C2\": Ingress tool transfer -> T1105.\n   - \"3-Video-VLC.exe ... is a Windows installer\": Masquerading as a legitimate application -> T1036.\n   - \"upon execution, drops and executes two files\": Execution of dropped files -> T1059 (or T1204, but T1059 is more specific to the script/binary execution context).\n   - \"CrashReporter.exe ... a browser credential harvesting tool\": Credential harvesting -> T1555.\n\n2. Temporal relations:\n   - \"downloaded from a known UNC3890 C2\": The download happens before the execution of the installer: C7_A3 NEXT C7_A4.\n   - \"3-Video-VLC.exe ... upon execution, drops and executes\": The installer execution leads to the dropping/execution of the payload: C7_A4 NEXT C7_A5.\n   - \"CrashReporter.exe ... a browser credential harvesting tool\": The tool is the mechanism for the harvesting: C7_A5 OVERLAP C7_A6.\n   - \"SUGARDUMP using SMTP\": The C2 communication is a persistent feature of the tool: C7_A2 OVERLAP C7_A6.\n\n3. Check:\n   - T1003 (Credential Dumping)\n   - T1071 (Application Layer Protocol - SMTP)\n   - T1105 (Ingress Tool Transfer)\n   - T1036 (Masquerading)\n   - T1059 (Command and Scripting Interpreter - for the dropped execution)\n   - T1555 (Credentials from Password Stores)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C7_A1\",\n      \"type\": \"T1003\",\n      \"mention\": \"prints the stolen credentials\"\n    },\n    {\n      \"id\": \"C7_A2\",\n      \"type\": \"T1071\",\n      \"mention\": \"using SMTP for C2 communication\"\n    },\n    {\n      \"id\": \"C7_A3\",\n      \"type\": \"T1105\",\n      \"mention\": \"downloaded from a known UNC3890 C2\"\n    },\n    {\n      \"id\": \"C7_A4\",\n      \"type\": \"T1036\",\n      \"mention\": \"3-Video-VLC.exe ... is a Windows installer\"\n    },\n    {\n      \"id\": \"C7_A5\",\n      \"type\": \"T1059\",\n      \"mention\": \"drops and executes two files\"\n    },\n    {\n      \"id\": \"C7_A6\",\n      \"type\": \"T1555\",\n      \"mention\": \"browser credential harvesting tool\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C7_A3\",\n      \"target\": \"C7_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C7_A4\",\n      \"target\": \"C7_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C7_A5\",\n      \"target\": \"C7_A6\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C7_A2\",\n      \"target\": \"C7_A6\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 8,
+   "text": "The downloaded file “3-Video-VLC.exe” (MD5: ae0a16b6feddd53d1d52ff50d85a42d5) is a Windows installer which, upon execution, drops and executes two files under the path %AppData%\\\\Roaming\\\\: - CrashReporter.exe (MD5: 084ad50044d6650f9ed314e99351a608) – a browser credential harvesting tool (SUGARDUMP). - RealDo1080.mp4 (MD5: d8fb3b6f5681cf5eec2b89be9b632b05) – a social engineering video, played using Windows Media Player while CrashReporter.exe is executed. The video contains a commercial for AI-driven robotic dolls. Upon first execution, CrashReporter.exe (SUGARDUMP) attempts to locate the folder: %AppData%\\\\Microsoft\\\\Edge\\\\User Data\\\\CrashPad\\\\ If it wasn’t found it will search for folder: %AppData%\\\\Microsoft\\\\Internet Explorer\\\\TabRoaming\\\\ If the latter folder is not found as well, the malware proceeds to create it. The malware will then copy itself into “TabRoaming” folder again under the name “CrashReporter.exe”. Subsequently, a scheduled task is created, which ensures the persistence of this version of SUGARDUMP: - In Windows 7 the scheduled task is called: \"MicrosoftInternetExplorerCrashRepoeterTaskMachineUA\", and contains the description \"Keep your Microsoft software without any bugs. If this task is disabled or stopped, your Microsoft software may not work properly, meaning bugs that may arise cannot be fixed and features may not work.”",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"execution\" of \"3-Video-VLC.exe\": User execution -> T1204.\n   - \"drops and executes two files\": Ingress Tool Transfer -> T1105.\n   - \"CrashReporter.exe ... browser credential harvesting tool\": OS Credential Dumping -> T1003.\n   - \"RealDo1080.mp4 ... played using Windows Media Player\": User Execution -> T1204.\n   - \"attempts to locate the folder\": File and Directory Discovery -> T1083.\n   - \"proceeds to create it\": File and Directory Discovery (creating a directory is part of discovery/staging) -> T1083.\n   - \"copy itself into “TabRoaming” folder\": File and Directory Discovery (moving/copying files) -> T1083.\n   - \"scheduled task is created\": Scheduled Task/Job -> T1053.\n\n2. Temporal relations:\n   - Execution of installer leads to dropping files: C8_A1 NEXT C8_A2.\n   - CrashReporter.exe and the video are executed: C8_A2 NEXT C8_A3, C8_A2 NEXT C8_A4.\n   - The video is played *while* CrashReporter.exe is executed: C8_A3 OVERLAP C8_A4.\n   - CrashReporter.exe performs discovery: C8_A3 NEXT C8_A5.\n   - Discovery leads to folder creation: C8_A5 NEXT C8_A6.\n   - Folder creation leads to copying itself: C8_A6 NEXT C8_A7.\n   - Copying leads to scheduled task creation: C8_A7 NEXT C8_A8.\n\n3. Check:\n   - T1204 (User Execution) used for installer and video.\n   - T1105 (Ingress Tool Transfer) for dropping files.\n   - T1003 (OS Credential Dumping) for SUGARDUMP.\n   - T1083 (File and Directory Discovery) for folder operations.\n   - T1053 (Scheduled Task/Job) for persistence.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C8_A1\",\n      \"type\": \"T1204\",\n      \"mention\": \"execution\"\n    },\n    {\n      \"id\": \"C8_A2\",\n      \"type\": \"T1105\",\n      \"mention\": \"drops and executes two files\"\n    },\n    {\n      \"id\": \"C8_A3\",\n      \"type\": \"T1003\",\n      \"mention\": \"CrashReporter.exe\"\n    },\n    {\n      \"id\": \"C8_A4\",\n      \"type\": \"T1204\",\n      \"mention\": \"played using Windows Media Player\"\n    },\n    {\n      \"id\": \"C8_A5\",\n      \"type\": \"T1083\",\n      \"mention\": \"attempts to locate the folder\"\n    },\n    {\n      \"id\": \"C8_A6\",\n      \"type\": \"T1083\",\n      \"mention\": \"create it\"\n    },\n    {\n      \"id\": \"C8_A7\",\n      \"type\": \"T1083\",\n      \"mention\": \"copy itself\"\n    },\n    {\n      \"id\": \"C8_A8\",\n      \"type\": \"T1053\",\n      \"mention\": \"scheduled task is created\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C8_A1\",\n      \"target\": \"C8_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C8_A2\",\n      \"target\": \"C8_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C8_A2\",\n      \"target\": \"C8_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C8_A3\",\n      \"target\": \"C8_A4\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C8_A3\",\n      \"target\": \"C8_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C8_A5\",\n      \"target\": \"C8_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C8_A6\",\n      \"target\": \"C8_A7\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C8_A7\",\n      \"target\": \"C8_A8\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 9,
+   "text": "If this task is disabled or stopped, your Microsoft software may not work properly, meaning bugs that may arise cannot be fixed and features may not work.” - In other Windows OS versions the scheduled task is called: \"MicrosoftEdgeCrashRepoeterTaskMachineUA\", and contains the description “Keep your Microsoft software without any bugs. If this task is disabled or stopped, your Edge browser may not work properly, meaning bugs that may arise cannot be fixed and features may not work.” The scheduled task is configured to execute CrashReporter.exe during user logon. The malware then attempts to connect to “smtp.yandex.com” and “smtp.mail.yahoo.com” via port 587. If the attempt is successful, the malware starts to harvest bowser related information on the host. This version of SUGARDUMP harvest credentials from the following browsers: - Firefox (added functionality with relation to the previous version ) - Chrome - Opera - Edge For each browser the malware attempts to extract login credentials from the following paths: This version of SUGARDUMP also extracts the browser’s version, browsing history, bookmarks, and cookies.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"scheduled task is configured to execute CrashReporter.exe\": Persistence via scheduled task -> T1053.\n   - \"execute CrashReporter.exe during user logon\": Execution of a binary -> T1059 (as it is the execution mechanism).\n   - \"connect to “smtp.yandex.com” and “smtp.mail.yahoo.com” via port 587\": Network communication -> T1071.\n   - \"harvest bowser related information\": General collection -> T1119.\n   - \"extract login credentials\": Credential access -> T1555.\n   - \"extracts the browser’s version\": System information discovery -> T1082.\n   - \"browsing history\": Data from local system -> T1005.\n   - \"bookmarks\": Browser bookmark discovery -> T1217.\n   - \"cookies\": Steal web session cookie -> T1539.\n\n2. Temporal relations:\n   - The scheduled task triggers the execution: C9_A1 NEXT C9_A2.\n   - The malware connects to SMTP servers after execution: C9_A2 NEXT C9_A3.\n   - The harvesting starts after the connection attempt: C9_A3 NEXT C9_A4.\n   - The specific extractions (credentials, history, etc.) occur concurrently as part of the harvesting process: C9_A5, C9_A6, C9_A7, C9_A8, C9_A9 are all CONCURRENT.\n\n3. Check:\n   - C9_A1 (T1053)\n   - C9_A2 (T1059)\n   - C9_A3 (T1071)\n   - C9_A4 (T1119)\n   - C9_A5 (T1555)\n   - C9_A6 (T1082)\n   - C9_A7 (T1005)\n   - C9_A8 (T1217)\n   - C9_A9 (T1539)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C9_A1\",\n      \"type\": \"T1053\",\n      \"mention\": \"scheduled task is configured to execute CrashReporter.exe\"\n    },\n    {\n      \"id\": \"C9_A2\",\n      \"type\": \"T1059\",\n      \"mention\": \"execute CrashReporter.exe\"\n    },\n    {\n      \"id\": \"C9_A3\",\n      \"type\": \"T1071\",\n      \"mention\": \"connect to “smtp.yandex.com” and “smtp.mail.yahoo.com” via port 587\"\n    },\n    {\n      \"id\": \"C9_A4\",\n      \"type\": \"T1119\",\n      \"mention\": \"harvest bowser related information\"\n    },\n    {\n      \"id\": \"C9_A5\",\n      \"type\": \"T1555\",\n      \"mention\": \"extract login credentials\"\n    },\n    {\n      \"id\": \"C9_A6\",\n      \"type\": \"T1082\",\n      \"mention\": \"extracts the browser’s version\"\n    },\n    {\n      \"id\": \"C9_A7\",\n      \"type\": \"T1005\",\n      \"mention\": \"browsing history\"\n    },\n    {\n      \"id\": \"C9_A8\",\n      \"type\": \"T1217\",\n      \"mention\": \"bookmarks\"\n    },\n    {\n      \"id\": \"C9_A9\",\n      \"type\": \"T1539\",\n      \"mention\": \"cookies\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C9_A1\",\n      \"target\": \"C9_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C9_A2\",\n      \"target\": \"C9_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C9_A3\",\n      \"target\": \"C9_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C9_A5\",\n      \"target\": \"C9_A6\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C9_A6\",\n      \"target\": \"C9_A7\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C9_A7\",\n      \"target\": \"C9_A8\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C9_A8\",\n      \"target\": \"C9_A9\",\n      \"relation_type\": \"CONCURRENT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 10,
+   "text": "This version of SUGARDUMP harvest credentials from the following browsers: - Firefox (added functionality with relation to the previous version ) - Chrome - Opera - Edge For each browser the malware attempts to extract login credentials from the following paths: This version of SUGARDUMP also extracts the browser’s version, browsing history, bookmarks, and cookies. The extracted data structure looks as follows: The collected data is subsequently encoded using base64 and stored under: %<malware_execution_folder>%\\\\CrashLog.txt The malware will then send the file “CrashLog.txt” via email, by connecting and sending it from one of the two following email addresses: The email is sent to one of these four email addresses: The subject for each message would be “VLC Player”, with “CrashLog.txt” attached. If SUGARDUMP fails to send the message, it creates a new file under: %<malware_current_execution_path>%\\\\CrashLogName.txt, and writes to the file the error details. \"CrashLogName.txt\" is also sent via email, using the same method mentioned above. Afterwards, the malware terminates its execution. SUGARDUMP using HTTP for C2 communication – dated to April 2022, this version sends the stolen credentials to an UNC3890 C2 server (144.202.123[.]248:80). We observed this version dropped by a .xls file which contains a fake job offer to a software developer position in NexisLexis, a data analytics platform (MD5: 639f83fa4265ddbb43e85b763fe3dbac).",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"harvest credentials from the following browsers\": T1555 (Credentials from Password Stores).\n   - \"extracts the browser’s version\": T1518 (Software Discovery).\n   - \"browsing history\": T1083 (File and Directory Discovery).\n   - \"bookmarks\": T1217 (Browser Bookmark Discovery).\n   - \"cookies\": T1539 (Steal Web Session Cookie).\n   - \"encoded using base64\": T1132 (Data Encoding).\n   - \"stored under: %<malware_execution_folder>%\\\\CrashLog.txt\": T1074 (Data Staged).\n   - \"send the file “CrashLog.txt” via email\": T1071 (Application Layer Protocol - specifically SMTP/Email).\n   - \"sends the stolen credentials to an UNC3890 C2 server\": T1041 (Exfiltration Over C2 Channel).\n   - \"dropped by a .xls file\": T1204 (User Execution - opening the file) or T1189 (Drive-by Compromise). Given the context of a fake job offer, T1566 (Phishing) is the delivery mechanism.\n   - \"malware terminates its execution\": T1070 (Indicator Removal - often associated with cleanup, but here it's just termination, so skip).\n\n2. Temporal relations:\n   - The malware extracts various data (C10_A1 to C10_A5) before encoding (C10_A6).\n   - Encoding (C10_A6) happens before staging (C10_A7).\n   - Staging (C10_A7) happens before exfiltration (C10_A8/C10_A9).\n   - Phishing (C10_A10) is the initial delivery.\n\n3. Refinement:\n   - C10_A1 (T1555), C10_A2 (T1518), C10_A3 (T1083), C10_A4 (T1217), C10_A5 (T1539) are concurrent discovery/collection actions.\n   - C10_A6 (T1132) follows collection.\n   - C10_A7 (T1074) follows encoding.\n   - C10_A8 (T1071) and C10_A9 (T1041) are exfiltration methods.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C10_A1\",\n      \"type\": \"T1555\",\n      \"mention\": \"harvest credentials\"\n    },\n    {\n      \"id\": \"C10_A2\",\n      \"type\": \"T1518\",\n      \"mention\": \"extracts the browser’s version\"\n    },\n    {\n      \"id\": \"C10_A3\",\n      \"type\": \"T1083\",\n      \"mention\": \"browsing history\"\n    },\n    {\n      \"id\": \"C10_A4\",\n      \"type\": \"T1217\",\n      \"mention\": \"bookmarks\"\n    },\n    {\n      \"id\": \"C10_A5\",\n      \"type\": \"T1539\",\n      \"mention\": \"cookies\"\n    },\n    {\n      \"id\": \"C10_A6\",\n      \"type\": \"T1132\",\n      \"mention\": \"encoded using base64\"\n    },\n    {\n      \"id\": \"C10_A7\",\n      \"type\": \"T1074\",\n      \"mention\": \"stored under: %<malware_execution_folder>%\\\\CrashLog.txt\"\n    },\n    {\n      \"id\": \"C10_A8\",\n      \"type\": \"T1071\",\n      \"mention\": \"send the file “CrashLog.txt” via email\"\n    },\n    {\n      \"id\": \"C10_A9\",\n      \"type\": \"T1041\",\n      \"mention\": \"sends the stolen credentials to an UNC3890 C2 server\"\n    },\n    {\n      \"id\": \"C10_A10\",\n      \"type\": \"T1566\",\n      \"mention\": \"dropped by a .xls file which contains a fake job offer\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C10_A1\",\n      \"target\": \"C10_A2\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C10_A2\",\n      \"target\": \"C10_A3\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C10_A3\",\n      \"target\": \"C10_A4\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C10_A4\",\n      \"target\": \"C10_A5\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C10_A5\",\n      \"target\": \"C10_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C10_A6\",\n      \"target\": \"C10_A7\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C10_A7\",\n      \"target\": \"C10_A8\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C10_A7\",\n      \"target\": \"C10_A9\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C10_A10\",\n      \"target\": \"C10_A1\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 11,
+   "text": "We observed this version dropped by a .xls file which contains a fake job offer to a software developer position in NexisLexis, a data analytics platform (MD5: 639f83fa4265ddbb43e85b763fe3dbac). The .xls file contains a Macro, which upon enablement attempts to execute an embedded PE file using RunDLL (MD5: e125ed072fc4529687d98cf4c62e283e). The PE file is the newest version of SUGARDUMP we observed so far. Like previous versions, this version of SUGARDUMP harvests credentials from Chromium-based browsers Chrome, Opera and Edge. The data is saved in a new file under %TEMP%\\\\DebugLogWindowsDefender.txt. The collected data is subsequently encrypted using AES encryption using Cipher Block Chaining (CBC) mode. The encryption key is the Sha256 of an embedded password: “1qazXSW@3edc123456be name KHODA 110 !",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \".xls file which contains a fake job offer\": Phishing delivery -> T1566.\n   - \"Macro, which upon enablement\": Execution via macro -> T1059.\n   - \"execute an embedded PE file using RunDLL\": Execution via system binary proxy -> T1218.\n   - \"harvests credentials from Chromium-based browsers\": Credential access -> T1555.\n   - \"data is saved in a new file\": Data staging -> T1074.\n   - \"collected data is subsequently encrypted\": Data encoding/encryption -> T1132.\n\n2. Temporal relations:\n   - The macro is inside the .xls file: T1566 OVERLAP T1059.\n   - The macro executes the PE file: T1059 NEXT T1218.\n   - The PE file harvests credentials: T1218 NEXT T1555.\n   - The harvested data is saved to a file: T1555 NEXT T1074.\n   - The saved data is then encrypted: T1074 NEXT T1132.\n\n3. Check:\n   - T1566 (Phishing), T1059 (Command and Scripting Interpreter), T1218 (System Binary Proxy Execution), T1555 (Credentials from Password Stores), T1074 (Data Staged), T1132 (Data Encoding). All are in the vocabulary.\n   - Relations follow the flow described in the text.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C11_A1\",\n      \"type\": \"T1566\",\n      \"mention\": \".xls file which contains a fake job offer\"\n    },\n    {\n      \"id\": \"C11_A2\",\n      \"type\": \"T1059\",\n      \"mention\": \"Macro\"\n    },\n    {\n      \"id\": \"C11_A3\",\n      \"type\": \"T1218\",\n      \"mention\": \"execute an embedded PE file using RunDLL\"\n    },\n    {\n      \"id\": \"C11_A4\",\n      \"type\": \"T1555\",\n      \"mention\": \"harvests credentials from Chromium-based browsers\"\n    },\n    {\n      \"id\": \"C11_A5\",\n      \"type\": \"T1074\",\n      \"mention\": \"data is saved in a new file\"\n    },\n    {\n      \"id\": \"C11_A6\",\n      \"type\": \"T1132\",\n      \"mention\": \"collected data is subsequently encrypted\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C11_A1\",\n      \"target\": \"C11_A2\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C11_A2\",\n      \"target\": \"C11_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C11_A3\",\n      \"target\": \"C11_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C11_A4\",\n      \"target\": \"C11_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C11_A5\",\n      \"target\": \"C11_A6\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 12,
+   "text": "The encryption key is the Sha256 of an embedded password: “1qazXSW@3edc123456be name KHODA 110 ! !)1qazXSW@3edc”. The word “KHODA” means god in Farsi. After the encryption process, the data is also encoded using Base64, and subsequently sent over HTTP to an UNC3890 C2 server: 144.202.123[.]248:80. The .NET project for this version of SUGARDUMP was named \"yaal\", which is the Farsi word for a horse’s mane. This, along with the use of the word “KHODA” in SUGARDUMP’s encryption key, may strengthen the possibility that the developers of SUGARDUMP are Farsi speakers. SUGARDUMP Samples:",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"encryption process\": The malware encrypts data -> T1486.\n   - \"encoded using Base64\": The malware encodes the data -> T1132.\n   - \"sent over HTTP to an UNC3890 C2 server\": Exfiltration over C2 channel -> T1041.\n\n2. Temporal relations:\n   - \"After the encryption process, the data is also encoded\": C12_A1 NEXT C12_A2.\n   - \"and subsequently sent over HTTP\": C12_A2 NEXT C12_A3.\n\n3. Check:\n   - T1486 (Data Encrypted for Impact) is in the list.\n   - T1132 (Data Encoding) is in the list.\n   - T1041 (Exfiltration Over C2 Channel) is in the list.\n   - Relations follow the temporal flow described in the text.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C12_A1\",\n      \"type\": \"T1486\",\n      \"mention\": \"encryption process\"\n    },\n    {\n      \"id\": \"C12_A2\",\n      \"type\": \"T1132\",\n      \"mention\": \"encoded using Base64\"\n    },\n    {\n      \"id\": \"C12_A3\",\n      \"type\": \"T1041\",\n      \"mention\": \"sent over HTTP to an UNC3890 C2 server\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C12_A1\",\n      \"target\": \"C12_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C12_A2\",\n      \"target\": \"C12_A3\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  }
+ ]
+}

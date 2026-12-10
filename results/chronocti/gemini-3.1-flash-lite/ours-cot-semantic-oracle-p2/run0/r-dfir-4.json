@@ -1,0 +1,810 @@
+{
+ "nodes": [
+  {
+   "id": "T1566",
+   "mentions": [
+    "Word document containing a malicious VBA macro",
+    "spearphishing attachments in emails",
+    "spearphishing attachments"
+   ]
+  },
+  {
+   "id": "T1053",
+   "mentions": [
+    "established persistence",
+    "installed persistence through a scheduled task",
+    "scheduled task was then created",
+    "scheduled task was registered",
+    "registered using schtasks.exe",
+    "scheduled task was then started manually",
+    "A scheduled task named MicrosoftEdgeUpdateTaskMachineUC was created"
+   ]
+  },
+  {
+   "id": "T1071",
+   "mentions": [
+    "communication to a command and control server",
+    "C2 traffic",
+    "contacts the C2 server",
+    "beaconed in roughly 10-minute increments"
+   ]
+  },
+  {
+   "id": "T1082",
+   "mentions": [
+    "initial discovery",
+    "additional host data",
+    "List disk information",
+    "List environment variables",
+    "acquiring the keyboard layout"
+   ]
+  },
+  {
+   "id": "T1087",
+   "mentions": [
+    "user enumeration",
+    "enumerate domain accounts",
+    "Enumerate local accounts",
+    "retrieve information on domain accounts",
+    "domain user account information"
+   ]
+  },
+  {
+   "id": "T1056",
+   "mentions": [
+    "launch a keylogger",
+    "performed keylogger functions",
+    "collected the data compiled by the keylogger",
+    "collect the keylogger data",
+    "The program executed by this task was a keylogger",
+    "capturing pressed keys",
+    "keylogger collected data"
+   ]
+  },
+  {
+   "id": "T1059",
+   "mentions": [
+    "executed the AHK keylogger script",
+    "execution of the malware",
+    "VBA embedded macros",
+    "PowerShell script, Script.ps1",
+    "temp.ps1 PowerShell script",
+    "run the AutoHotkey script module.ahk",
+    "PowerShell script called readKey.ps1 would execute",
+    "initial implant was fully implemented using PowerShell",
+    "utilizing various home grown PowerShell frameworks",
+    "execution of a malicious VBA macro",
+    "executed a VBS script",
+    "executed a PowerShell script named Script.ps1",
+    "executed the base64 commands",
+    "execute module.exe",
+    "PowerShell script named readKey.ps1",
+    "Multiple discovery commands were executed",
+    "executed via the temp.ps1 file",
+    "execution of this PowerShell script",
+    "Activity to the C2 is established via execution of the Script.ps1 and temp.ps1 files",
+    "execution of the Script.ps1 and temp.ps1 files"
+   ]
+  },
+  {
+   "id": "T1036",
+   "mentions": [
+    "renamed version of AutoHotkey.exe"
+   ]
+  },
+  {
+   "id": "T1204",
+   "mentions": [
+    "execution of a malicious macro"
+   ]
+  },
+  {
+   "id": "T1105",
+   "mentions": [
+    "created a VBS script (Updater.vbs)",
+    "two PowerShell scripts (temp.ps1 and Script.ps1)",
+    "dropping of a set of files",
+    "dropped another PowerShell script",
+    "created two PowerShell scripts and one VBScript file",
+    "dropped and executed a PowerShell script"
+   ]
+  },
+  {
+   "id": "T1573",
+   "mentions": [
+    "connect to the C2 server through an encrypted channel",
+    "encrypted using AES-CBC"
+   ]
+  },
+  {
+   "id": "T1033",
+   "mentions": [
+    "whoami",
+    "gets the name of the user",
+    "Get information on current user",
+    "Get the account information for logged-on user"
+   ]
+  },
+  {
+   "id": "T1049",
+   "mentions": [
+    "net"
+   ]
+  },
+  {
+   "id": "T1124",
+   "mentions": [
+    "time, tzutil",
+    "Get current time",
+    "Get time zone"
+   ]
+  },
+  {
+   "id": "T1016",
+   "mentions": [
+    "tracert",
+    "Use TRACERT",
+    "Get public IP address"
+   ]
+  },
+  {
+   "id": "T1041",
+   "mentions": [
+    "exfiltrated over the existing C2 channel",
+    "exfiltrating them to the C2 server",
+    "exfiltrated to the C2 server via POST requests"
+   ]
+  },
+  {
+   "id": "T1560",
+   "mentions": [
+    "compress the keylogger files",
+    "made a cab file out of the collected keystrokes"
+   ]
+  },
+  {
+   "id": "T1113",
+   "mentions": [
+    "take a screenshot of the desktop",
+    "capture a screenshot",
+    "screenshots were taken"
+   ]
+  },
+  {
+   "id": "T1518",
+   "mentions": [
+    "reviewed the antivirus service status",
+    "Get information about Windows Defender service",
+    "Gets the status of antimalware software"
+   ]
+  },
+  {
+   "id": "T1083",
+   "mentions": [
+    "creates a directory in AppData"
+   ]
+  },
+  {
+   "id": "T1027",
+   "mentions": [
+    "encode the contents of data"
+   ]
+  },
+  {
+   "id": "T1070",
+   "mentions": [
+    "removed various files"
+   ]
+  },
+  {
+   "id": "T1057",
+   "mentions": [
+    "List process"
+   ]
+  },
+  {
+   "id": "T1074",
+   "mentions": [
+    "written out to an XML file",
+    "saves it to a log (logFileuyovaqv.bin) file"
+   ]
+  },
+  {
+   "id": "T1012",
+   "mentions": [
+    "readkey.ps1 file grabbed the keystrokes from the KeypressValue registry key"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "T1566",
+   "target": "T1053",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1566",
+   "target": "T1071",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1053",
+   "target": "T1082",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1082",
+   "target": "T1087",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1087",
+   "target": "T1056",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1056",
+   "target": "T1059",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1036",
+   "target": "T1059",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1204",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1053",
+   "label": "NEXT",
+   "votes": 3,
+   "chunks": [
+    1,
+    3,
+    8
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1573",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    2,
+    13
+   ]
+  },
+  {
+   "source": "T1573",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1033",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    2,
+    8
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1049",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1124",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1016",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1087",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1033",
+   "target": "T1041",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1049",
+   "target": "T1041",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1124",
+   "target": "T1041",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1016",
+   "target": "T1041",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1087",
+   "target": "T1041",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    2,
+    13
+   ]
+  },
+  {
+   "source": "T1056",
+   "target": "T1105",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    3
+   ]
+  },
+  {
+   "source": "T1053",
+   "target": "T1059",
+   "label": "OVERLAP",
+   "votes": 2,
+   "chunks": [
+    3,
+    9
+   ]
+  },
+  {
+   "source": "T1056",
+   "target": "T1560",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1560",
+   "target": "T1041",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1041",
+   "target": "T1518",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1041",
+   "target": "T1082",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1113",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    4
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1056",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    5
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1071",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    5,
+    8
+   ]
+  },
+  {
+   "source": "T1566",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1033",
+   "target": "T1083",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1083",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1053",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1071",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    8
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1071",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    9
+   ]
+  },
+  {
+   "source": "T1082",
+   "target": "T1057",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1057",
+   "target": "T1518",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1518",
+   "target": "T1124",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1124",
+   "target": "T1016",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1016",
+   "target": "T1087",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1087",
+   "target": "T1033",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1113",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    10
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1113",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1053",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  },
+  {
+   "source": "T1053",
+   "target": "T1056",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  },
+  {
+   "source": "T1056",
+   "target": "T1082",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    11
+   ]
+  },
+  {
+   "source": "T1056",
+   "target": "T1082",
+   "label": "CONCURRENT",
+   "votes": 2,
+   "chunks": [
+    11,
+    12
+   ]
+  },
+  {
+   "source": "T1012",
+   "target": "T1074",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    12
+   ]
+  },
+  {
+   "source": "T1074",
+   "target": "T1560",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    12
+   ]
+  },
+  {
+   "source": "T1560",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    12
+   ]
+  },
+  {
+   "source": "T1071",
+   "target": "T1573",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    13
+   ]
+  },
+  {
+   "source": "T1056",
+   "target": "T1041",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    13
+   ]
+  }
+ ],
+ "merge_stats": {
+  "invalid_technique": 0,
+  "invalid_relation": 0,
+  "self_pair": 6,
+  "dangling": 0
+ },
+ "doc": "r-dfir-4",
+ "n_chunks": 14,
+ "parse_failures": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "In this intrusion from August 2022, we observed a compromise that was initiated with a Word document containing a malicious VBA macro, which established persistence and communication to a command and control server (C2). Upon performing initial discovery and user enumeration, the threat actor used AutoHotkey to launch a keylogger. AutoHotkey is an open-source scripting language for Microsoft Windows machines that was introduced to provide easy keyboard shortcuts and automation. As described in AutoHotkey documentation, the AHK script can be executed in a number of ways. As observed in this intrusion, the adversary executed the AHK keylogger script by calling a renamed version of AutoHotkey.exe (module.exe) and passing the script’s filename (module.ahk) as a command-line parameter. The intrusion began with the execution of a malicious macro within a Word document.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"compromise that was initiated with a Word document containing a malicious VBA macro\": Phishing/User execution -> T1566.\n   - \"established persistence\": Persistence via macro -> T1053 (Scheduled Task/Job is the closest fit for macro-based persistence in the provided list).\n   - \"communication to a command and control server (C2)\": C2 communication -> T1071.\n   - \"initial discovery\": General discovery -> T1082 (System Information Discovery).\n   - \"user enumeration\": Account discovery -> T1087.\n   - \"used AutoHotkey to launch a keylogger\": Keylogging -> T1056 (Input Capture).\n   - \"executed the AHK keylogger script by calling a renamed version of AutoHotkey.exe (module.exe)\": Command execution -> T1059.\n   - \"renamed version of AutoHotkey.exe (module.exe)\": Masquerading -> T1036.\n\n2. Temporal relations:\n   - The intrusion began with the macro: T1566 is the start.\n   - Persistence and C2 established after macro: T1566 NEXT T1053, T1566 NEXT T1071.\n   - Discovery and enumeration follow: T1053 NEXT T1082, T1082 NEXT T1087.\n   - Keylogger launched after enumeration: T1087 NEXT T1056.\n   - Execution of the script via renamed binary: T1056 OVERLAP T1059, T1059 OVERLAP T1036.\n\n3. Check:\n   - T1566 (Phishing), T1053 (Scheduled Task/Job), T1071 (Application Layer Protocol), T1082 (System Information Discovery), T1087 (Account Discovery), T1056 (Input Capture), T1059 (Command and Scripting Interpreter), T1036 (Masquerading). All are in the allowed list.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C0_A1\",\n      \"type\": \"T1566\",\n      \"mention\": \"Word document containing a malicious VBA macro\"\n    },\n    {\n      \"id\": \"C0_A2\",\n      \"type\": \"T1053\",\n      \"mention\": \"established persistence\"\n    },\n    {\n      \"id\": \"C0_A3\",\n      \"type\": \"T1071\",\n      \"mention\": \"communication to a command and control server\"\n    },\n    {\n      \"id\": \"C0_A4\",\n      \"type\": \"T1082\",\n      \"mention\": \"initial discovery\"\n    },\n    {\n      \"id\": \"C0_A5\",\n      \"type\": \"T1087\",\n      \"mention\": \"user enumeration\"\n    },\n    {\n      \"id\": \"C0_A6\",\n      \"type\": \"T1056\",\n      \"mention\": \"launch a keylogger\"\n    },\n    {\n      \"id\": \"C0_A7\",\n      \"type\": \"T1059\",\n      \"mention\": \"executed the AHK keylogger script\"\n    },\n    {\n      \"id\": \"C0_A8\",\n      \"type\": \"T1036\",\n      \"mention\": \"renamed version of AutoHotkey.exe\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C0_A1\",\n      \"target\": \"C0_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A1\",\n      \"target\": \"C0_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A2\",\n      \"target\": \"C0_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A4\",\n      \"target\": \"C0_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A5\",\n      \"target\": \"C0_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A6\",\n      \"target\": \"C0_A7\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C0_A7\",\n      \"target\": \"C0_A8\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 1,
+   "text": "The intrusion began with the execution of a malicious macro within a Word document. The document was themed as a job application for the firm Lumen. This tactic has been observed by many threat actor groups, including state sponsored actors in North Korea and Iran. Upon opening the file, the user was prompted to enable macros to complete the form, which began execution of the malware. Once executed, the macro created a VBS script (Updater.vbs), two PowerShell scripts (temp.ps1 and Script.ps1), and installed persistence through a scheduled task. The implant was fully implemented in PowerShell, which is uncommon compared to many initial access tools today.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"execution of a malicious macro\": T1204 (User Execution - the user is prompted to enable macros).\n   - \"execution of the malware\": T1059 (Command and Scripting Interpreter - the macro executes the malware/scripts).\n   - \"created a VBS script (Updater.vbs)\": T1105 (Ingress Tool Transfer - creating/dropping files).\n   - \"two PowerShell scripts (temp.ps1 and Script.ps1)\": T1105 (Ingress Tool Transfer - creating/dropping files).\n   - \"installed persistence through a scheduled task\": T1053 (Scheduled Task/Job).\n\n2. Temporal relations:\n   - \"Upon opening the file, the user was prompted to enable macros... which began execution\": C1_A1 NEXT C1_A2.\n   - \"Once executed, the macro created...\": C1_A2 NEXT C1_A3, C1_A2 NEXT C1_A4.\n   - \"created... and installed persistence\": C1_A3 NEXT C1_A5, C1_A4 NEXT C1_A5.\n\n3. Check:\n   - C1_A1 (T1204) - User Execution.\n   - C1_A2 (T1059) - Command and Scripting Interpreter.\n   - C1_A3 (T1105) - Ingress Tool Transfer (VBS).\n   - C1_A4 (T1105) - Ingress Tool Transfer (PowerShell).\n   - C1_A5 (T1053) - Scheduled Task/Job.\n   - All techniques are in the allowed list.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C1_A1\",\n      \"type\": \"T1204\",\n      \"mention\": \"execution of a malicious macro\"\n    },\n    {\n      \"id\": \"C1_A2\",\n      \"type\": \"T1059\",\n      \"mention\": \"execution of the malware\"\n    },\n    {\n      \"id\": \"C1_A3\",\n      \"type\": \"T1105\",\n      \"mention\": \"created a VBS script (Updater.vbs)\"\n    },\n    {\n      \"id\": \"C1_A4\",\n      \"type\": \"T1105\",\n      \"mention\": \"two PowerShell scripts (temp.ps1 and Script.ps1)\"\n    },\n    {\n      \"id\": \"C1_A5\",\n      \"type\": \"T1053\",\n      \"mention\": \"installed persistence through a scheduled task\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C1_A1\",\n      \"target\": \"C1_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A2\",\n      \"target\": \"C1_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A2\",\n      \"target\": \"C1_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A3\",\n      \"target\": \"C1_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A4\",\n      \"target\": \"C1_A5\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 2,
+   "text": "The implant was fully implemented in PowerShell, which is uncommon compared to many initial access tools today. Following the execution of the VBA embedded macros, the PowerShell script, Script.ps1, began to connect to the C2 server through an encrypted channel. Around a day after execution, the server became live and began sending instructions to the implant. The instructions obtained from the server were then executed through the temp.ps1 PowerShell script. The threat actors began executing basic discovery commands, all of which were executed via PowerShell cmdlets or built-in Windows utilities like whoami, net, time, tzutil and tracert; one exception to this was when the threat actors extracted a specific function from the PowerSploit framework, Convert-LDAPProperty, to enumerate domain accounts in the environment. All data collected was then exfiltrated over the existing C2 channel.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"VBA embedded macros\": Execution via macro -> T1059.\n   - \"PowerShell script, Script.ps1\": Execution via PowerShell -> T1059.\n   - \"connect to the C2 server through an encrypted channel\": C2 communication -> T1573.\n   - \"instructions obtained from the server were then executed through the temp.ps1 PowerShell script\": Execution via PowerShell -> T1059.\n   - \"whoami\": System Owner/User Discovery -> T1033.\n   - \"net\": System Network Connections Discovery -> T1049.\n   - \"time, tzutil\": System Time Discovery -> T1124.\n   - \"tracert\": System Network Configuration Discovery -> T1016.\n   - \"enumerate domain accounts\": Account Discovery -> T1087.\n   - \"exfiltrated over the existing C2 channel\": Exfiltration -> T1041.\n\n2. Temporal relations:\n   - \"Following the execution of the VBA embedded macros, the PowerShell script... began to connect\": C2_A1 NEXT C2_A2, C2_A1 NEXT C2_A3.\n   - \"instructions... were then executed through the temp.ps1\": C2_A3 NEXT C2_A4.\n   - \"The threat actors began executing basic discovery commands\": C2_A4 NEXT C2_A5, C2_A4 NEXT C2_A6, C2_A4 NEXT C2_A7, C2_A4 NEXT C2_A8.\n   - \"extracted a specific function... to enumerate domain accounts\": C2_A4 NEXT C2_A9.\n   - \"All data collected was then exfiltrated\": C2_A5/A6/A7/A8/A9 NEXT C2_A10.\n\n3. Refinement:\n   - C2_A1: T1059 (VBA)\n   - C2_A2: T1059 (Script.ps1)\n   - C2_A3: T1573 (Encrypted C2)\n   - C2_A4: T1059 (temp.ps1)\n   - C2_A5: T1033 (whoami)\n   - C2_A6: T1049 (net)\n   - C2_A7: T1124 (time/tzutil)\n   - C2_A8: T1016 (tracert)\n   - C2_A9: T1087 (enumerate domain accounts)\n   - C2_A10: T1041 (Exfiltration)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    { \"id\": \"C2_A1\", \"type\": \"T1059\", \"mention\": \"VBA embedded macros\" },\n    { \"id\": \"C2_A2\", \"type\": \"T1059\", \"mention\": \"PowerShell script, Script.ps1\" },\n    { \"id\": \"C2_A3\", \"type\": \"T1573\", \"mention\": \"connect to the C2 server through an encrypted channel\" },\n    { \"id\": \"C2_A4\", \"type\": \"T1059\", \"mention\": \"temp.ps1 PowerShell script\" },\n    { \"id\": \"C2_A5\", \"type\": \"T1033\", \"mention\": \"whoami\" },\n    { \"id\": \"C2_A6\", \"type\": \"T1049\", \"mention\": \"net\" },\n    { \"id\": \"C2_A7\", \"type\": \"T1124\", \"mention\": \"time, tzutil\" },\n    { \"id\": \"C2_A8\", \"type\": \"T1016\", \"mention\": \"tracert\" },\n    { \"id\": \"C2_A9\", \"type\": \"T1087\", \"mention\": \"enumerate domain accounts\" },\n    { \"id\": \"C2_A10\", \"type\": \"T1041\", \"mention\": \"exfiltrated over the existing C2 channel\" }\n  ],\n  \"relations\": [\n    { \"source\": \"C2_A1\", \"target\": \"C2_A2\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C2_A1\", \"target\": \"C2_A3\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C2_A3\", \"target\": \"C2_A4\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C2_A4\", \"target\": \"C2_A5\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C2_A4\", \"target\": \"C2_A6\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C2_A4\", \"target\": \"C2_A7\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C2_A4\", \"target\": \"C2_A8\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C2_A4\", \"target\": \"C2_A9\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C2_A5\", \"target\": \"C2_A10\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C2_A6\", \"target\": \"C2_A10\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C2_A7\", \"target\": \"C2_A10\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C2_A8\", \"target\": \"C2_A10\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C2_A9\", \"target\": \"C2_A10\", \"relation_type\": \"NEXT\" }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 3,
+   "text": "All data collected was then exfiltrated over the existing C2 channel. On the fourth day of the intrusion, the threat actors became active again by dropping of a set of files that performed keylogger functions. A scheduled task was then created to assist in execution of the keylogger. The keylogger itself was comprised of an executable, module.exe, which was a renamed AutoHotkey binary. This would run the AutoHotkey script module.ahk. Additionally, a PowerShell script called readKey.ps1 would execute in the same task.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"All data collected was then exfiltrated over the existing C2 channel\": T1041.\n   - \"dropping of a set of files that performed keylogger functions\": T1105 (Ingress Tool Transfer).\n   - \"keylogger functions\": T1056 (Input Capture).\n   - \"A scheduled task was then created\": T1053 (Scheduled Task/Job).\n   - \"executable, module.exe... would run the AutoHotkey script module.ahk\": T1059 (Command and Scripting Interpreter).\n   - \"PowerShell script called readKey.ps1 would execute\": T1059 (Command and Scripting Interpreter).\n\n2. Temporal relations:\n   - \"All data collected was then exfiltrated\": The collection (implied) happens before exfiltration. Since the text says \"All data collected was then exfiltrated\", we focus on the exfiltration action.\n   - \"dropping of a set of files... A scheduled task was then created\": C3_A2 NEXT C3_A4.\n   - \"scheduled task was then created to assist in execution\": The task creation is for the purpose of execution, so they overlap: C3_A4 OVERLAP C3_A5, C3_A4 OVERLAP C3_A6.\n   - \"keylogger functions\" (C3_A3) are performed by the dropped files (C3_A2): C3_A2 OVERLAP C3_A3.\n   - The scripts (C3_A5, C3_A6) execute within the task (C3_A4): C3_A5 CONCURRENT C3_A6 (they run in the same task).\n\n3. Refinement:\n   - C3_A1: T1041 (Exfiltration)\n   - C3_A2: T1105 (Dropping files)\n   - C3_A3: T1056 (Keylogger functions)\n   - C3_A4: T1053 (Scheduled task)\n   - C3_A5: T1059 (AutoHotkey script)\n   - C3_A6: T1059 (PowerShell script)\n\n   Relations:\n   - C3_A2 OVERLAP C3_A3 (Files perform keylogging)\n   - C3_A2 NEXT C3_A4 (Dropping files then creating task)\n   - C3_A4 OVERLAP C3_A5 (Task runs script)\n   - C3_A4 OVERLAP C3_A6 (Task runs script)\n   - C3_A5 CONCURRENT C3_A6 (Scripts run together in the task)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C3_A1\",\n      \"type\": \"T1041\",\n      \"mention\": \"exfiltrated over the existing C2 channel\"\n    },\n    {\n      \"id\": \"C3_A2\",\n      \"type\": \"T1105\",\n      \"mention\": \"dropping of a set of files\"\n    },\n    {\n      \"id\": \"C3_A3\",\n      \"type\": \"T1056\",\n      \"mention\": \"performed keylogger functions\"\n    },\n    {\n      \"id\": \"C3_A4\",\n      \"type\": \"T1053\",\n      \"mention\": \"scheduled task was then created\"\n    },\n    {\n      \"id\": \"C3_A5\",\n      \"type\": \"T1059\",\n      \"mention\": \"run the AutoHotkey script module.ahk\"\n    },\n    {\n      \"id\": \"C3_A6\",\n      \"type\": \"T1059\",\n      \"mention\": \"PowerShell script called readKey.ps1 would execute\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C3_A2\",\n      \"target\": \"C3_A3\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C3_A2\",\n      \"target\": \"C3_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C3_A4\",\n      \"target\": \"C3_A5\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C3_A4\",\n      \"target\": \"C3_A6\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C3_A5\",\n      \"target\": \"C3_A6\",\n      \"relation_type\": \"CONCURRENT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 4,
+   "text": "Additionally, a PowerShell script called readKey.ps1 would execute in the same task. On the sixth day of the intrusion, the threat actors returned and collected the data compiled by the keylogger. This was performed using the makecab.exe Windows utility to compress the keylogger files before exfiltrating them to the C2 server. They then dropped another PowerShell script. This script would take a screenshot of the desktop of the infected host. After this data was exfiltrated, the threat actors reviewed the antivirus service status and some additional host data. The threat actors returned again on the seventh and ninth days to collect the keylogger data.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"PowerShell script called readKey.ps1 would execute\": T1059 (Command and Scripting Interpreter).\n   - \"collected the data compiled by the keylogger\": T1056 (Input Capture - keylogger data collection).\n   - \"compress the keylogger files\": T1560 (Archive Collected Data).\n   - \"exfiltrating them to the C2 server\": T1041 (Exfiltration Over C2 Channel).\n   - \"dropped another PowerShell script\": T1105 (Ingress Tool Transfer).\n   - \"take a screenshot of the desktop\": T1113 (Screen Capture).\n   - \"reviewed the antivirus service status\": T1518 (Software Discovery).\n   - \"additional host data\": T1082 (System Information Discovery).\n\n2. Temporal relations:\n   - \"compress the keylogger files before exfiltrating\": C4_A3 NEXT C4_A4.\n   - \"After this data was exfiltrated, the threat actors reviewed...\": C4_A4 NEXT C4_A7, C4_A4 NEXT C4_A8.\n   - \"collected the data... performed using the makecab.exe... to compress\": C4_A2 OVERLAP C4_A3.\n   - \"dropped another PowerShell script... script would take a screenshot\": C4_A5 NEXT C4_A6.\n\n3. Check:\n   - All techniques are within the allowed list.\n   - Relations follow the temporal flow described in the text.\n   - Actions are distinct occurrences.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C4_A1\",\n      \"type\": \"T1059\",\n      \"mention\": \"PowerShell script called readKey.ps1 would execute\"\n    },\n    {\n      \"id\": \"C4_A2\",\n      \"type\": \"T1056\",\n      \"mention\": \"collected the data compiled by the keylogger\"\n    },\n    {\n      \"id\": \"C4_A3\",\n      \"type\": \"T1560\",\n      \"mention\": \"compress the keylogger files\"\n    },\n    {\n      \"id\": \"C4_A4\",\n      \"type\": \"T1041\",\n      \"mention\": \"exfiltrating them to the C2 server\"\n    },\n    {\n      \"id\": \"C4_A5\",\n      \"type\": \"T1105\",\n      \"mention\": \"dropped another PowerShell script\"\n    },\n    {\n      \"id\": \"C4_A6\",\n      \"type\": \"T1113\",\n      \"mention\": \"take a screenshot of the desktop\"\n    },\n    {\n      \"id\": \"C4_A7\",\n      \"type\": \"T1518\",\n      \"mention\": \"reviewed the antivirus service status\"\n    },\n    {\n      \"id\": \"C4_A8\",\n      \"type\": \"T1082\",\n      \"mention\": \"additional host data\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C4_A2\",\n      \"target\": \"C4_A3\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C4_A3\",\n      \"target\": \"C4_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A4\",\n      \"target\": \"C4_A7\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A4\",\n      \"target\": \"C4_A8\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C4_A5\",\n      \"target\": \"C4_A6\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 5,
+   "text": "The threat actors returned again on the seventh and ninth days to collect the keylogger data. The threat actors were not observed performing any further actions before being evicted from the environment. One interesting fact about this case is that the initial implant was fully implemented using PowerShell, and no executables were dropped to the victim’s workstation for the implant. It’s also interesting to note that the PowerShell implant was and stayed fully undetectable for a significant period of time. This is contrary to many of our reported cases where the initial access relies on initial access brokers and common malware used by those groups such as Emotet, IcedID, or Qbot. The use of custom tailored malware points to a more targeted or discerning organization compared to the spray-and-pray approach performed by many access brokers. Reviewing the network traffic, we observed two signatures fire on the C2 traffic – ET MALWARE TA452 Related Backdoor Activity (GET)/(POST). TA452 is an activity group tracked by Proofpoint that translates to the OilRig group.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"collect the keylogger data\": The adversary is gathering data from the system -> T1056 (Input Capture) or T1119 (Automated Collection). Given \"keylogger data\", T1056 is the most specific match for the capture mechanism.\n   - \"initial implant was fully implemented using PowerShell\": Execution via script interpreter -> T1059.\n   - \"C2 traffic\": Communication with C2 server -> T1071 (Application Layer Protocol).\n\n2. Temporal relations:\n   - The text describes the collection of data (\"returned again on the seventh and ninth days\") as a recurring activity following the initial deployment of the implant.\n   - The implant (T1059) is the prerequisite for the C2 traffic (T1071) and the collection (T1056).\n   - The collection (T1056) happens over time, but the text does not explicitly link the C2 traffic and collection as concurrent or overlapping in a specific instance, other than both being part of the post-implant activity.\n\n3. Refinement:\n   - C5_A1: \"initial implant was fully implemented using PowerShell\" -> T1059.\n   - C5_A2: \"collect the keylogger data\" -> T1056.\n   - C5_A3: \"C2 traffic\" -> T1071.\n   - Relation: The implant (C5_A1) is the mechanism that enables the C2 traffic (C5_A3) and the collection (C5_A2). Therefore, C5_A1 NEXT C5_A2 and C5_A1 NEXT C5_A3.\n\n4. Check:\n   - Techniques used: T1059, T1056, T1071. All are in the allowed list.\n   - Relations: NEXT is used to show the sequence from initial implant to subsequent activities.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C5_A1\",\n      \"type\": \"T1059\",\n      \"mention\": \"initial implant was fully implemented using PowerShell\"\n    },\n    {\n      \"id\": \"C5_A2\",\n      \"type\": \"T1056\",\n      \"mention\": \"collect the keylogger data\"\n    },\n    {\n      \"id\": \"C5_A3\",\n      \"type\": \"T1071\",\n      \"mention\": \"C2 traffic\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C5_A1\",\n      \"target\": \"C5_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C5_A1\",\n      \"target\": \"C5_A3\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 6,
+   "text": "TA452 is an activity group tracked by Proofpoint that translates to the OilRig group. Under other classifications there is overlap with COBALT GYPSY, IRN2, APT34, and Helix Kitten. Oilrig is suspected of being an Iran based and state sponsored group. This group is widely credited with creating and utilizing various home grown PowerShell frameworks to perform their intrusions. Finally, analyzing the time of the threat actor hands on keyboard actions, the threat actors operated between Saturday and Thursday and no activity on Friday. All activity took place place between 0300-1600 UTC which aligns with 0630-1930 (GMT +3:30) Tehran local time.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"utilizing various home grown PowerShell frameworks\": The adversary uses PowerShell to perform intrusions -> T1059.\n   - \"hands on keyboard actions\": This refers to the adversary's active engagement with the system, which implies performing various discovery or collection tasks. However, the text describes the *timing* of these actions rather than specific technical steps.\n   - \"All activity took place place between 0300-1600 UTC\": This refers to the timing of the adversary's operations.\n\n2. Analysis:\n   - The provided text is a descriptive summary of the threat actor group (TA452/OilRig) and their operational patterns (time zones, working hours).\n   - It mentions \"utilizing various home grown PowerShell frameworks to perform their intrusions\" (T1059).\n   - It does not describe a sequence of specific technical actions (e.g., \"they discovered files, then exfiltrated them\").\n   - The text mentions \"hands on keyboard actions\" as a general category, but does not provide specific instances of discovery, collection, or exfiltration techniques that can be mapped to the provided vocabulary.\n\n3. Conclusion:\n   - Only one clear action is present: the use of PowerShell frameworks (T1059).\n   - There are no temporal relations (NEXT, OVERLAP, CONCURRENT) between distinct technical actions described in the text.\n\n4. Final check:\n   - Technique T1059 is in the allowed list.\n   - No other techniques from the list are explicitly described as actions performed in the text.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C6_A1\",\n      \"type\": \"T1059\",\n      \"mention\": \"utilizing various home grown PowerShell frameworks\"\n    }\n  ],\n  \"relations\": []\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 7,
+   "text": "All activity took place place between 0300-1600 UTC which aligns with 0630-1930 (GMT +3:30) Tehran local time. All of these factors together align to point to the Iranian Oilrig group as the likely threat actors behind this intrusion. The initial access used in this intrusion was a malicious word document dubbed “Apply Form.docm“. This document purported to be an application form for the technology and telecommunications company Lumen. This was originally found and shared by @StopMalvertisin in a tweet detailing the lure and the payload. The precise delivery method remains unknown as we do not have direct evidence on how this malicious document was delivered. We assert with a medium level of confidence, based on the previous similar reports, that those documents were likely delivered through spearphishing attachments in emails (T1566).",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"spearphishing attachments in emails\": The text explicitly identifies this as T1566.\n   - \"malicious word document dubbed 'Apply Form.docm'\": This is the delivery mechanism/payload associated with the phishing.\n\n2. Temporal relations:\n   - The text states the document was delivered through spearphishing. Since the document is the result of the phishing, the phishing action (T1566) is the primary activity described.\n\n3. Check:\n   - The prompt asks to extract a knowledge graph from the text.\n   - The text mentions \"spearphishing attachments in emails (T1566)\".\n   - No other actions are described with enough detail to map to the provided vocabulary (e.g., no specific execution, discovery, or exfiltration steps are detailed in this specific excerpt).\n\n4. Refinement:\n   - Only one action is clearly defined in the text that maps to the provided vocabulary.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C7_A1\",\n      \"type\": \"T1566\",\n      \"mention\": \"spearphishing attachments in emails\"\n    }\n  ],\n  \"relations\": []\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 8,
+   "text": "We assert with a medium level of confidence, based on the previous similar reports, that those documents were likely delivered through spearphishing attachments in emails (T1566). This intrusion began with the execution of a malicious VBA macro embedded in a word document. A first look at “Apply Form.docm” with olevba.py, immediately highlights some suspicious behaviors. First off, the macro gets the name of the user executing the Word document and creates a directory in AppData, if it doesn’t exist: The malicious VBA macro then created two PowerShell scripts and one VBScript file in “C:\\Users\\<USER>\\AppData\\Local\\Microsoft\\Windows\\Update\\” With Sysmon and FileCreate event 11, we can see that WINWORD.EXE successfully created these files: Then, in order to execute the script and install persistence, a new scheduled task was registered: The XML above describing the scheduled task was directly embedded in the VBA macro. The first scheduled task installed using the malicious VBA macro, executed a VBS script, which in turn executed a PowerShell script named Script.ps1. Script.ps1 contacts the C2 server and executed the base64 commands using temp.ps1.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"delivered through spearphishing attachments\": T1566 (Phishing).\n   - \"execution of a malicious VBA macro\": T1059 (Command and Scripting Interpreter).\n   - \"macro gets the name of the user\": T1033 (System Owner/User Discovery).\n   - \"creates a directory in AppData\": T1083 (File and Directory Discovery - creating/checking directory).\n   - \"created two PowerShell scripts and one VBScript file\": T1105 (Ingress Tool Transfer - creating files on disk).\n   - \"scheduled task was registered\": T1053 (Scheduled Task/Job).\n   - \"executed a VBS script\": T1059 (Command and Scripting Interpreter).\n   - \"executed a PowerShell script named Script.ps1\": T1059 (Command and Scripting Interpreter).\n   - \"Script.ps1 contacts the C2 server\": T1071 (Application Layer Protocol).\n   - \"executed the base64 commands\": T1059 (Command and Scripting Interpreter).\n\n2. Temporal relations:\n   - Phishing (C8_A1) leads to Macro execution (C8_A2): NEXT.\n   - Macro execution (C8_A2) leads to User Discovery (C8_A3): NEXT.\n   - User Discovery (C8_A3) leads to Directory creation (C8_A4): NEXT.\n   - Directory creation (C8_A4) leads to File creation (C8_A5): NEXT.\n   - File creation (C8_A5) leads to Scheduled Task registration (C8_A6): NEXT.\n   - Scheduled Task (C8_A6) triggers VBS execution (C8_A7): NEXT.\n   - VBS execution (C8_A7) triggers PowerShell execution (C8_A8): NEXT.\n   - PowerShell execution (C8_A8) leads to C2 contact (C8_A9): NEXT.\n   - C2 contact (C8_A9) leads to command execution (C8_A10): NEXT.\n\n3. Check: All techniques are in the allowed list. Relations follow the chronological flow described in the text.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C8_A1\",\n      \"type\": \"T1566\",\n      \"mention\": \"spearphishing attachments\"\n    },\n    {\n      \"id\": \"C8_A2\",\n      \"type\": \"T1059\",\n      \"mention\": \"execution of a malicious VBA macro\"\n    },\n    {\n      \"id\": \"C8_A3\",\n      \"type\": \"T1033\",\n      \"mention\": \"gets the name of the user\"\n    },\n    {\n      \"id\": \"C8_A4\",\n      \"type\": \"T1083\",\n      \"mention\": \"creates a directory in AppData\"\n    },\n    {\n      \"id\": \"C8_A5\",\n      \"type\": \"T1105\",\n      \"mention\": \"created two PowerShell scripts and one VBScript file\"\n    },\n    {\n      \"id\": \"C8_A6\",\n      \"type\": \"T1053\",\n      \"mention\": \"scheduled task was registered\"\n    },\n    {\n      \"id\": \"C8_A7\",\n      \"type\": \"T1059\",\n      \"mention\": \"executed a VBS script\"\n    },\n    {\n      \"id\": \"C8_A8\",\n      \"type\": \"T1059\",\n      \"mention\": \"executed a PowerShell script named Script.ps1\"\n    },\n    {\n      \"id\": \"C8_A9\",\n      \"type\": \"T1071\",\n      \"mention\": \"contacts the C2 server\"\n    },\n    {\n      \"id\": \"C8_A10\",\n      \"type\": \"T1059\",\n      \"mention\": \"executed the base64 commands\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C8_A1\",\n      \"target\": \"C8_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C8_A2\",\n      \"target\": \"C8_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C8_A3\",\n      \"target\": \"C8_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C8_A4\",\n      \"target\": \"C8_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C8_A5\",\n      \"target\": \"C8_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C8_A6\",\n      \"target\": \"C8_A7\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C8_A7\",\n      \"target\": \"C8_A8\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C8_A8\",\n      \"target\": \"C8_A9\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C8_A9\",\n      \"target\": \"C8_A10\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 9,
+   "text": "Script.ps1 contacts the C2 server and executed the base64 commands using temp.ps1. Event 201 from Microsoft-Windows-TaskScheduler/Operational highlights the successful execution of this scheduled task. Another scheduled task named MicrosoftEdgeUpdateTaskMachineUC was registered using schtasks.exe on the command line: The scheduled task was then started manually: The scheduled task was designed to execute module.exe and a PowerShell script named readKey.ps1. These components will be explained later in the collection section of this report. The threat actor’s keylogger used in the intrusion implemented a XOR operation to encode the contents of data written to logFileuyovaqv.bin. The threat actor removed various files created by the discovery actions during the intrusion. Multiple discovery commands were executed by the threat actors. Each command was executed via the temp.ps1 file with the input commands via base64 command line arguments.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"contacts the C2 server\": T1071 (Application Layer Protocol - C2 communication).\n   - \"executed the base64 commands using temp.ps1\": T1059 (Command and Scripting Interpreter).\n   - \"scheduled task... registered using schtasks.exe\": T1053 (Scheduled Task/Job).\n   - \"scheduled task was then started manually\": T1053 (Scheduled Task/Job).\n   - \"execute module.exe\": T1059 (Command and Scripting Interpreter).\n   - \"PowerShell script named readKey.ps1\": T1059 (Command and Scripting Interpreter).\n   - \"keylogger... encode the contents of data written to logFileuyovaqv.bin\": T1027 (Obfuscated Files or Information).\n   - \"removed various files created by the discovery actions\": T1070 (Indicator Removal).\n   - \"Multiple discovery commands were executed\": T1059 (Command and Scripting Interpreter).\n\n2. Temporal relations:\n   - \"Script.ps1 contacts the C2 server and executed...\": C2 contact and execution are concurrent: C9_A1 CONCURRENT C9_A2.\n   - \"scheduled task... registered... was then started\": C9_A3 NEXT C9_A4.\n   - \"scheduled task was designed to execute module.exe and... readKey.ps1\": C9_A4 OVERLAP C9_A5, C9_A4 OVERLAP C9_A6.\n   - \"keylogger... encode the contents\": T1027.\n   - \"removed various files... during the intrusion\": T1070.\n   - \"Multiple discovery commands were executed... via the temp.ps1\": C9_A9 is the execution mechanism for discovery.\n\n3. Refinement:\n   - C9_A1: T1071 (contacts C2)\n   - C9_A2: T1059 (execute base64 commands)\n   - C9_A3: T1053 (register task)\n   - C9_A4: T1053 (start task)\n   - C9_A5: T1059 (execute module.exe)\n   - C9_A6: T1059 (execute readKey.ps1)\n   - C9_A7: T1027 (encode log file)\n   - C9_A8: T1070 (remove files)\n   - C9_A9: T1059 (discovery commands)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C9_A1\",\n      \"type\": \"T1071\",\n      \"mention\": \"contacts the C2 server\"\n    },\n    {\n      \"id\": \"C9_A2\",\n      \"type\": \"T1059\",\n      \"mention\": \"executed the base64 commands\"\n    },\n    {\n      \"id\": \"C9_A3\",\n      \"type\": \"T1053\",\n      \"mention\": \"registered using schtasks.exe\"\n    },\n    {\n      \"id\": \"C9_A4\",\n      \"type\": \"T1053\",\n      \"mention\": \"scheduled task was then started manually\"\n    },\n    {\n      \"id\": \"C9_A5\",\n      \"type\": \"T1059\",\n      \"mention\": \"execute module.exe\"\n    },\n    {\n      \"id\": \"C9_A6\",\n      \"type\": \"T1059\",\n      \"mention\": \"PowerShell script named readKey.ps1\"\n    },\n    {\n      \"id\": \"C9_A7\",\n      \"type\": \"T1027\",\n      \"mention\": \"encode the contents of data\"\n    },\n    {\n      \"id\": \"C9_A8\",\n      \"type\": \"T1070\",\n      \"mention\": \"removed various files\"\n    },\n    {\n      \"id\": \"C9_A9\",\n      \"type\": \"T1059\",\n      \"mention\": \"Multiple discovery commands were executed\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C9_A1\",\n      \"target\": \"C9_A2\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C9_A3\",\n      \"target\": \"C9_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C9_A4\",\n      \"target\": \"C9_A5\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C9_A4\",\n      \"target\": \"C9_A6\",\n      \"relation_type\": \"OVERLAP\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 10,
+   "text": "Each command was executed via the temp.ps1 file with the input commands via base64 command line arguments. During the intrusion, the threat actors executed the following for discovery tasks. - List disk information: \"C:\\Windows\\System32\\Wbem\\WMIC.exe\" logicaldisk - List process: \"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" -command Get-Process - Get information about Windows Defender service: \"C:\\Windows\\system32\\cmd.exe\" /c sc query WinDefend - Get current time on the victim’s workstation: \"C:\\Windows\\system32\\cmd.exe\" /c time - Get time zone: \"C:\\Windows\\system32\\cmd.exe\" /c tzutil /g - Use TRACERT in order to discover network infrastructure: \"C:\\Windows\\system32\\cmd.exe\" /c tracert 8.8.8.8 - Enumerate local accounts: \"C:\\Windows\\system32\\net.exe\" accounts - Get information on current user: \"C:\\Windows\\system32\\whoami.exe\" /all Enumerate files A PowerShell function based on the PowerSploit Convert-LDAPProperty code was used in order to retrieve information on domain accounts: Query AD & SAM account name Computer and network information discovery Get the account information for logged-on user of a Windows machine Gets the status of antimalware software on the computer. List environment variables: ls $env:temp get-childitem $env:temp | out-string Get public IP address: Invoke-WebRequest -UseBasicParsing -Uri http://ident.me | out-string Before exfiltration, the data collected from LDAP discovery was written out to an XML file. Threat actors also dropped and executed a PowerShell script using their temp.ps1 C2 script: The sc.ps1 file contained PowerShell code to capture a screenshot of the system. The screenshots were taken upon the execution of this PowerShell script and then they were saved in the same directory as sc.png files.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"executed via the temp.ps1 file\": T1059 (Command and Scripting Interpreter)\n   - \"List disk information\": T1082 (System Information Discovery)\n   - \"List process\": T1057 (Process Discovery)\n   - \"Get information about Windows Defender service\": T1518 (Software Discovery)\n   - \"Get current time\": T1124 (System Time Discovery)\n   - \"Get time zone\": T1124 (System Time Discovery)\n   - \"Use TRACERT\": T1016 (System Network Configuration Discovery)\n   - \"Enumerate local accounts\": T1087 (Account Discovery)\n   - \"Get information on current user\": T1033 (System Owner/User Discovery)\n   - \"retrieve information on domain accounts\": T1087 (Account Discovery)\n   - \"Get the account information for logged-on user\": T1033 (System Owner/User Discovery)\n   - \"Gets the status of antimalware software\": T1518 (Software Discovery)\n   - \"List environment variables\": T1082 (System Information Discovery)\n   - \"Get public IP address\": T1016 (System Network Configuration Discovery)\n   - \"data collected ... was written out to an XML file\": T1074 (Data Staged)\n   - \"dropped and executed a PowerShell script\": T1105 (Ingress Tool Transfer)\n   - \"capture a screenshot\": T1113 (Screen Capture)\n\n2. Temporal relations:\n   - The discovery tasks occur \"During the intrusion\" and are listed sequentially: C10_A2 NEXT C10_A3, C10_A3 NEXT C10_A4, etc.\n   - \"Before exfiltration, the data ... was written out\": C10_A15 NEXT (Exfiltration - not explicitly in text, but implies staging happens before).\n   - \"screenshots were taken upon the execution of this PowerShell script\": C10_A16 OVERLAP C10_A17.\n\n3. Refinement:\n   - C10_A1 (temp.ps1 execution) is the context for the discovery tasks.\n   - Discovery tasks are concurrent/sequential. I will map the sequence of discovery.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\"id\": \"C10_A1\", \"type\": \"T1059\", \"mention\": \"executed via the temp.ps1 file\"},\n    {\"id\": \"C10_A2\", \"type\": \"T1082\", \"mention\": \"List disk information\"},\n    {\"id\": \"C10_A3\", \"type\": \"T1057\", \"mention\": \"List process\"},\n    {\"id\": \"C10_A4\", \"type\": \"T1518\", \"mention\": \"Get information about Windows Defender service\"},\n    {\"id\": \"C10_A5\", \"type\": \"T1124\", \"mention\": \"Get current time\"},\n    {\"id\": \"C10_A6\", \"type\": \"T1124\", \"mention\": \"Get time zone\"},\n    {\"id\": \"C10_A7\", \"type\": \"T1016\", \"mention\": \"Use TRACERT\"},\n    {\"id\": \"C10_A8\", \"type\": \"T1087\", \"mention\": \"Enumerate local accounts\"},\n    {\"id\": \"C10_A9\", \"type\": \"T1033\", \"mention\": \"Get information on current user\"},\n    {\"id\": \"C10_A10\", \"type\": \"T1087\", \"mention\": \"retrieve information on domain accounts\"},\n    {\"id\": \"C10_A11\", \"type\": \"T1033\", \"mention\": \"Get the account information for logged-on user\"},\n    {\"id\": \"C10_A12\", \"type\": \"T1518\", \"mention\": \"Gets the status of antimalware software\"},\n    {\"id\": \"C10_A13\", \"type\": \"T1082\", \"mention\": \"List environment variables\"},\n    {\"id\": \"C10_A14\", \"type\": \"T1016\", \"mention\": \"Get public IP address\"},\n    {\"id\": \"C10_A15\", \"type\": \"T1074\", \"mention\": \"written out to an XML file\"},\n    {\"id\": \"C10_A16\", \"type\": \"T1105\", \"mention\": \"dropped and executed a PowerShell script\"},\n    {\"id\": \"C10_A17\", \"type\": \"T1113\", \"mention\": \"capture a screenshot\"}\n  ],\n  \"relations\": [\n    {\"source\": \"C10_A2\", \"target\": \"C10_A3\", \"relation_type\": \"NEXT\"},\n    {\"source\": \"C10_A3\", \"target\": \"C10_A4\", \"relation_type\": \"NEXT\"},\n    {\"source\": \"C10_A4\", \"target\": \"C10_A5\", \"relation_type\": \"NEXT\"},\n    {\"source\": \"C10_A5\", \"target\": \"C10_A6\", \"relation_type\": \"NEXT\"},\n    {\"source\": \"C10_A6\", \"target\": \"C10_A7\", \"relation_type\": \"NEXT\"},\n    {\"source\": \"C10_A7\", \"target\": \"C10_A8\", \"relation_type\": \"NEXT\"},\n    {\"source\": \"C10_A8\", \"target\": \"C10_A9\", \"relation_type\": \"NEXT\"},\n    {\"source\": \"C10_A16\", \"target\": \"C10_A17\", \"relation_type\": \"OVERLAP\"}\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 11,
+   "text": "The screenshots were taken upon the execution of this PowerShell script and then they were saved in the same directory as sc.png files. A scheduled task named MicrosoftEdgeUpdateTaskMachineUC was created by the threat actors. The program executed by this task was a keylogger. This keylogger relied on the files module.exe, module.ahk, and readkey.ps1. The file t.xml contained the task used to execute these files. The executable, module.exe, is a renamed binary of AutoHotkey. This is one of the ways in which you can execute an AutoHotkey (AHK) script. The actual keylogger is the AHK script, module.ahk. Navigating through the AHK script, we discovered artifacts of acquiring the keyboard layout and capturing pressed keys.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"execution of this PowerShell script\": T1059 (Command and Scripting Interpreter).\n   - \"screenshots were taken\": T1113 (Screen Capture).\n   - \"A scheduled task ... was created\": T1053 (Scheduled Task/Job).\n   - \"The program executed by this task was a keylogger\": T1056 (Input Capture).\n   - \"acquiring the keyboard layout\": T1082 (System Information Discovery).\n   - \"capturing pressed keys\": T1056 (Input Capture).\n\n2. Temporal relations:\n   - \"screenshots were taken upon the execution of this PowerShell script\": C11_A1 OVERLAP C11_A2.\n   - \"A scheduled task ... was created\": This happens after the initial script execution context: C11_A1 NEXT C11_A3.\n   - \"The program executed by this task was a keylogger\": The task triggers the keylogger: C11_A3 NEXT C11_A4.\n   - \"acquiring the keyboard layout\" and \"capturing pressed keys\" are part of the keylogger's function: C11_A4 OVERLAP C11_A5, C11_A4 OVERLAP C11_A6.\n   - \"acquiring the keyboard layout\" and \"capturing pressed keys\" happen concurrently as part of the keylogging process: C11_A5 CONCURRENT C11_A6.\n\n3. Check:\n   - All techniques are in the allowed list.\n   - Relations follow the definitions.\n   - Mentions are exact substrings.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C11_A1\",\n      \"type\": \"T1059\",\n      \"mention\": \"execution of this PowerShell script\"\n    },\n    {\n      \"id\": \"C11_A2\",\n      \"type\": \"T1113\",\n      \"mention\": \"screenshots were taken\"\n    },\n    {\n      \"id\": \"C11_A3\",\n      \"type\": \"T1053\",\n      \"mention\": \"A scheduled task named MicrosoftEdgeUpdateTaskMachineUC was created\"\n    },\n    {\n      \"id\": \"C11_A4\",\n      \"type\": \"T1056\",\n      \"mention\": \"The program executed by this task was a keylogger\"\n    },\n    {\n      \"id\": \"C11_A5\",\n      \"type\": \"T1082\",\n      \"mention\": \"acquiring the keyboard layout\"\n    },\n    {\n      \"id\": \"C11_A6\",\n      \"type\": \"T1056\",\n      \"mention\": \"capturing pressed keys\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C11_A1\",\n      \"target\": \"C11_A2\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C11_A1\",\n      \"target\": \"C11_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C11_A3\",\n      \"target\": \"C11_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C11_A4\",\n      \"target\": \"C11_A5\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C11_A4\",\n      \"target\": \"C11_A6\",\n      \"relation_type\": \"OVERLAP\"\n    },\n    {\n      \"source\": \"C11_A5\",\n      \"target\": \"C11_A6\",\n      \"relation_type\": \"CONCURRENT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 12,
+   "text": "Navigating through the AHK script, we discovered artifacts of acquiring the keyboard layout and capturing pressed keys. In addition, we notice there is a function named UpdateReg that accepts a text parameter. This registry key is also found within the readkey.ps1 script and turns out to be where the keylogger saved captured keystrokes. The readkey.ps1 file grabbed the keystrokes from the KeypressValue registry key, XOR’s the data, and saves it to a log (logFileuyovaqv.bin) file. The threat actors then made a cab file out of the collected keystrokes in preparation for exfiltration. Activity to the C2 is established via execution of the Script.ps1 and temp.ps1 files.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"acquiring the keyboard layout\": T1082 (System Information Discovery)\n   - \"capturing pressed keys\": T1056 (Input Capture)\n   - \"UpdateReg ... registry key ... where the keylogger saved captured keystrokes\": T1012 (Query Registry)\n   - \"readkey.ps1 file grabbed the keystrokes from the KeypressValue registry key\": T1012 (Query Registry)\n   - \"saves it to a log (logFileuyovaqv.bin) file\": T1074 (Data Staged)\n   - \"made a cab file out of the collected keystrokes\": T1560 (Archive Collected Data)\n   - \"Activity to the C2 is established via execution of the Script.ps1 and temp.ps1 files\": T1059 (Command and Scripting Interpreter)\n\n2. Temporal relations:\n   - \"acquiring the keyboard layout\" and \"capturing pressed keys\" happen together: C12_A1 CONCURRENT C12_A2.\n   - \"readkey.ps1\" grabs keystrokes from the registry: C12_A4 NEXT C12_A5.\n   - \"saves it to a log\" happens after grabbing: C12_A5 NEXT C12_A6.\n   - \"made a cab file\" happens after saving to log: C12_A6 NEXT C12_A7.\n   - \"Activity to the C2\" happens after the preparation (archiving): C12_A7 NEXT C12_A8.\n\n3. Check:\n   - C12_A1 (T1082), C12_A2 (T1056), C12_A4 (T1012), C12_A5 (T1012), C12_A6 (T1074), C12_A7 (T1560), C12_A8 (T1059).\n   - All techniques are in the allowed list.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C12_A1\",\n      \"type\": \"T1082\",\n      \"mention\": \"acquiring the keyboard layout\"\n    },\n    {\n      \"id\": \"C12_A2\",\n      \"type\": \"T1056\",\n      \"mention\": \"capturing pressed keys\"\n    },\n    {\n      \"id\": \"C12_A4\",\n      \"type\": \"T1012\",\n      \"mention\": \"readkey.ps1 file grabbed the keystrokes from the KeypressValue registry key\"\n    },\n    {\n      \"id\": \"C12_A6\",\n      \"type\": \"T1074\",\n      \"mention\": \"saves it to a log (logFileuyovaqv.bin) file\"\n    },\n    {\n      \"id\": \"C12_A7\",\n      \"type\": \"T1560\",\n      \"mention\": \"made a cab file out of the collected keystrokes\"\n    },\n    {\n      \"id\": \"C12_A8\",\n      \"type\": \"T1059\",\n      \"mention\": \"Activity to the C2 is established via execution of the Script.ps1 and temp.ps1 files\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C12_A1\",\n      \"target\": \"C12_A2\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C12_A4\",\n      \"target\": \"C12_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C12_A6\",\n      \"target\": \"C12_A7\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C12_A7\",\n      \"target\": \"C12_A8\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 13,
+   "text": "Activity to the C2 is established via execution of the Script.ps1 and temp.ps1 files. Communication between the victim and C2 is encrypted using AES-CBC with the following Key and IV: First communication to the C2 (hxxp[:]//45[.]89[.]125[. ]189/get) began on day one and beaconed in roughly 10-minute increments. All requests return a 502 Bad Gateway error until day two. First C2 communication breakdown: AES encrypted PowerShell command example: SafeBreach published similar findings from this C2 infrastructure, where they described the format in detail. You can review their research here. Several files collected during discovery tasks, such as domain user account information and later the keylogger collected data, were exfiltrated to the C2 server via POST requests. During the intrusion, no final actions beyond data collection and discovery tasks were observed.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"execution of the Script.ps1 and temp.ps1 files\": Command and Scripting Interpreter -> T1059.\n   - \"Communication between the victim and C2 is encrypted using AES-CBC\": Encrypted Channel -> T1573.\n   - \"beaconed in roughly 10-minute increments\": Application Layer Protocol (C2 communication) -> T1071.\n   - \"domain user account information\": Account Discovery -> T1087.\n   - \"keylogger collected data\": Input Capture -> T1056.\n   - \"exfiltrated to the C2 server via POST requests\": Exfiltration Over C2 Channel -> T1041.\n\n2. Temporal relations:\n   - \"Activity to the C2 is established via execution of the Script.ps1 and temp.ps1 files\": T1059 leads to T1573/T1071.\n   - \"Communication ... is encrypted ... and beaconed\": These happen concurrently as part of the C2 channel establishment.\n   - \"files collected during discovery tasks ... were exfiltrated\": Discovery (T1087) and Collection (T1056) happen before Exfiltration (T1041).\n   - \"keylogger collected data\": T1056.\n   - \"exfiltrated ... via POST requests\": T1041.\n\n3. Refinement:\n   - C13_A1 (T1059): Execution of scripts.\n   - C13_A2 (T1573): AES encryption of C2.\n   - C13_A3 (T1071): C2 beaconing.\n   - C13_A4 (T1087): Account discovery.\n   - C13_A5 (T1056): Keylogger data collection.\n   - C13_A6 (T1041): Exfiltration.\n\n   Relations:\n   - C13_A1 NEXT C13_A2\n   - C13_A2 CONCURRENT C13_A3\n   - C13_A4 NEXT C13_A6\n   - C13_A5 NEXT C13_A6\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C13_A1\",\n      \"type\": \"T1059\",\n      \"mention\": \"execution of the Script.ps1 and temp.ps1 files\"\n    },\n    {\n      \"id\": \"C13_A2\",\n      \"type\": \"T1573\",\n      \"mention\": \"encrypted using AES-CBC\"\n    },\n    {\n      \"id\": \"C13_A3\",\n      \"type\": \"T1071\",\n      \"mention\": \"beaconed in roughly 10-minute increments\"\n    },\n    {\n      \"id\": \"C13_A4\",\n      \"type\": \"T1087\",\n      \"mention\": \"domain user account information\"\n    },\n    {\n      \"id\": \"C13_A5\",\n      \"type\": \"T1056\",\n      \"mention\": \"keylogger collected data\"\n    },\n    {\n      \"id\": \"C13_A6\",\n      \"type\": \"T1041\",\n      \"mention\": \"exfiltrated to the C2 server via POST requests\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C13_A1\",\n      \"target\": \"C13_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C13_A2\",\n      \"target\": \"C13_A3\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C13_A4\",\n      \"target\": \"C13_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C13_A5\",\n      \"target\": \"C13_A6\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  }
+ ]
+}

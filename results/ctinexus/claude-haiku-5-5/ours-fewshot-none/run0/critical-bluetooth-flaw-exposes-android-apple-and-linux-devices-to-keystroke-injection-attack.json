@@ -1,0 +1,574 @@
+{
+ "nodes": [
+  {
+   "id": "G1",
+   "type": "Attacker",
+   "mentions": [
+    "Attackers"
+   ]
+  },
+  {
+   "id": "G2",
+   "type": "Vulnerability",
+   "mentions": [
+    "critical Bluetooth security vulnerability"
+   ]
+  },
+  {
+   "id": "G3",
+   "type": "Infrastructure",
+   "mentions": [
+    "macOS"
+   ]
+  },
+  {
+   "id": "G4",
+   "type": "Infrastructure",
+   "mentions": [
+    "iOS"
+   ]
+  },
+  {
+   "id": "G5",
+   "type": "Infrastructure",
+   "mentions": [
+    "Android"
+   ]
+  },
+  {
+   "id": "G6",
+   "type": "Infrastructure",
+   "mentions": [
+    "Linux",
+    "Linux computer"
+   ]
+  },
+  {
+   "id": "G7",
+   "type": "Vulnerability",
+   "mentions": [
+    "keystroke injection vulnerability"
+   ]
+  },
+  {
+   "id": "G8",
+   "type": "Attacker",
+   "mentions": [
+    "an attacker"
+   ]
+  },
+  {
+   "id": "G9",
+   "type": "Exploit Target",
+   "mentions": [
+    "targeted device"
+   ]
+  },
+  {
+   "id": "G10",
+   "type": "Malware Characteristic:Capability",
+   "mentions": [
+    "performing various functions remotely depending on the endpoint"
+   ]
+  },
+  {
+   "id": "G11",
+   "type": "Vulnerability",
+   "mentions": [
+    "CVE-2023-45866"
+   ]
+  },
+  {
+   "id": "G12",
+   "type": "Exploit Target",
+   "mentions": [
+    "Bluetooth protocol"
+   ]
+  },
+  {
+   "id": "G13",
+   "type": "Malware Characteristic:Behavior",
+   "mentions": [
+    "tricking the Bluetooth host state-machine into pairing with a fake keyboard without user confirmation"
+   ]
+  },
+  {
+   "id": "G14",
+   "type": "Tool",
+   "mentions": [
+    "fake keyboard"
+   ]
+  },
+  {
+   "id": "G15",
+   "type": "Tool",
+   "mentions": [
+    "emulated Bluetooth keyboard"
+   ]
+  },
+  {
+   "id": "G16",
+   "type": "Infrastructure",
+   "mentions": [
+    "victim's phone or computer"
+   ]
+  },
+  {
+   "id": "G17",
+   "type": "Tool",
+   "mentions": [
+    "Python script"
+   ]
+  },
+  {
+   "id": "G18",
+   "type": "Malware Characteristic:Capability",
+   "mentions": [
+    "inject keystrokes"
+   ]
+  },
+  {
+   "id": "G19",
+   "type": "Infrastructure",
+   "mentions": [
+    "target device"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "G1",
+   "target": "G2",
+   "relation": "can exploit",
+   "chunk": 0,
+   "source_surface": "Attackers",
+   "target_surface": "critical Bluetooth security vulnerability"
+  },
+  {
+   "source": "G2",
+   "target": "G3",
+   "relation": "affects",
+   "chunk": 0,
+   "source_surface": "critical Bluetooth security vulnerability",
+   "target_surface": "macOS"
+  },
+  {
+   "source": "G2",
+   "target": "G4",
+   "relation": "affects",
+   "chunk": 0,
+   "source_surface": "critical Bluetooth security vulnerability",
+   "target_surface": "iOS"
+  },
+  {
+   "source": "G2",
+   "target": "G5",
+   "relation": "affects",
+   "chunk": 0,
+   "source_surface": "critical Bluetooth security vulnerability",
+   "target_surface": "Android"
+  },
+  {
+   "source": "G2",
+   "target": "G6",
+   "relation": "affects",
+   "chunk": 0,
+   "source_surface": "critical Bluetooth security vulnerability",
+   "target_surface": "Linux"
+  },
+  {
+   "source": "G7",
+   "target": "G8",
+   "relation": "allows",
+   "chunk": 0,
+   "source_surface": "keystroke injection vulnerability",
+   "target_surface": "an attacker"
+  },
+  {
+   "source": "G8",
+   "target": "G9",
+   "relation": "controls",
+   "chunk": 0,
+   "source_surface": "an attacker",
+   "target_surface": "targeted device"
+  },
+  {
+   "source": "G9",
+   "target": "G10",
+   "relation": "performs",
+   "chunk": 0,
+   "source_surface": "targeted device",
+   "target_surface": "performing various functions remotely depending on the endpoint"
+  },
+  {
+   "source": "G11",
+   "target": "G7",
+   "relation": "is",
+   "chunk": 0,
+   "source_surface": "CVE-2023-45866",
+   "target_surface": "keystroke injection vulnerability"
+  },
+  {
+   "source": "G11",
+   "target": "G12",
+   "relation": "exists in",
+   "chunk": 0,
+   "source_surface": "CVE-2023-45866",
+   "target_surface": "Bluetooth protocol"
+  },
+  {
+   "source": "G2",
+   "target": "G13",
+   "relation": "works by",
+   "chunk": 0,
+   "source_surface": "critical Bluetooth security vulnerability",
+   "target_surface": "tricking the Bluetooth host state-machine into pairing with a fake keyboard without user confirmation"
+  },
+  {
+   "source": "G1",
+   "target": "G14",
+   "relation": "pairs with",
+   "chunk": 0,
+   "source_surface": "Attackers",
+   "target_surface": "fake keyboard"
+  },
+  {
+   "source": "G8",
+   "target": "G15",
+   "relation": "pairs",
+   "chunk": 0,
+   "source_surface": "an attacker",
+   "target_surface": "emulated Bluetooth keyboard"
+  },
+  {
+   "source": "G15",
+   "target": "G16",
+   "relation": "paired with",
+   "chunk": 0,
+   "source_surface": "emulated Bluetooth keyboard",
+   "target_surface": "victim's phone or computer"
+  },
+  {
+   "source": "G15",
+   "target": "G17",
+   "relation": "implemented as",
+   "chunk": 0,
+   "source_surface": "emulated Bluetooth keyboard",
+   "target_surface": "Python script"
+  },
+  {
+   "source": "G17",
+   "target": "G6",
+   "relation": "runs on",
+   "chunk": 0,
+   "source_surface": "Python script",
+   "target_surface": "Linux computer"
+  },
+  {
+   "source": "G8",
+   "target": "G18",
+   "relation": "can inject",
+   "chunk": 0,
+   "source_surface": "an attacker",
+   "target_surface": "inject keystrokes"
+  },
+  {
+   "source": "G18",
+   "target": "G19",
+   "relation": "targets",
+   "chunk": 0,
+   "source_surface": "inject keystrokes",
+   "target_surface": "target device"
+  }
+ ],
+ "triples": [
+  {
+   "subject": "Attackers",
+   "relation": "can exploit",
+   "object": "critical Bluetooth security vulnerability",
+   "subject_surface": "Attackers",
+   "object_surface": "critical Bluetooth security vulnerability",
+   "subject_mentions": [
+    "Attackers"
+   ],
+   "object_mentions": [
+    "critical Bluetooth security vulnerability"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Vulnerability"
+  },
+  {
+   "subject": "critical Bluetooth security vulnerability",
+   "relation": "affects",
+   "object": "macOS",
+   "subject_surface": "critical Bluetooth security vulnerability",
+   "object_surface": "macOS",
+   "subject_mentions": [
+    "critical Bluetooth security vulnerability"
+   ],
+   "object_mentions": [
+    "macOS"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Infrastructure"
+  },
+  {
+   "subject": "critical Bluetooth security vulnerability",
+   "relation": "affects",
+   "object": "iOS",
+   "subject_surface": "critical Bluetooth security vulnerability",
+   "object_surface": "iOS",
+   "subject_mentions": [
+    "critical Bluetooth security vulnerability"
+   ],
+   "object_mentions": [
+    "iOS"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Infrastructure"
+  },
+  {
+   "subject": "critical Bluetooth security vulnerability",
+   "relation": "affects",
+   "object": "Android",
+   "subject_surface": "critical Bluetooth security vulnerability",
+   "object_surface": "Android",
+   "subject_mentions": [
+    "critical Bluetooth security vulnerability"
+   ],
+   "object_mentions": [
+    "Android"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Infrastructure"
+  },
+  {
+   "subject": "critical Bluetooth security vulnerability",
+   "relation": "affects",
+   "object": "Linux",
+   "subject_surface": "critical Bluetooth security vulnerability",
+   "object_surface": "Linux",
+   "subject_mentions": [
+    "critical Bluetooth security vulnerability"
+   ],
+   "object_mentions": [
+    "Linux",
+    "Linux computer"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Infrastructure"
+  },
+  {
+   "subject": "keystroke injection vulnerability",
+   "relation": "allows",
+   "object": "an attacker",
+   "subject_surface": "keystroke injection vulnerability",
+   "object_surface": "an attacker",
+   "subject_mentions": [
+    "keystroke injection vulnerability"
+   ],
+   "object_mentions": [
+    "an attacker"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Attacker"
+  },
+  {
+   "subject": "an attacker",
+   "relation": "controls",
+   "object": "targeted device",
+   "subject_surface": "an attacker",
+   "object_surface": "targeted device",
+   "subject_mentions": [
+    "an attacker"
+   ],
+   "object_mentions": [
+    "targeted device"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Exploit Target"
+  },
+  {
+   "subject": "targeted device",
+   "relation": "performs",
+   "object": "performing various functions remotely depending on the endpoint",
+   "subject_surface": "targeted device",
+   "object_surface": "performing various functions remotely depending on the endpoint",
+   "subject_mentions": [
+    "targeted device"
+   ],
+   "object_mentions": [
+    "performing various functions remotely depending on the endpoint"
+   ],
+   "subject_type": "Exploit Target",
+   "object_type": "Malware Characteristic:Capability"
+  },
+  {
+   "subject": "CVE-2023-45866",
+   "relation": "is",
+   "object": "keystroke injection vulnerability",
+   "subject_surface": "CVE-2023-45866",
+   "object_surface": "keystroke injection vulnerability",
+   "subject_mentions": [
+    "CVE-2023-45866"
+   ],
+   "object_mentions": [
+    "keystroke injection vulnerability"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Vulnerability"
+  },
+  {
+   "subject": "CVE-2023-45866",
+   "relation": "exists in",
+   "object": "Bluetooth protocol",
+   "subject_surface": "CVE-2023-45866",
+   "object_surface": "Bluetooth protocol",
+   "subject_mentions": [
+    "CVE-2023-45866"
+   ],
+   "object_mentions": [
+    "Bluetooth protocol"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Exploit Target"
+  },
+  {
+   "subject": "critical Bluetooth security vulnerability",
+   "relation": "works by",
+   "object": "tricking the Bluetooth host state-machine into pairing with a fake keyboard without user confirmation",
+   "subject_surface": "critical Bluetooth security vulnerability",
+   "object_surface": "tricking the Bluetooth host state-machine into pairing with a fake keyboard without user confirmation",
+   "subject_mentions": [
+    "critical Bluetooth security vulnerability"
+   ],
+   "object_mentions": [
+    "tricking the Bluetooth host state-machine into pairing with a fake keyboard without user confirmation"
+   ],
+   "subject_type": "Vulnerability",
+   "object_type": "Malware Characteristic:Behavior"
+  },
+  {
+   "subject": "Attackers",
+   "relation": "pairs with",
+   "object": "fake keyboard",
+   "subject_surface": "Attackers",
+   "object_surface": "fake keyboard",
+   "subject_mentions": [
+    "Attackers"
+   ],
+   "object_mentions": [
+    "fake keyboard"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Tool"
+  },
+  {
+   "subject": "an attacker",
+   "relation": "pairs",
+   "object": "emulated Bluetooth keyboard",
+   "subject_surface": "an attacker",
+   "object_surface": "emulated Bluetooth keyboard",
+   "subject_mentions": [
+    "an attacker"
+   ],
+   "object_mentions": [
+    "emulated Bluetooth keyboard"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Tool"
+  },
+  {
+   "subject": "emulated Bluetooth keyboard",
+   "relation": "paired with",
+   "object": "victim's phone or computer",
+   "subject_surface": "emulated Bluetooth keyboard",
+   "object_surface": "victim's phone or computer",
+   "subject_mentions": [
+    "emulated Bluetooth keyboard"
+   ],
+   "object_mentions": [
+    "victim's phone or computer"
+   ],
+   "subject_type": "Tool",
+   "object_type": "Infrastructure"
+  },
+  {
+   "subject": "emulated Bluetooth keyboard",
+   "relation": "implemented as",
+   "object": "Python script",
+   "subject_surface": "emulated Bluetooth keyboard",
+   "object_surface": "Python script",
+   "subject_mentions": [
+    "emulated Bluetooth keyboard"
+   ],
+   "object_mentions": [
+    "Python script"
+   ],
+   "subject_type": "Tool",
+   "object_type": "Tool"
+  },
+  {
+   "subject": "Python script",
+   "relation": "runs on",
+   "object": "Linux",
+   "subject_surface": "Python script",
+   "object_surface": "Linux computer",
+   "subject_mentions": [
+    "Python script"
+   ],
+   "object_mentions": [
+    "Linux",
+    "Linux computer"
+   ],
+   "subject_type": "Tool",
+   "object_type": "Infrastructure"
+  },
+  {
+   "subject": "an attacker",
+   "relation": "can inject",
+   "object": "inject keystrokes",
+   "subject_surface": "an attacker",
+   "object_surface": "inject keystrokes",
+   "subject_mentions": [
+    "an attacker"
+   ],
+   "object_mentions": [
+    "inject keystrokes"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Malware Characteristic:Capability"
+  },
+  {
+   "subject": "inject keystrokes",
+   "relation": "targets",
+   "object": "target device",
+   "subject_surface": "inject keystrokes",
+   "object_surface": "target device",
+   "subject_mentions": [
+    "inject keystrokes"
+   ],
+   "object_mentions": [
+    "target device"
+   ],
+   "subject_type": "Malware Characteristic:Capability",
+   "object_type": "Infrastructure"
+  }
+ ],
+ "merge_stats": {
+  "removed_by_cleaner": 0,
+  "similarity_backend": "basel/ATTACK-BERT"
+ },
+ "doc": "critical-bluetooth-flaw-exposes-android-apple-and-linux-devices-to-keystroke-injection-attack",
+ "n_chunks": 1,
+ "parse_failures": 0,
+ "refusals": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "Attackers can exploit a critical Bluetooth security vulnerability that's been lurking largely unnoticed for years on macOS, iOS, Android, and Linux device platforms. The keystroke injection vulnerability allows an attacker to control the targeted device as if they were attached by a Bluetooth keyboard, performing various functions remotely depending on the endpoint. Tracked as CVE-2023-45866, the flaw exists in how in the Bluetooth protocol is implemented on various platforms. It works by tricking the Bluetooth host state-machine into pairing with a fake keyboard without user confirmation. The vulnerability enables an attacker to pair an emulated Bluetooth keyboard with a victim's phone or computer, implementing the keyboard as a Python script that runs on a Linux computer. The attacker can then inject keystrokes, typing on the target device as if they were a Bluetooth keyboard legitimately attached to the target.",
+   "raw": "{\"entities\":[{\"id\":\"C0_E1\",\"type\":\"Attacker\",\"mention\":\"Attackers\"},{\"id\":\"C0_E2\",\"type\":\"Vulnerability\",\"mention\":\"critical Bluetooth security vulnerability\"},{\"id\":\"C0_E3\",\"type\":\"Infrastructure\",\"mention\":\"macOS\"},{\"id\":\"C0_E4\",\"type\":\"Infrastructure\",\"mention\":\"iOS\"},{\"id\":\"C0_E5\",\"type\":\"Infrastructure\",\"mention\":\"Android\"},{\"id\":\"C0_E6\",\"type\":\"Infrastructure\",\"mention\":\"Linux\"},{\"id\":\"C0_E7\",\"type\":\"Vulnerability\",\"mention\":\"keystroke injection vulnerability\"},{\"id\":\"C0_E8\",\"type\":\"Attacker\",\"mention\":\"an attacker\"},{\"id\":\"C0_E9\",\"type\":\"Exploit Target\",\"mention\":\"targeted device\"},{\"id\":\"C0_E10\",\"type\":\"Malware Characteristic:Capability\",\"mention\":\"performing various functions remotely depending on the endpoint\"},{\"id\":\"C0_E11\",\"type\":\"Vulnerability\",\"mention\":\"CVE-2023-45866\"},{\"id\":\"C0_E12\",\"type\":\"Exploit Target\",\"mention\":\"Bluetooth protocol\"},{\"id\":\"C0_E13\",\"type\":\"Malware Characteristic:Behavior\",\"mention\":\"tricking the Bluetooth host state-machine into pairing with a fake keyboard without user confirmation\"},{\"id\":\"C0_E14\",\"type\":\"Tool\",\"mention\":\"fake keyboard\"},{\"id\":\"C0_E15\",\"type\":\"Tool\",\"mention\":\"emulated Bluetooth keyboard\"},{\"id\":\"C0_E16\",\"type\":\"Infrastructure\",\"mention\":\"victim's phone or computer\"},{\"id\":\"C0_E17\",\"type\":\"Tool\",\"mention\":\"Python script\"},{\"id\":\"C0_E18\",\"type\":\"Infrastructure\",\"mention\":\"Linux computer\"},{\"id\":\"C0_E19\",\"type\":\"Malware Characteristic:Capability\",\"mention\":\"inject keystrokes\"},{\"id\":\"C0_E20\",\"type\":\"Infrastructure\",\"mention\":\"target device\"}],\"relations\":[{\"source\":\"C0_E1\",\"target\":\"C0_E2\",\"relation_type\":\"can exploit\"},{\"source\":\"C0_E2\",\"target\":\"C0_E3\",\"relation_type\":\"affects\"},{\"source\":\"C0_E2\",\"target\":\"C0_E4\",\"relation_type\":\"affects\"},{\"source\":\"C0_E2\",\"target\":\"C0_E5\",\"relation_type\":\"affects\"},{\"source\":\"C0_E2\",\"target\":\"C0_E6\",\"relation_type\":\"affects\"},{\"source\":\"C0_E7\",\"target\":\"C0_E8\",\"relation_type\":\"allows\"},{\"source\":\"C0_E8\",\"target\":\"C0_E9\",\"relation_type\":\"controls\"},{\"source\":\"C0_E9\",\"target\":\"C0_E10\",\"relation_type\":\"performs\"},{\"source\":\"C0_E11\",\"target\":\"C0_E7\",\"relation_type\":\"is\"},{\"source\":\"C0_E11\",\"target\":\"C0_E12\",\"relation_type\":\"exists in\"},{\"source\":\"C0_E2\",\"target\":\"C0_E13\",\"relation_type\":\"works by\"},{\"source\":\"C0_E1\",\"target\":\"C0_E14\",\"relation_type\":\"pairs with\"},{\"source\":\"C0_E8\",\"target\":\"C0_E15\",\"relation_type\":\"pairs\"},{\"source\":\"C0_E15\",\"target\":\"C0_E16\",\"relation_type\":\"paired with\"},{\"source\":\"C0_E15\",\"target\":\"C0_E17\",\"relation_type\":\"implemented as\"},{\"source\":\"C0_E17\",\"target\":\"C0_E18\",\"relation_type\":\"runs on\"},{\"source\":\"C0_E8\",\"target\":\"C0_E19\",\"relation_type\":\"can inject\"},{\"source\":\"C0_E19\",\"target\":\"C0_E20\",\"relation_type\":\"targets\"}]}",
+   "parse_error": null
+  }
+ ]
+}

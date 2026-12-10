@@ -1,0 +1,1084 @@
+{
+ "text": "Conti can arrive in the system through BazarLoader, which is delivered via phishing emails containing a Google Drive link that downloads the malware.Alternatively, the ransomware can arrive via exploiting the the FortiGate firewall vulnerabilities CVE-2018-13379 and CVE-2018-13374. After successfully exploiting the application, the ransomware deploys Cobalt Strike to gain a foothold on the system. Conti can also arrive as a result of the exploitation of the ProxyShell Microsoft Exchange vulnerabilities. The Conti group uses tools such as Whoami, Nltest, and Net. These tools give the operators information about where they are in the system, and what rights and permissions they have. Since the operators employ double extortion tactics, they actively look for files to exfiltrate in the discovery stage. The threat actors use tools such as ShareFinder to identify the shares needed for exfiltration and ransomware deployment. Although the group mostly relies on finding the domain admin credentials to gain full access to the domain, they may also use a couple of exploits like Zerologon (CVE-2020-1472) and PrintNightmare (CVE-2021-1675), to elevate their privilege and further strengthen their foothold in the network.",
+ "IE": {
+  "triplets": [
+   {
+    "subject": "Conti (Malware)",
+    "relation": "arrives through",
+    "object": "BazarLoader (Malware)"
+   },
+   {
+    "subject": "BazarLoader (Malware)",
+    "relation": "delivered via",
+    "object": "phishing emails (Attack Pattern)"
+   },
+   {
+    "subject": "phishing emails (Attack Pattern)",
+    "relation": "contain",
+    "object": "Google Drive link (Indicator Type)"
+   },
+   {
+    "subject": "Conti (Malware)",
+    "relation": "exploits",
+    "object": "CVE-2018-13379 (Vulnerability)"
+   },
+   {
+    "subject": "Conti (Malware)",
+    "relation": "exploits",
+    "object": "CVE-2018-13374 (Vulnerability)"
+   },
+   {
+    "subject": "CVE-2018-13379 (Vulnerability)",
+    "relation": "affects",
+    "object": "FortiGate firewall (Application)"
+   },
+   {
+    "subject": "CVE-2018-13374 (Vulnerability)",
+    "relation": "affects",
+    "object": "FortiGate firewall (Application)"
+   },
+   {
+    "subject": "Conti (Malware)",
+    "relation": "deploys",
+    "object": "Cobalt Strike (Malware)"
+   },
+   {
+    "subject": "Conti (Malware)",
+    "relation": "arrives via exploitation of",
+    "object": "ProxyShell (Vulnerability)"
+   },
+   {
+    "subject": "ProxyShell (Vulnerability)",
+    "relation": "affects",
+    "object": "Microsoft Exchange (Application)"
+   },
+   {
+    "subject": "Conti group (Threat Actor)",
+    "relation": "uses",
+    "object": "Whoami (Application)"
+   },
+   {
+    "subject": "Conti group (Threat Actor)",
+    "relation": "uses",
+    "object": "Nltest (Application)"
+   },
+   {
+    "subject": "Conti group (Threat Actor)",
+    "relation": "uses",
+    "object": "Net (Application)"
+   },
+   {
+    "subject": "Conti group (Threat Actor)",
+    "relation": "employs",
+    "object": "double extortion (Attack Pattern)"
+   },
+   {
+    "subject": "Conti group (Threat Actor)",
+    "relation": "performs",
+    "object": "data exfiltration (Attack Pattern)"
+   },
+   {
+    "subject": "Conti group (Threat Actor)",
+    "relation": "uses",
+    "object": "ShareFinder (Application)"
+   },
+   {
+    "subject": "ShareFinder (Application)",
+    "relation": "identifies shares for",
+    "object": "data exfiltration (Attack Pattern)"
+   },
+   {
+    "subject": "Conti group (Threat Actor)",
+    "relation": "relies on finding",
+    "object": "domain admin credentials (System Feature)"
+   },
+   {
+    "subject": "Conti group (Threat Actor)",
+    "relation": "exploits",
+    "object": "Zerologon (Vulnerability)"
+   },
+   {
+    "subject": "Zerologon (Vulnerability)",
+    "relation": "is tracked as",
+    "object": "CVE-2020-1472 (Vulnerability)"
+   },
+   {
+    "subject": "Conti group (Threat Actor)",
+    "relation": "exploits",
+    "object": "PrintNightmare (Vulnerability)"
+   },
+   {
+    "subject": "PrintNightmare (Vulnerability)",
+    "relation": "is tracked as",
+    "object": "CVE-2021-1675 (Vulnerability)"
+   },
+   {
+    "subject": "Conti group (Threat Actor)",
+    "relation": "performs",
+    "object": "privilege escalation (Attack Pattern)"
+   },
+   {
+    "subject": "Conti group (Threat Actor)",
+    "relation": "uses",
+    "object": "Conti (Malware)"
+   }
+  ],
+  "triples_count": 24,
+  "model_usage": {
+   "model": "anthropic/claude-opus-5-5",
+   "input": {
+    "tokens": 5035,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 1166,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 6201,
+    "cost": 0
+   }
+  },
+  "response_time": 10.149426221847534,
+  "Prompt": {
+   "prompt_template": "ie.jinja",
+   "demo_retriever": "kNN",
+   "demos": [
+    [
+     "in-depth-look-at-yanluowang-ransomware.json",
+     0.1194595057943008
+    ],
+    [
+     "new-ransomware-strains-cryptnet-mallox-and-xollam.json",
+     0.14254591748673315
+    ],
+    [
+     "black-basta-bl00dy-ransomware-exploiting-recent-screenconnect-flaws.json",
+     0.14347920312156057
+    ]
+   ],
+   "demo_number": 3,
+   "permutation": "asc"
+  }
+ },
+ "ET": {
+  "typed_triplets": [
+   {
+    "subject": {
+     "text": "Conti (Malware)",
+     "class": "Malware"
+    },
+    "relation": "arrives through",
+    "object": {
+     "text": "BazarLoader (Malware)",
+     "class": "Malware"
+    }
+   },
+   {
+    "subject": {
+     "text": "BazarLoader (Malware)",
+     "class": "Malware"
+    },
+    "relation": "delivered via",
+    "object": {
+     "text": "phishing emails (Attack Pattern)",
+     "class": "Indicator:Email"
+    }
+   },
+   {
+    "subject": {
+     "text": "phishing emails (Attack Pattern)",
+     "class": "Indicator:Email"
+    },
+    "relation": "contain",
+    "object": {
+     "text": "Google Drive link (Indicator Type)",
+     "class": "Indicator:URL"
+    }
+   },
+   {
+    "subject": {
+     "text": "Conti (Malware)",
+     "class": "Malware"
+    },
+    "relation": "exploits",
+    "object": {
+     "text": "CVE-2018-13379 (Vulnerability)",
+     "class": "Vulnerability"
+    }
+   },
+   {
+    "subject": {
+     "text": "Conti (Malware)",
+     "class": "Malware"
+    },
+    "relation": "exploits",
+    "object": {
+     "text": "CVE-2018-13374 (Vulnerability)",
+     "class": "Vulnerability"
+    }
+   },
+   {
+    "subject": {
+     "text": "CVE-2018-13379 (Vulnerability)",
+     "class": "Vulnerability"
+    },
+    "relation": "affects",
+    "object": {
+     "text": "FortiGate firewall (Application)",
+     "class": "Infrastructure"
+    }
+   },
+   {
+    "subject": {
+     "text": "CVE-2018-13374 (Vulnerability)",
+     "class": "Vulnerability"
+    },
+    "relation": "affects",
+    "object": {
+     "text": "FortiGate firewall (Application)",
+     "class": "Infrastructure"
+    }
+   },
+   {
+    "subject": {
+     "text": "Conti (Malware)",
+     "class": "Malware"
+    },
+    "relation": "deploys",
+    "object": {
+     "text": "Cobalt Strike (Malware)",
+     "class": "Tool"
+    }
+   },
+   {
+    "subject": {
+     "text": "Conti (Malware)",
+     "class": "Malware"
+    },
+    "relation": "arrives via exploitation of",
+    "object": {
+     "text": "ProxyShell (Vulnerability)",
+     "class": "Vulnerability"
+    }
+   },
+   {
+    "subject": {
+     "text": "ProxyShell (Vulnerability)",
+     "class": "Vulnerability"
+    },
+    "relation": "affects",
+    "object": {
+     "text": "Microsoft Exchange (Application)",
+     "class": "Infrastructure"
+    }
+   },
+   {
+    "subject": {
+     "text": "Conti group (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "uses",
+    "object": {
+     "text": "Whoami (Application)",
+     "class": "Tool"
+    }
+   },
+   {
+    "subject": {
+     "text": "Conti group (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "uses",
+    "object": {
+     "text": "Nltest (Application)",
+     "class": "Tool"
+    }
+   },
+   {
+    "subject": {
+     "text": "Conti group (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "uses",
+    "object": {
+     "text": "Net (Application)",
+     "class": "Tool"
+    }
+   },
+   {
+    "subject": {
+     "text": "Conti group (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "employs",
+    "object": {
+     "text": "double extortion (Attack Pattern)",
+     "class": "Malware Characteristic:Behavior"
+    }
+   },
+   {
+    "subject": {
+     "text": "Conti group (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "performs",
+    "object": {
+     "text": "data exfiltration (Attack Pattern)",
+     "class": "Malware Characteristic:Behavior"
+    }
+   },
+   {
+    "subject": {
+     "text": "Conti group (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "uses",
+    "object": {
+     "text": "ShareFinder (Application)",
+     "class": "Tool"
+    }
+   },
+   {
+    "subject": {
+     "text": "ShareFinder (Application)",
+     "class": "Tool"
+    },
+    "relation": "identifies shares for",
+    "object": {
+     "text": "data exfiltration (Attack Pattern)",
+     "class": "Malware Characteristic:Behavior"
+    }
+   },
+   {
+    "subject": {
+     "text": "Conti group (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "relies on finding",
+    "object": {
+     "text": "domain admin credentials (System Feature)",
+     "class": "Credential"
+    }
+   },
+   {
+    "subject": {
+     "text": "Conti group (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "exploits",
+    "object": {
+     "text": "Zerologon (Vulnerability)",
+     "class": "Vulnerability"
+    }
+   },
+   {
+    "subject": {
+     "text": "Zerologon (Vulnerability)",
+     "class": "Vulnerability"
+    },
+    "relation": "is tracked as",
+    "object": {
+     "text": "CVE-2020-1472 (Vulnerability)",
+     "class": "Vulnerability"
+    }
+   },
+   {
+    "subject": {
+     "text": "Conti group (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "exploits",
+    "object": {
+     "text": "PrintNightmare (Vulnerability)",
+     "class": "Vulnerability"
+    }
+   },
+   {
+    "subject": {
+     "text": "PrintNightmare (Vulnerability)",
+     "class": "Vulnerability"
+    },
+    "relation": "is tracked as",
+    "object": {
+     "text": "CVE-2021-1675 (Vulnerability)",
+     "class": "Vulnerability"
+    }
+   },
+   {
+    "subject": {
+     "text": "Conti group (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "performs",
+    "object": {
+     "text": "privilege escalation (Attack Pattern)",
+     "class": "Malware Characteristic:Behavior"
+    }
+   },
+   {
+    "subject": {
+     "text": "Conti group (Threat Actor)",
+     "class": "Attacker"
+    },
+    "relation": "uses",
+    "object": {
+     "text": "Conti (Malware)",
+     "class": "Malware"
+    }
+   }
+  ],
+  "response_time": 16.858052968978882,
+  "model_usage": {
+   "model": "anthropic/claude-opus-5-5",
+   "input": {
+    "tokens": 3395,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 2409,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 5804,
+    "cost": 0
+   }
+  }
+ },
+ "EA": {
+  "aligned_triplets": [
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Conti (Malware)",
+     "mention_class": "Malware",
+     "entity_id": 0,
+     "mention_merged": [
+      "BazarLoader (Malware)"
+     ],
+     "entity_text": "Conti (Malware)"
+    },
+    "relation": "arrives through",
+    "object": {
+     "mention_id": 1,
+     "mention_text": "BazarLoader (Malware)",
+     "mention_class": "Malware",
+     "entity_id": 0,
+     "mention_merged": [
+      "Conti (Malware)"
+     ],
+     "entity_text": "Conti (Malware)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 1,
+     "mention_text": "BazarLoader (Malware)",
+     "mention_class": "Malware",
+     "entity_id": 0,
+     "mention_merged": [
+      "Conti (Malware)"
+     ],
+     "entity_text": "Conti (Malware)"
+    },
+    "relation": "delivered via",
+    "object": {
+     "mention_id": 2,
+     "mention_text": "phishing emails (Attack Pattern)",
+     "mention_class": "Indicator:Email",
+     "entity_id": 1,
+     "mention_merged": [],
+     "entity_text": "phishing emails (Attack Pattern)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 2,
+     "mention_text": "phishing emails (Attack Pattern)",
+     "mention_class": "Indicator:Email",
+     "entity_id": 1,
+     "mention_merged": [],
+     "entity_text": "phishing emails (Attack Pattern)"
+    },
+    "relation": "contain",
+    "object": {
+     "mention_id": 3,
+     "mention_text": "Google Drive link (Indicator Type)",
+     "mention_class": "Indicator:URL",
+     "entity_id": 2,
+     "mention_merged": [],
+     "entity_text": "Google Drive link (Indicator Type)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Conti (Malware)",
+     "mention_class": "Malware",
+     "entity_id": 0,
+     "mention_merged": [
+      "BazarLoader (Malware)"
+     ],
+     "entity_text": "Conti (Malware)"
+    },
+    "relation": "exploits",
+    "object": {
+     "mention_id": 4,
+     "mention_text": "CVE-2018-13379 (Vulnerability)",
+     "mention_class": "Vulnerability",
+     "entity_id": 5,
+     "mention_merged": [
+      "CVE-2021-1675 (Vulnerability)",
+      "CVE-2020-1472 (Vulnerability)",
+      "CVE-2018-13374 (Vulnerability)"
+     ],
+     "entity_text": "CVE-2018-13379 (Vulnerability)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Conti (Malware)",
+     "mention_class": "Malware",
+     "entity_id": 0,
+     "mention_merged": [
+      "BazarLoader (Malware)"
+     ],
+     "entity_text": "Conti (Malware)"
+    },
+    "relation": "exploits",
+    "object": {
+     "mention_id": 5,
+     "mention_text": "CVE-2018-13374 (Vulnerability)",
+     "mention_class": "Vulnerability",
+     "entity_id": 5,
+     "mention_merged": [
+      "CVE-2021-1675 (Vulnerability)",
+      "CVE-2020-1472 (Vulnerability)",
+      "CVE-2018-13379 (Vulnerability)"
+     ],
+     "entity_text": "CVE-2018-13379 (Vulnerability)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 4,
+     "mention_text": "CVE-2018-13379 (Vulnerability)",
+     "mention_class": "Vulnerability",
+     "entity_id": 5,
+     "mention_merged": [
+      "CVE-2021-1675 (Vulnerability)",
+      "CVE-2020-1472 (Vulnerability)",
+      "CVE-2018-13374 (Vulnerability)"
+     ],
+     "entity_text": "CVE-2018-13379 (Vulnerability)"
+    },
+    "relation": "affects",
+    "object": {
+     "mention_id": 6,
+     "mention_text": "FortiGate firewall (Application)",
+     "mention_class": "Infrastructure",
+     "entity_id": 6,
+     "mention_merged": [
+      "Microsoft Exchange (Application)"
+     ],
+     "entity_text": "FortiGate firewall (Application)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 5,
+     "mention_text": "CVE-2018-13374 (Vulnerability)",
+     "mention_class": "Vulnerability",
+     "entity_id": 5,
+     "mention_merged": [
+      "CVE-2021-1675 (Vulnerability)",
+      "CVE-2020-1472 (Vulnerability)",
+      "CVE-2018-13379 (Vulnerability)"
+     ],
+     "entity_text": "CVE-2018-13379 (Vulnerability)"
+    },
+    "relation": "affects",
+    "object": {
+     "mention_id": 6,
+     "mention_text": "FortiGate firewall (Application)",
+     "mention_class": "Infrastructure",
+     "entity_id": 6,
+     "mention_merged": [
+      "Microsoft Exchange (Application)"
+     ],
+     "entity_text": "FortiGate firewall (Application)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Conti (Malware)",
+     "mention_class": "Malware",
+     "entity_id": 0,
+     "mention_merged": [
+      "BazarLoader (Malware)"
+     ],
+     "entity_text": "Conti (Malware)"
+    },
+    "relation": "deploys",
+    "object": {
+     "mention_id": 7,
+     "mention_text": "Cobalt Strike (Malware)",
+     "mention_class": "Tool",
+     "entity_id": 7,
+     "mention_merged": [],
+     "entity_text": "Cobalt Strike (Malware)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "Conti (Malware)",
+     "mention_class": "Malware",
+     "entity_id": 0,
+     "mention_merged": [
+      "BazarLoader (Malware)"
+     ],
+     "entity_text": "Conti (Malware)"
+    },
+    "relation": "arrives via exploitation of",
+    "object": {
+     "mention_id": 8,
+     "mention_text": "ProxyShell (Vulnerability)",
+     "mention_class": "Vulnerability",
+     "entity_id": 4,
+     "mention_merged": [
+      "Zerologon (Vulnerability)",
+      "CVE-2020-1472 (Vulnerability)",
+      "CVE-2018-13379 (Vulnerability)",
+      "CVE-2018-13374 (Vulnerability)",
+      "PrintNightmare (Vulnerability)"
+     ],
+     "entity_text": "Zerologon (Vulnerability)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 8,
+     "mention_text": "ProxyShell (Vulnerability)",
+     "mention_class": "Vulnerability",
+     "entity_id": 4,
+     "mention_merged": [
+      "Zerologon (Vulnerability)",
+      "CVE-2020-1472 (Vulnerability)",
+      "CVE-2018-13379 (Vulnerability)",
+      "CVE-2018-13374 (Vulnerability)",
+      "PrintNightmare (Vulnerability)"
+     ],
+     "entity_text": "Zerologon (Vulnerability)"
+    },
+    "relation": "affects",
+    "object": {
+     "mention_id": 9,
+     "mention_text": "Microsoft Exchange (Application)",
+     "mention_class": "Infrastructure",
+     "entity_id": 6,
+     "mention_merged": [
+      "FortiGate firewall (Application)"
+     ],
+     "entity_text": "FortiGate firewall (Application)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 10,
+     "mention_text": "Conti group (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 9,
+     "mention_merged": [],
+     "entity_text": "Conti group (Threat Actor)"
+    },
+    "relation": "uses",
+    "object": {
+     "mention_id": 11,
+     "mention_text": "Whoami (Application)",
+     "mention_class": "Tool",
+     "entity_id": 8,
+     "mention_merged": [
+      "ShareFinder (Application)",
+      "Nltest (Application)",
+      "Net (Application)"
+     ],
+     "entity_text": "ShareFinder (Application)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 10,
+     "mention_text": "Conti group (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 9,
+     "mention_merged": [],
+     "entity_text": "Conti group (Threat Actor)"
+    },
+    "relation": "uses",
+    "object": {
+     "mention_id": 12,
+     "mention_text": "Nltest (Application)",
+     "mention_class": "Tool",
+     "entity_id": 8,
+     "mention_merged": [
+      "ShareFinder (Application)",
+      "Whoami (Application)",
+      "Net (Application)"
+     ],
+     "entity_text": "ShareFinder (Application)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 10,
+     "mention_text": "Conti group (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 9,
+     "mention_merged": [],
+     "entity_text": "Conti group (Threat Actor)"
+    },
+    "relation": "uses",
+    "object": {
+     "mention_id": 13,
+     "mention_text": "Net (Application)",
+     "mention_class": "Tool",
+     "entity_id": 8,
+     "mention_merged": [
+      "ShareFinder (Application)",
+      "Whoami (Application)",
+      "Nltest (Application)"
+     ],
+     "entity_text": "ShareFinder (Application)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 10,
+     "mention_text": "Conti group (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 9,
+     "mention_merged": [],
+     "entity_text": "Conti group (Threat Actor)"
+    },
+    "relation": "employs",
+    "object": {
+     "mention_id": 14,
+     "mention_text": "double extortion (Attack Pattern)",
+     "mention_class": "Malware Characteristic:Behavior",
+     "entity_id": 10,
+     "mention_merged": [
+      "privilege escalation (Attack Pattern)",
+      "data exfiltration (Attack Pattern)"
+     ],
+     "entity_text": "data exfiltration (Attack Pattern)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 10,
+     "mention_text": "Conti group (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 9,
+     "mention_merged": [],
+     "entity_text": "Conti group (Threat Actor)"
+    },
+    "relation": "performs",
+    "object": {
+     "mention_id": 15,
+     "mention_text": "data exfiltration (Attack Pattern)",
+     "mention_class": "Malware Characteristic:Behavior",
+     "entity_id": 10,
+     "mention_merged": [
+      "privilege escalation (Attack Pattern)",
+      "double extortion (Attack Pattern)"
+     ],
+     "entity_text": "data exfiltration (Attack Pattern)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 10,
+     "mention_text": "Conti group (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 9,
+     "mention_merged": [],
+     "entity_text": "Conti group (Threat Actor)"
+    },
+    "relation": "uses",
+    "object": {
+     "mention_id": 16,
+     "mention_text": "ShareFinder (Application)",
+     "mention_class": "Tool",
+     "entity_id": 8,
+     "mention_merged": [
+      "Whoami (Application)",
+      "Nltest (Application)",
+      "Net (Application)"
+     ],
+     "entity_text": "ShareFinder (Application)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 16,
+     "mention_text": "ShareFinder (Application)",
+     "mention_class": "Tool",
+     "entity_id": 8,
+     "mention_merged": [
+      "Whoami (Application)",
+      "Nltest (Application)",
+      "Net (Application)"
+     ],
+     "entity_text": "ShareFinder (Application)"
+    },
+    "relation": "identifies shares for",
+    "object": {
+     "mention_id": 15,
+     "mention_text": "data exfiltration (Attack Pattern)",
+     "mention_class": "Malware Characteristic:Behavior",
+     "entity_id": 10,
+     "mention_merged": [
+      "privilege escalation (Attack Pattern)",
+      "double extortion (Attack Pattern)"
+     ],
+     "entity_text": "data exfiltration (Attack Pattern)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 10,
+     "mention_text": "Conti group (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 9,
+     "mention_merged": [],
+     "entity_text": "Conti group (Threat Actor)"
+    },
+    "relation": "relies on finding",
+    "object": {
+     "mention_id": 17,
+     "mention_text": "domain admin credentials (System Feature)",
+     "mention_class": "Credential",
+     "entity_id": 11,
+     "mention_merged": [],
+     "entity_text": "domain admin credentials (System Feature)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 10,
+     "mention_text": "Conti group (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 9,
+     "mention_merged": [],
+     "entity_text": "Conti group (Threat Actor)"
+    },
+    "relation": "exploits",
+    "object": {
+     "mention_id": 18,
+     "mention_text": "Zerologon (Vulnerability)",
+     "mention_class": "Vulnerability",
+     "entity_id": 4,
+     "mention_merged": [
+      "CVE-2020-1472 (Vulnerability)",
+      "CVE-2018-13379 (Vulnerability)",
+      "CVE-2018-13374 (Vulnerability)",
+      "PrintNightmare (Vulnerability)",
+      "ProxyShell (Vulnerability)"
+     ],
+     "entity_text": "Zerologon (Vulnerability)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 18,
+     "mention_text": "Zerologon (Vulnerability)",
+     "mention_class": "Vulnerability",
+     "entity_id": 4,
+     "mention_merged": [
+      "CVE-2020-1472 (Vulnerability)",
+      "CVE-2018-13379 (Vulnerability)",
+      "CVE-2018-13374 (Vulnerability)",
+      "PrintNightmare (Vulnerability)",
+      "ProxyShell (Vulnerability)"
+     ],
+     "entity_text": "Zerologon (Vulnerability)"
+    },
+    "relation": "is tracked as",
+    "object": {
+     "mention_id": 19,
+     "mention_text": "CVE-2020-1472 (Vulnerability)",
+     "mention_class": "Vulnerability",
+     "entity_id": 5,
+     "mention_merged": [
+      "CVE-2021-1675 (Vulnerability)",
+      "CVE-2018-13379 (Vulnerability)",
+      "CVE-2018-13374 (Vulnerability)"
+     ],
+     "entity_text": "CVE-2018-13379 (Vulnerability)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 10,
+     "mention_text": "Conti group (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 9,
+     "mention_merged": [],
+     "entity_text": "Conti group (Threat Actor)"
+    },
+    "relation": "exploits",
+    "object": {
+     "mention_id": 20,
+     "mention_text": "PrintNightmare (Vulnerability)",
+     "mention_class": "Vulnerability",
+     "entity_id": 4,
+     "mention_merged": [
+      "Zerologon (Vulnerability)",
+      "CVE-2020-1472 (Vulnerability)",
+      "CVE-2018-13379 (Vulnerability)",
+      "CVE-2018-13374 (Vulnerability)",
+      "ProxyShell (Vulnerability)"
+     ],
+     "entity_text": "Zerologon (Vulnerability)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 20,
+     "mention_text": "PrintNightmare (Vulnerability)",
+     "mention_class": "Vulnerability",
+     "entity_id": 4,
+     "mention_merged": [
+      "Zerologon (Vulnerability)",
+      "CVE-2020-1472 (Vulnerability)",
+      "CVE-2018-13379 (Vulnerability)",
+      "CVE-2018-13374 (Vulnerability)",
+      "ProxyShell (Vulnerability)"
+     ],
+     "entity_text": "Zerologon (Vulnerability)"
+    },
+    "relation": "is tracked as",
+    "object": {
+     "mention_id": 21,
+     "mention_text": "CVE-2021-1675 (Vulnerability)",
+     "mention_class": "Vulnerability",
+     "entity_id": 5,
+     "mention_merged": [
+      "CVE-2020-1472 (Vulnerability)",
+      "CVE-2018-13379 (Vulnerability)",
+      "CVE-2018-13374 (Vulnerability)"
+     ],
+     "entity_text": "CVE-2018-13379 (Vulnerability)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 10,
+     "mention_text": "Conti group (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 9,
+     "mention_merged": [],
+     "entity_text": "Conti group (Threat Actor)"
+    },
+    "relation": "performs",
+    "object": {
+     "mention_id": 22,
+     "mention_text": "privilege escalation (Attack Pattern)",
+     "mention_class": "Malware Characteristic:Behavior",
+     "entity_id": 10,
+     "mention_merged": [
+      "double extortion (Attack Pattern)",
+      "data exfiltration (Attack Pattern)"
+     ],
+     "entity_text": "data exfiltration (Attack Pattern)"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 10,
+     "mention_text": "Conti group (Threat Actor)",
+     "mention_class": "Attacker",
+     "entity_id": 9,
+     "mention_merged": [],
+     "entity_text": "Conti group (Threat Actor)"
+    },
+    "relation": "uses",
+    "object": {
+     "mention_id": 0,
+     "mention_text": "Conti (Malware)",
+     "mention_class": "Malware",
+     "entity_id": 0,
+     "mention_merged": [
+      "BazarLoader (Malware)"
+     ],
+     "entity_text": "Conti (Malware)"
+    }
+   }
+  ],
+  "mentions_num": 23,
+  "entity_num": 12,
+  "model_usage": {
+   "model": "gpt-4.1",
+   "input": {
+    "tokens": 174,
+    "cost": 0.000348
+   },
+   "output": {
+    "tokens": 0,
+    "cost": 0.0
+   },
+   "total": {
+    "tokens": 174,
+    "cost": 0.000348
+   }
+  },
+  "response_time": 0.9899940490722656
+ },
+ "LP": {
+  "predicted_links": [],
+  "response_time": 0,
+  "model_usage": {
+   "model": "anthropic/claude-opus-5-5",
+   "input": {
+    "tokens": 0,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 0,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 0,
+    "cost": 0
+   }
+  },
+  "topic_node": {
+   "mention_id": 10,
+   "mention_text": "Conti group (Threat Actor)",
+   "mention_class": "Attacker",
+   "entity_id": 9,
+   "mention_merged": [],
+   "entity_text": "Conti group (Threat Actor)"
+  },
+  "main_nodes": [],
+  "subgraphs": [
+   [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  ],
+  "subgraph_num": 1
+ }
+}

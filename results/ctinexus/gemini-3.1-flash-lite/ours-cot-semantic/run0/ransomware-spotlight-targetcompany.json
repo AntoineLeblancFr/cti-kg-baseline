@@ -1,0 +1,494 @@
+{
+ "nodes": [
+  {
+   "id": "G1",
+   "type": "Attacker",
+   "mentions": [
+    "TargetCompany"
+   ]
+  },
+  {
+   "id": "G2",
+   "type": "Malware",
+   "mentions": [
+    "ransomware"
+   ]
+  },
+  {
+   "id": "G3",
+   "type": "Malware Characteristic:Feature",
+   "mentions": [
+    "encryption algorithm"
+   ]
+  },
+  {
+   "id": "G4",
+   "type": "Malware Characteristic:Feature",
+   "mentions": [
+    "decryptor characteristics"
+   ]
+  },
+  {
+   "id": "G5",
+   "type": "Malware Characteristic:Feature",
+   "mentions": [
+    "file name extensions"
+   ]
+  },
+  {
+   "id": "G6",
+   "type": "Malware Characteristic:Variants",
+   "mentions": [
+    "earlier variants",
+    "later variants"
+   ]
+  },
+  {
+   "id": "G7",
+   "type": "Indicator:URL",
+   "mentions": [
+    ".onion"
+   ]
+  },
+  {
+   "id": "G8",
+   "type": "Indicator:File",
+   "mentions": [
+    "How to decrypt files.txt"
+   ]
+  },
+  {
+   "id": "G9",
+   "type": "Attacker",
+   "mentions": [
+    "Fargo"
+   ]
+  },
+  {
+   "id": "G10",
+   "type": "Indicator:File",
+   "mentions": [
+    ".mallox"
+   ]
+  },
+  {
+   "id": "G11",
+   "type": "Indicator:File",
+   "mentions": [
+    ".xollam"
+   ]
+  },
+  {
+   "id": "G12",
+   "type": "Malware Characteristic:Feature",
+   "mentions": [
+    "Chacha20"
+   ]
+  },
+  {
+   "id": "G13",
+   "type": "Malware Characteristic:Feature",
+   "mentions": [
+    "Curve 25519"
+   ]
+  },
+  {
+   "id": "G14",
+   "type": "Malware Characteristic:Feature",
+   "mentions": [
+    "AES-128"
+   ]
+  },
+  {
+   "id": "G15",
+   "type": "Infrastructure",
+   "mentions": [
+    "data leak site"
+   ]
+  },
+  {
+   "id": "G16",
+   "type": "Infrastructure",
+   "mentions": [
+    "Mallox"
+   ]
+  },
+  {
+   "id": "G17",
+   "type": "Indicator:File",
+   "mentions": [
+    "HOW TO RECOVER! !.txt"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "G1",
+   "target": "G2",
+   "relation": "uses",
+   "chunk": 0,
+   "source_surface": "TargetCompany",
+   "target_surface": "ransomware"
+  },
+  {
+   "source": "G2",
+   "target": "G3",
+   "relation": "entails change in",
+   "chunk": 0,
+   "source_surface": "ransomware",
+   "target_surface": "encryption algorithm"
+  },
+  {
+   "source": "G2",
+   "target": "G4",
+   "relation": "entails change in",
+   "chunk": 0,
+   "source_surface": "ransomware",
+   "target_surface": "decryptor characteristics"
+  },
+  {
+   "source": "G2",
+   "target": "G5",
+   "relation": "entails change in",
+   "chunk": 0,
+   "source_surface": "ransomware",
+   "target_surface": "file name extensions"
+  },
+  {
+   "source": "G6",
+   "target": "G7",
+   "relation": "provided",
+   "chunk": 0,
+   "source_surface": "earlier variants",
+   "target_surface": ".onion"
+  },
+  {
+   "source": "G6",
+   "target": "G8",
+   "relation": "dropped",
+   "chunk": 0,
+   "source_surface": "earlier variants",
+   "target_surface": "How to decrypt files.txt"
+  },
+  {
+   "source": "G1",
+   "target": "G9",
+   "relation": "was known as",
+   "chunk": 0,
+   "source_surface": "TargetCompany",
+   "target_surface": "Fargo"
+  },
+  {
+   "source": "G2",
+   "target": "G10",
+   "relation": "uses",
+   "chunk": 0,
+   "source_surface": "ransomware",
+   "target_surface": ".mallox"
+  },
+  {
+   "source": "G2",
+   "target": "G11",
+   "relation": "uses",
+   "chunk": 0,
+   "source_surface": "ransomware",
+   "target_surface": ".xollam"
+  },
+  {
+   "source": "G6",
+   "target": "G12",
+   "relation": "uses",
+   "chunk": 0,
+   "source_surface": "later variants",
+   "target_surface": "Chacha20"
+  },
+  {
+   "source": "G6",
+   "target": "G13",
+   "relation": "uses",
+   "chunk": 0,
+   "source_surface": "later variants",
+   "target_surface": "Curve 25519"
+  },
+  {
+   "source": "G6",
+   "target": "G14",
+   "relation": "uses",
+   "chunk": 0,
+   "source_surface": "later variants",
+   "target_surface": "AES-128"
+  },
+  {
+   "source": "G1",
+   "target": "G15",
+   "relation": "established",
+   "chunk": 0,
+   "source_surface": "TargetCompany",
+   "target_surface": "data leak site"
+  },
+  {
+   "source": "G15",
+   "target": "G16",
+   "relation": "named",
+   "chunk": 0,
+   "source_surface": "data leak site",
+   "target_surface": "Mallox"
+  },
+  {
+   "source": "G6",
+   "target": "G17",
+   "relation": "dropped",
+   "chunk": 0,
+   "source_surface": "later variants",
+   "target_surface": "HOW TO RECOVER! !.txt"
+  }
+ ],
+ "triples": [
+  {
+   "subject": "TargetCompany",
+   "relation": "uses",
+   "object": "ransomware",
+   "subject_surface": "TargetCompany",
+   "object_surface": "ransomware",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    "ransomware"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Malware"
+  },
+  {
+   "subject": "ransomware",
+   "relation": "entails change in",
+   "object": "encryption algorithm",
+   "subject_surface": "ransomware",
+   "object_surface": "encryption algorithm",
+   "subject_mentions": [
+    "ransomware"
+   ],
+   "object_mentions": [
+    "encryption algorithm"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic:Feature"
+  },
+  {
+   "subject": "ransomware",
+   "relation": "entails change in",
+   "object": "decryptor characteristics",
+   "subject_surface": "ransomware",
+   "object_surface": "decryptor characteristics",
+   "subject_mentions": [
+    "ransomware"
+   ],
+   "object_mentions": [
+    "decryptor characteristics"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic:Feature"
+  },
+  {
+   "subject": "ransomware",
+   "relation": "entails change in",
+   "object": "file name extensions",
+   "subject_surface": "ransomware",
+   "object_surface": "file name extensions",
+   "subject_mentions": [
+    "ransomware"
+   ],
+   "object_mentions": [
+    "file name extensions"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic:Feature"
+  },
+  {
+   "subject": "earlier variants",
+   "relation": "provided",
+   "object": ".onion",
+   "subject_surface": "earlier variants",
+   "object_surface": ".onion",
+   "subject_mentions": [
+    "earlier variants",
+    "later variants"
+   ],
+   "object_mentions": [
+    ".onion"
+   ],
+   "subject_type": "Malware Characteristic:Variants",
+   "object_type": "Indicator:URL"
+  },
+  {
+   "subject": "earlier variants",
+   "relation": "dropped",
+   "object": "How to decrypt files.txt",
+   "subject_surface": "earlier variants",
+   "object_surface": "How to decrypt files.txt",
+   "subject_mentions": [
+    "earlier variants",
+    "later variants"
+   ],
+   "object_mentions": [
+    "How to decrypt files.txt"
+   ],
+   "subject_type": "Malware Characteristic:Variants",
+   "object_type": "Indicator:File"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "was known as",
+   "object": "Fargo",
+   "subject_surface": "TargetCompany",
+   "object_surface": "Fargo",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    "Fargo"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Attacker"
+  },
+  {
+   "subject": "ransomware",
+   "relation": "uses",
+   "object": ".mallox",
+   "subject_surface": "ransomware",
+   "object_surface": ".mallox",
+   "subject_mentions": [
+    "ransomware"
+   ],
+   "object_mentions": [
+    ".mallox"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Indicator:File"
+  },
+  {
+   "subject": "ransomware",
+   "relation": "uses",
+   "object": ".xollam",
+   "subject_surface": "ransomware",
+   "object_surface": ".xollam",
+   "subject_mentions": [
+    "ransomware"
+   ],
+   "object_mentions": [
+    ".xollam"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Indicator:File"
+  },
+  {
+   "subject": "earlier variants",
+   "relation": "uses",
+   "object": "Chacha20",
+   "subject_surface": "later variants",
+   "object_surface": "Chacha20",
+   "subject_mentions": [
+    "earlier variants",
+    "later variants"
+   ],
+   "object_mentions": [
+    "Chacha20"
+   ],
+   "subject_type": "Malware Characteristic:Variants",
+   "object_type": "Malware Characteristic:Feature"
+  },
+  {
+   "subject": "earlier variants",
+   "relation": "uses",
+   "object": "Curve 25519",
+   "subject_surface": "later variants",
+   "object_surface": "Curve 25519",
+   "subject_mentions": [
+    "earlier variants",
+    "later variants"
+   ],
+   "object_mentions": [
+    "Curve 25519"
+   ],
+   "subject_type": "Malware Characteristic:Variants",
+   "object_type": "Malware Characteristic:Feature"
+  },
+  {
+   "subject": "earlier variants",
+   "relation": "uses",
+   "object": "AES-128",
+   "subject_surface": "later variants",
+   "object_surface": "AES-128",
+   "subject_mentions": [
+    "earlier variants",
+    "later variants"
+   ],
+   "object_mentions": [
+    "AES-128"
+   ],
+   "subject_type": "Malware Characteristic:Variants",
+   "object_type": "Malware Characteristic:Feature"
+  },
+  {
+   "subject": "TargetCompany",
+   "relation": "established",
+   "object": "data leak site",
+   "subject_surface": "TargetCompany",
+   "object_surface": "data leak site",
+   "subject_mentions": [
+    "TargetCompany"
+   ],
+   "object_mentions": [
+    "data leak site"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Infrastructure"
+  },
+  {
+   "subject": "data leak site",
+   "relation": "named",
+   "object": "Mallox",
+   "subject_surface": "data leak site",
+   "object_surface": "Mallox",
+   "subject_mentions": [
+    "data leak site"
+   ],
+   "object_mentions": [
+    "Mallox"
+   ],
+   "subject_type": "Infrastructure",
+   "object_type": "Infrastructure"
+  },
+  {
+   "subject": "earlier variants",
+   "relation": "dropped",
+   "object": "HOW TO RECOVER! !.txt",
+   "subject_surface": "later variants",
+   "object_surface": "HOW TO RECOVER! !.txt",
+   "subject_mentions": [
+    "earlier variants",
+    "later variants"
+   ],
+   "object_mentions": [
+    "HOW TO RECOVER! !.txt"
+   ],
+   "subject_type": "Malware Characteristic:Variants",
+   "object_type": "Indicator:File"
+  }
+ ],
+ "merge_stats": {
+  "removed_by_cleaner": 0,
+  "similarity_backend": "basel/ATTACK-BERT"
+ },
+ "doc": "ransomware-spotlight-targetcompany",
+ "n_chunks": 1,
+ "parse_failures": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "In an interview in January 2023, threat actors behind TargetCompany clarified that each major update of the ransomware entailed a change in the encryption algorithm and different decryptor characteristics. These are accompanied by a change in file name extensions, hence the evolution of names by which the ransomware group is known. We will discuss this evolution further in our blog entry. TargetCompany's earlier variants provided a “.onion” contact site for negotiations and dropped ransom notes named How to decrypt files.txt. Meanwhile, later variants of the TargetCompany ransomware no longer use the name of the targeted enterprise as file name extensions. In mid- to late 2022, the group was given the name Fargo due to the extension that it added to its encrypted files in that period. Other extensions used by the ransomware group include “.mallox,” and “.xollam.” These later variants were observed using a combination of Chacha20, Curve 25519, and AES-128 algorithms to encrypt the victim's files. The ransomware group eventually established a data leak site under the name Mallox, and later variants dropped ransom notes as HOW TO RECOVER! !.txt.",
+   "raw": "<thinking>\n1.  **Entities**:\n    *   \"TargetCompany\" (Attacker)\n    *   \"ransomware\" (Malware)\n    *   \"encryption algorithm\" (Malware Characteristic:Feature)\n    *   \"decryptor characteristics\" (Malware Characteristic:Feature)\n    *   \"file name extensions\" (Malware Characteristic:Feature)\n    *   \"earlier variants\" (Malware Characteristic:Variants)\n    *   \".onion\" (Indicator:URL)\n    *   \"How to decrypt files.txt\" (Indicator:File)\n    *   \"Fargo\" (Attacker)\n    *   \".mallox\" (Indicator:File)\n    *   \".xollam\" (Indicator:File)\n    *   \"later variants\" (Malware Characteristic:Variants)\n    *   \"Chacha20\" (Malware Characteristic:Feature)\n    *   \"Curve 25519\" (Malware Characteristic:Feature)\n    *   \"AES-128\" (Malware Characteristic:Feature)\n    *   \"data leak site\" (Infrastructure)\n    *   \"Mallox\" (Infrastructure)\n    *   \"HOW TO RECOVER! !.txt\" (Indicator:File)\n\n2.  **Facts**:\n    *   TargetCompany uses ransomware.\n    *   Ransomware updates entail changes in encryption algorithm and decryptor characteristics.\n    *   Updates entail changes in file name extensions.\n    *   Earlier variants provided .onion site and dropped How to decrypt files.txt.\n    *   TargetCompany was known as Fargo in 2022.\n    *   Ransomware uses .mallox and .xollam extensions.\n    *   Later variants use Chacha20, Curve 25519, and AES-128.\n    *   TargetCompany established a data leak site named Mallox.\n    *   Later variants drop HOW TO RECOVER! !.txt.\n\n3.  **Refinement**: Ensure all relations are short predicates and IDs follow the C0_ format.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    { \"id\": \"C0_E1\", \"type\": \"Attacker\", \"mention\": \"TargetCompany\" },\n    { \"id\": \"C0_E2\", \"type\": \"Malware\", \"mention\": \"ransomware\" },\n    { \"id\": \"C0_E3\", \"type\": \"Malware Characteristic:Feature\", \"mention\": \"encryption algorithm\" },\n    { \"id\": \"C0_E4\", \"type\": \"Malware Characteristic:Feature\", \"mention\": \"decryptor characteristics\" },\n    { \"id\": \"C0_E5\", \"type\": \"Malware Characteristic:Feature\", \"mention\": \"file name extensions\" },\n    { \"id\": \"C0_E6\", \"type\": \"Malware Characteristic:Variants\", \"mention\": \"earlier variants\" },\n    { \"id\": \"C0_E7\", \"type\": \"Indicator:URL\", \"mention\": \".onion\" },\n    { \"id\": \"C0_E8\", \"type\": \"Indicator:File\", \"mention\": \"How to decrypt files.txt\" },\n    { \"id\": \"C0_E9\", \"type\": \"Attacker\", \"mention\": \"Fargo\" },\n    { \"id\": \"C0_E10\", \"type\": \"Indicator:File\", \"mention\": \".mallox\" },\n    { \"id\": \"C0_E11\", \"type\": \"Indicator:File\", \"mention\": \".xollam\" },\n    { \"id\": \"C0_E12\", \"type\": \"Malware Characteristic:Variants\", \"mention\": \"later variants\" },\n    { \"id\": \"C0_E13\", \"type\": \"Malware Characteristic:Feature\", \"mention\": \"Chacha20\" },\n    { \"id\": \"C0_E14\", \"type\": \"Malware Characteristic:Feature\", \"mention\": \"Curve 25519\" },\n    { \"id\": \"C0_E15\", \"type\": \"Malware Characteristic:Feature\", \"mention\": \"AES-128\" },\n    { \"id\": \"C0_E16\", \"type\": \"Infrastructure\", \"mention\": \"data leak site\" },\n    { \"id\": \"C0_E17\", \"type\": \"Infrastructure\", \"mention\": \"Mallox\" },\n    { \"id\": \"C0_E18\", \"type\": \"Indicator:File\", \"mention\": \"HOW TO RECOVER! !.txt\" }\n  ],\n  \"relations\": [\n    { \"source\": \"C0_E1\", \"target\": \"C0_E2\", \"relation_type\": \"uses\" },\n    { \"source\": \"C0_E2\", \"target\": \"C0_E3\", \"relation_type\": \"entails change in\" },\n    { \"source\": \"C0_E2\", \"target\": \"C0_E4\", \"relation_type\": \"entails change in\" },\n    { \"source\": \"C0_E2\", \"target\": \"C0_E5\", \"relation_type\": \"entails change in\" },\n    { \"source\": \"C0_E6\", \"target\": \"C0_E7\", \"relation_type\": \"provided\" },\n    { \"source\": \"C0_E6\", \"target\": \"C0_E8\", \"relation_type\": \"dropped\" },\n    { \"source\": \"C0_E1\", \"target\": \"C0_E9\", \"relation_type\": \"was known as\" },\n    { \"source\": \"C0_E2\", \"target\": \"C0_E10\", \"relation_type\": \"uses\" },\n    { \"source\": \"C0_E2\", \"target\": \"C0_E11\", \"relation_type\": \"uses\" },\n    { \"source\": \"C0_E12\", \"target\": \"C0_E13\", \"relation_type\": \"uses\" },\n    { \"source\": \"C0_E12\", \"target\": \"C0_E14\", \"relation_type\": \"uses\" },\n    { \"source\": \"C0_E12\", \"target\": \"C0_E15\", \"relation_type\": \"uses\" },\n    { \"source\": \"C0_E1\", \"target\": \"C0_E16\", \"relation_type\": \"established\" },\n    { \"source\": \"C0_E16\", \"target\": \"C0_E17\", \"relation_type\": \"named\" },\n    { \"source\": \"C0_E12\", \"target\": \"C0_E18\", \"relation_type\": \"dropped\" }\n  ]\n}\n</json>",
+   "parse_error": null
+  }
+ ]
+}

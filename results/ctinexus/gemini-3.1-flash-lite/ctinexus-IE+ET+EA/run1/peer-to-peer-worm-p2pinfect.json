@@ -1,0 +1,167 @@
+{
+ "doc": "peer-to-peer-worm-p2pinfect",
+ "triples": [
+  {
+   "subject": "Unit 42",
+   "relation": "discovered",
+   "object": "P2PInfect",
+   "subject_mentions": [
+    "Unit 42"
+   ],
+   "object_mentions": [
+    "P2PInfect"
+   ],
+   "subject_surface": "Unit 42",
+   "object_surface": "P2PInfect",
+   "subject_type": "Organization",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "P2PInfect",
+   "relation": "is a",
+   "object": "P2P worm",
+   "subject_mentions": [
+    "P2PInfect"
+   ],
+   "object_mentions": [
+    "P2P worm"
+   ],
+   "subject_surface": "P2PInfect",
+   "object_surface": "P2P worm",
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic:Capability",
+   "stage": "EA"
+  },
+  {
+   "subject": "P2PInfect",
+   "relation": "written in",
+   "object": "Rust",
+   "subject_mentions": [
+    "P2PInfect"
+   ],
+   "object_mentions": [
+    "Rust"
+   ],
+   "subject_surface": "P2PInfect",
+   "object_surface": "Rust",
+   "subject_type": "Malware",
+   "object_type": "This entity cannot be classified into any of the existing types",
+   "stage": "EA"
+  },
+  {
+   "subject": "P2PInfect",
+   "relation": "targets",
+   "object": "Redis",
+   "subject_mentions": [
+    "P2PInfect"
+   ],
+   "object_mentions": [
+    "Redis"
+   ],
+   "subject_surface": "P2PInfect",
+   "object_surface": "Redis",
+   "subject_type": "Malware",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "Redis",
+   "relation": "can be run on",
+   "object": "Linux",
+   "subject_mentions": [
+    "Redis"
+   ],
+   "object_mentions": [
+    "Linux",
+    "Windows"
+   ],
+   "subject_surface": "Redis",
+   "object_surface": "Linux",
+   "subject_type": "Exploit Target",
+   "object_type": "Infrastructure",
+   "stage": "EA"
+  },
+  {
+   "subject": "Redis",
+   "relation": "can be run on",
+   "object": "Linux",
+   "subject_mentions": [
+    "Redis"
+   ],
+   "object_mentions": [
+    "Linux",
+    "Windows"
+   ],
+   "subject_surface": "Redis",
+   "object_surface": "Windows",
+   "subject_type": "Exploit Target",
+   "object_type": "Infrastructure",
+   "stage": "EA"
+  },
+  {
+   "subject": "P2PInfect",
+   "relation": "infects",
+   "object": "Redis",
+   "subject_mentions": [
+    "P2PInfect"
+   ],
+   "object_mentions": [
+    "Redis"
+   ],
+   "subject_surface": "P2PInfect",
+   "object_surface": "Redis",
+   "subject_type": "Malware",
+   "object_type": "Exploit Target",
+   "stage": "EA"
+  },
+  {
+   "subject": "P2PInfect",
+   "relation": "exploits",
+   "object": "CVE-2022-0543",
+   "subject_mentions": [
+    "P2PInfect"
+   ],
+   "object_mentions": [
+    "CVE-2022-0543"
+   ],
+   "subject_surface": "P2PInfect",
+   "object_surface": "CVE-2022-0543",
+   "subject_type": "Malware",
+   "object_type": "Vulnerability",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2022-0543",
+   "relation": "is",
+   "object": "Lua sandbox escape vulnerability",
+   "subject_mentions": [
+    "CVE-2022-0543"
+   ],
+   "object_mentions": [
+    "Lua sandbox escape vulnerability"
+   ],
+   "subject_surface": "CVE-2022-0543",
+   "object_surface": "Lua sandbox escape vulnerability",
+   "subject_type": "Vulnerability",
+   "object_type": "Vulnerability",
+   "stage": "EA"
+  },
+  {
+   "subject": "CVE-2022-0543",
+   "relation": "has",
+   "object": "Critical CVSS score of 10.0",
+   "subject_mentions": [
+    "CVE-2022-0543"
+   ],
+   "object_mentions": [
+    "Critical CVSS score of 10.0"
+   ],
+   "subject_surface": "CVE-2022-0543",
+   "object_surface": "Critical CVSS score of 10.0",
+   "subject_type": "Vulnerability",
+   "object_type": "Information",
+   "stage": "EA"
+  }
+ ]
+}

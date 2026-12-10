@@ -1,0 +1,112 @@
+{
+ "doc": "budworm-tool-update-telecoms-govt",
+ "triples": [
+  {
+   "subject": "Budworm",
+   "relation": "also known as",
+   "object": "Budworm",
+   "subject_mentions": [
+    "Budworm",
+    "APT27"
+   ],
+   "object_mentions": [
+    "Budworm",
+    "APT27"
+   ],
+   "subject_surface": "Budworm",
+   "object_surface": "APT27",
+   "subject_type": "Attacker",
+   "object_type": "Attacker",
+   "stage": "EA"
+  },
+  {
+   "subject": "Budworm",
+   "relation": "targeted",
+   "object": "Middle Eastern telecommunications",
+   "subject_mentions": [
+    "Budworm",
+    "APT27"
+   ],
+   "object_mentions": [
+    "Middle Eastern telecommunications",
+    "Asian government"
+   ],
+   "subject_surface": "Budworm",
+   "object_surface": "Middle Eastern telecommunications",
+   "subject_type": "Attacker",
+   "object_type": "Organization",
+   "stage": "EA"
+  },
+  {
+   "subject": "Budworm",
+   "relation": "targeted",
+   "object": "Middle Eastern telecommunications",
+   "subject_mentions": [
+    "Budworm",
+    "APT27"
+   ],
+   "object_mentions": [
+    "Middle Eastern telecommunications",
+    "Asian government"
+   ],
+   "subject_surface": "Budworm",
+   "object_surface": "Asian government",
+   "subject_type": "Attacker",
+   "object_type": "Organization",
+   "stage": "EA"
+  },
+  {
+   "subject": "Budworm",
+   "relation": "deployed",
+   "object": "SysUpdate",
+   "subject_mentions": [
+    "Budworm",
+    "APT27"
+   ],
+   "object_mentions": [
+    "SysUpdate",
+    "backdoor"
+   ],
+   "subject_surface": "Budworm",
+   "object_surface": "SysUpdate",
+   "subject_type": "Attacker",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "SysUpdate",
+   "relation": "is a",
+   "object": "SysUpdate",
+   "subject_mentions": [
+    "SysUpdate",
+    "backdoor"
+   ],
+   "object_mentions": [
+    "SysUpdate",
+    "backdoor"
+   ],
+   "subject_surface": "SysUpdate",
+   "object_surface": "backdoor",
+   "subject_type": "Malware",
+   "object_type": "Malware",
+   "stage": "EA"
+  },
+  {
+   "subject": "Budworm",
+   "relation": "performed",
+   "object": "credential harvesting",
+   "subject_mentions": [
+    "Budworm",
+    "APT27"
+   ],
+   "object_mentions": [
+    "credential harvesting"
+   ],
+   "subject_surface": "Budworm",
+   "object_surface": "credential harvesting",
+   "subject_type": "Attacker",
+   "object_type": "Event",
+   "stage": "EA"
+  }
+ ]
+}

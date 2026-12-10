@@ -1,0 +1,257 @@
+{
+ "nodes": [
+  {
+   "id": "T1566",
+   "mentions": [
+    "emails sent"
+   ]
+  },
+  {
+   "id": "T1204",
+   "mentions": [
+    "Extracting the archive"
+   ]
+  },
+  {
+   "id": "T1083",
+   "mentions": [
+    "first document on the victim’s desktop is opened",
+    "creates a working folder",
+    "Access to the victim’s files"
+   ]
+  },
+  {
+   "id": "T1105",
+   "mentions": [
+    "drop the backdoor",
+    "downloads all its contents",
+    "Download and execution of ntbscan"
+   ]
+  },
+  {
+   "id": "T1059",
+   "mentions": [
+    "execute it",
+    "executes it using the ComSpec environment variable"
+   ]
+  },
+  {
+   "id": "T1567",
+   "mentions": [
+    "download and upload files",
+    "send the attackers the results",
+    "uploading two files to the server",
+    "uploads the results back to the Dropbox drive"
+   ]
+  },
+  {
+   "id": "T1082",
+   "mentions": [
+    "run commands",
+    "executing fingerprinting and reconnaissance commands"
+   ]
+  },
+  {
+   "id": "T1016",
+   "mentions": [
+    "reconnaissance",
+    "obtained using GetAdaptersInfo API",
+    "Execution of Windows built-in networking utility tools"
+   ]
+  },
+  {
+   "id": "T1018",
+   "mentions": [
+    "lateral movement"
+   ]
+  },
+  {
+   "id": "T1027",
+   "mentions": [
+    "obfuscation technique known as “stackstrings”"
+   ]
+  },
+  {
+   "id": "T1102",
+   "mentions": [
+    "backdoor utilizes Dropbox as a C&C server"
+   ]
+  },
+  {
+   "id": "T1547",
+   "mentions": [
+    "setting the HKEY_CURRENT_USER...load registry key"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "T1566",
+   "target": "T1204",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1204",
+   "target": "T1083",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1204",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    0,
+    1
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1567",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1082",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1016",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1018",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1027",
+   "target": "T1102",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1016",
+   "target": "T1102",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1083",
+   "target": "T1567",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1567",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1102",
+   "target": "T1082",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1082",
+   "target": "T1105",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1016",
+   "target": "T1082",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1082",
+   "target": "T1083",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  }
+ ],
+ "merge_stats": {
+  "invalid_technique": 0,
+  "invalid_relation": 0,
+  "self_pair": 0,
+  "dangling": 0
+ },
+ "doc": "r-1107",
+ "n_chunks": 2,
+ "parse_failures": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "Our investigation started with the emails sent from an employee of the Administrative Office of the President in Afghanistan to the employees of the Afghanistan National Security Council (NSC). The email asked the recipient to review the modifications in the document related to the upcoming press conference of the NSC. The email contains a password-protected RAR archive named NSC Press conference.rar . Extracting the archive with the password provided in the email requires user interaction and therefore provides a challenge for some sandbox security solutions. The extracted file, NSC Press conference.exe , acts as a dropper. The content of the lure email suggests that the attached file is the document, hence, to reduce the suspicion of the victim running the executable, the attackers use the simple trick – the first document on the victim’s desktop is opened for the user upon the dropper execution. Whether the dropper found a document to open or not, it will proceed to the next stage – drop the backdoor to C:\\users\\public\\spools.exe and execute it. The backdoor contain narrow capabilities: download and upload files, run commands and send the attackers the results. However short the list, they allow the attackers to upload and execute additional tools for further reconnaissance and lateral movement.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"emails sent from an employee... to the employees\": Phishing delivery -> T1566.\n   - \"Extracting the archive... requires user interaction\": User execution of the malicious file -> T1204.\n   - \"the first document on the victim’s desktop is opened\": File discovery -> T1083.\n   - \"drop the backdoor to C:\\users\\public\\spools.exe\": Ingress tool transfer -> T1105.\n   - \"execute it [the backdoor]\": Command and Scripting Interpreter (as it runs commands) -> T1059.\n   - \"download and upload files\": Exfiltration over web service (implied C2) -> T1567.\n   - \"run commands\": System information discovery (reconnaissance) -> T1082.\n   - \"send the attackers the results\": Exfiltration over web service -> T1567.\n   - \"further reconnaissance\": System network configuration discovery -> T1016.\n   - \"lateral movement\": Remote system discovery -> T1018.\n\n2. Temporal relations:\n   - Phishing leads to user execution: C0_A1 NEXT C0_A2.\n   - Dropper executes and opens document: C0_A2 NEXT C0_A3.\n   - Dropper drops backdoor: C0_A2 NEXT C0_A4.\n   - Backdoor execution: C0_A4 NEXT C0_A5.\n   - Backdoor capabilities (download/upload/run commands): C0_A5 OVERLAP C0_A6, C0_A5 OVERLAP C0_A7, C0_A5 OVERLAP C0_A8.\n   - Reconnaissance and lateral movement: C0_A5 NEXT C0_A9, C0_A5 NEXT C0_A10.\n\n3. Refinement:\n   - C0_A1: T1566 (Phishing)\n   - C0_A2: T1204 (User Execution)\n   - C0_A3: T1083 (File Discovery)\n   - C0_A4: T1105 (Ingress Tool Transfer)\n   - C0_A5: T1059 (Command and Scripting Interpreter)\n   - C0_A6: T1567 (Exfiltration Over Web Service)\n   - C0_A7: T1082 (System Information Discovery)\n   - C0_A8: T1567 (Exfiltration Over Web Service - results)\n   - C0_A9: T1016 (System Network Configuration Discovery)\n   - C0_A10: T1018 (Remote System Discovery)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    { \"id\": \"C0_A1\", \"type\": \"T1566\", \"mention\": \"emails sent\" },\n    { \"id\": \"C0_A2\", \"type\": \"T1204\", \"mention\": \"Extracting the archive\" },\n    { \"id\": \"C0_A3\", \"type\": \"T1083\", \"mention\": \"first document on the victim’s desktop is opened\" },\n    { \"id\": \"C0_A4\", \"type\": \"T1105\", \"mention\": \"drop the backdoor\" },\n    { \"id\": \"C0_A5\", \"type\": \"T1059\", \"mention\": \"execute it\" },\n    { \"id\": \"C0_A6\", \"type\": \"T1567\", \"mention\": \"download and upload files\" },\n    { \"id\": \"C0_A7\", \"type\": \"T1082\", \"mention\": \"run commands\" },\n    { \"id\": \"C0_A8\", \"type\": \"T1567\", \"mention\": \"send the attackers the results\" },\n    { \"id\": \"C0_A9\", \"type\": \"T1016\", \"mention\": \"reconnaissance\" },\n    { \"id\": \"C0_A10\", \"type\": \"T1018\", \"mention\": \"lateral movement\" }\n  ],\n  \"relations\": [\n    { \"source\": \"C0_A1\", \"target\": \"C0_A2\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C0_A2\", \"target\": \"C0_A3\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C0_A2\", \"target\": \"C0_A4\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C0_A4\", \"target\": \"C0_A5\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C0_A5\", \"target\": \"C0_A6\", \"relation_type\": \"OVERLAP\" },\n    { \"source\": \"C0_A5\", \"target\": \"C0_A7\", \"relation_type\": \"OVERLAP\" },\n    { \"source\": \"C0_A5\", \"target\": \"C0_A8\", \"relation_type\": \"OVERLAP\" },\n    { \"source\": \"C0_A5\", \"target\": \"C0_A9\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C0_A5\", \"target\": \"C0_A10\", \"relation_type\": \"NEXT\" }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 1,
+   "text": "However short the list, they allow the attackers to upload and execute additional tools for further reconnaissance and lateral movement. To hide malicious functionality – persistence and C&C communication – from static detections, the malware uses a common obfuscation technique known as “stackstrings” to build wide char strings. The backdoor utilizes Dropbox as a C&C server, by sending and receiving commands written to a specific folder in a specially created Dropbox account, prepared by the attacker before the operation. By using the legitimate Dropbox service for C&C communications, instead of regular dedicated server infrastructure, aids in masking the malicious traffic in the target’s network, as no communication to abnormal websites is taking place. The backdoor uses the Dropbox API with a hardcoded bearer access token and has the ability to download, upload, and execute files. In the initialization stage, the backdoor creates a unique folder for the victim in an attacker-controlled Dropbox account. The folder is named by the victim’s MAC address which is obtained using GetAdaptersInfo API. Locally, the backdoor creates a working folder at C:\\users\\public\\<d> (where <d> is a random integer). It then proceeds by uploading two files to the server: - m-<date>.txt – containing the backdoor execution path - d-<date>.txt – containing the local working folder path. When the attackers need to send a file or command to the victim machine, they place them to the folder named d in the victim’s Dropbox folder. The malware retrieves this folder and downloads all its contents to the working folder. Finally, if the file named c.txt – that contains the attacker command, exists in this working folder, the backdoor executes it using the ComSpec environment variable, which normally points to the command line interpreter (like cmd.exe ), and uploads the results back to the Dropbox drive while deleting the command from the server. The backdoor establishes persistence by setting the HKEY_CURRENT_USER\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Windows\\load registry key to point to its executable. This method is less common than Run or RunOnce keys but achieves its ultimate goal: the program listed in the Load registry value runs when any user logs on. Once the C&C communication is established, the threat actor starts by executing fingerprinting and reconnaissance commands on the machine. In this attack, some of the actions we spotted included: - Download and execution of ntbscan (SHA-1: 90da10004c8f6fafdaa2cf18922670a745564f45 ) – NetBIOS scanner tool widely used by multiple APT actor including the prolific Chinese group APT10 - Execution of Windows built-in networking utility tools - Access to the victim’s files, especially documents located on the Desktop",
+   "raw": "<thinking>\n1. **Actions and Techniques:**\n   - \"upload and execute additional tools\": T1105 (Ingress Tool Transfer)\n   - \"obfuscation technique known as 'stackstrings'\": T1027 (Obfuscated Files or Information)\n   - \"backdoor utilizes Dropbox as a C&C server\": T1102 (Web Service)\n   - \"obtained using GetAdaptersInfo API\": T1016 (System Network Configuration Discovery)\n   - \"backdoor creates a working folder\": T1083 (File and Directory Discovery)\n   - \"uploading two files to the server\": T1567 (Exfiltration Over Web Service)\n   - \"downloads all its contents\": T1105 (Ingress Tool Transfer)\n   - \"executes it using the ComSpec environment variable\": T1059 (Command and Scripting Interpreter)\n   - \"uploads the results back to the Dropbox drive\": T1567 (Exfiltration Over Web Service)\n   - \"setting the HKEY_CURRENT_USER...load registry key\": T1547 (Boot or Logon Autostart Execution)\n   - \"executing fingerprinting and reconnaissance commands\": T1082 (System Information Discovery)\n   - \"Download and execution of ntbscan\": T1105 (Ingress Tool Transfer)\n   - \"Execution of Windows built-in networking utility tools\": T1016 (System Network Configuration Discovery)\n   - \"Access to the victim’s files... on the Desktop\": T1083 (File and Directory Discovery)\n\n2. **Temporal Relations:**\n   - Obfuscation (T1027) is used to hide the backdoor (T1102): OVERLAP.\n   - GetAdaptersInfo (T1016) is used to name the folder: OVERLAP.\n   - Uploading files (T1567) happens after creating the working folder (T1083): NEXT.\n   - Downloading contents (T1105) happens before executing commands (T1059): NEXT.\n   - Executing commands (T1059) happens before uploading results (T1567): NEXT.\n   - Fingerprinting (T1082) happens after C&C is established (T1102): NEXT.\n   - Downloading ntbscan (T1105) is part of the reconnaissance phase: CONCURRENT with T1082.\n\n3. **Refinement:**\n   - Ensure all techniques are in the allowed list.\n   - Ensure relations are logical based on the text.\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    { \"id\": \"C1_A1\", \"type\": \"T1027\", \"mention\": \"obfuscation technique known as “stackstrings”\" },\n    { \"id\": \"C1_A2\", \"type\": \"T1102\", \"mention\": \"backdoor utilizes Dropbox as a C&C server\" },\n    { \"id\": \"C1_A3\", \"type\": \"T1016\", \"mention\": \"obtained using GetAdaptersInfo API\" },\n    { \"id\": \"C1_A4\", \"type\": \"T1083\", \"mention\": \"creates a working folder\" },\n    { \"id\": \"C1_A5\", \"type\": \"T1567\", \"mention\": \"uploading two files to the server\" },\n    { \"id\": \"C1_A6\", \"type\": \"T1105\", \"mention\": \"downloads all its contents\" },\n    { \"id\": \"C1_A7\", \"type\": \"T1059\", \"mention\": \"executes it using the ComSpec environment variable\" },\n    { \"id\": \"C1_A8\", \"type\": \"T1567\", \"mention\": \"uploads the results back to the Dropbox drive\" },\n    { \"id\": \"C1_A9\", \"type\": \"T1547\", \"mention\": \"setting the HKEY_CURRENT_USER...load registry key\" },\n    { \"id\": \"C1_A10\", \"type\": \"T1082\", \"mention\": \"executing fingerprinting and reconnaissance commands\" },\n    { \"id\": \"C1_A11\", \"type\": \"T1105\", \"mention\": \"Download and execution of ntbscan\" },\n    { \"id\": \"C1_A12\", \"type\": \"T1016\", \"mention\": \"Execution of Windows built-in networking utility tools\" },\n    { \"id\": \"C1_A13\", \"type\": \"T1083\", \"mention\": \"Access to the victim’s files\" }\n  ],\n  \"relations\": [\n    { \"source\": \"C1_A1\", \"target\": \"C1_A2\", \"relation_type\": \"OVERLAP\" },\n    { \"source\": \"C1_A3\", \"target\": \"C1_A2\", \"relation_type\": \"OVERLAP\" },\n    { \"source\": \"C1_A4\", \"target\": \"C1_A5\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C1_A6\", \"target\": \"C1_A7\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C1_A7\", \"target\": \"C1_A8\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C1_A2\", \"target\": \"C1_A10\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C1_A10\", \"target\": \"C1_A11\", \"relation_type\": \"CONCURRENT\" },\n    { \"source\": \"C1_A10\", \"target\": \"C1_A12\", \"relation_type\": \"CONCURRENT\" },\n    { \"source\": \"C1_A10\", \"target\": \"C1_A13\", \"relation_type\": \"CONCURRENT\" }\n  ]\n}\n</json>",
+   "parse_error": null
+  }
+ ]
+}

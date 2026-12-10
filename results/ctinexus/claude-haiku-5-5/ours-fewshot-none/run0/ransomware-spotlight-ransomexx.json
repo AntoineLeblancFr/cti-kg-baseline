@@ -1,0 +1,733 @@
+{
+ "nodes": [
+  {
+   "id": "G1",
+   "type": "Malware",
+   "mentions": [
+    "RansomExx"
+   ]
+  },
+  {
+   "id": "G2",
+   "type": "Malware",
+   "mentions": [
+    "Defray777"
+   ]
+  },
+  {
+   "id": "G3",
+   "type": "Time",
+   "mentions": [
+    "2018"
+   ]
+  },
+  {
+   "id": "G4",
+   "type": "Time",
+   "mentions": [
+    "2020"
+   ]
+  },
+  {
+   "id": "G5",
+   "type": "Event",
+   "mentions": [
+    "widely reported attacks on government agencies, manufacturers, and other such high-profile"
+   ]
+  },
+  {
+   "id": "G6",
+   "type": "Organization",
+   "mentions": [
+    "government agencies"
+   ]
+  },
+  {
+   "id": "G7",
+   "type": "Organization",
+   "mentions": [
+    "manufacturers"
+   ]
+  },
+  {
+   "id": "G8",
+   "type": "Indicator:File",
+   "mentions": [
+    "ransom.exx"
+   ]
+  },
+  {
+   "id": "G9",
+   "type": "Malware Characteristic:Feature",
+   "mentions": [
+    "string “ransom.exx” was found in its binary"
+   ]
+  },
+  {
+   "id": "G10",
+   "type": "Infrastructure",
+   "mentions": [
+    "leak site"
+   ]
+  },
+  {
+   "id": "G11",
+   "type": "Information",
+   "mentions": [
+    "stolen data",
+    "data stolen from its targets"
+   ]
+  },
+  {
+   "id": "G12",
+   "type": "Malware",
+   "mentions": [
+    "LockBit"
+   ]
+  },
+  {
+   "id": "G13",
+   "type": "Malware",
+   "mentions": [
+    "Conti"
+   ]
+  },
+  {
+   "id": "G14",
+   "type": "Attacker",
+   "mentions": [
+    "the group running RansomEXX"
+   ]
+  },
+  {
+   "id": "G15",
+   "type": "Information",
+   "mentions": [
+    "information stolen from government agencies"
+   ]
+  },
+  {
+   "id": "G16",
+   "type": "Event",
+   "mentions": [
+    "an attack on a Scottish mental health charity in March 2022"
+   ]
+  },
+  {
+   "id": "G17",
+   "type": "Organization",
+   "mentions": [
+    "Scottish mental health charity"
+   ]
+  },
+  {
+   "id": "G18",
+   "type": "Time",
+   "mentions": [
+    "March 2022"
+   ]
+  },
+  {
+   "id": "G19",
+   "type": "Information",
+   "mentions": [
+    "12GB worth of data"
+   ]
+  },
+  {
+   "id": "G20",
+   "type": "Information",
+   "mentions": [
+    "personal information"
+   ]
+  },
+  {
+   "id": "G21",
+   "type": "Information",
+   "mentions": [
+    "credit card details"
+   ]
+  },
+  {
+   "id": "G22",
+   "type": "Organization",
+   "mentions": [
+    "volunteers"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "G1",
+   "target": "G2",
+   "relation": "debuted as",
+   "chunk": 0,
+   "source_surface": "RansomExx",
+   "target_surface": "Defray777"
+  },
+  {
+   "source": "G1",
+   "target": "G3",
+   "relation": "debuted in",
+   "chunk": 0,
+   "source_surface": "RansomExx",
+   "target_surface": "2018"
+  },
+  {
+   "source": "G1",
+   "target": "G5",
+   "relation": "was used in",
+   "chunk": 0,
+   "source_surface": "RansomExx",
+   "target_surface": "widely reported attacks on government agencies, manufacturers, and other such high-profile"
+  },
+  {
+   "source": "G5",
+   "target": "G6",
+   "relation": "targeted",
+   "chunk": 0,
+   "source_surface": "widely reported attacks on government agencies, manufacturers, and other such high-profile",
+   "target_surface": "government agencies"
+  },
+  {
+   "source": "G5",
+   "target": "G7",
+   "relation": "targeted",
+   "chunk": 0,
+   "source_surface": "widely reported attacks on government agencies, manufacturers, and other such high-profile",
+   "target_surface": "manufacturers"
+  },
+  {
+   "source": "G5",
+   "target": "G4",
+   "relation": "occurred in",
+   "chunk": 0,
+   "source_surface": "widely reported attacks on government agencies, manufacturers, and other such high-profile",
+   "target_surface": "2020"
+  },
+  {
+   "source": "G1",
+   "target": "G9",
+   "relation": "has",
+   "chunk": 0,
+   "source_surface": "RansomExx",
+   "target_surface": "string “ransom.exx” was found in its binary"
+  },
+  {
+   "source": "G9",
+   "target": "G8",
+   "relation": "refers to",
+   "chunk": 0,
+   "source_surface": "string “ransom.exx” was found in its binary",
+   "target_surface": "ransom.exx"
+  },
+  {
+   "source": "G14",
+   "target": "G10",
+   "relation": "started",
+   "chunk": 0,
+   "source_surface": "the group running RansomEXX",
+   "target_surface": "leak site"
+  },
+  {
+   "source": "G10",
+   "target": "G11",
+   "relation": "used for publishing",
+   "chunk": 0,
+   "source_surface": "leak site",
+   "target_surface": "stolen data"
+  },
+  {
+   "source": "G4",
+   "target": "G10",
+   "relation": "is the year of",
+   "chunk": 0,
+   "source_surface": "2020",
+   "target_surface": "leak site"
+  },
+  {
+   "source": "G1",
+   "target": "G12",
+   "relation": "is active among",
+   "chunk": 0,
+   "source_surface": "RansomExx",
+   "target_surface": "LockBit"
+  },
+  {
+   "source": "G1",
+   "target": "G13",
+   "relation": "is active among",
+   "chunk": 0,
+   "source_surface": "RansomExx",
+   "target_surface": "Conti"
+  },
+  {
+   "source": "G14",
+   "target": "G11",
+   "relation": "publishes",
+   "chunk": 0,
+   "source_surface": "the group running RansomEXX",
+   "target_surface": "data stolen from its targets"
+  },
+  {
+   "source": "G1",
+   "target": "G15",
+   "relation": "published",
+   "chunk": 0,
+   "source_surface": "RansomExx",
+   "target_surface": "information stolen from government agencies"
+  },
+  {
+   "source": "G15",
+   "target": "G6",
+   "relation": "stolen from",
+   "chunk": 0,
+   "source_surface": "information stolen from government agencies",
+   "target_surface": "government agencies"
+  },
+  {
+   "source": "G16",
+   "target": "G17",
+   "relation": "targeted",
+   "chunk": 0,
+   "source_surface": "an attack on a Scottish mental health charity in March 2022",
+   "target_surface": "Scottish mental health charity"
+  },
+  {
+   "source": "G16",
+   "target": "G18",
+   "relation": "occurred in",
+   "chunk": 0,
+   "source_surface": "an attack on a Scottish mental health charity in March 2022",
+   "target_surface": "March 2022"
+  },
+  {
+   "source": "G1",
+   "target": "G16",
+   "relation": "was involved in",
+   "chunk": 0,
+   "source_surface": "RansomExx",
+   "target_surface": "an attack on a Scottish mental health charity in March 2022"
+  },
+  {
+   "source": "G1",
+   "target": "G19",
+   "relation": "published",
+   "chunk": 0,
+   "source_surface": "RansomExx",
+   "target_surface": "12GB worth of data"
+  },
+  {
+   "source": "G19",
+   "target": "G20",
+   "relation": "included",
+   "chunk": 0,
+   "source_surface": "12GB worth of data",
+   "target_surface": "personal information"
+  },
+  {
+   "source": "G19",
+   "target": "G21",
+   "relation": "included",
+   "chunk": 0,
+   "source_surface": "12GB worth of data",
+   "target_surface": "credit card details"
+  },
+  {
+   "source": "G20",
+   "target": "G22",
+   "relation": "belongs to",
+   "chunk": 0,
+   "source_surface": "personal information",
+   "target_surface": "volunteers"
+  },
+  {
+   "source": "G21",
+   "target": "G22",
+   "relation": "belongs to",
+   "chunk": 0,
+   "source_surface": "credit card details",
+   "target_surface": "volunteers"
+  }
+ ],
+ "triples": [
+  {
+   "subject": "RansomExx",
+   "relation": "debuted as",
+   "object": "Defray777",
+   "subject_surface": "RansomExx",
+   "object_surface": "Defray777",
+   "subject_mentions": [
+    "RansomExx"
+   ],
+   "object_mentions": [
+    "Defray777"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Malware"
+  },
+  {
+   "subject": "RansomExx",
+   "relation": "debuted in",
+   "object": "2018",
+   "subject_surface": "RansomExx",
+   "object_surface": "2018",
+   "subject_mentions": [
+    "RansomExx"
+   ],
+   "object_mentions": [
+    "2018"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Time"
+  },
+  {
+   "subject": "RansomExx",
+   "relation": "was used in",
+   "object": "widely reported attacks on government agencies, manufacturers, and other such high-profile",
+   "subject_surface": "RansomExx",
+   "object_surface": "widely reported attacks on government agencies, manufacturers, and other such high-profile",
+   "subject_mentions": [
+    "RansomExx"
+   ],
+   "object_mentions": [
+    "widely reported attacks on government agencies, manufacturers, and other such high-profile"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Event"
+  },
+  {
+   "subject": "widely reported attacks on government agencies, manufacturers, and other such high-profile",
+   "relation": "targeted",
+   "object": "government agencies",
+   "subject_surface": "widely reported attacks on government agencies, manufacturers, and other such high-profile",
+   "object_surface": "government agencies",
+   "subject_mentions": [
+    "widely reported attacks on government agencies, manufacturers, and other such high-profile"
+   ],
+   "object_mentions": [
+    "government agencies"
+   ],
+   "subject_type": "Event",
+   "object_type": "Organization"
+  },
+  {
+   "subject": "widely reported attacks on government agencies, manufacturers, and other such high-profile",
+   "relation": "targeted",
+   "object": "manufacturers",
+   "subject_surface": "widely reported attacks on government agencies, manufacturers, and other such high-profile",
+   "object_surface": "manufacturers",
+   "subject_mentions": [
+    "widely reported attacks on government agencies, manufacturers, and other such high-profile"
+   ],
+   "object_mentions": [
+    "manufacturers"
+   ],
+   "subject_type": "Event",
+   "object_type": "Organization"
+  },
+  {
+   "subject": "widely reported attacks on government agencies, manufacturers, and other such high-profile",
+   "relation": "occurred in",
+   "object": "2020",
+   "subject_surface": "widely reported attacks on government agencies, manufacturers, and other such high-profile",
+   "object_surface": "2020",
+   "subject_mentions": [
+    "widely reported attacks on government agencies, manufacturers, and other such high-profile"
+   ],
+   "object_mentions": [
+    "2020"
+   ],
+   "subject_type": "Event",
+   "object_type": "Time"
+  },
+  {
+   "subject": "RansomExx",
+   "relation": "has",
+   "object": "string “ransom.exx” was found in its binary",
+   "subject_surface": "RansomExx",
+   "object_surface": "string “ransom.exx” was found in its binary",
+   "subject_mentions": [
+    "RansomExx"
+   ],
+   "object_mentions": [
+    "string “ransom.exx” was found in its binary"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Malware Characteristic:Feature"
+  },
+  {
+   "subject": "string “ransom.exx” was found in its binary",
+   "relation": "refers to",
+   "object": "ransom.exx",
+   "subject_surface": "string “ransom.exx” was found in its binary",
+   "object_surface": "ransom.exx",
+   "subject_mentions": [
+    "string “ransom.exx” was found in its binary"
+   ],
+   "object_mentions": [
+    "ransom.exx"
+   ],
+   "subject_type": "Malware Characteristic:Feature",
+   "object_type": "Indicator:File"
+  },
+  {
+   "subject": "the group running RansomEXX",
+   "relation": "started",
+   "object": "leak site",
+   "subject_surface": "the group running RansomEXX",
+   "object_surface": "leak site",
+   "subject_mentions": [
+    "the group running RansomEXX"
+   ],
+   "object_mentions": [
+    "leak site"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Infrastructure"
+  },
+  {
+   "subject": "leak site",
+   "relation": "used for publishing",
+   "object": "stolen data",
+   "subject_surface": "leak site",
+   "object_surface": "stolen data",
+   "subject_mentions": [
+    "leak site"
+   ],
+   "object_mentions": [
+    "stolen data",
+    "data stolen from its targets"
+   ],
+   "subject_type": "Infrastructure",
+   "object_type": "Information"
+  },
+  {
+   "subject": "2020",
+   "relation": "is the year of",
+   "object": "leak site",
+   "subject_surface": "2020",
+   "object_surface": "leak site",
+   "subject_mentions": [
+    "2020"
+   ],
+   "object_mentions": [
+    "leak site"
+   ],
+   "subject_type": "Time",
+   "object_type": "Infrastructure"
+  },
+  {
+   "subject": "RansomExx",
+   "relation": "is active among",
+   "object": "LockBit",
+   "subject_surface": "RansomExx",
+   "object_surface": "LockBit",
+   "subject_mentions": [
+    "RansomExx"
+   ],
+   "object_mentions": [
+    "LockBit"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Malware"
+  },
+  {
+   "subject": "RansomExx",
+   "relation": "is active among",
+   "object": "Conti",
+   "subject_surface": "RansomExx",
+   "object_surface": "Conti",
+   "subject_mentions": [
+    "RansomExx"
+   ],
+   "object_mentions": [
+    "Conti"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Malware"
+  },
+  {
+   "subject": "the group running RansomEXX",
+   "relation": "publishes",
+   "object": "stolen data",
+   "subject_surface": "the group running RansomEXX",
+   "object_surface": "data stolen from its targets",
+   "subject_mentions": [
+    "the group running RansomEXX"
+   ],
+   "object_mentions": [
+    "stolen data",
+    "data stolen from its targets"
+   ],
+   "subject_type": "Attacker",
+   "object_type": "Information"
+  },
+  {
+   "subject": "RansomExx",
+   "relation": "published",
+   "object": "information stolen from government agencies",
+   "subject_surface": "RansomExx",
+   "object_surface": "information stolen from government agencies",
+   "subject_mentions": [
+    "RansomExx"
+   ],
+   "object_mentions": [
+    "information stolen from government agencies"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Information"
+  },
+  {
+   "subject": "information stolen from government agencies",
+   "relation": "stolen from",
+   "object": "government agencies",
+   "subject_surface": "information stolen from government agencies",
+   "object_surface": "government agencies",
+   "subject_mentions": [
+    "information stolen from government agencies"
+   ],
+   "object_mentions": [
+    "government agencies"
+   ],
+   "subject_type": "Information",
+   "object_type": "Organization"
+  },
+  {
+   "subject": "an attack on a Scottish mental health charity in March 2022",
+   "relation": "targeted",
+   "object": "Scottish mental health charity",
+   "subject_surface": "an attack on a Scottish mental health charity in March 2022",
+   "object_surface": "Scottish mental health charity",
+   "subject_mentions": [
+    "an attack on a Scottish mental health charity in March 2022"
+   ],
+   "object_mentions": [
+    "Scottish mental health charity"
+   ],
+   "subject_type": "Event",
+   "object_type": "Organization"
+  },
+  {
+   "subject": "an attack on a Scottish mental health charity in March 2022",
+   "relation": "occurred in",
+   "object": "March 2022",
+   "subject_surface": "an attack on a Scottish mental health charity in March 2022",
+   "object_surface": "March 2022",
+   "subject_mentions": [
+    "an attack on a Scottish mental health charity in March 2022"
+   ],
+   "object_mentions": [
+    "March 2022"
+   ],
+   "subject_type": "Event",
+   "object_type": "Time"
+  },
+  {
+   "subject": "RansomExx",
+   "relation": "was involved in",
+   "object": "an attack on a Scottish mental health charity in March 2022",
+   "subject_surface": "RansomExx",
+   "object_surface": "an attack on a Scottish mental health charity in March 2022",
+   "subject_mentions": [
+    "RansomExx"
+   ],
+   "object_mentions": [
+    "an attack on a Scottish mental health charity in March 2022"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Event"
+  },
+  {
+   "subject": "RansomExx",
+   "relation": "published",
+   "object": "12GB worth of data",
+   "subject_surface": "RansomExx",
+   "object_surface": "12GB worth of data",
+   "subject_mentions": [
+    "RansomExx"
+   ],
+   "object_mentions": [
+    "12GB worth of data"
+   ],
+   "subject_type": "Malware",
+   "object_type": "Information"
+  },
+  {
+   "subject": "12GB worth of data",
+   "relation": "included",
+   "object": "personal information",
+   "subject_surface": "12GB worth of data",
+   "object_surface": "personal information",
+   "subject_mentions": [
+    "12GB worth of data"
+   ],
+   "object_mentions": [
+    "personal information"
+   ],
+   "subject_type": "Information",
+   "object_type": "Information"
+  },
+  {
+   "subject": "12GB worth of data",
+   "relation": "included",
+   "object": "credit card details",
+   "subject_surface": "12GB worth of data",
+   "object_surface": "credit card details",
+   "subject_mentions": [
+    "12GB worth of data"
+   ],
+   "object_mentions": [
+    "credit card details"
+   ],
+   "subject_type": "Information",
+   "object_type": "Information"
+  },
+  {
+   "subject": "personal information",
+   "relation": "belongs to",
+   "object": "volunteers",
+   "subject_surface": "personal information",
+   "object_surface": "volunteers",
+   "subject_mentions": [
+    "personal information"
+   ],
+   "object_mentions": [
+    "volunteers"
+   ],
+   "subject_type": "Information",
+   "object_type": "Organization"
+  },
+  {
+   "subject": "credit card details",
+   "relation": "belongs to",
+   "object": "volunteers",
+   "subject_surface": "credit card details",
+   "object_surface": "volunteers",
+   "subject_mentions": [
+    "credit card details"
+   ],
+   "object_mentions": [
+    "volunteers"
+   ],
+   "subject_type": "Information",
+   "object_type": "Organization"
+  }
+ ],
+ "merge_stats": {
+  "removed_by_cleaner": 0,
+  "similarity_backend": "basel/ATTACK-BERT"
+ },
+ "doc": "ransomware-spotlight-ransomexx",
+ "n_chunks": 1,
+ "parse_failures": 0,
+ "refusals": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "RansomExx is a ransomware variant that debuted as Defray777 in 2018. It made a name for itself in 2020, after it was used in widely reported attacks on government agencies, manufacturers, and other such high-profile only months apart. By then, it was dubbed RansomEXX after the string “ransom.exx” was found in its binary. In 2020, the group also started a leak site for publishing stolen data.Today, RansomEXX remains an active name among other ransomware variants like LockBit and Conti. Like other groups, the one running RansomEXX appears to have no qualms about publishing data stolen from its targets. It has also published information stolen from government agencies — a recent case was an attack on a Scottish mental health charity in March 2022, where they published 12GB worth of data that included the personal information and even credit card details of the charity's volunteers.",
+   "raw": "{\"entities\": [{\"id\": \"C0_E1\", \"type\": \"Malware\", \"mention\": \"RansomExx\"}, {\"id\": \"C0_E2\", \"type\": \"Malware\", \"mention\": \"Defray777\"}, {\"id\": \"C0_E3\", \"type\": \"Time\", \"mention\": \"2018\"}, {\"id\": \"C0_E4\", \"type\": \"Time\", \"mention\": \"2020\"}, {\"id\": \"C0_E5\", \"type\": \"Event\", \"mention\": \"widely reported attacks on government agencies, manufacturers, and other such high-profile\"}, {\"id\": \"C0_E6\", \"type\": \"Organization\", \"mention\": \"government agencies\"}, {\"id\": \"C0_E7\", \"type\": \"Organization\", \"mention\": \"manufacturers\"}, {\"id\": \"C0_E8\", \"type\": \"Indicator:File\", \"mention\": \"ransom.exx\"}, {\"id\": \"C0_E9\", \"type\": \"Malware Characteristic:Feature\", \"mention\": \"string “ransom.exx” was found in its binary\"}, {\"id\": \"C0_E10\", \"type\": \"Infrastructure\", \"mention\": \"leak site\"}, {\"id\": \"C0_E11\", \"type\": \"Information\", \"mention\": \"stolen data\"}, {\"id\": \"C0_E12\", \"type\": \"Malware\", \"mention\": \"LockBit\"}, {\"id\": \"C0_E13\", \"type\": \"Malware\", \"mention\": \"Conti\"}, {\"id\": \"C0_E14\", \"type\": \"Attacker\", \"mention\": \"the group running RansomEXX\"}, {\"id\": \"C0_E15\", \"type\": \"Information\", \"mention\": \"data stolen from its targets\"}, {\"id\": \"C0_E16\", \"type\": \"Information\", \"mention\": \"information stolen from government agencies\"}, {\"id\": \"C0_E17\", \"type\": \"Event\", \"mention\": \"an attack on a Scottish mental health charity in March 2022\"}, {\"id\": \"C0_E18\", \"type\": \"Organization\", \"mention\": \"Scottish mental health charity\"}, {\"id\": \"C0_E19\", \"type\": \"Time\", \"mention\": \"March 2022\"}, {\"id\": \"C0_E20\", \"type\": \"Information\", \"mention\": \"12GB worth of data\"}, {\"id\": \"C0_E21\", \"type\": \"Information\", \"mention\": \"personal information\"}, {\"id\": \"C0_E22\", \"type\": \"Information\", \"mention\": \"credit card details\"}, {\"id\": \"C0_E23\", \"type\": \"Organization\", \"mention\": \"volunteers\"}], \"relations\": [{\"source\": \"C0_E1\", \"target\": \"C0_E2\", \"relation_type\": \"debuted as\"}, {\"source\": \"C0_E1\", \"target\": \"C0_E3\", \"relation_type\": \"debuted in\"}, {\"source\": \"C0_E1\", \"target\": \"C0_E5\", \"relation_type\": \"was used in\"}, {\"source\": \"C0_E5\", \"target\": \"C0_E6\", \"relation_type\": \"targeted\"}, {\"source\": \"C0_E5\", \"target\": \"C0_E7\", \"relation_type\": \"targeted\"}, {\"source\": \"C0_E5\", \"target\": \"C0_E4\", \"relation_type\": \"occurred in\"}, {\"source\": \"C0_E1\", \"target\": \"C0_E9\", \"relation_type\": \"has\"}, {\"source\": \"C0_E9\", \"target\": \"C0_E8\", \"relation_type\": \"refers to\"}, {\"source\": \"C0_E14\", \"target\": \"C0_E10\", \"relation_type\": \"started\"}, {\"source\": \"C0_E10\", \"target\": \"C0_E11\", \"relation_type\": \"used for publishing\"}, {\"source\": \"C0_E4\", \"target\": \"C0_E10\", \"relation_type\": \"is the year of\"}, {\"source\": \"C0_E1\", \"target\": \"C0_E12\", \"relation_type\": \"is active among\"}, {\"source\": \"C0_E1\", \"target\": \"C0_E13\", \"relation_type\": \"is active among\"}, {\"source\": \"C0_E14\", \"target\": \"C0_E15\", \"relation_type\": \"publishes\"}, {\"source\": \"C0_E1\", \"target\": \"C0_E16\", \"relation_type\": \"published\"}, {\"source\": \"C0_E16\", \"target\": \"C0_E6\", \"relation_type\": \"stolen from\"}, {\"source\": \"C0_E17\", \"target\": \"C0_E18\", \"relation_type\": \"targeted\"}, {\"source\": \"C0_E17\", \"target\": \"C0_E19\", \"relation_type\": \"occurred in\"}, {\"source\": \"C0_E1\", \"target\": \"C0_E17\", \"relation_type\": \"was involved in\"}, {\"source\": \"C0_E1\", \"target\": \"C0_E20\", \"relation_type\": \"published\"}, {\"source\": \"C0_E20\", \"target\": \"C0_E21\", \"relation_type\": \"included\"}, {\"source\": \"C0_E20\", \"target\": \"C0_E22\", \"relation_type\": \"included\"}, {\"source\": \"C0_E21\", \"target\": \"C0_E23\", \"relation_type\": \"belongs to\"}, {\"source\": \"C0_E22\", \"target\": \"C0_E23\", \"relation_type\": \"belongs to\"}]}",
+   "parse_error": null
+  }
+ ]
+}

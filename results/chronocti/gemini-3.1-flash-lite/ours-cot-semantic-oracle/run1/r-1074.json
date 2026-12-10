@@ -1,0 +1,283 @@
+{
+ "nodes": [
+  {
+   "id": "T1566",
+   "mentions": [
+    "phishing email"
+   ]
+  },
+  {
+   "id": "T1204",
+   "mentions": [
+    "malicious macro"
+   ]
+  },
+  {
+   "id": "T1105",
+   "mentions": [
+    "downloads a commodity malware",
+    "CobaltStrike beacon is installed",
+    "download additional components",
+    "download and execute the ransomware payload"
+   ]
+  },
+  {
+   "id": "T1082",
+   "mentions": [
+    "stealing sensitive information",
+    "Adfind and Sharphound to gather information"
+   ]
+  },
+  {
+   "id": "T1021",
+   "mentions": [
+    "lateral movement"
+   ]
+  },
+  {
+   "id": "T1087",
+   "mentions": [
+    "gather information about users"
+   ]
+  },
+  {
+   "id": "T1069",
+   "mentions": [
+    "gather information about groups",
+    "gather information about users, groups"
+   ]
+  },
+  {
+   "id": "T1033",
+   "mentions": [
+    "gather information about computers"
+   ]
+  },
+  {
+   "id": "T1218",
+   "mentions": [
+    "run Bitsadmin and Rundll",
+    "Rundll32 process"
+   ]
+  },
+  {
+   "id": "T1567",
+   "mentions": [
+    "exfiltrate data"
+   ]
+  },
+  {
+   "id": "T1486",
+   "mentions": [
+    "encrypt files",
+    "encrypting files"
+   ]
+  },
+  {
+   "id": "T1543",
+   "mentions": [
+    "creates a service"
+   ]
+  },
+  {
+   "id": "T1059",
+   "mentions": [
+    "runs an encoded PowerShell command",
+    "executes shellcode",
+    "execute the dropped batch file"
+   ]
+  },
+  {
+   "id": "T1071",
+   "mentions": [
+    "creates connection"
+   ]
+  },
+  {
+   "id": "T1562",
+   "mentions": [
+    "creates a Group Policy Object (GPO) to disable Windows Defender",
+    "take down any anti-virus products"
+   ]
+  },
+  {
+   "id": "T1005",
+   "mentions": [
+    "collecting the sensitive information"
+   ]
+  },
+  {
+   "id": "T1140",
+   "mentions": [
+    "decrypt the blob of code"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "T1566",
+   "target": "T1204",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1204",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1082",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1082",
+   "target": "T1021",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1069",
+   "target": "T1087",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1033",
+   "target": "T1069",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1033",
+   "target": "T1087",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    0
+   ]
+  },
+  {
+   "source": "T1069",
+   "target": "T1082",
+   "label": "CONCURRENT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1105",
+   "target": "T1218",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    1
+   ]
+  },
+  {
+   "source": "T1543",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 2,
+   "chunks": [
+    1,
+    2
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1071",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1005",
+   "target": "T1059",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1059",
+   "target": "T1105",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1140",
+   "target": "T1218",
+   "label": "OVERLAP",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  },
+  {
+   "source": "T1140",
+   "target": "T1486",
+   "label": "NEXT",
+   "votes": 1,
+   "chunks": [
+    2
+   ]
+  }
+ ],
+ "merge_stats": {
+  "invalid_technique": 0,
+  "invalid_relation": 0,
+  "self_pair": 3,
+  "dangling": 0
+ },
+ "doc": "r-1074",
+ "n_chunks": 3,
+ "parse_failures": 0,
+ "chunks": [
+  {
+   "chunk": 0,
+   "text": "Since Egregor is a relatively new player in the game, not many incidents involving it are covered and detailed here, including information about the infection chain. The information available so far suggests that the initial infection starts with a phishing email that contains a malicious macro embedded in an attached document. The macro code downloads a commodity malware, either Qbot icedID or Ursnif, which provides capabilities for stealing sensitive information that will later be used for lateral movement. This technique, which involves using a commodity malware as initial infection and to eventually deliver ransomware, was observed before with Ryuk ransomware and Maze. Later in the attack, a CobaltStrike beacon is installed on the infected machine and the attack shifts to an interactive hacking operation. The attacker uses tools for reconnaissance such as Adfind and Sharphound to gather information about users, groups, computers and so on.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"phishing email\": T1566\n   - \"malicious macro embedded in an attached document\": T1204 (User Execution of the macro)\n   - \"macro code downloads a commodity malware\": T1105 (Ingress Tool Transfer)\n   - \"stealing sensitive information\": T1082 (System Information Discovery - as part of the reconnaissance/stealing process)\n   - \"lateral movement\": T1021 (Remote Services - implied by lateral movement)\n   - \"CobaltStrike beacon is installed\": T1105 (Ingress Tool Transfer)\n   - \"gather information about users, groups, computers\": T1087 (Account Discovery), T1069 (Permission Groups Discovery), T1033 (System Owner/User Discovery)\n\n2. Temporal relations:\n   - Phishing leads to macro execution: C0_A1 NEXT C0_A2.\n   - Macro execution leads to malware download: C0_A2 NEXT C0_A3.\n   - Malware download leads to information gathering: C0_A3 NEXT C0_A4.\n   - Information gathering leads to lateral movement: C0_A4 NEXT C0_A5.\n   - CobaltStrike installation occurs later: C0_A3 NEXT C0_A6.\n   - Reconnaissance tools (Adfind/Sharphound) used for gathering info: C0_A7, C0_A8, C0_A9 are CONCURRENT.\n\n3. Refinement based on allowed techniques:\n   - C0_A1: T1566 (Phishing)\n   - C0_A2: T1204 (User Execution)\n   - C0_A3: T1105 (Ingress Tool Transfer)\n   - C0_A4: T1082 (System Information Discovery)\n   - C0_A5: T1021 (Remote Services)\n   - C0_A6: T1105 (Ingress Tool Transfer)\n   - C0_A7: T1087 (Account Discovery)\n   - C0_A8: T1069 (Permission Groups Discovery)\n   - C0_A9: T1033 (System Owner/User Discovery)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C0_A1\",\n      \"type\": \"T1566\",\n      \"mention\": \"phishing email\"\n    },\n    {\n      \"id\": \"C0_A2\",\n      \"type\": \"T1204\",\n      \"mention\": \"malicious macro\"\n    },\n    {\n      \"id\": \"C0_A3\",\n      \"type\": \"T1105\",\n      \"mention\": \"downloads a commodity malware\"\n    },\n    {\n      \"id\": \"C0_A4\",\n      \"type\": \"T1082\",\n      \"mention\": \"stealing sensitive information\"\n    },\n    {\n      \"id\": \"C0_A5\",\n      \"type\": \"T1021\",\n      \"mention\": \"lateral movement\"\n    },\n    {\n      \"id\": \"C0_A6\",\n      \"type\": \"T1105\",\n      \"mention\": \"CobaltStrike beacon is installed\"\n    },\n    {\n      \"id\": \"C0_A7\",\n      \"type\": \"T1087\",\n      \"mention\": \"gather information about users\"\n    },\n    {\n      \"id\": \"C0_A8\",\n      \"type\": \"T1069\",\n      \"mention\": \"gather information about groups\"\n    },\n    {\n      \"id\": \"C0_A9\",\n      \"type\": \"T1033\",\n      \"mention\": \"gather information about computers\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C0_A1\",\n      \"target\": \"C0_A2\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A2\",\n      \"target\": \"C0_A3\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A3\",\n      \"target\": \"C0_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A4\",\n      \"target\": \"C0_A5\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A3\",\n      \"target\": \"C0_A6\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C0_A7\",\n      \"target\": \"C0_A8\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C0_A8\",\n      \"target\": \"C0_A9\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C0_A7\",\n      \"target\": \"C0_A9\",\n      \"relation_type\": \"CONCURRENT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 1,
+   "text": "The attacker uses tools for reconnaissance such as Adfind and Sharphound to gather information about users, groups, computers and so on. This information will assist in the lateral movement phase and also in performing privilege escalation, as Egregor compromises Active Directory in order to become domain admin. In this stage, after the malware settles on the victim’s machine, it starts communications to the C2 in order to download additional components including scripts, DLLs and other files that will be used eventually to exfiltrate data and encrypt files. Among the dropped files observed: - A batch file that is used to run Bitsadmin and Rundll to download and execute the Egregor payload. - A Zip file contains a binary file that is an RClone client, renamed svchost, and RClone config files (webdav, ftp and dropbox) used later for exfiltration. CobaltStrike creates a service that runs an encoded PowerShell command that executes shellcode that creates connection to amajai-technologies[.",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"Adfind and Sharphound to gather information about users, groups, computers\": Discovery of users/groups/systems -> T1082 (System Information Discovery) or T1087 (Account Discovery) or T1069 (Permission Groups Discovery). Given the scope, I will map to T1082.\n   - \"compromises Active Directory\": T1078 (Valid Accounts) or T1098 (Account Manipulation). The text says \"compromises Active Directory in order to become domain admin\", which implies T1078.\n   - \"starts communications to the C2\": T1071 (Application Layer Protocol) - *Wait, checking allowed list*. The allowed list is: T1021, T1027, T1033, T1041, T1048, T1059, T1069, T1082, T1105, T1140, T1204, T1218, T1486, T1543, T1562, T1566, T1567, T1569.\n   - \"download additional components\": T1105 (Ingress Tool Transfer).\n   - \"exfiltrate data\": T1567 (Exfiltration Over Web Service).\n   - \"encrypt files\": T1486 (Data Encrypted for Impact).\n   - \"run Bitsadmin and Rundll\": T1218 (System Binary Proxy Execution).\n   - \"creates a service\": T1543 (Create or Modify System Process).\n   - \"runs an encoded PowerShell command\": T1059 (Command and Scripting Interpreter).\n\n2. Temporal relations:\n   - Reconnaissance (T1082) happens before lateral movement/privilege escalation.\n   - Malware settles -> C2 communication -> Download (T1105).\n   - Download (T1105) -> Execution of payload (T1218).\n   - Service creation (T1543) -> PowerShell execution (T1059).\n\n3. Refinement based on allowed list:\n   - C1_A1: T1082 (Adfind/Sharphound)\n   - C1_A2: T1069 (Gather info about groups)\n   - C1_A3: T1105 (Download components)\n   - C1_A4: T1218 (Bitsadmin/Rundll)\n   - C1_A5: T1567 (Exfiltration)\n   - C1_A6: T1486 (Encrypt files)\n   - C1_A7: T1543 (Create service)\n   - C1_A8: T1059 (PowerShell command)\n\n4. Relations:\n   - C1_A1 CONCURRENT C1_A2 (Recon tools)\n   - C1_A3 NEXT C1_A4 (Download then execute)\n   - C1_A7 NEXT C1_A8 (Service creates then runs command)\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    {\n      \"id\": \"C1_A1\",\n      \"type\": \"T1082\",\n      \"mention\": \"Adfind and Sharphound to gather information\"\n    },\n    {\n      \"id\": \"C1_A2\",\n      \"type\": \"T1069\",\n      \"mention\": \"gather information about users, groups\"\n    },\n    {\n      \"id\": \"C1_A3\",\n      \"type\": \"T1105\",\n      \"mention\": \"download additional components\"\n    },\n    {\n      \"id\": \"C1_A4\",\n      \"type\": \"T1218\",\n      \"mention\": \"run Bitsadmin and Rundll\"\n    },\n    {\n      \"id\": \"C1_A5\",\n      \"type\": \"T1567\",\n      \"mention\": \"exfiltrate data\"\n    },\n    {\n      \"id\": \"C1_A6\",\n      \"type\": \"T1486\",\n      \"mention\": \"encrypt files\"\n    },\n    {\n      \"id\": \"C1_A7\",\n      \"type\": \"T1543\",\n      \"mention\": \"creates a service\"\n    },\n    {\n      \"id\": \"C1_A8\",\n      \"type\": \"T1059\",\n      \"mention\": \"runs an encoded PowerShell command\"\n    }\n  ],\n  \"relations\": [\n    {\n      \"source\": \"C1_A1\",\n      \"target\": \"C1_A2\",\n      \"relation_type\": \"CONCURRENT\"\n    },\n    {\n      \"source\": \"C1_A3\",\n      \"target\": \"C1_A4\",\n      \"relation_type\": \"NEXT\"\n    },\n    {\n      \"source\": \"C1_A7\",\n      \"target\": \"C1_A8\",\n      \"relation_type\": \"NEXT\"\n    }\n  ]\n}\n</json>",
+   "parse_error": null
+  },
+  {
+   "chunk": 2,
+   "text": "CobaltStrike creates a service that runs an encoded PowerShell command that executes shellcode that creates connection to amajai-technologies[. ]industries: After dropping the files needed for the attack, the attackers “prepare the ground” and undertake a final procedure meant to avoid detection and prevention. The attacker creates a Group Policy Object (GPO) to disable Windows Defender and tries to take down any anti-virus products. As described above, the operators of Egregor deploy the ransomware payload after collecting the sensitive information and setting the GPO to evade detection and prevention. To deploy the ransomware, they execute the dropped batch file that, as mentioned, is used to download and execute the ransomware payload from a remote server: The Egregor payload can only be decrypted if the correct key is provided via command line argument to the Rundll32 process, which means that the file cannot be analyzed, either manually or using a sandbox, if the exact same command line that the attackers used to run the ransomware isn’t provided. In order to execute the ransomware and decrypt the blob of code inside of it, the operators provide the batch file with the key “-passegregor10” which resolves in the ransomware running and encrypting files: The encrypted file names are appended with a string of random characters as the new extension. For example, it renames a file named “My_files.zip” to “My_files.zip.IAsnM”, “My_files2.zip” to “My_files2.zip.WZlF” and so on. Also, the threat actor creates the “RECOVER-FILES.txt” with ransom note in all folders that contain encrypted files, as shown in the figure below:",
+   "raw": "<thinking>\n1. Actions and their techniques:\n   - \"creates a service\": T1543\n   - \"runs an encoded PowerShell command\": T1059\n   - \"executes shellcode\": T1059 (or T1620, but T1059 is in the allowed list)\n   - \"creates connection to amajai-technologies\": T1071 (C2 communication)\n   - \"creates a Group Policy Object (GPO) to disable Windows Defender\": T1562 (Impair Defenses)\n   - \"take down any anti-virus products\": T1562 (Impair Defenses)\n   - \"collecting the sensitive information\": T1005 (Data from Local System)\n   - \"execute the dropped batch file\": T1059\n   - \"download and execute the ransomware payload\": T1105\n   - \"Rundll32 process\": T1218 (System Binary Proxy Execution)\n   - \"decrypt the blob of code\": T1140 (Deobfuscate/Decode Files or Information)\n   - \"encrypting files\": T1486 (Data Encrypted for Impact)\n\n2. Temporal relations:\n   - Service creation leads to PowerShell execution: C2_A1 NEXT C2_A2.\n   - PowerShell executes shellcode: C2_A2 NEXT C2_A3.\n   - Shellcode creates connection: C2_A3 NEXT C2_A4.\n   - GPO creation and AV takedown are concurrent: C2_A5 CONCURRENT C2_A6.\n   - Collection happens before deployment: C2_A7 NEXT C2_A8.\n   - Batch file executes to download payload: C2_A8 NEXT C2_A9.\n   - Rundll32 used to decrypt: C2_A10 OVERLAP C2_A11.\n   - Decryption leads to encryption: C2_A11 NEXT C2_A12.\n\n3. Check: All techniques are within the allowed list (T1543, T1059, T1071, T1562, T1005, T1105, T1218, T1140, T1486).\n</thinking>\n\n<json>\n{\n  \"entities\": [\n    { \"id\": \"C2_A1\", \"type\": \"T1543\", \"mention\": \"creates a service\" },\n    { \"id\": \"C2_A2\", \"type\": \"T1059\", \"mention\": \"runs an encoded PowerShell command\" },\n    { \"id\": \"C2_A3\", \"type\": \"T1059\", \"mention\": \"executes shellcode\" },\n    { \"id\": \"C2_A4\", \"type\": \"T1071\", \"mention\": \"creates connection\" },\n    { \"id\": \"C2_A5\", \"type\": \"T1562\", \"mention\": \"creates a Group Policy Object (GPO) to disable Windows Defender\" },\n    { \"id\": \"C2_A6\", \"type\": \"T1562\", \"mention\": \"take down any anti-virus products\" },\n    { \"id\": \"C2_A7\", \"type\": \"T1005\", \"mention\": \"collecting the sensitive information\" },\n    { \"id\": \"C2_A8\", \"type\": \"T1059\", \"mention\": \"execute the dropped batch file\" },\n    { \"id\": \"C2_A9\", \"type\": \"T1105\", \"mention\": \"download and execute the ransomware payload\" },\n    { \"id\": \"C2_A10\", \"type\": \"T1218\", \"mention\": \"Rundll32 process\" },\n    { \"id\": \"C2_A11\", \"type\": \"T1140\", \"mention\": \"decrypt the blob of code\" },\n    { \"id\": \"C2_A12\", \"type\": \"T1486\", \"mention\": \"encrypting files\" }\n  ],\n  \"relations\": [\n    { \"source\": \"C2_A1\", \"target\": \"C2_A2\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C2_A2\", \"target\": \"C2_A3\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C2_A3\", \"target\": \"C2_A4\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C2_A5\", \"target\": \"C2_A6\", \"relation_type\": \"CONCURRENT\" },\n    { \"source\": \"C2_A7\", \"target\": \"C2_A8\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C2_A8\", \"target\": \"C2_A9\", \"relation_type\": \"NEXT\" },\n    { \"source\": \"C2_A10\", \"target\": \"C2_A11\", \"relation_type\": \"OVERLAP\" },\n    { \"source\": \"C2_A11\", \"target\": \"C2_A12\", \"relation_type\": \"NEXT\" }\n  ]\n}\n</json>",
+   "parse_error": null
+  }
+ ]
+}

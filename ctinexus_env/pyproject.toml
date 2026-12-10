@@ -1,0 +1,13 @@
+# Separate Poetry environment for the CTINexus baseline only (ctikg/run_ctinexus_baseline.py).
+# CTINexus pins gradio, litellm, hydra... and requires Python < 3.14, which clashes with the main project.
+#   bash scripts/fetch_external.sh            # clones CTINexus into external/ctinexus
+#   poetry -P ctinexus_env install
+#   poetry -P ctinexus_env run python -m ctikg.run_ctinexus_baseline --runs 3
+[tool.poetry]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = ">=3.13,<3.14"
+ctinexus = { path = "../external/ctinexus", develop = true }
+openpyxl = "^3.1"
+python-dotenv = "^1.0"

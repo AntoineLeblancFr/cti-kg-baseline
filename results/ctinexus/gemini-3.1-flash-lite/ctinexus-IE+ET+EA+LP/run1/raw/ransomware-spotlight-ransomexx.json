@@ -1,0 +1,561 @@
+{
+ "text": "RansomExx is a ransomware variant that debuted as Defray777 in 2018. It made a name for itself in 2020, after it was used in widely reported attacks on government agencies, manufacturers, and other such high-profile only months apart. By then, it was dubbed RansomEXX after the string \u201cransom.exx\u201d was found in its binary. In 2020, the group also started a leak site for publishing stolen data.Today, RansomEXX remains an active name among other ransomware variants like LockBit and Conti. Like other groups, the one running RansomEXX appears to have no qualms about publishing data stolen from its targets. It has also published information stolen from government agencies \u2014 a recent case was an attack on a Scottish mental health charity in March 2022, where they published 12GB worth of data that included the personal information and even credit card details of the charity's volunteers.",
+ "IE": {
+  "triplets": [
+   {
+    "subject": "RansomExx",
+    "relation": "debuted as",
+    "object": "Defray777"
+   },
+   {
+    "subject": "RansomExx",
+    "relation": "debuted in",
+    "object": "2018"
+   },
+   {
+    "subject": "RansomExx",
+    "relation": "targeted",
+    "object": "government agencies"
+   },
+   {
+    "subject": "RansomExx",
+    "relation": "targeted",
+    "object": "manufacturers"
+   },
+   {
+    "subject": "RansomExx",
+    "relation": "dubbed in",
+    "object": "2020"
+   },
+   {
+    "subject": "RansomExx",
+    "relation": "started",
+    "object": "leak site"
+   },
+   {
+    "subject": "RansomExx",
+    "relation": "is a",
+    "object": "ransomware"
+   },
+   {
+    "subject": "RansomExx",
+    "relation": "is comparable to",
+    "object": "LockBit"
+   },
+   {
+    "subject": "RansomExx",
+    "relation": "is comparable to",
+    "object": "Conti"
+   },
+   {
+    "subject": "RansomExx",
+    "relation": "targeted",
+    "object": "Scottish mental health charity"
+   },
+   {
+    "subject": "RansomExx",
+    "relation": "attacked in",
+    "object": "March 2022"
+   }
+  ],
+  "triples_count": 11,
+  "model_usage": {
+   "model": "gemini-3.1-flash-lite",
+   "input": {
+    "tokens": 2583,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 414,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 2997,
+    "cost": 0
+   }
+  },
+  "response_time": 1.227466106414795,
+  "Prompt": {
+   "prompt_template": "ie.jinja",
+   "demo_retriever": "kNN",
+   "demos": [
+    [
+     "ransomware-spotlight-blackcat.json",
+     0.09149321755382386
+    ],
+    [
+     "new-ransomware-strains-cryptnet-mallox-and-xollam.json",
+     0.10004688280885689
+    ],
+    [
+     "ragnar-locker-ransomware.json",
+     0.1124528645355336
+    ]
+   ],
+   "demo_number": 3,
+   "permutation": "asc"
+  }
+ },
+ "ET": {
+  "typed_triplets": [
+   {
+    "subject": {
+     "text": "RansomExx",
+     "class": "Malware"
+    },
+    "relation": "debuted as",
+    "object": {
+     "text": "Defray777",
+     "class": "Malware"
+    }
+   },
+   {
+    "subject": {
+     "text": "RansomExx",
+     "class": "Malware"
+    },
+    "relation": "debuted in",
+    "object": {
+     "text": "2018",
+     "class": "Time"
+    }
+   },
+   {
+    "subject": {
+     "text": "RansomExx",
+     "class": "Malware"
+    },
+    "relation": "targeted",
+    "object": {
+     "text": "government agencies",
+     "class": "Exploit Target"
+    }
+   },
+   {
+    "subject": {
+     "text": "RansomExx",
+     "class": "Malware"
+    },
+    "relation": "targeted",
+    "object": {
+     "text": "manufacturers",
+     "class": "Exploit Target"
+    }
+   },
+   {
+    "subject": {
+     "text": "RansomExx",
+     "class": "Malware"
+    },
+    "relation": "dubbed in",
+    "object": {
+     "text": "2020",
+     "class": "Time"
+    }
+   },
+   {
+    "subject": {
+     "text": "RansomExx",
+     "class": "Malware"
+    },
+    "relation": "started",
+    "object": {
+     "text": "leak site",
+     "class": "Infrastructure"
+    }
+   },
+   {
+    "subject": {
+     "text": "RansomExx",
+     "class": "Malware"
+    },
+    "relation": "is a",
+    "object": {
+     "text": "ransomware",
+     "class": "Malware"
+    }
+   },
+   {
+    "subject": {
+     "text": "RansomExx",
+     "class": "Malware"
+    },
+    "relation": "is comparable to",
+    "object": {
+     "text": "LockBit",
+     "class": "Malware"
+    }
+   },
+   {
+    "subject": {
+     "text": "RansomExx",
+     "class": "Malware"
+    },
+    "relation": "is comparable to",
+    "object": {
+     "text": "Conti",
+     "class": "Malware"
+    }
+   },
+   {
+    "subject": {
+     "text": "RansomExx",
+     "class": "Malware"
+    },
+    "relation": "targeted",
+    "object": {
+     "text": "Scottish mental health charity",
+     "class": "Exploit Target"
+    }
+   },
+   {
+    "subject": {
+     "text": "RansomExx",
+     "class": "Malware"
+    },
+    "relation": "attacked in",
+    "object": {
+     "text": "March 2022",
+     "class": "Time"
+    }
+   }
+  ],
+  "response_time": 1.7657430171966553,
+  "model_usage": {
+   "model": "gemini-3.1-flash-lite",
+   "input": {
+    "tokens": 1477,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 679,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 2156,
+    "cost": 0
+   }
+  }
+ },
+ "EA": {
+  "aligned_triplets": [
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "RansomExx",
+     "mention_class": "Malware",
+     "entity_id": 0,
+     "mention_merged": [
+      "LockBit",
+      "ransomware"
+     ],
+     "entity_text": "RansomExx"
+    },
+    "relation": "debuted as",
+    "object": {
+     "mention_id": 1,
+     "mention_text": "Defray777",
+     "mention_class": "Malware",
+     "entity_id": 1,
+     "mention_merged": [],
+     "entity_text": "Defray777"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "RansomExx",
+     "mention_class": "Malware",
+     "entity_id": 0,
+     "mention_merged": [
+      "LockBit",
+      "ransomware"
+     ],
+     "entity_text": "RansomExx"
+    },
+    "relation": "debuted in",
+    "object": {
+     "mention_id": 2,
+     "mention_text": "2018",
+     "mention_class": "Time",
+     "entity_id": 5,
+     "mention_merged": [
+      "2020"
+     ],
+     "entity_text": "2018"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "RansomExx",
+     "mention_class": "Malware",
+     "entity_id": 0,
+     "mention_merged": [
+      "LockBit",
+      "ransomware"
+     ],
+     "entity_text": "RansomExx"
+    },
+    "relation": "targeted",
+    "object": {
+     "mention_id": 3,
+     "mention_text": "government agencies",
+     "mention_class": "Exploit Target",
+     "entity_id": 7,
+     "mention_merged": [],
+     "entity_text": "government agencies"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "RansomExx",
+     "mention_class": "Malware",
+     "entity_id": 0,
+     "mention_merged": [
+      "LockBit",
+      "ransomware"
+     ],
+     "entity_text": "RansomExx"
+    },
+    "relation": "targeted",
+    "object": {
+     "mention_id": 4,
+     "mention_text": "manufacturers",
+     "mention_class": "Exploit Target",
+     "entity_id": 8,
+     "mention_merged": [],
+     "entity_text": "manufacturers"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "RansomExx",
+     "mention_class": "Malware",
+     "entity_id": 0,
+     "mention_merged": [
+      "LockBit",
+      "ransomware"
+     ],
+     "entity_text": "RansomExx"
+    },
+    "relation": "dubbed in",
+    "object": {
+     "mention_id": 5,
+     "mention_text": "2020",
+     "mention_class": "Time",
+     "entity_id": 5,
+     "mention_merged": [
+      "2018"
+     ],
+     "entity_text": "2018"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "RansomExx",
+     "mention_class": "Malware",
+     "entity_id": 0,
+     "mention_merged": [
+      "LockBit",
+      "ransomware"
+     ],
+     "entity_text": "RansomExx"
+    },
+    "relation": "started",
+    "object": {
+     "mention_id": 6,
+     "mention_text": "leak site",
+     "mention_class": "Infrastructure",
+     "entity_id": 9,
+     "mention_merged": [],
+     "entity_text": "leak site"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "RansomExx",
+     "mention_class": "Malware",
+     "entity_id": 0,
+     "mention_merged": [
+      "LockBit",
+      "ransomware"
+     ],
+     "entity_text": "RansomExx"
+    },
+    "relation": "is a",
+    "object": {
+     "mention_id": 7,
+     "mention_text": "ransomware",
+     "mention_class": "Malware",
+     "entity_id": 0,
+     "mention_merged": [
+      "LockBit",
+      "RansomExx"
+     ],
+     "entity_text": "RansomExx"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "RansomExx",
+     "mention_class": "Malware",
+     "entity_id": 0,
+     "mention_merged": [
+      "LockBit",
+      "ransomware"
+     ],
+     "entity_text": "RansomExx"
+    },
+    "relation": "is comparable to",
+    "object": {
+     "mention_id": 8,
+     "mention_text": "LockBit",
+     "mention_class": "Malware",
+     "entity_id": 0,
+     "mention_merged": [
+      "RansomExx",
+      "ransomware"
+     ],
+     "entity_text": "RansomExx"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "RansomExx",
+     "mention_class": "Malware",
+     "entity_id": 0,
+     "mention_merged": [
+      "LockBit",
+      "ransomware"
+     ],
+     "entity_text": "RansomExx"
+    },
+    "relation": "is comparable to",
+    "object": {
+     "mention_id": 9,
+     "mention_text": "Conti",
+     "mention_class": "Malware",
+     "entity_id": 2,
+     "mention_merged": [],
+     "entity_text": "Conti"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "RansomExx",
+     "mention_class": "Malware",
+     "entity_id": 0,
+     "mention_merged": [
+      "LockBit",
+      "ransomware"
+     ],
+     "entity_text": "RansomExx"
+    },
+    "relation": "targeted",
+    "object": {
+     "mention_id": 10,
+     "mention_text": "Scottish mental health charity",
+     "mention_class": "Exploit Target",
+     "entity_id": 6,
+     "mention_merged": [],
+     "entity_text": "Scottish mental health charity"
+    }
+   },
+   {
+    "subject": {
+     "mention_id": 0,
+     "mention_text": "RansomExx",
+     "mention_class": "Malware",
+     "entity_id": 0,
+     "mention_merged": [
+      "LockBit",
+      "ransomware"
+     ],
+     "entity_text": "RansomExx"
+    },
+    "relation": "attacked in",
+    "object": {
+     "mention_id": 11,
+     "mention_text": "March 2022",
+     "mention_class": "Time",
+     "entity_id": 4,
+     "mention_merged": [
+      "2018"
+     ],
+     "entity_text": "2018"
+    }
+   }
+  ],
+  "mentions_num": 12,
+  "entity_num": 10,
+  "model_usage": {
+   "model": "gpt-4.1",
+   "input": {
+    "tokens": 34,
+    "cost": 6.8e-05
+   },
+   "output": {
+    "tokens": 0,
+    "cost": 0.0
+   },
+   "total": {
+    "tokens": 34,
+    "cost": 6.8e-05
+   }
+  },
+  "response_time": 0.46134400367736816
+ },
+ "LP": {
+  "predicted_links": [],
+  "response_time": 0,
+  "model_usage": {
+   "model": "gemini-3.1-flash-lite",
+   "input": {
+    "tokens": 0,
+    "cost": 0
+   },
+   "output": {
+    "tokens": 0,
+    "cost": 0
+   },
+   "total": {
+    "tokens": 0,
+    "cost": 0
+   }
+  },
+  "topic_node": {
+   "mention_id": 0,
+   "mention_text": "RansomExx",
+   "mention_class": "Malware",
+   "entity_id": 0,
+   "mention_merged": [
+    "LockBit",
+    "ransomware"
+   ],
+   "entity_text": "RansomExx"
+  },
+  "main_nodes": [],
+  "subgraphs": [
+   [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  ],
+  "subgraph_num": 1
+ }
+}
