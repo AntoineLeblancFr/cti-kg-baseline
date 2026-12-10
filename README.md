@@ -105,7 +105,6 @@ demonstrations ranked by similarity to the query) are described in `ctikg/run_ct
   title     = {Does Building Cyber Threat Intelligence Knowledge Graphs Require Complex LLM Pipelines?
                A Baseline on Static and Temporal Benchmarks},
   author    = {Leblanc, Antoine and Sauvonnet, Cl{\'e}ment and Ben Rabah, Nourh{\`e}ne and Le Grand, B{\'e}n{\'e}dicte},
-  booktitle = {Advanced Information Networking and Applications (AINA 2027)},
   year      = {2027}
 }
 ```
